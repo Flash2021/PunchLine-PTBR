@@ -1,0 +1,200 @@
+6000	友田[1010]	「だが、それでもよかったんだ」	But that didn't matter.
+6001	友田[1010]	「いずれにせよ、あと数日でなにもかもが終わりになる」	Either way, in a few days, everything was going to end anyway.
+6002	友田[1010]	「そう思うと｛箍；たが｝がはずれた」	And when I thought about it that way, everything holding me back \ndisappeared.
+6003	友田[1010]	「教師としての倫理とか、人としての道徳とか、そんなものはどう\n　でもよくなった」	My sense of ethics as a teacher. My morals. It all stopped mattering.
+6004	友田[1010]	「俺はなすべきことをなして、最期のときを迎えたかったんだ」	I wanted to do what I had to do before the end came.
+6005	愛[310]	「最期のとき……？」	The end?
+6006	宮沢賢治[120]	「その前に――」	But first, 
+6007	宮沢賢治[120]	「なすべきことってえのがなんだったのかを教えてもらおうか」	let's hear what it was that you “had to do.”
+6008	宮沢賢治[120]	「｛愛；いと｝を苦しめた連中への報復……それだけじゃないだろう？」	It wasn't just revenge on the people who'd hurt Ito, right?
+6009	宮沢賢治[120]	「もうひとつ、おまえがどうしてもしておきたかったことは……」	There was something else you had to do.
+6010	友田[1010]	「｛愛；いと｝への想いを遂げること――」	I wanted to make Ito realize I loved her.
+6011	友田[1010]	「俺は彼女と、結ばれたかったんだ」	I wanted to be with her.
+6012	友田[1010]	「人類が、滅びてしまう前に……」	Before humanity was destroyed...
+6013	愛[310]	「な、なに言ってるの……？」	Wh-What are you talking about?
+6014	宮沢賢治[120]	「だったらどうして動画の最後に｛愛；いと｝の名前を入れた……？」	Then why did you put her name in the video?
+6015	友田[1010]	「｛愛；いと｝が怪しまれないようにするためだ」	So that she wouldn't be suspected.
+6016	友田[1010]	「そこに｛愛；いと｝の名前があれば、犯人だとは疑われずに済むだろう」	If Ito's name was on the list, no one would think she was behind it, right?
+6017	友田[1010]	「あとは、｛愛；いと｝を怖がらせる目的もあった」	Part of it was to scare Ito, too.
+6018	友田[1010]	「｛愛；いと｝を怖がらせて、ギリギリのところまで追い詰めれば、きっと俺\n　のところに助けを求めて来るはず、そう思ったんだ」	If I could scare her and push her to her limits, I thought that would make \nher come to me for help.
+6019	友田[1010]	「そうして、もしも俺のところにやって来たら、なにもするつもり\n　はなかった」	And if she did come to me, I wasn't going to do anything.
+6020	ストレンジジュース[220]	「逆に言うと、｛愛；いと｝が助けを求めてこなければ、なにかをするつもり\n　だったということになるな」	Which means that when she didn't come to you for help, you were planning \non doing something, huh?
+6021	ストレンジジュース[220]	「単刀直入に聞こう」	I'll just come out and ask.
+6022	ストレンジジュース[220]	「｛愛；いと｝のクラスメイトを殺したのは……おまえだな？」	You were the one who killed Ito's classmates, right?
+6023	友田[1010]	「違う……」	No... No way.
+6024	明香[410]	「この期に及んで、なにアホなこと抜かしとんねん！」	Why are you lying about it at this point?
+6025	明香[410]	「今までさんざん復讐だの、制裁だの、言うとったやないけ！」	After all you said about revenge and punishment!
+6026	ストレンジジュース[220]	「それに、｛愛；いと｝のもとに届いた最初のメールにはこうあった」	And then there's what you said in your first message to Ito.
+6027	ストレンジジュース[220]	「『大丈夫だよ、心配しないで』」	“Don't worry. It's fine.”
+6028	ストレンジジュース[220]	「『ぼくが必ず、殺してやるから』」	“I'll kill them for you. I promise.”
+6029	ストレンジジュース[220]	「この『殺してやるから』というのは『｛愛；いと｝を苦しめた連中を』とい\n　う意味だったんだろう？」	The “them” here refers to the girls who were bullying Ito, right?
+6030	ストレンジジュース[220]	「『俺が｛愛；いと｝の代わりにあいつらを殺してやる、だから心配するな』」	“I'm going to kill them for you, so don’t worry about a thing.”
+6031	ストレンジジュース[220]	「そういうことだったんじゃないのか……？」	That's what that meant, right?
+6032	友田[1010]	「ああ、そうだ……」	Yeah, that's right.
+6033	友田[1010]	「俺の中には明確な殺意があった」	I wanted them to die.
+6034	友田[1010]	「連中を殺してやりたいと思っていた」	I wanted to kill them.
+6035	友田[1010]	「自分が受け持っているクラスの生徒たちだがな」	They were in my class,
+6036	友田[1010]	「毎日毎日顔を合わせるたびに、どうやっていたぶり殺してやろう\n　かと、そんなことばかり考えていたよ」	and every day that I saw them, I was thinking about how to kill them.
+6037	友田[1010]	「だが――」	But...
+6038	友田[1010]	「実際に、手を下したのは、俺じゃないんだ」	It wasn't me who did the killing.
+6039	友田[1010]	「たとえこの手で行なったことだったとしても、俺の意志によるも\n　のではなかった」	Even if it was my hand that did the killing, it wasn't my will.
+6040	ストレンジジュース[220]	「なにを言っている……？」	What are you talking about?
+6041	友田[1010]	「あいつらを殺したのはＱ－ｍａｙ会の教祖――｛壺内Ｑ冥；つぼうち・きゅうめい｝なんだよ」	It was the founder of the Qmay Group, Kyumei Tsubouchi, who did \nthe killing.
+6042	友田[1010]	「俺はあいつの霊に……取り憑かれてたんだ」	I was possessed by his ghost.
+6043	明香[410]	「おい、こいつどうする……？」	Hey, what do we do with this guy?
+6044	明香[410]	「ついに苦しまぎれに、姑息な言い逃れを始めよったで……」	He's finally snapped and is just trying to come up with weird excuses.
+6045	友田[1010]	「本当なんだ、信じてくれ」	It's true. You've gotta believe me.
+6046	明香[410]	「んなもん、信じられるわけないやろが！」	Of course I don’t believe you!
+6047	ラブラ[510]	「ちょ、ちょっと待ってよ」	W-Wait a second.
+6048	ラブラ[510]	「とりあえず、もう少し話を聞いてみない？」	Why don't we ask him a bit more?
+6049	明香[410]	「ふんっ……」	Hmm...
+6050	ラブラ[510]	「それで、その壺内っていうのは、今もあなたの中に……？」	So this Tsubouchi guy is inside of you still?
+6051	友田[1010]	「いや、もういない、出て行ったよ……」	No, he's gone. He left.
+6052	友田[1010]	「俺の体はご覧のとおり、動かなくなっちまったからな」	Because as you can see, my body can't move.
+6053	友田[1010]	「これ以上は使い物にならないと判断されたんだろう」	He probably decided I wasn't any good to him.
+6054	友田[1010]	「俺は壺内と、契約を交わしたんだ」	I made a deal with Tsubouchi.
+6055	壺内Ｑ冥[1710]	「友田、しばらくおまえの体を貸してほしい」	Tomoda, I want to use your body for a while.
+6056	壺内Ｑ冥[1710]	「その代わり、おまえの望みを叶えてやろう」	In exchange, I'll grant your wish.
+6057	友田[1010]	「俺が選ばれたのは、霊的な波長が近かったからだとかなんだと\n　か、そんなことを言っていた」	He said something about choosing me because my spiritual wavelength was \nsimilar to his.
+6058	友田[1010]	「その中で、一番ラブラってやつとのつながりがありそうだったの\n　が、俺だったらしい」	Out of all the people with a similar wavelength, I was the one likely to \nhave a connection to somebody named Rabura.
+6059	ラブラ[510]	「私と……？」	Me?
+6060	友田[1010]	「ああ……」	That's right.
+6061	友田[1010]	「あんたは古来館の住人」	You're a resident of Korai House.
+6062	友田[1010]	「｛愛；いと｝も同じく古来館に住んでいて、俺はその｛愛；いと｝の担任だった」	Ito lives in the same place, and I'm her teacher.
+6063	友田[1010]	「つまり｛愛；いと｝を接点として、俺とあんたはつながりを持っていたって\n　ことに……」	In other words, you and I are connected by her.
+6064	ラブラ[510]	「待ってよ……」	Wait...
+6065	ラブラ[510]	「そういうことじゃなくて、なんで突然、私の名前が出て来るわけ\n　……？」	That's not what I mean. How come my name's suddenly coming up here?
+6066	ラブラ[510]	「私と壺内には、一切なんの関係も――」	I've got nothing to do with Tsubouchi.
+6067	友田[1010]	「あるだろ……？」	Sure you do, right?
+6068	友田[1010]	「あんたの弟、｛秩父蘭堂；ちちぶ・らんど｝はＱ－ｍａｙ会の熱心な信者だった」	Your little brother, Rando Chichibu, was a fanatical believer in the Qmay \nGroup.
+6069	友田[1010]	「その関係で、蘭堂にはあるひとつの重要な役割が与えられていた」	And he was given an important mission.
+6070	友田[1010]	「子熊の世話――確かここではムヒって呼ばれてるんだったな？」	He was supposed to take care of a baby bear. You guys call it Muhi, right?
+6071	友田[1010]	「詳しいことはよくわからんが、その子熊にはとんでもない秘密が\n　隠されてるようだぜ？」	I don't really know the details, but that bear's supposed to have some \nincredible secret.
+6072	友田[1010]	「って、言わなくてもわかるか……」	Well, I guess you don't need me to tell you that.
+6073	友田[1010]	「前に斬られたときの傷、完全に消えちまってるみたいだしな」	The wound from where I cut it has totally disappeared.
+6074	友田[1010]	「それこそが、その子熊に隠された秘密だ」	That's its secret.
+6075	友田[1010]	「さっき壺内が言ってたとおり、そいつには凄まじい再生能力が備\n　わっている」	According to Tsubouchi, it has incredible regenerative powers.
+6076	友田[1010]	「壺内はその力を必要としてたんだ」	And Tsubouchi needed them.
+6077	友田[1010]	「ところがひと月ほど前、突如その子熊は行方不明に……」	But a month ago, the baby bear suddenly vanished.
+6078	友田[1010]	「そのとき壺内はまだ生きていた」	At that point, Tsubouchi was still alive.
+6079	友田[1010]	「しかしその命は風前の｛灯火；ともしび｝……」	But he was knocking on death's door.
+6080	友田[1010]	「たび重なるユーバ化によって、奴の体はボロボロになっていた」	Repeated Uberfications had torn his body apart.
+6081	ラブラ[510]	「ねえ、さっきも言ってたけど、そのユーバ化ってなんなのよ？」	Hey, you keep using that word, but what is an Uberfication?
+6082	明香[410]	「正確に言うとユーバーメンシュ化――超人化のことや」	More precisely, ubermenschification. It means to become the superman.
+6083	ラブラ[510]	「は？　知ってるの？」	Huh? You know about it?
+6084	明香[410]	「ああ、まあな……」	Yeah, I guess.
+6085	明香[410]	「普通の人間は素手で岩を砕いたり、なにも使わずに８ｍも９ｍも\n　跳び上がったりすることはでけへん」	Normal people can't break rocks with their bare hands, or jump eight or \nnine meters unassisted.
+6086	明香[410]	「体の構造上、そうなっとるからや」	Their bodies aren't built for it.
+6087	明香[410]	「筋肉も、骨格も、それだけの力を出せるようにはできとらんし、\n　そんな力に耐えられるようにもなっとらん」	Their muscles and bones aren't made to put out that kind of power, and \neven if they could, they couldn't take the strain.
+6088	明香[410]	「せやけど、ハーキュリーウイルスって名前の特殊なウイルスに感\n　染すると、それが変わる」	But if you infect someone with a special virus called the Hercules Virus, \nthat changes.
+6089	明香[410]	「体の組成が変化して、人間離れした力を発揮できるようになるん\n　や」	The structure of the body changes to allow them to use superhuman \ncapabilities.
+6090	明香[410]	「とはいえ、常日頃からそんな力が出せるわけやない」	But you can't use that power all the time.
+6091	明香[410]	「普段はリミッターがかかっとる」	Usually, there's a limiter.
+6092	明香[410]	「せやないと、いくら強靭な肉体になったとはいえ、体が持たんか\n　らな」	Otherwise, even an enhanced body couldn't last.
+6093	明香[410]	「で、そのリミッターの解除された状態が――」	But the state when that limiter is released is called...
+6094	ラブラ[510]	「ユーバ化……」	Uberfication...
+6095	明香[410]	「今も言うたとおり、ユーバ化にはリスクがともなう」	Just like I said, Uberfication involves risks.
+6096	明香[410]	「何度も何度も繰り返しとると、肉体は激しく損傷し、心臓には負\n　担がかかり」	If you do it again and again, it does terrible damage to the body and puts \na huge load on the heart.
+6097	明香[410]	「体を構成する様々な組織にダメージが蓄積されていくことになる」	All the various organs that make up the body take a lot of damage.
+6098	明香[410]	「そしてそれが限界に達すると――」	And when they reach their limit...
+6099	友田[1010]	「体の機能は停止する」	The body shuts down.
+6100	友田[1010]	「つまり、死を迎えるってことだ」	In other words, you die.
+6101	友田[1010]	「壺内はそれを避ける方法を探していた」	Tsubouchi was looking for a way to avoid that.
+6102	友田[1010]	「その答えがその子熊――ムヒにあったんだ」	And his answer was that bear, Muhi.
+6103	友田[1010]	「そいつと同じ再生能力を手に入れれば、死を｛免；まぬが｝れることができる」	If he had the same regenerative capabilities as the bear, he could survive.
+6104	友田[1010]	「それどころか、リミッターの存在意義さえなくなる」	Not only that, he wouldn't even need the limiter anymore.
+6105	友田[1010]	「いつでも、どこでも、｛恒常的；こうじょうてき｝に、ユーバ化した状態でいられるん\n　だ」	He could remain Uberfied all the time.
+6106	友田[1010]	「それは壺内にとって、あるいは奴のイデオロギーにとって、非常\n　に魅力的なことだった」	This was very attractive to Tsubouchi... or maybe it would better to say, \nto his ideology.
+6107	友田[1010]	「あいつは終末論者ではあったが、実は全人類の滅亡を望んでいた\n　わけではなかった」	He was a believer in the apocalypse, but he didn't actually desire humanity's \nextinction.
+6108	友田[1010]	「どちらかと言えば、選民思想に近い」	His was closer to a belief in a chosen people.
+6109	友田[1010]	「限られた一部の人間だけは、救済しようと考えていた」	He wanted to save only a very select number.
+6110	友田[1010]	「その限られた一部の人間というのが、ユーバ化を常態とする者た\n　ち――『｛Ｗ；ダブリュー｝』だった」	His chosen people were the ones who could remain Uberfied at all times. \nHe called them Ws.
+6111	友田[1010]	「他の人類を滅ぼし、進化したＷのみで世界を支配すること――そ\n　れが本当の、奴の狙いだったのさ」	His true goal was a world where the rest of humanity was wiped out, and \nonly the chosen Ws remained.
+6112	友田[1010]	「Ｑ－ｍａｙ会の内部には、ハーキュリーウイルスの感染者がごろ\n　ごろといる」	Tons of people in the Qmay Group are infected with the Hercules Virus.
+6113	友田[1010]	「要するに、ユーバ化の能力を手に入れた者たちってことだ」	Basically, they all have the ability to Uberfy.
+6114	友田[1010]	「そいつらを、常態としての｛超人；ユーバーメンシュ｝――Ｗにするには、ムヒの存在が\n　必要不可欠だった」	And to make them into permanent ubermenschen—that is, Ws—he needed \nMuhi.
+6115	友田[1010]	「だから俺は、１２月２４日の夜、クリスマスイブに、この古来館\n　にやって来たんだ」	That's why I came here on Christmas Eve, the night of the 24th.
+6116	友田[1010]	「壺内に命じられてな……」	Tsubouchi told me to.
+6117	宮沢賢治[120]	「ここにムヒがいるとわかったのはなぜだ……？」	How did you know Muhi was here?
+6118	友田[1010]	「信者のひとりから情報がもたらされたらしい」	One of his faithful told him.
+6119	友田[1010]	「突き止めるまでには、それなりの時間を要したみたいだが……」	Though it seems It took a great deal of time to track that information \ndown.
+6120	宮沢賢治[120]	「いずれにせよ、死してなお、壺内の信念は変わらなかったってわ\n　けか」	Either way, even in death, his beliefs didn't change.
+6121	宮沢賢治[120]	「Ｗによる世界支配を達成するために、奴はムヒを奪還しようとし\n　た」	He tried to take back Muhi and establish a world where Ws ruled.
+6122	友田[1010]	「そうだ」	That's right.
+6123	明香[410]	「いや、ちょっと待ってぇな……」	No, wait a second.
+6124	明香[410]	「ほんなら、｛愛；いと｝の部屋に爆弾やトラバサミを仕掛けたのはなんでな\n　ん？」	Then what was with the bomb and the bear trap in Ito's room?
+6125	愛[310]	「爆弾……？」	Bomb?
+6126	ストレンジジュース[220]	「トラバサミ……？」	Bear trap?
+6127	明香[410]	「詳しいことはあとで説明したる」	I'll tell you later.
+6128	明香[410]	「今はこいつに聞いとるんや」	Right now, I'm asking him.
+6129	友田[1010]	「あれを仕掛けたのは壺内じゃない、この俺だ」	It wasn't Tsubouchi that set those. It was me.
+6130	友田[1010]	「どうやら、奴が憑依していられる時間には制限があるみたいでな」	It seems like there's a limit to how long he can possess someone.
+6131	友田[1010]	「奴のいないときを見計らって、俺はこっそりと爆弾を作り、トラ\n　バサミを用意したんだ」	I waited for him to disappear, and then I secretly made a bomb and got \na bear trap ready.
+6132	友田[1010]	「そしてそれらを持って｛愛；いと｝の部屋を訪れた」	Then I took them to Ito's room.
+6133	明香[410]	「答えになっとらんがな」	That's not an answer.
+6134	明香[410]	「ウチが聞いとるのは――」	What I'm asking is...
+6135	友田[1010]	「理由だろ？　簡単なことだ」	Why I did it, right? It's simple.
+6136	友田[1010]	「俺は阻止しようと思ったんだよ」	I wanted to stop him.
+6137	友田[1010]	「壺内の計画を……人類の滅亡を……」	I wanted to stop his plan to eradicate all of humanity.
+6138	友田[1010]	「そのために必要なものがふたつあった」	There were two things I needed to do that.
+6139	友田[1010]	「ムヒの殺害と、古来館の破壊だ」	First, kill Muhi, and second, destroy Korai House.
+6140	友田[1010]	「Ｑ－ｍａｙ会の目的は、Ｗのみによる世界の支配」	The Qmay Group's goal is a world ruled by Ws.
+6141	友田[1010]	「ムヒがいなくなればＷを生み出すことは不可能となるため、連中\n　は計画の遂行をあきらめるだろうと考えたんだ」	Without Muhi, they wouldn't be able to make any more, so I figured they'd \ngive up on their plan.
+6142	友田[1010]	「一方、古来館の破壊については……」	As for the destruction of Korai House...
+6143	友田[1010]	「まあ、今さら言っても仕方がないか……」	Well, there's no point in talking about it now.
+6144	宮沢賢治[120]	「｛愛；いと｝が爆発に巻き込まれるかもしれないとは思わなかったのか？」	Weren't you worried that Ito would be caught in the blast?
+6145	友田[1010]	「そのときは、まったく……」	At the time, not at all.
+6146	友田[1010]	「わざわざ時限式にしておいたのはそのため……」	That's why I made it a time bomb.
+6147	友田[1010]	「１０分もあれば、余裕で逃げることができるだろうし、他の住人\n　全員を避難させることも可能だろうと思ったんだ」	I figured ten minutes would be more than enough time to get away, and get \nthe rest of the occupants out.
+6148	友田[1010]	「だが……」	But...
+6149	友田[1010]	「３日経って、その考えは変わった」	After three days, I changed my mind.
+6150	友田[1010]	「あの｛愛；いと｝のことだ、トラバサミにかかったムヒを置き去りにして、\n　ひとりで逃げ出すなんてことはしないんじゃないか」	Knowing Ito, she might decide not to leave Muhi when he was stuck in \nthe bear trap.
+6151	友田[1010]	「そう思い直したんだよ」	So I changed my mind.
+6152	友田[1010]	「それで、あわててメールを……」	And I quickly sent that message...
+6153	愛[310]	「あの数字が混ざったメールのこと……？」	The one with the numbers?
+6154	友田[1010]	「暗号化しておいたのは、壺内に悟られないようにするためだった」	I put it in code so that Tsubouchi wouldn't catch what I was up to.
+6155	友田[1010]	「きっと｛愛；いと｝なら、解読してくれるだろうと思って……」	I thought that you would surely be able to decode it, Ito.
+6156	明香[410]	「なあ、さっきの話が途中やんか」	Hey, we never finished what we were talking about before.
+6157	明香[410]	「古来館の破壊については……なんでやねん？」	Why blow up Korai House?
+6158	明香[410]	「ここをぶっ壊すことと、壺内の計画と、一体どんな関係が……」	What's that got to do with Tsubouchi's plan?
+6159	友田[1010]	「それは……」	That's...
+6160	友田[1010]	「おまえが一番よくわかってるんじゃないか？　台初明香」	You should know the answer to that better than anyone. Right, Meika \nDaihatsu?
+6161	友田[1010]	「いずれにせよ、もうなにもかも終わりだ」	Either way, it's too late.
+6162	友田[1010]	「すべて済んでしまったこと……」	It's all over now.
+6163	友田[1010]	「時間をさかのぼる力でもない限り、この運命は変えようがない」	Unless you could somehow go back in time, there's no changing this fate.
+6164	ストレンジジュース[220]	「どういうことだ……？」	What do you mean?
+6165	友田[1010]	「すぐにわかるさ……」	You'll know soon.
+6166	友田[1010]	「もう……まもなくな……」	Very soon...
+6167	友田[1010]	「だが、俺はその瞬間に立ち会うことはできそうもない……」	But I don't think I'll be able to see that moment.
+6168	友田[1010]	「ひと足先に、逝かせてもらうことにするよ……」	I'll be going on to the next world ahead of you.
+6169	ラブラ[510]	「まさか、死ぬつもり……！？」	Don't tell me you're going to die!
+6170	友田[1010]	「それができたら、どんなに楽だろうな……」	It would be so much easier if I could.
+6171	友田[1010]	「けれど、俺にはもう、｛自；みずか｝ら命を絶つ力さえ、残ってはいないんだ\n　……」	But I don't even have the power left to take my own life.
+6172	友田[1010]	「壺内の野郎、勝手に２０００％の力なんか出しやがって……」	That damn Tsubouchi was using 2000% of my normal power.
+6173	友田[1010]	「ふざけたことをしてくれる……」	That asshole.
+6174	友田[1010]	「おかげで、俺の体は……もう……」	Thanks to him, my body is...
+6175	友田[1010]	「｛愛；いと｝……最期に……言っておきたいことがある……」	Ito... I have one last thing to say to you.
+6176	友田[1010]	「俺は……最低の……教師だった……」	I was a terrible teacher.
+6177	友田[1010]	「すまなかった……」	I'm sorry.
+6178	友田[1010]	「公園で……話したときのこと……忘れないよ……」	I won't forget what we talked about in the park.
+6179	友田[1010]	「あのときの俺は……俺だった……」	Back then, I was still... me.
+6180	友田[1010]	「｛愛；いと｝……生きてくれ……」	Ito... Please, live.
+6181	友田[1010]	「頼む……生き残ってくれ……」	Please... live.
+6182	友田[1010]	「それが……俺からの……最期の……」	That's my last...
+6183	宮沢賢治[120]	「大丈夫だ、まだ息がある！」	It's okay! He's still breathing!
+6184	宮沢賢治[120]	「俺が病院に運ぼう！」	I'll take him to the hospital!
+6185	【システム】[0]	人類滅亡マデ アト...22時間	Time Until Humanity Is Destroyed... 22 Hours.
+6186	明香[410]	「せやから大丈夫やって、何度も言うてるやろが」	I keep telling you.
+6187	明香[410]	「ＶＲ１は地球に落ちて来たりなんてせえへん」	VR-1 isn't on a collision course for Earth.
+6188	ラブラ[510]	「でも、気になるのよ……」	But it's bothering me...
+6189	ラブラ[510]	「ゆうべ亀男が、友田が言ってたこと……」	What Turtle Man...  Tomoda said last night.
+6190	明香[410]	「あれは、単に自分自身のことについて言うてただけやろ」	He was just talking about himself, right?
+6191	明香[410]	「犯行がバレてもうたから『もうなにもかも終わり』って……」	His crimes were found out, and everything was over for him.
+6192	明香[410]	「犯罪者が、崖の先端や洋館の大広間でよく言うやっちゃ」	That's what criminals usually say just before they get arrested, right?
+6193	ラブラ[510]	「だけど……」	But...
+6194	明香[410]	「ウチが話したこと、信じてくれへんのか？」	You don't believe me?
+6195	ラブラ[510]	「｛ＡＦＳｐａＣ；アフスパック｝のこと……？」	About AFSpaC?
+6196	明香[410]	「ウチは２８日の明け方、あそこのサーバに対してハッキングを仕\n　掛けた」	On the morning of the 28th, I hacked their server.
+6197	明香[410]	「せやけど、ウイルスなんてどこにも見当たらなかったんや」	But there was no sign of any viruses.
+6198	明香[410]	「要するに、｛ＡＦＳｐａＣ；アフスパック｝のサーバは無事やったってこと」	The AFSpaC server is just fine.
+6199	明香[410]	「ちゅうことは、もしも仮にＶＲ１が地球に衝突するコースを進行\n　しとるとしても」	Which means that even if VR-1 was on a collision course for Earth,

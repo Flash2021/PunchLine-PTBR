@@ -1,0 +1,200 @@
+10000	【システム】[0]	※『現在移動可能な部屋は３つです。各部屋をまわって実行可能なイ\n　タズラを探してください』	※『There are three rooms you can go between right now. Go to all of them \n　and search for tricks you can play.』
+10001	遊太[111]	「おい、チラ之助！　ぜんぜん連鎖できなかったぞ！」	Hey, Chiranosuke! I couldn't link them at all!
+10002	遊太[111]	「おかけで、また人類が滅亡してしまったじゃないか！」	And now humanity went extinct again!
+10003	チラ之助[811]	「『連鎖』っていうからには、いくつものイタズラを仕掛けて連動\n　させないと」	Linking means doing multiple tricks in a sequence.
+10004	遊太[111]	「なあ、もっと具体的に説明してくれよ」	Can't you be a little clearer?
+10005	遊太[111]	「このままだと俺は、人類を滅亡させ続ける虐殺者になってしまう\n　だろ」	At this rate, I'm going to be a monster who keeps massacring humanity!
+10006	チラ之助[811]	「言われなくても説明するのら」	I'll explain. You don't need to tell me.
+10007	チラ之助[811]	「ともかく、今の状況はわかってもらえたよね？」	You at least understand the situation now, right?
+10008	チラ之助[811]	「ただイタズラを仕掛けただけでは、途中で連鎖が中断してしまう\n　のらよ」	If you start the chain without any preparations, it will fail partway.
+10009	チラ之助[811]	「中断させないためには、どうしたらいいか？」	How do you stop that from happening?
+10010	チラ之助[811]	「それには、連鎖のための下ごしらえ」	You need to prepare things for the chain.
+10011	チラ之助[811]	「事前にイタズラを仕掛けて部屋の状況を変えておくことで、あと\n　から住人がとるはずの行動も変化させていくのら」	By changing the state of the rooms before you play the trick, you can alter \nthe actions their occupants will take.
+10012	チラ之助[811]	「キサマにも理解できるように、具体例をあげるのら」	I'll give you an example, so that even you can understand.
+10013	チラ之助[811]	「こんなシチュエーションを想像してみてほしい」	Imagine a situation like this.
+10014	チラ之助[811]	「１０１号室に、鍵を探しているみかたん。その鍵は２０１号室に\n　あるら」	In Room 101, Mikatan is looking for her key. The key is in Room 201.
+10015	チラ之助[811]	「２０１号室には、耳栓をして爆睡中の明香。明香は寝言で、みか\n　たんに用事があるらしいことを呟いてるのら」	In Room 201, Meika is fast asleep with her earplugs in. She's mumbling \nabout how she needs to talk to Mikatan.
+10016	チラ之助[811]	「２０２号室には、ぐったり疲労しているラブラがいる」	Rabura is in Room 202, exhausted.
+10017	チラ之助[811]	「キサマは、みかたんに鍵を見つけてもらうために、２０１号室に\n　みかたんを連れて行かなければならない」	You need to take Mikatan to room 201 so that she can find the key.
+10018	遊太[111]	「ふむ。今と少し状況は違うけど、最終目的は同じってことか」	Hmm. It's a little different than the current situation, but the final goal's \nthe same, huh?
+10019	チラ之助[811]	「そして、連鎖――すなわち目的達成のための『風桶現象』を起こ\n　すために、下ごしらえを始めるのら」	And so you start preparing the things you'll need to do to make the chain \na success.
+10020	チラ之助[811]	「キサマは、それぞれの部屋で、こんなイタズラを仕掛けていくと\n　する」	Let's say you set up the following tricks in each room.
+10021	チラ之助[811]	「まず、１０１のみかたんのスマホから明香に『こんばんわんこ\n　♪』とメールを打つ」	First, go to Room 101 and set Mikatan's phone to send a message saying \n“Good Evening-ning!” to Meika.
+10022	チラ之助[811]	「２０１の明香の耳栓を抜く」	Then you go to Room 201 and pull out Meika's earplugs.
+10023	チラ之助[811]	「これで下ごしらえ完了」	That's all you need to do to prepare.
+10024	チラ之助[811]	「そして、いよいよ連鎖スタートら！」	And then it's time to start the chain.
+10025	チラ之助[811]	「２０２のラブラの肩に低周波マッサージの粘着パッドを貼る。ス\n　イッチＯＮ！」	You put low-frequency massage pads on Rabura's shoulders in Room 202. \nThen flip the switch!
+10026	チラ之助[811]	「すると、お疲れモードなラブラは気持ち良さのあまり、あえぎ声\n　をもらす」	The exhausted Rabura feels so good that she moans in pleasure.
+10027	遊太[111]	「（……あえぎ？）」	(Moans in pleasure?)
+10028	チラ之助[811]	「隣から聞こえるあえぎ声を聞いて、２０１の明香が目を覚ます」	Meika hears the moan and wakes up.
+10029	チラ之助[811]	「目を覚ました明香はみかたんからの着信メールに気づいて、彼女\n　に用事があったことを思い出す」	Meika sees the message from Mikatan on her phone and remembers that \nshe needs to talk to her.
+10030	チラ之助[811]	「明香は『用事があるから来て欲しい』とメールを書いて、１０１\n　のみかたんへ返信する」	Meika writes a message saying, “Come to my room, I need to talk to you,” \nand sends it to Mikatan in Room 101.
+10031	チラ之助[811]	「みかたん、メールを見て２０１に移動する」	Mikatan sees the message and moves to Room 201.
+10032	チラ之助[811]	「みかたん、２０１で鍵を発見！　｛CONGRATULATION；コングラチュレーション｝」	Mikatan finds the key in Room 201! Congratulations!
+10033	チラ之助[811]	「……とまあ、こんな感じら」	Anyway, something like that.
+10034	遊太[111]	「おお……！」	Oooh!
+10035	チラ之助[811]	「このように、イタズラの連鎖によって『風桶現象』を起こすこと\n　を、オイラは『イタゴラ』と名付けた」	I call this kind of thing a Trick Chain.
+10036	チラ之助[811]	「ほら、これって、あの番組の『なんとかスイッチ』に似てるじゃ\n　ん？」	You know, 'cause you have to chain the tricks together to get what you \nwant to happen?
+10037	チラ之助[811]	「イタゴラの連鎖を成功させられたら、シレイは達成できるとオイ\n　ラは確信してる」	I'm certain that if you can pull off Trick Chains, you'll be able to complete \nyour order.
+10038	チラ之助[811]	「ただし！　ここで注意なんらけど、連鎖をスタートする前にきち\n　んと下ごしらえが済んでないと、連鎖は失敗してしまうのら」	However—and this is important—if you don't set things up before you start, \nyour Trick Chain will fail.
+10039	チラ之助[811]	「さっきの例で説明すると……」	To use the example from before...
+10040	チラ之助[811]	「もしも下ごしらえが不十分で、明香の耳栓を外してないとする」	Let's say that you hadn't done all your prep work right, and the earplugs \nwere still in Meika's ears.
+10041	【システム】[0]	「すると、ラブラがあえぎ声をあげても明香には聞こえず、\n　目を覚まさない」	When Rabura moaned, Meika wouldn't hear it, and so she wouldn't wake up.
+10042	チラ之助[811]	「連鎖中断。イタゴラは失敗ら」	The Trick Chain fails and comes to a halt.
+10043	チラ之助[811]	「また、同じように下ごしらえが不十分で、みかたんのスマホから\n　明香宛てにメールを送ってないとする」	Let's also say that you didn't send that message from Mikatan's \nsmartphone.
+10044	チラ之助[811]	「すると、明香が目を覚ましても用事を思い出せず、みかたんを呼\n　び出さない」	If that happened, when Meika woke up she wouldn't remember that she \nneeded to talk to Mikatan, and so she wouldn't message her.
+10045	チラ之助[811]	「この場合も連鎖中断。イタゴラは失敗ら」	The Trick Chain would fail here, too.
+10046	チラ之助[811]	「これでおわかりの通り、イタゴラに重要なのは、１に下ごしら\n　え、２に下ごしらえ」	As you can see, the two steps necessary for a trick chain are preparation \nand more preparation.
+10047	チラ之助[811]	「連鎖を完成させるためのイタズラ――部屋の状況を変えるイタズ\n　ラが、残さず仕掛けられているかどうかにかかってるのら」	It all comes down to whether you've done the right tricks to prepare \nthe rooms.
+10048	【システム】[0]	※『イタゴラを成功させるための下ごしらえのイタズラは、【正解ズ\n　ラ】と呼ばれます』	※『The tricks necessary to prepare a Trick Chain are called “Right Answer \n　Tricks.”』
+10049	【システム】[0]	※『必要な【正解ズラ】が全部実行されればイタゴラは成功し、実行\n　し忘れが残っていればイタゴラは失敗します』	※『If you've done all the Right Answer Tricks in advance, the Trick Chain \n　will succeed, and if you've forgotten any, it will fail.』
+10050	チラ之助[811]	「下ごしらえが完了してると思ったら、イタゴラの連鎖をスタート\n　するためのイタズラを実行するのら」	Once you think all the preparations are done, do the trick that starts \nthe Trick Chain.
+10051	チラ之助[811]	「さっきの例で言えば、『ラブラの肩に低周波マッサージの粘着パ\n　ッドを貼ってスイッチＯＮ！』がそれにあたるら」	In the example from earlier, that would be turning on the low-frequency \nmassage pads on Rabura's shoulders.
+10052	【システム】[0]	※『イタゴラ連鎖をスタートするイタズラは、【起動ズラ】と呼ばれ\n　ます』	※『The trick that starts the Trick Chain is called the Activation Trick.』
+10053	【システム】[0]	※『【起動ズラ】を実行すると連鎖はスタートしてしまうので、下ご\n　しらえが終わるまで選ばないようにしてください』	※『The Activation Trick will start the chain, so don't do it until your \n　preparations are ready.』
+10054	【システム】[0]	※『【起動ズラ】は、ターゲット名に【始】のアイコンが表示されま\n　す』	※『The Activation Trick will have a [Go!] icon in the target name.』
+10055	【システム】[0]	※『さきほどあなたが選んだイタズラ『電鋸のスイッチを切る』のタ\n　ーゲットには、【始】アイコンが表示されていたと思います』	※『The [Go!] icon should have displayed on the option to flip the chainsaw \n　switch a moment ago.』
+10056	【システム】[0]	※『つまり、第１話では、『電鋸のスイッチを切る』が【起動ズラ】\n　ということになります』	※『In other words, in Chapter 1, flipping the chainsaw's power switch is \n　the Activation Trick.』
+10057	チラ之助[811]	「どう？　理解できた？　連鎖を中断させないための秘訣」	Well? Understand the secret to not having your Trick Chain fail?
+10058	遊太[111]	「理解できた……と思う」	I... think so.
+10059	チラ之助[811]	「よろしい。イタゴラの説明は以上になるら」	Very well. That's all I've got to say about Trick Chains.
+10060	チラ之助[811]	「ふぅ……しゃべりすぎて疲れたのら……」	Whew... I talked too much and now I'm tired.
+10061	チラ之助[811]	「で、遊たん、自分がやるべきこと、わかったらか？」	So, Yutan, do you know what you have to do?
+10062	遊太[111]	「ああ、つまり、こういうことだろ？」	Yeah. This, right?
+10063	遊太[111]	「シレイ――『成木野に鍵を見つけさせること』を達成させるため\n　には、イタゴラという連鎖を組み立てなければならない」	To complete my order, and make Narugino find the key, I need to set up \na Trick Chain.
+10064	遊太[111]	「イタゴラの連鎖を成功させるためには、部屋の状況を変えていく\n　イタズラを仕掛けて下ごしらえする必要がある」	To make the Trick Chain succeed, I need to do tricks to prepare the room.
+10065	遊太[111]	「下ごしらえが終わったら、連鎖をスタートするイタズラを実行す\n　る」	Once the preparations are complete, I do the trick to start the chain.
+10066	遊太[111]	「下ごしらえが充分なら連鎖は成功、シレイは達成できる。逆に、\n　下ごしらえが不十分なら連鎖は失敗、シレイも達成できない」	If the preparations are complete, the chain will succeed and the order \nwill be completed. If not, the chain will fail.
+10067	遊太[111]	「イタゴラを仕掛ける間、残りの霊力に注意しなければならない…\n　…以上だ」	When doing the Trick Chain, I need to keep an eye on my remaining spirit \npower. That's all.
+10068	チラ之助[811]	「さすがは遊たん！　完璧ら！」	Way to go, Yutan! Perfect!
+10069	チラ之助[811]	「でも、もしもわからなくなったら、時間を遡って説明をもう一度\n　聞くらよ？」	But if you stop understanding, go back in time and listen to it again, \nokay?
+10070	【システム】[0]	※『このチュートリアルをもう一度聞く場合は、オートセーブされて\n　いるイタゴラパートの冒頭へ戻ってやりなおしてください』	※『If you want to hear this tutorial again, go back to the autosave at the \n　start of the Trick Chain part.』
+10071	遊太[111]	「そうだったのか……。俺がさっき連鎖に失敗したのは、下ごしら\n　えのイタズラが不足してたからだったんだな」	So that's it. The reason I failed back there was that I hadn't prepared \nmy Trick Chain right.
+10072	チラ之助[811]	「うむ。いかにも」	Indeed. That's correct.
+10073	チラ之助[811]	「さっきは、ラブラが除霊の依頼を受けて、準備の済んだところで\n　中断したよね？」	The last one cut off where Rabura got her exorcism job and finished \npreparing, right?
+10074	チラ之助[811]	「だったらさ。除霊の準備を邪魔するイタズラをすれば、結果が変\n　わるんじゃない？」	Then if you do a trick to interrupt her preparations, wouldn't it be possible \nfor it to change?
+10075	チラ之助[811]	「ラブラの除霊に必要なものって、何だったっけね？」	What does she need for her exorcisms, again?
+10076	遊太[111]	「……なるほど。何をすべきか、見えてきた気がする」	I see. I think I'm starting to see what I have to do.
+10077	チラ之助[811]	「ならば、とっとと時間を遡ってやりなおすのらよ」	Then go back in time, and start over.
+10078	チラ之助[811]	「今回のイタゴラは、ラブラとみかたんが鍵を探してるところで中\n　断したよね？」	This trick chain failed when Rabura and Mikatan were looking for the key, \nright?
+10079	チラ之助[811]	「だったらさ。そこで鍵じゃなくても何かが見つかれば、結果が変\n　わるんじゃない？」	So wouldn't it turn out differently if they found something, even if it \nwasn't the key?
+10080	チラ之助[811]	「たとえば、床に落ちてるメモとか」	For instance, a piece of paper on the floor.
+10081	チラ之助[811]	「おかえり、遊たん」	Welcome back, Yutan.
+10082	チラ之助[811]	「では、今度こそ人類を滅亡させずに、シレイを達成するのら！」	Okay, this time, complete your order without destroying humanity!
+10083	チラ之助[811]	「やったのら！」	You did it! 
+10084	チラ之助[811]	「見事、部屋の状況が変わったのら！　きっとこれは『正解』ら\n　よ！」	The state of the room's changed! This must be the right answer!
+10085	遊太[111]	「うーん……これっぽっちの変化で影響が出るのか？」	Hmm... Can a change that small really matter?
+10086	チラ之助[811]	「必ず出るはずらって。この調子で他にも探すのら！」	It definitely will. Go look for the others!
+10087	チラ之助[811]	「ついに、連鎖を『起動』するのらね？」	You're finally ready to activate the chain, right?
+10088	遊太[111]	「ああ。吉と出るか凶と出るか……」	Yeah. I don't know if it's going to work, but...
+10089	チラ之助[811]	「あとは、運を天に任せるのら」	It's up to fate, now.
+10090	遊太[111]	「くっ！　連鎖が最後まで続かなかったみたいだ……」	Looks like it didn't go all the way to the end.
+10091	遊太[111]	「失敗の原因は、何だったんだ……！？」	Why did it fail?
+10092	遊太[111]	「くっ！　もう時間がない……」	Tch! I'm out of time!
+10093	遊太[111]	「シレイを達成できるタイミングを逃してしまった……！」	I've missed the chance to complete my order!
+10094	遊太[111]	「くっ！　もう霊力がない……」	I'm out of spirit power!
+10095	遊太[111]	「イタズラを仕掛ける力が足りなくなってしまった……！」	I don't have the power left to do tricks!
+10096	チラ之助[811]	「キサマ、二度続けて興奮したのらな！」	You got excited twice in a row!
+10097	チラ之助[811]	「キサマには学習能力あるの？　バカなの？　ナニか覚えたての猿\n　みたいに死ぬまで繰り返す気なの？」	Are you incapable of learning? Are you stupid? Are you going to just keep \nrepeating the same thing until you die, like a monkey who learned a trick?
+10098	チラ之助[811]	「もっとも、もう死にかけてるけどね！」	Of course, you're at death's door already!
+10099	遊太[111]	「くっそ……言い返せない……！」	Damn it. I can't tell him he's wrong!
+10100	チラ之助[811]	「いいらか？　もしも視界におパンツ様が見えたら、二度興奮して\n　しまう前に、気合いで視線をそらすのら」	Listen, if you see panties, look away before you get excited twice.
+10101	【システム】[0]	※『画面上にパンツが見えている限り、カメラはパンツにズームをし\n　続け、【ぼっ発ゲージ】は上昇します』	※『As long as there are panties onscreen, the camera will continue to zoom \n　towards them, and the “Boom!” gauge will rise.』
+10102	【システム】[0]	※『視界からパンツが見えなくなるとズームとゲージ上昇は止まりま\n　す』	※『The zoom and rising gauge will stop once the panties are offscreen.』
+10103	チラ之助[811]	「わかったら、とっとと時間を遡ってやりなおすのら！」	Got it? Now go back in time, and start over!
+10104	チラ之助[811]	「キサマ、タイムリミットをぶっちしたのらな！」	You ran out of time!
+10105	チラ之助[811]	「キサマはグズなの？　ノロマらの？　時は金なりって言葉知らな\n　いの？」	Are you slow? Are you a sloth? Haven’t you heard the saying, “Time is \nmoney”?
+10106	チラ之助[811]	「もっとも、今のキサマにピッタリなのは、金じゃなくて亀らけど\n　ね！」	In your case, it's more like a turtle than money, though!
+10107	遊太[111]	「くっそ……言葉の意味がよくわからんが、とにかく言い返せない\n　……！」	Damn it. I have no idea what that means, but he's right!
+10108	チラ之助[811]	「いいらか？　シレイを達成するには、タイミングというものがあ\n　る」	Listen. If you want to complete the order, timing is very important.
+10109	チラ之助[811]	「キサマに与えられた時間をきちんと把握して、迅速に行動するの\n　ら」	Understand how much time you have left, and act fast.
+10110	【システム】[0]	※『制限時間は、画面右上にある表示で確認できます』	※『You can see the time limit in the top right of the screen.』
+10111	チラ之助[811]	「キサマ、目的を果たす前に霊力を使い切ったのらな！」	You used up your spirit power too early!
+10112	チラ之助[811]	「キサマはヘタクソなの？　ローヒカらの？　それともソーローら\n　の？」	Are you just terrible at this? Are you the type who shoots his wad too \nearly?
+10113	チラ之助[811]	「もっとも、今のキサマは立つ力もないけどね！」	Of course, you couldn't even get it up right now!
+10114	遊太[111]	「くっそ……ムカつくが、言い返せない……！」	Damn it. It pisses me off, but he's right!
+10115	チラ之助[811]	「いいらか？　キサマが使える霊力の回数には限りがあるのらよ」	Listen, there's a limit to how many times you can use your spirit power.
+10116	チラ之助[811]	「霊力を使い切る前にぶっ魂を集めて、霊力レベルをアップするの\n　ら」	Gather up Soul Fragments and increase your spirit power level before you \nrun out.
+10117	チラ之助[811]	「あのさー、一体何回失敗すれば気が済むのら？」	Listen, how many times are you gonna screw this up?
+10118	チラ之助[811]	「こうなんべんも繰り返しにつきあってるオイラの身にもなってほ\n　しいのら」	I'm getting really tired of doing this over and over again.
+10119	チラ之助[811]	「あー、もー、かったるいわー」	Jeez, this is exhausting.
+10120	遊太[111]	「くっ……！　だったら少しは手伝ってくれよ……！」	Tch! Then help me a little!
+10121	チラ之助[811]	「ぐーぐー……」	Zzz... Zzz...
+10122	遊太[111]	「こ、この……っ！！」	Wh-Why you...
+10123	チラ之助[811]	「まあまあ、オイラに八つ当たりする前に、もっと意識を集中した\n　ら？」	Now, now, before you take it out on me, why not concentrate on the task \nat hand?
+10124	チラ之助[811]	「今のキサマの視界には、邪念やノイズが紛れ込んでる」	There's a lot of static and harmful thoughts invading your vision right now.
+10125	チラ之助[811]	「そのせいで、世界が複雑に認識され、あらゆる物事が難しく見え\n　てるら」	That's what makes the world seem so complicated.
+10126	チラ之助[811]	「心を落ち着かせ、集中し、シンプルに、世界の真実を見極めるの\n　ら」	Calm down, concentrate, and keep it simple. See the truths of the world.
+10127	チラ之助[811]	「さすればノイズは消え去り、本物だけがそこに残るであろう」	If you do, the static will vanish, and only that which is real will remain.
+10128	遊太[111]	「………………………………！」	...!
+10129	遊太[111]	「あ、これは……？」	Huh? What's this?
+10130	チラ之助[811]	「さあ、遊たん！　今度こそ、成功させるのら！」	Now go, Yutan, and this time, do it right!
+10131	【システム】[0]	※『ぶっ魂の手に入らない『外れズラ』のターゲットが消えました』	※『All tricks that don't give you Soul Fragments have been removed.』
+10132	チラ之助[811]	「キサマのせいで、またしても人類は滅亡してしまったのら！」	Thanks to that, humanity went extinct again!
+10133	チラ之助[811]	「霊力を使い切る前にイタゴラの連鎖をスタートさせるのら。もち\n　ろん、下ごしらえも余すこと無く済ませてからの話らけど」	Gather up Soul Fragments, and increase your spirit power level before you \nrun out.
+10134	チラ之助[811]	「心を落ち着かせ、シンプルに、世界の真実を見極めるのら」	Calm down, concentrate, and keep it simple. See the truths of the world.
+10135	チラ之助[811]	「さあ、遊たん！　今度こそ成功させるのら！」	Now go, Yutan, and this time, do it right!
+10136	【システム】[0]	※『イタゴラを組むのに必要な『正解ズラ』だけがターゲットとして\n　残りました』	※『Only Right Answer Tricks for the Trick Chain remain.』
+10137	チラ之助[811]	「キサマ、連鎖に失敗したのらな！」	You screwed up the Trick Chain!
+10138	遊太[111]	「ああ、そうだよ。馬鹿にしたいなら馬鹿にしろ」	Yeah, that's right. If you want to insult me, go ahead.
+10139	遊太[111]	「失敗したなら、もう一度試すまでだ。俺は諦めないからな！」	If I failed, I just have to do it again. I'm not giving up!
+10140	チラ之助[811]	「お。いいね、反骨精神。そういうの嫌いじゃないよ、おいら」	Oh, nice. A rebellious attitude. I like that.
+10141	チラ之助[811]	「その気概に免じて、良いことを教えてあげるのら」	I'll give you a bit of advice, then.
+10142	遊太[111]	「くそっ、ここまで来たのに！」	Damn it! I'm so close!
+10143	チラ之助[811]	「いつもなら、このへんで優しくヒントをあげるおいらだけど」	Normally, I'd give you a bit of advice here.
+10144	チラ之助[811]	「今回だけは、もう少し自分ひとりで頑張ってみてほしいのら」	But this time, I want you to work a little harder on your own.
+10145	チラ之助[811]	「何度も言うように、これが最後のイタゴラなのら」	Because like I've said many times, this is the last Trick Chain.
+10146	チラ之助[811]	「キサマ、またまた連鎖に失敗したのらな！」	You screwed up the chain again!
+10147	遊太[111]	「くっそー！　なんで成功しないんだ……！」	Damn it! Why isn't it working?
+10148	チラ之助[811]	「はぁ……。最後の最後は自力で解いてほしかったんらけど……」	Sigh... I wanted you to solve the very last one on your own.
+10149	チラ之助[811]	「仕方ない。ヒントをあげるらよ」	Fine, I'll give you a hint.
+10150	チラ之助[811]	「優しすぎるって、罪らね……」	It's a sin to be too nice, isn't it?
+10151	チラ之助[811]	「さあ、この部屋で思う存分、ぶっ魂を集めるのら！」	Now start gathering up those Soul Fragments!
+10152	遊太[111]	「なあ？　なんでこの部屋に移動したんだ？」	Hey, why’d we come to this room?
+10153	チラ之助[811]	「おいらの見たてでは、この部屋なら、より多くのぶっ魂が集めら\n　れる……」	The way I see it, you should be able to get lots of Soul Fragments here.
+10154	チラ之助[811]	「気がするのら！」	At least, I think so!
+10155	遊太[111]	「はぁ……大丈夫かよ、こいつ……」	Sigh... Is this really gonna work?
+10156	【システム】[0]	※『なお、今どれぐらいの【ぶっ魂】が貯まっているかは、画面左下\n　にある『ぶっ魂ゲージ』で確認できます』	※『You can look at the Soul Fragment gauge in the bottom left to see how \n　many Soul Fragments you’ve got.』
+10157	【システム】[0]	※『このゲージが満タンになると【霊力レベル】がアップ！』	※『Once it gets full, your spirit power level will increase!』
+10158	【システム】[0]	※『称号も１段階上のものになり【ハート型の鍵】が動かせるように\n　なります』	※『Your rank will go up as well, allowing you to move the heart-shaped key.』
+10159	チラ之助[811]	「いいから、さっさと始めるのら！」	Okay, now get to work!
+10160	チラ之助[811]	「言い忘れてたけど、キサマが使える霊力の回数には限りがあるか\n　らね」	I forgot to mention, but there’s a limit to how many times you can use your \nspirit power.
+10161	チラ之助[811]	「霊力を使い切る前にレベルを上げないと、打ち止めで手詰まりに\n　なってしまうのら」	If you don’t raise your level before you run out, you’ll get stuck.
+10162	遊太[111]	「わかったわかった。それじゃあ、まずはどうやったらいい？」	I get it. So where do I start?
+10163	チラ之助[811]	「まずは部屋の中を回って、ぶったまげさせる……つまりイタズラ\n　するターゲットを探すのら」	First, go around the room and find the target you’re going to surprise—that \nis, the person you’re going to play tricks on.
+10164	チラ之助[811]	「ある程度近づかないとターゲットは反応しないから、いろいろ移\n　動してみるらよ」	You need to get close to the target for this to work. Try moving around.
+10165	【システム】[0]	※『コントローラーのＬ１ボタンとＲ１ボタンでカメラ切り替え、方\n　向キーでカメラの向きを上下左右に変えられます』	※『Use the L1 and R1 buttons to switch cameras, and the directional buttons \n　to move the camera direction.』
+10166	【システム】[0]	※『ＬボタンとＲボタンでカメラ切り替え、方向キーでカメラの向き\n　を上下左右に変えられます』	※『Use the L and R buttons to switch cameras, and the directional buttons \n　to change the camera’s direction.』
+10167	【システム】[0]	※『霊力の射程範囲内のカメラだと、画面上にイタズラできるターゲ\n　ット名が表示されます』	※『When you’re within range of something you can use for a trick, the target \n　name will be displayed onscreen.』
+10168	【システム】[0]	※『画面中央に表示されているカーソルをターゲット名に合わせて○\n　ボタンを押すと、イタズラが実行出来ます』	※『Move the center cursor to the target name and press the × button \n　to begin the trick.』
+10169	【システム】[0]	※『それでは、イタズラパートスタートです』	※『Time to get started!』
+10170	【システム】[0]	※『まずは、どれでも構わないので、カーソルをターゲット名に合わ\n　せて○ボタンを押してください』	※『First, pick any target and press the × button.』
+10171	みかたん[211]	「鍵～、鍵どこ～？」	Where is it? Where’s the key?
+10172	みかたん[211]	「っていうか、私、鍵なんて締めた覚えないんだけど～」	I don’t even remember locking the drawer!
+10173	みかたん[211]	「えーん、えーん、どうしよう……」	What do I do?
+10174	みかたん[211]	「本が取り出せないよ……」	I can’t get my book!
+10175	みかたん[216]	「わあっ！　何か落ぢできた！」	Waah! Something fell!
+10176	みかたん[216]	「びっくりしたなぁ、もう」	Jeez, that scared me!
+10177	みかたん[216]	「きゃっ！　なにこれ！？」	Aah! What happened?
+10178	みかたん[216]	「びっくりしたー……」	That scared me.
+10179	遊太[111]	「くそっ、成木野のやつ、気づいてくれないみたいだ」	Damn it. I guess Narugino didn’t notice.
+10180	みかたん[216]	「『ハート型の鍵』やーい？」	Where are you, heart-shaped key?
+10181	明香[411]	「はようこれ完成させてやらんと。あいつの負担、軽くしてあげた\n　いさかいな」	I need to get this done. I want to make things easier for her, after all.
+10182	明香[411]	「それはそれとして、ラブラはまだ帰ってけえへんのかなあ？」	Anyway, I wonder if Rabura’s home yet.
+10183	明香[411]	「ラブラに伝えなあかんこと、あるんやけどなあ……」	There’s something I have to tell her.
+10184	遊太[111]	「なんで明香はラブラが帰宅してることに気づいてないんだ？」	How come Meika doesn’t realize that Rabura’s back?
+10185	遊太[111]	「あんなに騒々しく人形とじゃれ合っているのに……」	She’s making all that noise with her doll.
+10186	遊太[111]	「あ、そうか。あの工作機械の音が騒がしすぎて、隣のラブラの部\n　屋の物音が聞こえてないんだ」	Oh, I get it. That machine’s so loud that she can’t hear Rabura in the next \nroom.
+10187	ラブラ[511]	「あぁ～ん、ゴン様、今日はなんだかいつもよりもアグレッシブじ\n　ゃありませんか？」	Oh, Gon! You’re more aggressive than usual today!
+10188	ラブラ[511]	「え？　それは私がいつもよりもセクシーだから？」	Huh? It’s because I’m even sexier than usual?
+10189	ラブラ[511]	「いや～ん、ゴン様のバカーん！　もう正直すぎー！！！」	Oh, Gon, you dummy! You don’t have to be so honest!
+10190	遊太[111]	「…………」	...
+10191	遊太[111]	「……はっ！　危うく意識を異次元に持って行かれるところだった」	Gasp! My mind was almost carried off into another dimension.
+10192	遊太[111]	「それにしても、騒々しいやつだな」	Anyway, she’s really loud.
+10193	遊太[111]	「隣の明香は、うるさくないのか？」	Isn’t she bothering Meika? She’s right next door.
+10194	アオイ[1410]	「んだば、お言葉さあまえで」	All right, I'll see you then! 
+10195	明香[411]	「おや？　止まってしもた……故障かいな？」	Huh? It stopped. Is it broken?
+10196	ラブラ[511]	「あぁ～ん……ゴン様ぁ～ん！　そんなぁ……激しすぎぃ～！！」	Oh, Gon! You're so... forceful!
+10197	明香[411]	「なんや、この気色悪い声は……？」	What's that creepy voice?
+10198	明香[411]	「ん？　ラブラか？　いつの間に帰ってきたんやろ」	Is that Rabura? When did she get back?
+10199	明香[411]	「そうそう！　ウチ、ラブラに伝言あったんやった」	Oh, right! I had a message for her.

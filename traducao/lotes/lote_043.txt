@@ -1,0 +1,200 @@
+8600	みかたん[210]	「ただ、一生懸命なぐさめようとしてくれてるんだってことだけ\n　は、すごく伝わってきたの」	But I could tell he was trying his best to make me feel better.
+8601	みかたん[210]	「それで私、どうにか落ち着くことができて……」	And that finally helped me calm down.
+8602	みかたん[210]	「たぶん石形さんがいなかったら、おかしくなっちゃってたと思う」	I think without him, I would've gone crazy.
+8603	遊太[110]	「東京には、それからすぐに……？」	You came to Tokyo right after that?
+8604	みかたん[210]	「そんなことまで知ってるんだ……？」	You know that, too?
+8605	遊太[110]	「まあ、いろいろとあってな……」	Well, a lot's happened.
+8606	みかたん[210]	「東京に行ったのは、ラボを逃げ出してから１週間ぐらいあとのこ\n　とだった」	We went to Tokyo about a week after escaping from the lab.
+8607	みかたん[210]	「その前に、石形さんがひとりで警察に駆け込んだんだけど……」	Before that, Mr. Ishigata went to the police by himself.
+8608	みかたん[210]	「ラボの力は警察にまで及んでて、逆に山狩りみたいなことされち\n　ゃって……」	But the Lab was controlling the police too, and we had to escape from \nthem.
+8609	遊太[110]	「それで、東京に……」	So you came to Tokyo.
+8610	みかたん[210]	「ほら、こっちって、人が多いじゃない？」	You know, there's lots more people here, right?
+8611	みかたん[210]	「そのほうがむしろ目立たないって、石形さんは考えたみたい」	Mr. Ishigata felt like we'd actually stand out less that way.
+8612	みかたん[210]	「住み始めたのは、住宅街のはずれにある古いアパートだった」	We got an old apartment on the edge of a residential area.
+8613	みかたん[210]	「住人は、私と石形さんのふたりだけ……」	The only people who lived there were me and Mr. Ishigata.
+8614	みかたん[210]	「そこで、１年ぐらいだったかな？　石形さんと一緒に暮らしてた\n　の」	And I lived with him for... about a year, I think?
+8615	みかたん[210]	「だけど、あるとき……」	But one day...
+8616	石形[1610]	「まずい、奴らだ……」	Oh no! They're here!
+8617	石形[1610]	「ラボの連中だよ、居場所を突き止められたらしい」	The men from the lab found us, it looks like.
+8618	石形[1610]	「時間がない、窓から逃げるんだ」	There's no time! Escape out the window!
+8619	みかたん[210]	「でも――！」	But!
+8620	石形[1610]	「知ってのとおり、ぼくの体は病魔におかされている」	You know I'm sick.
+8621	石形[1610]	「一緒に行っても、足手まといになるだけだ」	I'll just slow you down.
+8622	みかたん[210]	「だからって、石形さんを置いてなんて――！」	But I can't leave you here!
+8623	石形[1610]	「勘違いするな」	Don't get the wrong idea.
+8624	石形[1610]	「奴らを始末したら、すぐにあとを追う」	Once I've taken them out, I'll come after you.
+8625	みかたん[210]	「ほんとに……？」	Really?
+8626	石形[1610]	「ほんとだ」	Really.
+8627	みかたん[210]	「約束だよ……？」	You promise?
+8628	石形[1610]	「ああ、約束だ」	Yeah, I promise.
+8629	みかたん[210]	「でも、石形さんがその約束を果たすことはなかった」	But he never kept his promise.
+8630	みかたん[210]	「私についた、最初で最後の嘘……」	It was the first and last time he lied to me.
+8631	みかたん[210]	「石形さん、シナモンが好きだったの」	Mr. Ishigata loved cinnamon.
+8632	みかたん[210]	「シナモントーストとか、アップルパイとか……」	Cinnamon toast, apple pie...
+8633	みかたん[210]	「このシナモンティーも、そのうちのひとつ……」	This cinnamon tea is one of the things he loved.
+8634	みかたん[210]	「わきに添えてあるシナモンスティック、あるでしょ？」	You see this cinnamon stick?
+8635	みかたん[210]	「最初に出されたとき、私、お菓子と間違えて｛齧；かじ｝っちゃったんだ」	The first time I saw one, I thought it was a snack, and bit down on it.
+8636	みかたん[210]	「そしたら石形さん、大笑いして……」	And then Mr. Ishigata burst out laughing.
+8637	みかたん[210]	「シナモンの匂いを嗅ぐとね、今でもあのときのことを思い出すの」	Whenever I smell cinnamon, I still remember the day that happened.
+8638	みかたん[210]	「石形さんの笑顔や、アパートでの暮らしのこと……」	Mr. Ishigata's smile, the apartment we lived in...
+8639	遊太[110]	「石形さんは、望んでるかな……？　｛仇；かたき｝討ちなんて……」	Do you think Mr. Ishigata wants you to get revenge?
+8640	遊太[110]	「もう一度、よく考えてほしいんだ……」	I want you to think about it again.
+8641	遊太[110]	「石形さんの、本当の望み……」	What Mr. Ishigata really wants...
+8642	遊太[110]	「なんのために命をかけてまで、おまえのことを救ったのか……」	Why did he sacrifice his life to save you?
+8643	みかたん[210]	「さあ、冷めないうちに飲んで……？」	Drink up, before it gets cold.
+8644	みかたん[210]	「おかわりも、あるから……」	There's plenty more.
+8645	遊太[110]	「ちよ子……」	Chiyoko...
+8646	明香[410]	「おんどりゃぁ――っ！　しばき倒すぞ、ボケェ――ッ！」	Hey! I'm gonna kick your ass, you dumb girls!
+8647	明香[410]	「ひとがせっかく牛丼｛買；こ｝うて来てやったちゅーのに、何をぐーすか\n　ぴーすか鼻ちょうちん膨らませとんじゃ、あほんだらぁ――っ！」	Where the hell do you get off sleeping when I'm out buying beef bowls for \nyou!
+8648	明香[410]	「食えよ？　絶対食えよ？」	Eat it! You'd damn well better eat it!
+8649	明香[410]	「望みどおり、つゆだくにしたってんからな」	I got it with extra sauce, just like you asked!
+8650	遊太[110]	●「連日の疲れがたまっていたせいか、翌日の｛陽射；ひざ｝しは一度も浴びる\n　ことができず、気がつくと夜を迎えていた」	●All the exhaustion from the last few days wore on me, and I slept until \nnight without seeing any sun the next day.
+8651	遊太[110]	「まずい！　一体何時間寝てたんだ、俺は！」	Oh no! How many hours was I asleep?
+8652	遊太[110]	「今日は１２月２６日――」	Today's December 26th.
+8653	遊太[110]	「前の歴史で起こった出来事は……」	What happened last time?
+8654	遊太[110]	「『霊像交の件、明香がロボであることが判明』……」	“The Underworld Graphic Communicator. Meika is discovered to be \na robot.”
+8655	遊太[110]	「ってことは、俺の幽体が霊像交宛てにＦＡＸを送り……」	Which means that my astral body's sending a fax.
+8656	明香[410]	「なあ伊里達、ちょっとええか？」	Hey, Iridatsu, got a second?
+8657	遊太[110]	「おい、チャイムぐらい鳴らしてくれ……」	Come on, at least ring the bell.
+8658	明香[410]	「別にええやんか、女同士なんやし……」	Who cares? We're both women.
+8659	遊太[110]	「俺は――男だ」	I'm a guy.
+8660	明香[410]	「心はな」	Your mind is, maybe.
+8661	明香[410]	「せやけど、そんなこと言うとったらあかんで？」	But you can't keep saying that, you know.
+8662	明香[410]	「日本は今、少子高齢化の波に襲われとんのやからな」	Japan's got a real problem with a declining birthrate.
+8663	明香[410]	「ひとりでも多く、元気な赤ちゃん、産んでもらわんと……」	We need you to bear as many healthy babies as you can.
+8664	明香[410]	「ところで伊里達、聞きたいことがあんねん」	By the way, Iridatsu, I wanted to ask you something.
+8665	遊太[110]	「ナンダーラガンダーラなら、ここにはない」	The Nandara Gandara's not here.
+8666	明香[410]	「あれ……？　なんで知っとんの……？」	Huh? How did you know?
+8667	遊太[110]	「予知能力だ」	Psychic powers.
+8668	遊太[110]	「あるいは透視能力か、神からのお告げか……」	You could call it clairvoyance, or a message from God.
+8669	遊太[110]	「どうだっていいだろ、理由なんて……」	The reason doesn't matter, does it?
+8670	明香[410]	「ええことあるかいな」	Of course it does.
+8671	遊太[110]	「それより明香、大事な話があるんだ」	Anyway, Meika, I need to talk to you about something important.
+8672	明香[410]	「……？」	...?
+8673	遊太[110]	「ゆうべのこと、成木野から、なにも聞いてないか……？」	Did you hear anything from Narugino about last night?
+8674	明香[410]	「ゆうべのこと……？」	Last night?
+8675	明香[410]	「いや、特になにも……」	No, nothing really.
+8676	遊太[110]	「そうか、やっぱりな……」	I see. I thought so.
+8677	明香[410]	「なんやねんな……」	What's up?
+8678	明香[410]	「成木野のことと、なにか関係が……？」	Does it have something to do with Narugino?
+8679	【システム】[0]	＠成木野の体のことについて話す＠なにも話さず、歴史を守る	＠Talk about Narugino's health.＠Say nothing, so history doesn't change.
+8680	遊太[110]	「いや、聞いてないなら、それでいいんだ……」	No, if you didn't hear, it's fine.
+8681	明香[410]	「なにひとりで納得しとんねん」	It is not fine!
+8682	明香[410]	「気になるやないか……」	You've got me worried now.
+8683	遊太[110]	「だったら、成木野本人から聞いてくれ……」	Then ask Narugino.
+8684	遊太[110]	「俺のくちからは……」	It's not my place to say.
+8685	遊太[110]	●「俺は、成木野の体のことについては伏せておくことにした」	●I decided not to talk to her about Narugino's health.
+8686	遊太[110]	●「前の歴史の通りなら、このあと明香は部屋に戻り、ＦＡＸの件に\n　ついて成木野とやり取りを交わすことになるはず……」	●If history stayed the same, she would talk to Narugino about the fax.
+8687	遊太[110]	●「あのときの明香の様子に動揺の色は見られなかった」	●When I'd seen Meika then, she hadn't seem really alarmed.
+8688	遊太[110]	●「ということは、かつてこの部屋では、特に重要なことはなにも告\n　げられなかったことになる」	●Which meant that last time, I didn't say anything important in my room.
+8689	遊太[110]	●「だとしたら、俺もそれに｛倣；なら｝わなければ……」	●I needed to do the same this time.
+8690	遊太[110]	●「歴史を再現するために……」	●To keep history the same way...
+8691	明香[410]	「なんや気持ち悪いけど……まあええわ」	That’s kinda weird, but... whatever.
+8692	明香[410]	「とにかく、ナンダーラガンダーラは、ここにはないねんな？」	Anyway, the Nandara Gandara's not here, right?
+8693	明香[410]	「わかったわ、ほなな」	Got it. See you.
+8694	遊太[110]	●「宮沢賢治になったときには、覚えている範囲で、できる限りあい\n　つの言動を模倣した」	●I copied the role of Kenji Miyazawa as best as I could remember.
+8695	遊太[110]	「あいつ、倒れたんだよ……」	She collapsed.
+8696	遊太[110]	「ゆうべ、おまえが牛丼を買いに行ってるときに……」	It happened when you were out buying beef bowls last night.
+8697	遊太[110]	「例の発作だ」	She had another attack.
+8698	遊太[110]	「隠してはいるけど、かなり頻繁に起こってるらしい」	She's hiding it, but they're happening a lot, I think.
+8699	明香[410]	「そんな……」	No...
+8700	遊太[110]	「明香、悪いがあいつの体、もう一度検査してくれないか……？」	Meika, I hate to ask, but can you give her another exam?
+8701	遊太[110]	「病状がどれぐらい進行してるのか、調べてほしいんだ」	I want you to see how bad it's gotten.
+8702	明香[410]	「わかった……」	Fine.
+8703	明香[410]	「わかった、けど……」	Fine, but...
+8704	明香[410]	「おまえ、なんで成木野の体のこと、知っとんねん……？」	How do you know about Narugino?
+8705	遊太[110]	「いいから頼む……！」	Just do it, please!
+8706	明香[410]	「了解や……」	Roger...
+8707	遊太[110]	●「その後しばらくしてから、俺はタイミングを見計らい、霊像交宛\n　てにＦＡＸを送った」	●A while after that, I waited for the right moment and sent a fax to \nthe Underworld Graphic Communicator.
+8708	遊太[110]	●「『プレゼントを探せ』とだけ記したＦＡＸを……」	●A fax that just said, “Find the present.”
+8709	遊太[110]	●「それを送り終えてＰＣを起ち上げると、続けてソーシャルネット\n　のサイトを開いた」	●After that, I booted up the PC and loaded up a social networking site.
+8710	遊太[110]	●「検索欄に『｛井路芽子；しょうろ・めいこ｝』と入力し、エンターキーをたたく」	●I typed “Meiko Shoro” into the search box and hit enter.
+8711	遊太[110]	●「目的のページはすぐに見つかった」	●I quickly found the page I was looking for.
+8712	遊太[110]	●「一番新しい書き込みのタイムスタンプは、今日、１２月２６日の\n　ついさっき――２２時３５分になっていた」	●The most recent timestamp was on December 26th, today. It was dated \n10:35, just a few minutes ago.
+8713	遊太[110]	●「そこにはこう書かれていた」	●This is what it said.
+8714	芽子[1530]	「今日ゎ｛留美；るみ｝に、ぉぃιぃバイト紹介してもらった」	Rumi hooked me up with a GREAAT job today!
+8715	芽子[1530]	「明日ゎ｛萌南；もえな｝と｛真翔；ましよ｝を連れて行くつもり」	Tomorrow I'm taking Moena and Mashiyo with me!
+8716	芽子[1530]	「この時期の臨時収入、ﾏﾁﾞ助かる！　ラッキ～」	It's a huge help to get some extra cash right now! Lucky me!
+8717	チラ之助[810]	「やあ遊たん、元気ら？」	Hey, Yutan, how ya doin'?
+8718	チラ之助[810]	「ちょっとね、伝えたいことがあってやって来たのら」	There's something I wanted to tell you.
+8719	遊太[110]	「伝えたいこと……？」	Tell me?
+8720	チラ之助[810]	「遊たんは今、なにをしてるのら？」	What are you doing now, Yutan?
+8721	遊太[110]	「体力の温存だ」	Conserving my strength.
+8722	遊太[110]	「今夜の決戦に備えて、英気を養ってるんだよ」	Getting ready for the fight tonight.
+8723	チラ之助[810]	「はぁ……やっぱりね」	I knew it.
+8724	チラ之助[810]	「そんなこったろうと思ったよ」	I figured that was what you were doing.
+8725	チラ之助[810]	「今夜、グリーゼがラブラのところにやって来る」	Gliese is coming to see Rabura tonight.
+8726	チラ之助[810]	「だからあいつが来たら、この前の友田みたいにボコボコにして」	So when he comes, you're going to beat him up like you did Tomoda,
+8727	チラ之助[810]	「知ってることを洗いざらい全部白状させてやろう……そう思って\n　るのら？」	and then make him tell you everything he knows, right?
+8728	遊太[110]	「あ、ああ、そうだけど……」	Y-Yeah, that's right.
+8729	チラ之助[810]	「らめぇぇぇ―――っ！」	Absolutely not!
+8730	チラ之助[810]	「そんなことをしたら、絶対にダメなのら！」	You mustn't do that!
+8731	チラ之助[810]	「遊たんってバカなのら？　それともカバなのら？」	Are you stupid? Or are you just an idiot?
+8732	チラ之助[810]	「『おいらが許可しない限り、歴史を変えてはならない』」	No changing history without my permission!
+8733	遊太[110]	「だけど、もう手がかりとして残されてる人物は、グリーゼだけし\n　かいないんだぞ！？」	But the only clue I've got left is Gliese!
+8734	遊太[110]	「ラブラの弟――｛蘭堂；らんど｝は、計画の詳細についてはなにも知らないみ\n　たいだった」	Rabura's brother Rando didn't know anything about the plan's details!
+8735	遊太[110]	「それに壺内も、Ｗが完成しない限り、ＶＲ１が落ちて来ることは\n　ありえないって言ってた」	And Tsubouchi said that until the Ws are complete, VR-1 isn't going to \nhit Earth.
+8736	遊太[110]	「ってことは、計画の立案者である壺内自身も、これからなにが起\n　こるのか把握してない可能性が高いってことになる」	Which means that that there's a good chance the guy who came up with \nthe plan, Tsubouchi, doesn’t know what's going to happen.
+8737	遊太[110]	「すると残るはグリーゼのみで……」	So all that's left is Gliese.
+8738	チラ之助[810]	「だからあいつをボコるって言うのら？」	And that's why you're going to break his ribs?
+8739	チラ之助[810]	「ラブラの部屋にやって来る前に……」	Before he even comes to see Rabura?
+8740	遊太[110]	「いや、奴を捕まえるのはそのあとだ」	No, it'll be after that.
+8741	遊太[110]	「午前０時をまわってから、宮沢賢治のコスを着て……」	After midnight, I'll put on the Kenji Miyazawa costume.
+8742	遊太[110]	「これでも、歴史の改変は最小限にとどめようとしてるんだぜ？」	I'm trying to keep the way history changes to a minimum, okay?
+8743	チラ之助[810]	「ふむ……だったらまあ、それについてはいいのら」	Hmm... I guess that's all right, then.
+8744	チラ之助[810]	「グリーゼが古来館を立ち去ろうとするときに、キサマはあいつに\n　向かって殴りかかっていかないといけない」	When Gliese tries to leave Korai House, you need to attack him.
+8745	チラ之助[810]	「そうしないと、そのあと発生するはずのみんなのケンカがなくな\n　っちゃうからね」	Otherwise, the fight that everyone has won't occur.
+8746	チラ之助[810]	「ケンカをしなければ仲直りすることもないし、仲直りしなければ\n　絆が深まることもない」	Without that fight, they won't make up, and without making up, the bonds \nbetween them won't deepen.
+8747	チラ之助[810]	「問題は――そのあとら」	The problem is what happens after that.
+8748	遊太[110]	「もしかして、わざとグリーゼを逃がせって言うのか……？」	You're telling me I have to let Gliese go?
+8749	チラ之助[810]	「そのとおり、カバが治ったみたいでなによりら」	That's right. I guess you're not as stupid as I thought.
+8750	遊太[110]	「でも、みんなの前で尋問しなければいいわけだろ……？」	But I have to question him in front of everyone, right?
+8751	遊太[110]	「あいつが逃げてから、そのあとを追いかけて行って――」	And once he runs, I follow him.
+8752	チラ之助[810]	「だからそれがダメって言ってるのら！」	I'm telling you, you can't do that!
+8753	チラ之助[810]	「キサマには、そのあとやるべきことがあるからら」	You have something else to do then.
+8754	チラ之助[810]	「午前４時ぐらいにね」	At around 4:00 AM.
+8755	遊太[110]	「午前、４時……？」	4:00 AM?
+8756	チラ之助[810]	「おいらは『許可しない限り』歴史を変えてはならないと言った」	I told you, no changing history without my permission.
+8757	チラ之助[810]	「逆に言うと『許可すれば』歴史を変えてもいいってことになる」	Which means that if I allow it, it's okay for you to change history.
+8758	チラ之助[810]	「その許可のタイミングが、２８日の午前４時なのらよ」	And I'm letting you do it at 4:00 AM on the 28th.
+8759	チラ之助[810]	「とにかく、くれぐれもグリーゼのことは深追いしないように……」	Anyway, just don't go too far following Gliese.
+8760	チラ之助[810]	「人類保存計画を成功させるためら……いいね？」	This is necessary for the Humanity Preservation Project to work, okay?
+8761	宮沢賢治[120]	「ヨクミキキシワカリ、ソシテ……ソシテ……」	Watching and listening, and understanding... and... and...
+8762	グリーゼ[710]	「『ソシテワスレズ』ではないですか……？」	“Never forgetting,” right?
+8763	宮沢賢治[120]	「ああ、そうだった！　ソシテワスレズ！」	Oh, right! Never forgetting!
+8764	グリーゼ[710]	「思いっきり、忘れてますけどね……」	You totally forgot, though.
+8765	宮沢賢治[120]	「うるさい！　余計な茶々を入れないでくれ！」	Shut up! Don't interrupt me right now!
+8766	宮沢賢治[120]	「（えーと、えーと……）」	(Um, um...)
+8767	宮沢賢治[120]	「（ｱﾗﾕﾙｺﾄｦｼﾞﾌﾞﾝｦｶﾝｼﾞｮｳﾆｲﾚｽﾞﾆ、ﾖｸﾐｷｷｼﾜｶﾘ、ｿｼﾃﾜｽﾚｽﾞ、ｿｼﾃﾜｽﾚｽﾞ\n　ｩ……）」	(In everything, count yourself last and put others before you. Watching \nand listening, and understanding, and never forgetting. Never forgetting...)
+8768	宮沢賢治[120]	「はい、思い出しましたぁ！」	Okay, I remember!
+8769	グリーゼ[710]	「……で？」	And?
+8770	遊太[110]	●「まずい……！」	●Oh, crap!
+8771	遊太[110]	●「確かこのあと俺は、ラブラに巨大な石で殴られることに……！」	●Right after this, Rabura hits me with a huge rock.
+8772	ラブラ[510]	「はぁはぁ……」	Pant... Pant...
+8773	ラブラ[510]	「一体、どういうつもりなのよ……？」	What are you thinking?
+8774	遊太[110]	●「うっ、思わず石をよけてしまった……」	●Crap! I dodged the rock without thinking!
+8775	遊太[110]	●「このままでは前の歴史のとおりにはならない」	●History's gonna change at this rate!
+8776	遊太[110]	●「ここは苦肉の策で――」	●I'll have to use a fallback plan.
+8777	宮沢賢治[120]	「うぉぉぉ―――っ！　頭がぁぁぁ―――っ！　頭が割れそうだぁ\n　ぁぁ―――っ！」	My head! My head feels like it's going to burst!
+8778	ラブラ[510]	「え……ええっ！？」	Huh... Huh?!
+8779	ラブラ[510]	「私、なにもしてないけど……！？」	I didn't do anything, though!
+8780	宮沢賢治[120]	「もうダメだぁぁぁ―――っ！　なんかいろいろダメな感じだぁぁ\n　ぁ―――っ！」	I'm done for! I just can't move! At all! Not an inch!
+8781	宮沢賢治[120]	「今の俺は隙だらけだぁぁぁ―――っ！　このままではあいつに逃\n　げられてしまうぅぅぅ―――っ！」	I couldn't protect myself from anything right now! Oh no, he's going to \nget away!
+8782	ラブラ[510]	「な、なんかよくわからないけど……」	I-I'm not sure I understand, but...
+8783	遊太[110]	●「これでいいんだ、これで……」	●This was the right move.
+8784	遊太[110]	●「チラ之助は言っていた」	●This is what Chiranosuke said.
+8785	遊太[110]	●「だが、本当にいいのか……？　このままあいつを逃してしまって\n●　……」	●But is this really the right answer? Should I just let him go?
+8786	遊太[110]	●「もしかしたら、これがあいつを尋問できる最後のチャンスになる\n●　かもしれない」	●This might be my last chance to question him.
+8787	遊太[110]	●「それでも、やはり逃がすべきだと……？」	●Or should I let him go?
+8788	【システム】[0]	12月28日　00：33	December 28th, 12:33 AM
+8789	【システム】[0]	＠グリーゼを逃がす＠グリーゼを追いかける	＠Let Gliese go.＠Chase Gliese.
+8790	遊太[110]	●「俺はグリーゼの背中を見送った」	●I watched as Gliese ran away.
+8791	遊太[110]	●「チラ之助の言いつけを守ることにしたのだ」	●I decided to do what Chiranosuke said.
+8792	ラブラ[510]	「ねえ、ちょっと……」	Hey, excuse me...
+8793	ラブラ[510]	「さっきの『頭が割れそうだぁー』ってやつは、治ったの？」	Is your head better?
+8794	ラブラ[510]	「じゃあ、質問に答えてもらいましょうか」	Then why don't you answer my questions?
+8795	ラブラ[510]	「どうしてグリーゼ様に、あんな｛酷；ひど｝いことを……？」	Why did you do that to Gliese?
+8796	宮沢賢治[120]	「聞きたいか……？」	Do you want to know?
+8797	宮沢賢治[120]	「だったら、来年まで待ってくれ」	Then wait until next year.
+8798	宮沢賢治[120]	「もしも無事に年が明けたら、そのときに、教えてやるよ」	If we all survive until then, I'll tell you.
+8799	遊太[110]	●「時刻は午前３時過ぎ――」	●It was past 3:00 AM in the morning.

@@ -1,0 +1,200 @@
+400	遊太[110]	●「もちろん俺は引っ越してからすぐに配信用のＰＣの電源を落とし\n　た」	●Of course, the first thing I did when I moved in was power off the PC that \ndid the streaming.
+401	遊太[110]	●「だがカメラはそのままにしておいた」	●But I left the cameras up.
+402	遊太[110]	●「姉が戻って来たときに、なんやかんやと文句をつけられるのが嫌\n　だったからだ」	●I didn't want my sister complaining to me when she got back.
+403	遊太[110]	●「そのカメラで撮られた映像があれだ」	●That was the video I saw on the camera.
+404	遊太[110]	●「なぜニコ生にアップされていたのかはわからない」	●Why it was being streamed, I have no idea.
+405	遊太[110]	●「俺の体を乗っ取った奴が、自分でＰＣを起ち上げたのだろうか？」	●Did the person who took over my body boot up the PC themselves?
+406	遊太[110]	●「それともチラ之助が……？」	●Or was it Chiranosuke?
+407	遊太[110]	●「とにかくそんなわけで、ラブラと姉はニコ生を接点として知り合\n　い、すぐに意気投合――」	●Anyway, my sister and Rabura met on Nico and really got along.
+408	遊太[110]	●「互いの放送に出演したり、されたりする関係になったようだ」	●They would appear on each other's streams and stuff.
+409	遊太[110]	●「当時、姉はすでに古来館の住人となっていたが、ラブラのほうは\n　別の場所に住んでいたらしい」	●At the time, my sister was already living here in Korai House, but Rabura \nwas living someplace else.
+410	遊太[110]	●「そのラブラが姉の部屋を訪れて言った」	●Rabura came to pay my sister a visit and said, 
+411	ラブラ[510]	「いいなー」	This place is great.
+412	ラブラ[510]	「私もここに住みたーい」	I wish I could live here.
+413	秋奈[1210]	「だったら住めばいいじゃん」	Why don't you, then?
+414	秋奈[1210]	「部屋、空いてるみたいだしさ」	I'm pretty sure there's an empty room.
+415	遊太[110]	●「かくしてラブラはこの古来館の住人となった」	●And that's how Rabura came to live at Korai House.
+416	遊太[110]	●「姉が俺にラブラを紹介してくれたのもこの頃……」	●That's about the time my sister introduced me to Rabura, too.
+417	遊太[110]	●「ラブラとは結構長い付き合いになる」	●I've known her for quite a while.
+418	ラブラ[510]	「ゴン様ぁ～ん、緊張してるんですか？」	Gon! Are you nervous?
+419	ラブラ[510]	「こんなにガチガチに固まっちゃって……かわいい♪」	You're so stiff and hard. It's cute.
+420	チラ之助[810]	「とにかく、これで｛駒；こま｝はひとつ増えたのら」	Anyway, this gives you another piece on the chessboard.
+421	チラ之助[810]	「みかたん、明香、それからこのラブラ――」	Mikatan, Meika, and now Rabura...
+422	チラ之助[810]	「３人に上手くイタズラを仕掛けて、みかたんを明香の部屋に導く\n　のら！」	Play tricks on all of them, and lead Mikatan to Meika's room!
+423	遊太[110]	「チラ之助……これは一体……」	Chiranosuke... What is this?
+424	チラ之助[810]	「全部キサマのせいなのら！」	It's all your fault!
+425	遊太[110]	「……え？」	Huh?
+426	チラ之助[810]	「キサマのせいで、人類は滅亡してしまったのら！」	Because of you, humanity has gone extinct!
+427	チラ之助[810]	「くれぐれも２度続けて興奮しないようにって言ったのに！」	I told you not to get excited twice!
+428	遊太[110]	「ごめん……意味がわからないんだけど……」	I'm sorry, but I don't know what you're talking about.
+429	チラ之助[810]	「はぁ……仕方がない、説明してやろう」	Sigh... Fine. I'll explain.
+430	チラ之助[810]	「キサマは女性の下着――おパンツ様を目撃すると、興奮の度合い\n　が極限に達し、超人的な力が発揮できるようになるら？」	Your excitement is pushed to its limits and you gain supernatural abilities \nwhen you see a girl's underwear. Her panties, right?
+431	遊太[110]	「っ、どうしてそれを……」	H-How did you know?
+432	チラ之助[810]	「キサマのことならなんでもお見通しなのら」	I know everything about you.
+433	チラ之助[810]	「だけど極限はあくまでも極限ら」	But when you reach the limit, you're at your limit.
+434	チラ之助[810]	「それ以上はない」	There's nowhere to go beyond that.
+435	チラ之助[810]	「したがって超人化してる最中にさらなる刺激が加わると、リミッ\n　ターが振り切れて、キサマの意識はぶっ飛んでしまうのらよ」	So when you're already in superhuman form, receiving more stimulation breaks \nyour limiter and knocks you out.
+436	チラ之助[810]	「ちょうど電気のヒューズが飛ぶみたいに……」	It's like when a fuse blows on a transformer.
+437	チラ之助[810]	「これが、おパンツ様を連続的に見ることで、キサマが気絶してし\n　まう理由」	That's the reason you get knocked out when you see panties more than \nonce.
+438	遊太[110]	「ああ、確かにそうだ、認めるよ……」	Yeah. You're right. I admit it.
+439	遊太[110]	「でも……だからなんだって言うんだ！？」	But so what?
+440	遊太[110]	「そのことと人類が滅亡したことと、どんな関係が……！」	What does that have to do with humanity going extinct?
+441	チラ之助[810]	「わからないのら？」	You don't understand?
+442	遊太[110]	「わからねーよ！」	I don't!
+443	チラ之助[810]	「ったく、鈍い奴らなぁ……」	Sheesh... You're so dense.
+444	チラ之助[810]	「要するにキサマが気を失いさえしなければ、あの小惑星が地球に\n　落ちてくることはなかったってことらよ」	Basically, if you hadn't fallen unconscious, that asteroid wouldn't have \nfallen to Earth.
+445	遊太[110]	「待て、待て待て待て……」	Wait. Wait, wait, wait.
+446	遊太[110]	「まったく、これっぽっちも、ちゃんとした説明になってないぞ\n　！？」	That's not an explanation. It's not even close!
+447	遊太[110]	「俺が気を失うと、どうして小惑星が落ちてくることになるんだ！」	Why does an asteroid hit the Earth when I fall unconscious?
+448	遊太[110]	「おい、ふざけてんのか、テメエ！」	Are you screwing with me?!
+449	チラ之助[810]	「とにかく――やりなおすのら」	Anyway, you have to start over.
+450	遊太[110]	「やりなおす……？」	Start over?
+451	チラ之助[810]	「言ったら？」	I told you, remember?
+452	チラ之助[810]	「幽霊や幽体は、時間に関する物理法則が適応されない存在らと…\n　…」	Ghosts and astral bodies aren't bound by the physical laws of time.
+453	チラ之助[810]	「したがって幽霊や幽体は、時を自在に操ることができるのらと…\n　…」	And thus, they can control time freely.
+454	遊太[110]	「つまり、過去にさかのぼることができると……？」	In other words, I can go back into the past?
+455	遊太[110]	「だけど――」	But...
+456	チラ之助[810]	「いいから四の五の言わずにさっさとやりなおすのら！」	Stop talking and get to work!
+457	チラ之助[810]	「目下の最優先事項はナンダーラガンダーラを手に入れることにあ\n　る！」	Your top priority right now is finding the Nandara Gandara!
+458	チラ之助[810]	「そうすればキサマは肉体を取り戻し、万事円満に解決するのら！」	Once that's done, you can get your body back, and everything will be over!
+459	チラ之助[810]	「さあ｛征；ゆ｝け、伊里達遊たんよ！」	Now go, Yutan Iridatsu!
+460	チラ之助[810]	「時の流れをさかのぼり、みかたんを明香の部屋へと導くのら！」	Travel back through time and lead Mikatan to Meika's room!
+461	チラ之助[810]	「ふむ、戻ってきたようらな」	Hmm. Seems you made it back.
+462	チラ之助[810]	「次こそは絶対に興奮しないように気をつけてほしいのら」	Next time, make sure you don't get too excited!
+463	ラブラ[510]	「あ、留守電が入ってる」	Oh, there's a message.
+464	ラブラ[510]	「依頼かしら……？」	Is it a job?
+465	留守電[4610]	「１件…の…新しいメッセージがあります」	You have one new message.
+466	留守電[4610]	「最初のメッセージ」	First message.
+467	留守電[4610]	「今日…午後…９時…２５分の…メッセージです」	This message is from today at 9:25 PM.
+468	依頼主[4710]	「あ、あの、えーと、除霊の依頼、したいんですけど……」	Um, excuse me. I'd like to get an exorcism.
+469	依頼主[4710]	「あ、すみません……」	Oh, um... Sorry.
+470	依頼主[4710]	「また、かけなおします……」	I'll call back.
+471	ラブラ[510]	「もう、なによ……」	Come on!
+472	ラブラ[510]	「連絡先ぐらい入れなさいよね」	At least leave me your contact info!
+473	みかたん[210]	「あ、電話だ」	Oh, there's a phone call.
+474	みかたん[210]	「誰だろ？」	Who's it from?
+475	みかたん[210]	「アオイちゃんからだ！」	It's from Aoi!
+476	みかたん[210]	「もしもし、アオイちゃん！？」	Hello? Aoi?
+477	アオイ[1410]	「みかた～ん、ひさしぶりだっきゃ～」	Mika, darlin’! It's been forever!
+478	アオイ[1410]	「元気でら？」	How ya been?
+479	みかたん[215]	「うん、元気元気！」	Yeah, I've been purty good!
+480	みかたん[215]	「アオイちゃんは？」	How ‘bout you?
+481	アオイ[1410]	「わんつか太ったがな？」	Put on a li'l weight, I guess?
+482	アオイ[1410]	「大間のマグロみてだってよぐ言われる」	Folks keep sayin’ I look like a fat ol’ Oma tuna!
+483	みかたん[215]	「ふふふっ」	Heheheh!
+484	みかたん[215]	「で、なした～？」	So, what's goin’ on?
+485	アオイ[1410]	「うん、えーと、あのさ、来年の１月１日がら舞台やるんだべ？」	Well, um, I heard you got a show startin’ on the 1st next year?
+486	アオイ[1410]	「ミュージカル――『パンチパーマとちらし寿司』だっけ？」	A musical, ain’t it? “Punch Perms and Chirashi Sushi,” right?
+487	アオイ[1410]	「テレビの告知で見だよ」	I saw ads for on th’ TV!
+488	みかたん[215]	「あ、見でけだんず～？　ありがとう！」	Oh, you saw ‘em? Thanks!
+489	アオイ[1410]	「それで、冬休みに観に行ぐがなぁど思って」	I was thinkin’ of seein’ it over winter break.
+490	アオイ[1410]	「タッピーど一緒に」	Along with Tappy. 
+491	みかたん[215]	「嘘！　たんげ嬉しい！」	Bless your heart! That'd be great!
+492	みかたん[215]	「すぐにチケット｛送；おぐ｝るはんで！」	I’ll send you tickets straight away!
+493	アオイ[1410]	「いいっていいって」	Naw, don’t put yourself out.
+494	アオイ[1410]	「だって、もうネットで｛予約；よやぐ｝してまったし」	I already reserved ‘em online.
+495	みかたん[215]	「キャンセルすればいいしー」	Then cancel them reservations!
+496	アオイ[1410]	「ほんとにいいって、わりし～」	It's fine, sweetheart! I ain’t gonna ask you to do that.
+497	アオイ[1410]	「その代わり、｛楽屋；がぐや｝さ挨拶しに行ってもいい？」	How ‘bout I go see you backstage to make it even?
+498	みかたん[215]	「もぢろん！　こながこなが！」	Of course! Come see me!
+499	アオイ[1410]	「んだば、お言葉にあまえで」	All right, I'll see you then! 
+500	みかたん[215]	「うわぁ～、ほんとに嬉しなぁ～」	Wow, I’m so happy I’m just tickled!
+501	みかたん[215]	「中２のとぎに転校して以来だもんなぁ」	I ain't seen you since I hadda move back in my second year of middle school.
+502	アオイ[1410]	「んだよねぇ」	Yeah, it’s been a dog’s age.
+503	アオイ[1410]	「ってが、みかたん……津軽弁さなってらし」	Y’know, Mikatan, you're talkin’ in yer old Tsugaru dialect again.
+504	みかたん[215]	「え……？」	Huh?
+505	みかたん[215]	「あ、ほんとだ、あははは！」	Oh, you're right! Ahahaha!
+506	アオイ[1410]	「｛一応；いぢお｝プロフィール上は、東京出身ってこどさなってらはんで、津\n　軽弁はまずいべ～」	Your profile says you're from Tokyo, so you oughta be careful with that.
+507	みかたん[215]	「えへへへ……♪」	Heheheh.
+508	アオイ[1410]	「へばだば、まだ｛連絡；れんらぐ｝するはんで」	Anyway, I'll talk to you later.
+509	アオイ[1410]	「体さ気をつげでね」	Take care now, y’hear?
+510	みかたん[215]	「うん、アオイちゃんも」	You too, Aoi.
+511	みかたん[215]	「あ、あどそれがら、タッピーさもよろしぐ言っといで」	Holler at Tappy for me, too.
+512	アオイ[1410]	「わがった～」	You got it!
+513	ラブラ[510]	「ねえみかたん、お塩、貸してくれない？」	Hey, Mikatan, can you lend me some salt?
+514	みかたん[215]	「ラブラさん……」	Rabura...
+515	みかたん[215]	「これがら夕飯だが？　ずいぶん遅いなぁ」	Ya cookin' dinner? It's awful danged late.
+516	ラブラ[510]	「……え？」	Huh?
+517	みかたん[210]	「あ、ああ、ごめんなさい、つい……」	Oh, I'm sorry, I didn't mean...
+518	ラブラ[510]	「つい？」	You didn't mean what?
+519	みかたん[210]	「そんなことよりもラブラさん！　大変なんです！」	Anyway, Rabura, I need your help!
+520	ラブラ[510]	「どうしたの？」	What's wrong?
+521	みかたん[210]	「机の引き出しが開かなくなっちゃったんです！」	I can't open my drawer!
+522	ラブラ[510]	「なにか引っかかってるとか？」	Is it stuck?
+523	みかたん[210]	「そういうんじゃなくて、鍵が……」	No, it's just...
+524	ラブラ[510]	「かかってるの？」	Locked?
+525	みかたん[210]	「はい」	That's right.
+526	ラブラ[510]	「だったら鍵を開ければいいじゃない」	Then unlock it.
+527	みかたん[210]	「その鍵が見当たらないんですよ！　なくしちゃったみたいで……」	I can't find the key! I guess I lost it.
+528	ラブラ[510]	「それはそれはご愁傷様」	Sorry to hear that.
+529	みかたん[210]	「ひとごとみたいに言わないでください」	Don't act like this isn't your problem.
+530	ラブラ[510]	「だって完全にひとごとだもの」	It's not my problem!
+531	ラブラ[510]	「友だちが行く予定だったバーベキュー合コンが雨で中止になったぐらいにひとごとだわ」	It's got as little to do with me as the time my friend was going to a BBQ \nparty and it got canceled by rain.
+532	みかたん[210]	「もう、冷たいなぁ……」	Aw, you're so mean.
+533	ラブラ[510]	「なにか大事なものでも入ってるわけ？」	Is there something important in it?
+534	みかたん[210]	「はい、ものすごぉ――く大事な本が……」	Yes, a really important book!
+535	ラブラ[510]	「本ねぇ……」	A book, huh?
+536	みかたん[210]	「ラブラさん、一緒に探してくださいよー」	Rabura, help me look for it, please!
+537	ラブラ[510]	「なにを？」	Look for what?
+538	みかたん[210]	「鍵ですよ、鍵！　ハート型の鍵です！」	The key! The heart-shaped key!
+539	ラブラ[510]	「どうして私が……」	Why do I have to...
+540	みかたん[210]	「お願いしますよ、ラブラさ～ん♪」	Please, Rabura!
+541	みかたん[210]	「明香ぁー」	Meika!
+542	みかたん[210]	「って、あれ？　いないじゃん」	Huh? She's not here.
+543	みかたん[210]	「ん……？」	Hmm?
+544	みかたん[210]	「あった！　これだ！　机の引き出しの鍵！」	I found it! This is it! The key to my desk!
+545	みかたん[210]	「でも、なんで明香の部屋に……」	But what's it doing in Meika's room?
+546	みかたん[210]	「ま、いっか」	Well, it doesn't matter.
+547	みかたん[210]	「とりあえず部屋に戻って、引き出しを開けてみよう」	For now, time to go back to my room, and open the drawer!
+548	ラブラ[510]	「おかえり」	Welcome back.
+549	みかたん[210]	「ただいまんもすー」	I'm backety-back!
+550	ラブラ[510]	「で、どうだった？」	So how'd it go?
+551	みかたん[210]	「ジャーン！」	Ta-dah!
+552	ラブラ[510]	「明香の部屋にあったの？」	It was in Meika's room?
+553	ラブラ[510]	「どうして？」	Why?
+554	みかたん[210]	「さあ……」	No idea.
+555	みかたん[210]	「とにかく、試してみますね」	Anyway, I'm going to try it.
+556	みかたん[210]	「ちゃんと引き出しが開くかどうか」	I need to see if this actually opens the drawer.
+557	遊太[110]	「いよいよだな……」	It's finally time.
+558	チラ之助[810]	「うん」	Yup.
+559	遊太[110]	「この中にナンダーラガンダーラが……」	The Nandara Gandara is inside.
+560	遊太[110]	「こ――これは……」	Th-This is...
+561	ラブラ[510]	「パンチパーマと……ちらし寿司？」	“Punch Perms and... Chirashi Sushi”?
+562	みかたん[210]	「舞台の、ミュージカルの本なんです」	It's the book for my musical.
+563	ラブラ[510]	「本っていうか、台本よね？」	By book, you mean “script,” right?
+564	みかたん[210]	「あ、ラブラさん知らないんですか？」	Oh, Rabura, didn't you know?
+565	みかたん[210]	「業界用語では、台本のこと『｛本；ホン｝』って言うんですよ」	In the business, we call scripts “books”!
+566	遊太[110]	「おいチラ之助！　話が違うじゃねえか！」	Hey, Chiranosuke! This wasn't the deal!
+567	遊太[110]	「って、いない、いなくなってる……」	Wait, he's gone! He disappeared.
+568	遊太[110]	「くそっ、逃げやがったな、あいつ……」	Damn it, he ran away!
+569	みかたん[210]	「舞台、来年の１月１日が初日なんです」	The musical starts on January 1st next year.
+570	みかたん[210]	「なのに私、まだ覚えてないセリフがあって……」	But there are some lines I still haven't learned.
+571	みかたん[210]	「だから稽古しなくちゃいけなくて……」	So I need to practice them.
+572	ラブラ[510]	「わかったわ」	I get it.
+573	ラブラ[510]	「でもいくら大事な本だからって、引き出しに入れて鍵までかけな\n　くたって……」	But even if your book's really important, you didn't need to lock it in \na drawer.
+574	みかたん[210]	「それが、鍵をかけた覚えがないんですよね……」	The thing is, I don't remember locking it at all.
+575	ラブラ[510]	「じゃあ、明香がかけたってこと？」	Then did Meika lock it?
+576	みかたん[210]	「かなぁ？」	Maybe?
+577	ラブラ[510]	「そうじゃなかったら、侵入者がいたってことになるわよ？」	If that's not the case, then somebody broke in.
+578	みかたん[210]	「それはないと思います」	I don't think that happened.
+579	みかたん[210]	「この古来館のセキュリティは万全ですから」	Korai House's security is perfect.
+580	ラブラ[510]	「どこが？」	How?
+581	みかたん[210]	「ああ、えーと、見た目が？　ボロすぎて安全というか……」	Um, well... the way it looks? It looks so run-down that it's safer.
+582	みかたん[210]	「こんなところ、泥棒さんが狙うわけないですよ」	I mean, no thief would ever want to rob this place.
+583	みかたん[210]	「そもそも泥棒さんって、鍵を開けるほうが仕事でしょう？」	And anyway, a thief's job is to unlock things, right?
+584	みかたん[210]	「鍵を閉めていく泥棒さんなんて、聞いたことがないです」	I've never heard of a thief who locks things in drawers.
+585	ラブラ[510]	「でもストーカーだったら？」	But what if it was a stalker?
+586	ラブラ[510]	「『みかたん、こんな大事な本を、鍵をかけずにしまっておくなん\n　て不用心だなぁ』」	“Mikatan, you're so careless, not locking an important book like this away.”
+587	ラブラ[510]	「『ぼくが代わりに鍵をかけてあげよう、ぐへへへっ……』みたい\n　なさ」	“I'll lock it up for you, gweheheh.” Something like that?
+588	みかたん[210]	「気持ち悪いこと言わないでくださいよぅ」	Don't say that! It's creepy!
+589	ラブラ[510]	「だけど一応アイドルなんだから、ありえないことじゃないでしょ\n　う？」	But you're supposedly an idol, so it's not impossible, is it?
+590	みかたん[210]	「一応って……」	Supposedly?
+591	みかたん[210]	「私、こう見えても『シーズメイ』の人気投票で５位に入ってるん\n　ですからね！」	I'll have you know I came in fifth in the She's May popularity ranking!
+592	ラブラ[510]	「何人のグループだっけ？」	How many girls are in that group again?
+593	みかたん[210]	「８人です！」	Eight!
+594	ラブラ[510]	「半分より下じゃない！」	You're in the bottom half!
+595	みかたん[210]	「えへへ……♪」	Heheh...
+596	みかたん[210]	「とにかく私のところにストーカーが来るなんてありえないですよ」	Anyway, there's no way a stalker would come after me.
+597	みかたん[210]	「１位のクミちゃんのところだったらまだしも、私にはそんな熱狂\n　的なファンなんてついてないですし」	Maybe Kumi, since she got first place, but I don't have any really dedicated \nfans like that.
+598	ラブラ[510]	「そうなの？」	You don't?
+599	みかたん[210]	「クミちゃんのところに贈られてくるプレゼントってすごいんです\n　よ？」	You wouldn't believe the presents that Kumi gets.

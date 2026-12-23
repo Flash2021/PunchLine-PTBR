@@ -1,0 +1,200 @@
+9800	明香[410]	「そりゃそうやろな……」	I'm sure.
+9801	ラブラ[510]	「複雑よね……」	It's complicated, I bet.
+9802	愛[310]	「ねえ、私たちは行かなくてもいいの？　あの法要……」	Hey, shouldn't we be going to that service?
+9803	明香[410]	「あれはシーズメイの事務所がやっとるやつやし……」	She's May's agency is doing that one.
+9804	ラブラ[510]	「私たちは私たちで、別にやればいいじゃない」	We can do our own one, I think.
+9805	愛[310]	「そっか、そうだね……」	Yeah, that's right.
+9806	遊太[620]	「ところでちよ子、その格好、そろそろなんとかしてもらえない\n　か？」	By the way, Chiyoko, can you do something about that outfit?
+9807	みかたん[130]	「嫌だよ……」	No way...
+9808	みかたん[130]	「だって私、女の子だもん」	I'm a girl.
+9809	みかたん[130]	「心も体も」	In both mind and body.
+9810	遊太[620]	「確かにそうだけど……」	That's true, but...
+9811	遊太[620]	「その格好で、学校、行ってるんだよな……？」	You're going to school in that body, right?
+9812	遊太[620]	「俺が通ってた高校に、伊里達遊として……」	As Yu Iridatsu, to the school I went to.
+9813	みかたん[130]	「うん、今日はサボっちゃったけどね～」	Yeah. I skipped today, though.
+9814	遊太[620]	「はぁ……」	Sigh...
+9815	ラブラ[510]	「遊太、まだ未練があるの？　もとの体に……」	Yuta, are you still attached to that body?
+9816	遊太[620]	「そりゃあ、まあ……」	Yeah, I guess.
+9817	愛[310]	「もしかして今の体、気に入ってないとか……」	Do you not like the one you have now?
+9818	遊太[620]	「別にそういうわけじゃないけど……」	That's not it at all.
+9819	愛[310]	「だよね、むしろ羨ましいぐらいだもん」	Yeah. I'm jealous, actually.
+9820	愛[310]	「だってその体、銃で撃たれたって３日で治っちゃうんだから……」	That body gets better three days after being hit with a gunshot.
+9821	遊太[620]	「ああ、確かに、便利な体かもしれないけど……」	Yeah, it’s convenient, but...
+9822	遊太[620]	「ただひとつだけ、大きな問題が……」	There's one big problem.
+9823	ラブラ[510]	「問題……？」	Problem?
+9824	遊太[620]	「言わなくてもわかるだろ？」	I don't need to tell you, right?
+9825	遊太[620]	「俺のこの顔は、指名手配のリストに載ってるんだ」	This face is on a warrant list.
+9826	遊太[620]	「寺岡龍都って名前でな」	Under the name Ryuto Teraoka.
+9827	遊太[620]	「解散したＱ－ｍａｙ会の残党も、俺のことを探してるらしい」	And the Qmay Group split up, but remnants of it are still looking for me.
+9828	愛[310]	「連中にとっては英雄だもんね、寺岡は……」	Teraoka's a hero to them, after all.
+9829	遊太[620]	「ああ、だから俺は素顔をさらしたままでは外を歩けない」	Yeah, so I can't go outside with my face exposed.
+9830	遊太[620]	「サングラスとマスクが必需品だ」	I need sunglasses and a mask at all time.
+9831	遊太[620]	「ったく、ぐり子のやつ……」	Jeez, that Guriko...
+9832	明香[410]	「しゃーないやろ？　そのぐらい我慢してもらわんと……」	You can't help it, right? It could be a lot worse.
+9833	明香[410]	「おまえの正体がバレてまうのは、この古来館にとっても大きな損\n　害や」	If anybody finds out who you are, it would be really bad for Korai House.
+9834	明香[410]	「ウチらが寺岡龍都を｛匿；かくま｝ってるって、警察に誤解されてまうかもわ\n　からん」	The police might think we were protecting Ryuto Teraoka.
+9835	明香[410]	「あの大晦日の一件、せっかくお｛咎；とが｝めなしってことになったのに、\n　そんなことになったら全部パーやで」	We were lucky to get off with no punishment on New Year's Eve. You could \nruin the whole thing.
+9836	ラブラ[510]	「ああ、そう言えば、日本やアメリカ政府との交渉って、もう片付\n　いたの？」	Oh, come to think of it, negotiations with the US and Japanese \ngovernments are done, right?
+9837	明香[410]	「まあな、すべて有利に運べたわ」	Yeah. It worked out fine.
+9838	明香[410]	「なにしろウチらは７０億の人類を救ったんやからな」	After all, we saved seven billion people.
+9839	明香[410]	「警察にも米軍にも死者は出とらんし、障害が残るような重傷を負\n　った者もおらん」	None of the cops or US soldiers were killed, or even hurt too badly to make \na full recovery.
+9840	明香[410]	「せやから、たまに日本やアメリカ政府の手伝いをするって約束で、\n　あの日のことはなにもかも帳消しに……」	So I just promised to help them out once in a while, and they're willing to \nforget the whole thing.
+9841	みかたん[130]	「さすがは明香、交渉上手だねぇ～」	Way to go, Meika. You're a great negotiator.
+9842	愛[310]	「ほんとに交渉なんてしたの？」	What did you really do?
+9843	愛[310]	「得意のハッキングで、相手の弱みを握ったんじゃ……」	Did you use your hacking to blackmail them?
+9844	明香[410]	「うむ、確かにその手も使ったことは認めよう」	Yeah, I'll admit I did that.
+9845	明香[410]	「というわけで、この古来館は今まで通り、平常運転でいくで！」	And so Korai House is free to continue to operate as normal!
+9846	明香[410]	「もちろん――ジャスティスパンチもな！」	Of course, so is Justice Punch!
+9847	明香[410]	「って言ってるそばから警報や！」	And there's the alarm!
+9848	明香[410]	「ミヤケン、大至急出動してくれ！」	Miyaken, time to roll out!
+9849	遊太[620]	「了解！」	Roger!
+9850	遊太[620]	「おい、おまえ、なにを……」	Hey, what are you doing?
+9851	みかたん[130]	「なにって、変身するんだけど……？」	I'm transforming. Why?
+9852	遊太[620]	「どうして……？」	Why?
+9853	みかたん[130]	「私も、出動するから……」	I'm going, too.
+9854	遊太[620]	「ダメだ！　おまえはユーバ化できないんだぞ！」	No! You can't Uberfy!
+9855	遊太[620]	「今は可能かもしれないけど、繰り返し何度もやってるうちに、ま\n　た同じことに……！」	You may be able to do it now, but if you keep doing it, you'll end up just \nlike before!
+9856	みかたん[130]	「大丈夫だよ、ユーバ化なんてしないから……」	Don't worry. I won't Uberfy.
+9857	遊太[620]	「そのセリフ、前にもどこかで……」	I've heard that before.
+9858	みかたん[130]	「今度こそ、ほんとにほんとに大丈夫だから！」	Anyway, this time, it's really okay!
+9859	遊太[620]	「信用できないな」	I can't trust you.
+9860	みかたん[130]	「もう、このじょっぱり！」	You jerk!
+9861	みかたん[130]	「それだばこの場でユーバ化してやる！」	Fine, I'll Uberfy right here!
+9862	遊太[620]	「おい、よせ、やめろ！」	Hey, no, stop it!
+9863	明香[410]	「成木野！」	Narugino!
+9864	ラブラ[510]	「みかたん！」	Mikatan!
+9865	愛[310]	「ダメだよ、みかたん！」	No, Mikatan!
+9866	遊太[620]	「わかった、わかったよ！」	I get it! I get it!
+9867	遊太[620]	「その代わり、ついて来るだけだぞ？」	But in exchange, you just tag along, okay?
+9868	遊太[620]	「おまえは一切手を出すな、いいな？」	No fighting at all. Got it?
+9869	みかたん[130]	「うん！」	Yeah!
+9870	遊太[620]	「それじゃあ、ちょっと行って来る」	Okay, off we go.
+9871	ラブラ[510]	「あれ？　ミヤケンのコスチュームは？」	Huh? Where's your Miyaken costume?
+9872	遊太[620]	「地下に置いてあるんだ」	It's in the basement.
+9873	ラブラ[510]	「そっか……」	I see.
+9874	遊太[620]	「って、おい！　なんで一緒に乗るんだよ！」	Wait, why are you getting in, too?
+9875	みかたん[130]	「いいじゃんいいじゃん」	Come on, it's fine!
+9876	遊太[620]	「よくねえよ！　狭いだろうが！」	It is not fine! It's cramped in here!
+9877	遊太[620]	「（胸、あたってるし……）」	(Your breasts are touching me.)
+9878	みかたん[130]	「もと自分の体でしょ？」	This was your body to begin with, right?
+9879	遊太[620]	「あれ、なんだろう……」	I dunno.
+9880	遊太[620]	「なんか、ヤバいかも……」	This might be kinda bad.
+9881	みかたん[130]	「え……？」	Huh?
+9882	遊太[620]	「なんかいろいろ、ヤバいかも……」	It might be bad in a lot of ways.
+9883	みかたん[130]	「もう、うるさいなぁ！」	Aw, shut up.
+9884	みかたん[130]	「いいから行くよ！　えいっ！」	Let's just go!
+9885	明香[410]	「さてと、ウチも急いで部屋に戻らんと……！」	All right, time to get back to my room.
+9886	明香[410]	「あいつらのサポートしてやらなあかんさかい」	I need to give them support.
+9887	明香[410]	「なんや、今の声……」	What was that noise?
+9888	ラブラ[510]	「隣から、聞こえてきたみたいだけど……」	I think it was from the next room.
+9889	明香[410]	「おい、｛愛；いと｝、なんや、こいつは……」	Hey, Ito, what the hell is this?
+9890	愛[310]	「あれ？　知らない？　猫っていう生き物だよ」	Huh? You've never seen one? This is a creature called a cat.
+9891	明香[410]	「そんなもんは知っとる！」	I know that!
+9892	明香[410]	「なんでここに猫がおんのか聞いとんねん！」	I'm asking what a cat's doing here!
+9893	愛[310]	「専門学校の友だちがくれたんだ」	A friend at my vocational school gave it to me. 
+9894	愛[310]	「事情があって飼えなくなっちゃったから、もらってほしいって…\n　…」	She said she couldn't keep it, so she wanted me to take it.
+9895	ラブラ[510]	「この猫、雑種じゃないわよね？」	That cat's not a mixed breed, is it?
+9896	愛[310]	「うん、ペルシャ猫の一種で、チンチラっていうみたい」	Yeah. It's a purebred Persian. It's a type called a chinchilla, I think.
+9897	愛[310]	「だから、この子の名前はね……？」	So what's his name?
+9898	愛[310]	「『チラ之助』っていうの」	Chiranosuke.
+9899	愛[310]	「かわいいでしょ？」	Cute, huh?
+9900	【システム】[0]	地球滅亡マデ アト...30億年	Time Until the Earth Is Destroyed... 3 Billion Years.
+9901	宮沢賢治[120]	「どうやらこれまでに何人もの俺が、同じ｛過；あやま｝ちを繰り返してきたらし\n　い」	It seems like many others iterations of me made the same mistake I did.
+9902	遊太[110]	「でも、とにかく――！」	But I guess I just have to...
+9903	宮沢賢治[120]	「頼んだぞ、遊太……」	I'm counting on you, Yuta.
+9904	遊太[111]	「チラ之助、これは……？」	Chiranosuke, what happened?
+9905	チラ之助[811]	「時間が止まったのら」	Time stopped.
+9906	遊太[111]	「時間が……？」	Time?
+9907	チラ之助[811]	「幽霊や幽体は、時間を止めることができるのら」	Ghosts and astral bodies can stop time.
+9908	チラ之助[811]	「いや、もっと正確に言えば、『時間という流れの中に停滞でき\n　る』と言うべきか」	No, I suppose it's more precise to say that they can freeze themselves \nwithin the flow of time.
+9909	遊太[111]	「？？？」	???
+9910	チラ之助[811]	「たとえば川に流した笹舟は、放っておけば川と同じ速度で流れて\n　いくらけらけど……」	For example, if you let a boat drift down the river, it will go at the same \nspeed as the river.
+9911	チラ之助[811]	「笹舟にモーターとスクリューがついていれば、川のある地点にと\n　どまり続けることができる」	But if the boat's got a motor, it can stay remain stationary in the river.
+9912	チラ之助[811]	「ここでのモーターとスクリューは、キサマの霊力を指すら」	This “motor” is your spirit power.
+9913	遊太[111]	「うーん、わかったような……わからないような……」	Hmm... I think I get it. Maybe.
+9914	チラ之助[811]	「じゃあ、シンプルにこう考えてみたら？」	I'll make it simpler, then.
+9915	チラ之助[811]	「幽霊や幽体は、時間に関する物理法則が適応されない存在なのら」	Ghosts and astral bodies aren't affected by the physical laws of time.
+9916	チラ之助[811]	「したがって幽霊や幽体は、時を自在に操ることができるのら」	Thus, they can control time freely.
+9917	チラ之助[811]	「とにかく、これだけは覚えておいてほしい」	Just remember this.
+9918	チラ之助[811]	「霊力を行使できるのは……要するにイタズラを実行できるのは、\n　時間を止めている間だけ」	You can only use your spirit power—that is, you can only play your \ntricks—when time is stopped.
+9919	チラ之助[811]	「古来館の住人が見ている前で、リアルタイムに霊力を使うことは\n　できないから、注意するらよ」	You can't do it in front of the people of Korai House in real time. \nRemember that.
+9920	チラ之助[810]	「今ぐらいの量の『ぶっ魂』だったら、５、６０個もらったところ\n　で死にはしないのら」	You could take the amount you gathered another fifty or sixty times before \nthey died.
+9921	チラ之助[810]	「たとえるなら、大木の枝から葉っぱを１枚拝借するようなもので\n　……」	Think of it as taking a single leaf from a great big tree.
+9922	【システム】[0]	※『以上のような流れで、部屋のあちこちにあるターゲットを選んで\n　イタズラをして、ぶっ魂を集めていってください』	※『Gather Soul Fragments by doing what you just did: picking targets in \n　the room and playing tricks.』
+9923	遊太[111]	「あれ？　ぶっ魂が出てこないな……」	Huh? I'm not getting any Soul Fragments.
+9924	チラ之助[811]	「ぶったまげさせられなかったからら」	Because you didn't surprise her.
+9925	遊太[111]	「つまり、イタズラしても驚かせることができなければ、ぶっ魂は\n　手に入らないと？」	In other words, even if you play a trick, if the person isn't surprised, \nyou don't get any?
+9926	チラ之助[811]	「うむ」	Yup.
+9927	チラ之助[811]	「さっきも言ったが、キサマが今使える霊力の回数には限りがある」	I told you this before, but there's a limit to how many times you can use \nyour spirit power.
+9928	チラ之助[811]	「ぶったまげない『外れズラ』を選ばないで、ぶっ魂の手に入る\n　『当たりズラ』を的確に選んでいくのらよ」	Pick tricks that will surprise someone, not ones that won't.
+9929	遊太[111]	「なあ、チラ之助？　イタズラを仕掛けて成木野を明香の部屋に導\n　けって言うけどさ……」	Hey, Chiranosuke, you told me to use tricks to lure Narugino to Meika's \nroom, but...
+9930	遊太[111]	「具体的にどうやったらいいんだよ？」	How exactly do I do that?
+9931	チラ之助[811]	「うん？」	Huh?
+9932	遊太[111]	「さっきみたいにイタズラを仕掛けたって、驚かすことがせいぜい\n　だろ？」	The most I can do with these tricks is surprise them, right?
+9933	遊太[111]	「人を別の場所に移動させるなんて、どんなイタズラをやればいい\n　んだよ？」	What kind of trick can I do to lure someone to another place?
+9934	チラ之助[811]	「ただイタズラしただけじゃだめだろうね」	It's gonna take more than just a simple trick, yeah.
+9935	チラ之助[811]	「いくつものイタズラを有機的に『連鎖』させないと」	You need to set off several tricks in a chain.
+9936	遊太[111]	「いくつものイタズラ？　連鎖？」	Several tricks? In a chain?
+9937	チラ之助[811]	「それを説明する前に、いくつか覚えてもらうことがあるのら」	Before I explain that, there's some things you need to learn.
+9938	チラ之助[811]	「まず、今度は１つの部屋だけではなく、複数の部屋でイタズラを\n　仕掛ける必要があるら」	First, this time you need to set the tricks up in multiple rooms. Not just one.
+9939	チラ之助[811]	「早速、部屋を移動するのら。みかたんの部屋で待ってるらよ？」	Let's get going. I'll be waiting in Mikatan's room.
+9940	チラ之助[811]	「うむ。迷わず来られたようらね」	Good, you came straight here.
+9941	チラ之助[811]	「こうやって複数の部屋を移動しながら、あちこちでイタズラを仕\n　掛けていくのらよ」	You need to move between multiple rooms, and set tricks in different \nlocations.
+9942	チラ之助[811]	「次に覚えてもらうのは、部屋の中での低い位置への移動ら」	The next thing you need to learn is how to move to a low point in a room.
+9943	チラ之助[811]	「さっきは高い位置だけの移動らったけど、今度は低い位置へも移\n　動していくのら」	Last time you just moved around high places, but now you need to get close \nto the floor.
+9944	チラ之助[811]	「そうすることで、床とか低い位置にある場所へもイタズラが仕掛\n　けられるようになるらよ。ただし――」	Now, you'll be able to set up tricks on the floor and in low spots. But...
+9945	遊太[111]	「なるほど。低い位置へ降下すれば、イタズラ対象が増えるわけだ\n　な？」	I see. So going lower lets me set more tricks, huh?
+9946	チラ之助[811]	「あっ、まだ説明は途中ら……！」	Hey, I'm not done yet!
+9947	みかたん[216]	「おーい、鍵～？　引き出しの鍵はどこ～？」	Hey, where's the key? Where's the key to the drawer?
+9948	遊太[111]	「うわっ、成木野！　お前、なんて格好してるんだよ！？」	Narugino! Why are you letting me see you like that?
+9949	遊太[111]	「ご、ごめん成木野！！　俺、そんなつもりじゃ……！！！」	I-I'm sorry, Narugino! I didn't mean...
+9950	チラ之助[811]	「遊たん！　２度続けて興奮しちゃダメら！！　目をそらすのら！\n　！！」	Yutan! Don't get excited twice in a row! Look away!
+9951	遊太[111]	「わ、わわーーーっ！！！！！」	W-Waaahh!
+9952	遊太[111]	「はぁはぁはぁ……ここまで来れば平気だろう……」	Pant... Pant... Pant... I should be safe now.
+9953	遊太[111]	「……ん？」	Hmm?
+9954	【システム】[0]	※『遊太の興奮度については、画面右にある【ぼっ発ゲージ】で確認\n　できます』	※『You can look at the “Boom!” gauge on the right side of the screen to see \n　Yuta's level of excitement.』
+9955	チラ之助[811]	「さて、さっきの説明の続きらけど、低い位置へ移動すると、うっ\n　かりおパンツ様を見てしまうリスクが高まるのら」	Now, as I was saying before, if you move to a low place, the odds of you \nseeing panties goes up.
+9956	チラ之助[811]	「しかも、｛一度；ひとたび｝おパンツ様を見たら、本能にほだされるがまま、キ\n　サマはおパンツ様をガン見してしまう」	And if you do happen to see them, your instincts will take over and force \nyou to stare at them.
+9957	チラ之助[811]	「理性では見てはいけないイケナイと思いつつも、キサマの本能は\n　もっとじっくり見たいミタイと欲してしまう」	You know, logically, that you shouldn't do it, but your instincts want \nto stare.
+9958	チラ之助[811]	「そして、その欲求のあまり、吸い込まれるように意識をおパンツ\n　様に集中してしまうのら」	And thus, your lusts and desires will cause your mind to focus on \nthe panties.
+9959	【システム】[0]	※『【ぼっ発ゲージ】が上昇し始めると、画面にＣＡＵＴＩＯＮと表\n　示され、カメラの向きがパンツに吸い寄せられます』	※『Once the “Boom!” gauge starts to go up, the word CAUTION will appear \n　on the screen, and the camera will be drawn toward the panties.』
+9960	【システム】[0]	※『【ぼっ発ゲージ】が上昇し続け、ＣＡＵＴＩＯＮがＤＡＮＧＥＲ\n　に変化すると、１度目の興奮状態へ……』	※『When the “Boom!” gauge goes up and CAUTION turns into DANGER, \n　that's the first time Yuta gets excited.』
+9961	【システム】[0]	※『さらに【ぼっ発ゲージ】が上昇してゲージが振り切れてしまう\n　と、２度続けての興奮扱いになります』	※『If the “Boom!” gauge goes up further and hits its limit, that will be \n　the second time.』
+9962	【システム】[0]	※『ゲージが振り切れると、小惑星が地球に落ちてきてしまうのでご\n　注意ください』	※『Be careful, because this means an asteroid will hit Earth.』
+9963	チラ之助[811]	「いい？　もしもおパンツ様を見てしまったら、興奮する前に、気\n　合いで目をそらすのらからね？」	Got it? If you do happen to see panties, force yourself to look away before \nyou get excited.
+9964	チラ之助[811]	「目をそらして心を落ち着かせれば、時間とともに興奮度合いは下\n　がっていくはずら」	If you look away and calm down, as time passes, you'll get less excited.
+9965	【システム】[0]	※『パンツから目をそらすには、方向キーを押してカメラの向きを変\n　えてください』	※『To look away from the panties, press the directional buttons to move \n　the camera.』
+9966	【システム】[0]	※『画面上にパンツが見えている限り、カメラはパンツに吸い寄せら\n　れ、【ぼっ発ゲージ】は上昇します』	※『As long as the panties are visible on screen, the camera will continue \n　to be drawn toward them, and the “Boom!” gauge will keep going up.』
+9967	【システム】[0]	※『視界からパンツが見えなくなると、吸い寄せとゲージ上昇は止ま\n　ります』	※『Once panties disappear from your field of vision, the effect will end \n　and the gauge will stop going up.』
+9968	【システム】[0]	※『パンツが見えなくなった状態では、【ぼっ発ゲージ】は少しずつ\n　下降していきます』	※『At this point, the “Boom!” gauge will start to go back down.』
+9969	【システム】[0]	※『さらに、その状態で×ボタンを連打することで【ぼっ発ゲージ】\n　の下降を早めることもできます』	※『You can also speed this effect up by rapidly pressing the ○ button.』
+9970	チラ之助[811]	「それでは、これまでの説明をふまえて、いよいよ本題のレクチャ\n　ーへと進むらよ」	Now, with all that in mind, it's time for the main lecture.
+9971	チラ之助[811]	「ヘイ、カモーン！　イリュージョンワールド！」	Hey, come on! Illusionary world!
+9972	チラ之助[811]	「さっきも説明した通り、みかたんにハート型の鍵を見つけさせる\n　――」	As I said before, in order to make Mikatan find the heart-shaped key,
+9973	チラ之助[811]	「つまりシレイを達成するためには、複数のイタズラを『連鎖』さ\n　せる必要がある」	that is, to complete the order you were given, you need to link several \ntricks in a chain.
+9974	チラ之助[811]	「イタズラを『連鎖』させる。いわゆる『風桶現象』を起こすこと\n　が、次にキサマがとるべき行動ら」	Your job is to link them into what's called a “wind-tub phenomenon.”
+9975	遊太[111]	「風桶現象……？」	A wind-tub phenomenon?
+9976	チラ之助[811]	「聞いた事ない？　『風が吹けば桶屋が儲かる』って江戸時代にで\n　きたことわざ」	You've never heard it? It's an old saying. “When the wind blows, \nthe tubmaker gets rich.”
+9977	遊太[111]	「知ってる。あれだろ？　風が吹くと土埃が立つ」	I think I've heard of it, yeah. When the wind blows, it stirs up dust.
+9978	遊太[111]	「土埃が目に入って、失明する人が増える」	When the dust gets in people's eyes, they go blind.
+9979	遊太[111]	「失明した人は、江戸時代では三味線を弾いて生計を立てるしかな\n　いから、三味線がたくさん売れる」	A long time ago, all blind people could do to make a living was play \nan instrument called the shamisen, so people bought lots of shamisens.
+9980	チラ之助[811]	「すると、三味線が売れすぎて、その材料となる猫が大量に狩られ\n　る！」	And shamisens were made from cat skins, which meant people hunted lots \nof cats!
+9981	チラ之助[811]	「猫が減りすぎて、ネズミが増える……」	With fewer cats around, there were more rats.
+9982	チラ之助[811]	「増えすぎたネズミは、あちこちの桶をかじって穴を開ける……」	So the rats start to nibble holes in the bottom of tubs everywhere.
+9983	チラ之助[811]	「桶の需要が急激に高まって桶屋に大量発注。桶屋儲けまくり……」	And so there's a huge demand for tubs, which makes the tubmaker very \nrich.
+9984	チラ之助[811]	「……と、風が吹いただけで、猫がジェノサイドされまくる超絶ス\n　ペクタクルホラー満載のお話で……」	This is a terrifying horror story about cat genocide.
+9985	遊太[111]	「違うだろ」	That's not what it's about.
+9986	チラ之助[811]	「もとい。ある出来事が巡り巡って、思いも寄らぬ物事に影響が出\n　ることらね」	Ahem. This saying shows that a series of events can have completely \nunexpected consequences.
+9987	遊太[111]	「それが今回とどういう関係が？」	What's that got to do with all this, though?
+9988	チラ之助[811]	「わからないかなあ？　ようするに、桶屋を儲けさせるために、風\n　を吹かせろってこと」	Don't you get it? Basically, you need to make the wind blow so \nthe tubmaker can get rich.
+9989	遊太[111]	「桶屋――すなわち『成木野を明香の部屋に連れて行く』ために、\n　風――すなわち『何かのイタズラ』を仕掛ける、と？」	In this analogy, the tubmaker is “making Narugino go to Meika's room” and \nthe wind is some kind of trick?
+9990	チラ之助[811]	「そうそう。それも、何段階にも連鎖させながらね」	That's right. Not just one, but a series of them.
+9991	遊太[111]	「都合良くできるか？　しかも、イタズラで？」	Is that possible? Just by playing tricks? Does it really work that way?
+9992	チラ之助[811]	「それができてしまうんだな～、都合よく」	It does work that way, amazingly enough.
+9993	チラ之助[811]	「とりあえず、実際にやってみない？　ほら、習うより慣れろって\n　いうじゃん？」	Why not try it? It's easier to do than explain.
+9994	チラ之助[811]	「いっぺんに説明しても混乱するだけだしね」	Too much explanation at once will just confuse you.
+9995	遊太[111]	「わかった。じゃあ、やってみるか」	Okay, I'll try it.
+9996	チラ之助[811]	「ああ、そうそう。ここでもキサマが使える霊力の回数には限りが\n　あるからね」	Oh, right. Remember, there's a limit to how many times you can use your \nspirit power.
+9997	チラ之助[811]	「霊力を使い切る前に必要なイタズラを仕掛けないと、打ち止めで\n　手詰まりになってしまうのら」	You need to pull off the right tricks before your spirit power runs dry, \nor you'll be stuck.
+9998	【システム】[0]	※『霊力を使える回数は、ぶっ魂ゲージの上にある表示で確認できま\n　す』	※『You can see the number of times you can use your spirit power above \n　the Soul Fragment gauge.』
+9999	チラ之助[811]	「では、それぞれの部屋を行き来して、効果的なイタズラをさがす\n　のら」	Okay, go between the different rooms, and look for tricks that will help \nyou.

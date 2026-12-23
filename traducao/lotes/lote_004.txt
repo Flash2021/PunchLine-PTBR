@@ -1,0 +1,200 @@
+800	テロ犯Ｆ[2310]	「このような謀略は断じて許してはならない！」	This act is unforgivable!
+801	テロ犯Ｆ[2310]	「米国政府、並びに日本国政府は、今すぐＶＲ１に関する真の情報\n　を開示せよ！」	The US and Japanese governments must release the true data on VR-1 \nimmediately!
+802	テロ犯Ｆ[2310]	「これが我々Ｑ－ｍａｙ会からの要求である」	This is the demand of the Qmay Group!
+803	愛[310]	「ただいま」	I'm back.
+804	【システム】[0]	人類滅亡マデ アト...10日	Time Until Humanity is Destroyed... 10 Days.
+805	【システム】[0]	○ボタンを押してください。	○ボタンを押してください。
+806	ラブラ[510]	「ただいまー」	I'm home.
+807	ラブラ[510]	「はぁ……それにしても疲れたわ……」	Man, I am so tired.
+808	ラブラ[510]	「待っててね、亀西くん、すぐご飯にするから」	Just wait, Kamenishi. I'll get you some food.
+809	ラブラ[510]	「ん……？　なんか視線を感じる……」	Hmm? I feel someone looking at me.
+810	ラブラ[510]	「もしかして――」	Is that...
+811	ラブラ[510]	「んもう、そんな目で見ないで、ゴン様ぁ～ん」	Aw, don't look at me that way, Gon!
+812	ラブラ[510]	「ヤキモチ焼いてるのぉ～？」	Are you jealous?
+813	ラブラ[510]	「亀西くんはただの友だち」	Kamenishi's just a friend.
+814	ラブラ[510]	「本命はもちろんあなただけよ」	You're my only true love.
+815	ラブラ[510]	「だから……ね？　機嫌直してぇ～、ゴン様ぁ～ん」	So... you know? Cheer up, Gon!
+816	明香[410]	「くくっ……くくっ……」	Heheh... Heheh....
+817	明香[410]	「くはははははははは……！」	Gwahahahahaha!
+818	ラブラ[510]	「め、明香、ちょ、なんであんたがこんなとこにいんのよ！」	M-Meika, what are you doing in my room?
+819	明香[410]	「別にええやろ？　ウチ、大家なんやし」	It's not a problem, is it? I'm the landlady.
+820	明香[410]	「マスターキー｛使；つこ｝うて入らせてもろたんや」	I used the master key to get in.
+821	ラブラ[510]	「そっかそっか、それじゃあ仕方ないわよね――っていいわけねえ\n　だろ！」	I see. That's okay, then... Wait, of course it's not!
+822	ラブラ[510]	「不法侵入で訴えるわよ！」	I'm calling the cops and having you arrested for trespassing!
+823	明香[410]	「まあまあ、そうカリカリせんと」	Now, now, don't get so upset.
+824	明香[410]	「勝手に入ったんは謝るわ」	I'm sorry for coming in without asking.
+825	明香[410]	「だから……ね？　機嫌直してぇ～、ラブラ様ぁ～ん」	So... you know? Cheer up, Rabura!
+826	ラブラ[510]	「くっ……」	Grr...
+827	ラブラ[510]	「で、なにしに来たのよ？」	So what are you doing here?
+828	明香[410]	「金目のもんをいただきに」	I came to take your money.
+829	ラブラ[510]	「ただの泥棒じゃない！」	You're just a thief!
+830	明香[410]	「ちょっと人聞きの悪いこと言わんといてくれる？」	Don't call me a thief, please.
+831	明香[410]	「ウチはただ回収しに来ただけや、家賃をな」	I'm here to collect your rent.
+832	明香[410]	「一体何ヶ月滞納しとると思うとんねん」	Do you know how many months late you are?
+833	ラブラ[510]	「うっ……」	Uh...
+834	明香[410]	「ぎょうさん借金抱えとんのはわかっとるけど、払うもんは｛払；はろ｝うて\n　もらわんとな」	I know you're in a lot of debt, but you still need to pay me what you can.
+835	明香[410]	「こっちもボランティアで部屋貸しとるわけやないんやさかい」	Korai House isn't a charity, you know.
+836	ラブラ[510]	「なによ……？」	What?
+837	明香[410]	「今日の上がりや」	Give me what you earned today.
+838	明香[410]	「いくらかもろうて来たんやろ？」	You have to have made something, right?
+839	明香[410]	「なんや！　どないしてん！」	What? What's wrong?
+840	ラブラ[510]	「精も根も尽き果てたのよ……」	I'm just completely exhausted.
+841	明香[410]	「なにかあったんか？」	What's wrong?
+842	ラブラ[510]	「今日の仕事、上手くいかなくて……」	The job didn't go well today.
+843	明香[410]	「除霊でけへんかったん？」	You couldn't do the exorcism right?
+844	ラブラ[510]	「できないもなにも、最初からそんな能力、私にはないもの」	Of course not. I don't have that kind of power.
+845	ラブラ[510]	「それが依頼主にバレちゃったの」	And the client found out.
+846	明香[410]	「ほな、お金は……？」	So did you get paid?
+847	ラブラ[510]	「もらえるわけないでしょう？」	No, obviously.
+848	ラブラ[510]	「危うく警察沙汰になりかけたところを、どうにかなだめて出て来\n　たんだから……」	I just barely managed to keep them from calling the police.
+849	ラブラ[510]	「私のお母さんはね、巫女なの」	My mother was a shrine priestess, you see.
+850	ラブラ[510]	「巫女と言っても、いわゆる萌え系のかわいらしいほうのやつじゃ\n　なくて、本物の……」	And not one of the cute ones you see in anime. A real one.
+851	ラブラ[510]	「イタコって言ったほうがいいかな？」	I guess it might be better to call her a spirit medium?
+852	ラブラ[510]	「おばあちゃんも、そのお母さんも、そのまたお母さんも、みんな\n　……」	And my grandma, too, and her mom, and her mom. All of them.
+853	ラブラ[510]	「秩父家には昔から婿養子を取らなきゃいけないしきたりがあって」	The Chichibu family has a rule where we always have a man marry into our \nclan.
+854	ラブラ[510]	「生まれてきた長女が代々巫女の座を継ぐことになってるの」	And the first daughter who's born to the family becomes a shrine priestess.
+855	ラブラ[510]	「でも……私は巫女にはなれなかった」	But... I couldn't become one.
+856	明香[410]	「なんで？」	Why?
+857	ラブラ[510]	「言ったでしょう？　私には能力がないからよ」	I told you, right? I don't have that power.
+858	明香[410]	「霊媒の能力が？」	The power to be a medium?
+859	ラブラ[510]	「というよりも『自分に嘘をつく能力が』ね」	It's more like the power to lie to yourself.
+860	ラブラ[510]	「自分に嘘をつくことができなければ、ひとをだますこともできな\n　い」	If you can't lie to yourself, you can't lie to other people.
+861	ラブラ[510]	「私、霊の存在を信じてないの」	I don't believe in spirits.
+862	ラブラ[510]	「小さい頃から、どうしても信じることができなくて……」	Ever since I was little, I just haven't been able to...
+863	明香[410]	「霊媒師なのに？」	Even though you're a medium?
+864	ラブラ[510]	「そう、霊媒師なのに」	That's right. Even though I'm a medium.
+865	ラブラ[510]	「幽霊なんて、この世には存在しないのよ」	There's no such thing as ghosts.
+866	明香[410]	「絶対？」	You're sure?
+867	ラブラ[510]	「絶対」	I'm sure.
+868	明香[410]	「断言できるん？」	You're 100% confident?
+869	ラブラ[510]	「できるわ」	I am.
+870	明香[410]	「ふーん……」	Hmm...
+871	明香[410]	「ほな、あそこに立ってるのは誰？」	So who's that standing over there?
+872	ラブラ[510]	「ちょ、ちょっと、怖いこと言わないでくれる……？」	H-Hey, don't try and scare me, would you?
+873	ラブラ[510]	「誰もいないじゃない……」	Nobody's there.
+874	明香[410]	「くくくっ……冗談やて」	Heheh, I was just joking.
+875	ちよ子[1110]	「ねえ、見て見て、これ！」	Hey, look at this!
+876	パイン[1130]	「お、すげぇー！　ノコじゃんノコ！」	Wow! It's an inclinatus!
+877	ちよ子[1110]	「ノコ？」	An inclinatus?
+878	ぐり子[1120]	「ノコギリクワガタのこと」	A prosopocoilus inclinatus.
+879	ちよ子[1110]	「さすが、ぐりちゃんはなんでもよく知ってるねぇ～」	Wow, Guri, you know everything.
+880	ぐり子[1120]	「常識でしょ」	Everybody knows that.
+881	ちよ子[1110]	「ねえパイン、指、出して？」	Hey, Pine, stick out your finger.
+882	パイン[1130]	「指……？」	My finger?
+883	ちよ子[1110]	「挟まれたら、どれぐらい痛いかなぁと思って……」	I want to know how much it hurts if you get pinched.
+884	パイン[1130]	「俺で実験すんなよ！」	Don't use me to find out!
+885	ぐり子[1120]	「ちよ子、そのクワガタ、ちょっと貸して」	Chiyoko, let me see that beetle.
+886	ちよ子[1110]	「ほい」	Okay.
+887	パイン[1130]	「おい、ぐり子、どうするつもりだ……？」	Hey, Guriko, what are you going to do?
+888	ぐり子[1120]	「ウシシシシッ……」	Heheheheh...
+889	パイン[1130]	「バカ、やめろ、やめてくれ……！」	Hey, no! Stop it!
+890	パイン[1130]	「頼む、鼻だけは、鼻だけは……！」	No! Not the nose! Not the nose!
+891	パイン[1130]	「｛痛；い｝ってぇぇぇ―――っ！！！」	Owwwww!
+892	遊太[110]	「おい、どういうことだ、チラ之助！」	Hey, what's going on here, Chiranosuke?
+893	遊太[110]	「ついさっきまで２１日だったはずなのに、今は２２日！」	It was the 21st a moment ago, and now it's the 22nd!
+894	遊太[110]	「２４時間以上も時間がすっ飛んでる！」	I missed a whole day!
+895	遊太[110]	「これは一体……」	What happened?
+896	チラ之助[810]	「説明しよう」	I'll explain.
+897	チラ之助[810]	「肉体を離れたばかりの幽霊や幽体とは、生まれたての赤ん坊みた\n　いなものなのら」	A ghost or spirit that's just left its physical body is like a newborn baby.
+898	チラ之助[810]	「いつ目覚めて、いつ眠りに就くのかは、母親にも、本人自身にさ\n　えもわからない」	Nobody knows when it will wake up and when it will go to sleep. Not its \nmother or even itself.
+899	チラ之助[810]	「意識が覚醒している時間は不確定でありランダム」	The times when it's awake are random and uncertain.
+900	チラ之助[810]	「その意味では、気まぐれで神出鬼没な存在とも言えるのら」	In that sense, you could say that it could appear and disappear at any time.
+901	遊太[110]	「それじゃあ、この２４時間になにがあったのかわからないじゃな\n　いか」	That means I don't know what happened over the past 24 hours, right?
+902	チラ之助[810]	「うん、わからないね」	Nope, you don't.
+903	遊太[110]	「そうだ！　だったら時間をさかのぼれば……！」	I know! I can just go back in time.
+904	チラ之助[810]	「それは無理なのら」	That's impossible.
+905	遊太[110]	「なんでだよ？」	Why?
+906	遊太[110]	「幽霊や幽体は時を自在に操ることができるんだろ？」	Ghosts and astral bodies can control time, right?
+907	チラ之助[810]	「それは霊力レベルがある程度のところまで達したときのことら」	That's only when their spirit power level has reached a certain level.
+908	チラ之助[810]	「今のキサマのレベルではまだまだ……」	Your level isn't high enough yet.
+909	チラ之助[810]	「現在に近い過去のうち、時間的引力の強いポイントにしか飛び移\n　ることはできないのら」	If you want to go someplace in the recent past, you can only go to points \nwith high levels of temporal attraction.
+910	遊太[110]	「なんだよ、時間的引力って……」	What the heck is temporal attraction?
+911	チラ之助[810]	「３才児にボールを投げさせて、任意の地点で止めろと言っても、\n　なかなか上手くいくものではない」	If you tell a three-year-old to throw a ball at a certain spot on the floor, \nthey probably won’t be able to do it, right?
+912	チラ之助[810]	「だが半径１ｍのすり鉢状になった窪みの真ん中になら、ボールを\n　止めることもできるはず」	But if you want him to toss the ball into the bottom of a meter-wide \ncone-shaped depression, that's a lot easier.
+913	チラ之助[810]	「そういうことらよ」	That's how this works.
+914	報道アナ[4210]	「たった今入ったニュースです」	And now, breaking news.
+915	報道アナ[4210]	「昨日発生したバスジャック事件で、これまで行方がわからなくな\n　っていた武装集団の首謀者とみられる男が」	The man believed to have been responsible for yesterday's bus hijacking, \nwhose whereabouts were unknown,
+916	報道アナ[4210]	「つい先ほど、東京湾の海上で、遺体となって発見されました」	was just found dead in Tokyo Bay.
+917	報道アナ[4210]	「見つかったのはＱ－ｍａｙ会幹部『｛寺岡龍都；てらおか・りゅうと｝』容疑者で」	The man's name is Ryuto Teraoka, and he was a high-ranking member of \nthe Qmay Group.
+918	報道アナ[4210]	「警察によりますと、死因は川に飛び込んだことによる水死とみら\n　れています」	According to the police, the cause of death was drowning after he jumped \ninto a river.
+919	遊太[110]	「まさか……そんな……」	No... That can't be.
+920	チラ之助[810]	「ん？　どうしたのら？」	Hmm? What's wrong?
+921	遊太[110]	「いや、なんでもない……」	No, it's nothing.
+922	チラ之助[810]	「うーん……なんかよくわからないけど、とにかく、死んじゃった\n　みたいらね？」	Hmm... I don't really understand, but I guess he's dead, right?
+923	遊太[110]	「死んだ……」	He's dead.
+924	遊太[110]	「そうか、死んだのか……」	He's dead, huh?
+925	遊太[110]	「俺のせいで、あいつは……」	He died, and it's my fault.
+926	チラ之助[810]	「もしかして、自責の念にとらわれてる？」	Are you blaming yourself for it?
+927	チラ之助[810]	「別に気にする必要はないんじゃないかな？」	I don't really think you need to, do you?
+928	チラ之助[810]	「キサマが飛びかかっていかなければ、ストレンジジュースは確実\n　に撃ち殺されてただろうし」	If you hadn't done what you did, Strange Juice would've been shot.
+929	チラ之助[810]	「他の乗客だって、皆殺しにされてたかもしれないのらから」	And the other passengers might have died, too.
+930	遊太[110]	「だけど……」	But...
+931	チラ之助[810]	「心配するなって」	Don't worry about it.
+932	チラ之助[810]	「誰もキサマのことを責めたり怨んだりはしてないのら」	Nobody will blame you or hate you for it.
+933	チラ之助[810]	「もっとも、寺岡龍都だっけ？」	Of course... What's his name? Ryuto Teraoka?
+934	チラ之助[810]	「あいつだけはキサマのことを死ぬほど怨んでるかもしれないけど\n　……」	He might hate you an awful lot.
+935	遊太[110]	「待て……」	Wait...
+936	遊太[110]	「寺岡が、俺のことを、怨んでる……？」	Teraoka hates me?
+937	遊太[110]	「そうか、わかったぞ！」	That's it!
+938	遊太[110]	「俺の体を奪ったのはあいつだったんだ！」	He was the one who stole my body!
+939	遊太[110]	「Ｑ－ｍａｙ会幹部――寺岡龍都！」	It was Ryuto Teraoka, one of the leaders of the Qmay Group!
+940	遊太[110]	「あいつは川に落ちて死んだ後、幽霊となって俺の体に取り憑きや\n　がったんだ！」	After he died, he became a ghost and possessed my body!
+941	チラ之助[810]	「え？　そうなの？」	Huh? Did he?
+942	遊太[110]	「違うのか……？」	Is that not right?
+943	チラ之助[810]	「うーん、どうだろうね」	Hmm... I couldn't say.
+944	遊太[110]	「くっ……なんでだよ！　どうしてとぼける！」	Come on! Why won't you just tell me?
+945	遊太[110]	「おまえはなにもかも知ってるんだろ！？」	You know everything, right?
+946	遊太[110]	「またそれか……」	Not this again.
+947	チラ之助[810]	「こっちにもいろいろと事情ってもんがあってね」	I've got my reasons, you know.
+948	チラ之助[810]	「察してよ、悪いようにはしないからさ」	Just trust me. You won't regret it.
+949	チラ之助[810]	「で、なんらっけ？」	So what were we talking about?
+950	チラ之助[810]	「ああ、そうそう、キサマの体に憑依してるのは寺岡龍都なんじゃ\n　ないかって話らったよね？」	Oh, you were saying it might be Ryuto Teraoka who possessed your body, \nright?
+951	チラ之助[810]	「でも、だとすると、その目的はなんなんだろう？」	But if it was, then what's he after?
+952	チラ之助[810]	「どうして寺岡はキサマの体を奪ったのかな？」	Why would Teraoka steal your body?
+953	遊太[110]	「それは……えーと……あいつが俺のことを、怨んでるからで……」	That's because, um... he hates me?
+954	チラ之助[810]	「それだけ？　たったそれだけのために？」	Is that all? Is that really the only reason?
+955	遊太[110]	「じゃあ、なんでだよ？」	Then what is it?
+956	チラ之助[810]	「さっきのニュースでは、寺岡はＱ－ｍａｙ会の幹部だって言って\n　たのら」	The news just said he was one of the leaders of the Qmay Group.
+957	チラ之助[810]	「もしかしたら、そのことと関係してるのかもね」	Maybe that's got something to do with it, right?
+958	遊太[110]	「つまり『Ｑ－ｍａｙ会の目的』｛＝；イコール｝『寺岡の目的』ってことか」	In other words, whatever the Qmay Group wants is what Teraoka wants?
+959	チラ之助[810]	「そもそも連中はなんでバスジャックや映画館ジャックをしたんだ\n　っけ？」	Why did they hijack the bus or take hostages in the movie theater, anyway?
+960	遊太[110]	「真実を暴露するためだろ？」	They wanted to reveal the truth, right?
+961	チラ之助[810]	「その真実とは？」	What truth is that?
+962	遊太[110]	「昨日の話をまとめると、３つに絞られるな」	There are three things they wanted to reveal, based on what they said \nyesterday.
+963	遊太[110]	「ひとつめは、小惑星ＶＲ１が地球に向かって接近してること」	One, the asteroid VR-1 is heading for Earth.
+964	遊太[110]	「ふたつめは、それを米国政府が軍事衛星から核ミサイルを発射す\n　ることで破壊しようとしてること」	Two, the US government is trying to launch nuclear missiles from a military \nsatellite to destroy it.
+965	遊太[110]	「そして最後は、万が一その作戦が失敗した場合に備えて」	And three, if that operation fails,
+966	遊太[110]	「米国政府は極一部の限られた人間だけを選び、シェルターに避難\n　させようとしてること」	the US government is prepared to take a select group of people and \nevacuate them in shelters.
+967	遊太[110]	「これらを多くの人間に知ってもらうために、連中はあんなふざけ\n　た真似を……」	They did all that crap in order to get as many people to learn the truth \nas possible.
+968	チラ之助[810]	「じゃあ、その目的の目的はなにかな？」	So what was the point of that, then?
+969	チラ之助[810]	「Ｑ－ｍａｙ会の連中は、なんでそんなことをみんなに知ってもら\n　おうと思ったんだろう？」	Why did the Qmay Group want everyone to know this?
+970	チラ之助[810]	「だって、なんの得にもならないじゃん、別に真実を告げたからっ\n　てさ」	They don't really gain anything by telling people the truth, do they?
+971	遊太[110]	「義憤にかられたとか……」	They just wanted to do what was right, maybe?
+972	チラ之助[810]	「そうかなぁ？　おいらは違うと思うけど……」	Are you sure? It didn't seem that way to me.
+973	チラ之助[810]	「というわけで、いささか唐突ではあるけれど、話はいったんここ\n　で切るのら」	Anyway, this is a bit sudden, but our conversation is going to end here.
+974	遊太[110]	「はあ～！？　なんだよ、それ！」	Huh?! What do you mean?
+975	チラ之助[810]	「ちょっと長くなりすぎちゃったからね」	We talked a little too much, you see.
+976	チラ之助[810]	「一度にいろんなことを話しても、頭の中に入ってこないでしょ？」	If we go over too many things at once, you're not going to remember it all, \nright?
+977	チラ之助[810]	「だから、続きはまた今度ってことで」	So we'll talk about the rest some other time.
+978	遊太[110]	「待てよ！」	Wait!
+979	チラ之助[810]	「待たない」	I'm not going to wait.
+980	チラ之助[810]	「時間がないのらよ」	There's no time.
+981	チラ之助[810]	「意識が覚醒している時間は不確定でありランダム――」	The times when you're awake are random and uncertain.
+982	チラ之助[810]	「今回キサマがいつまで意識を保っていられるかだってわからない\n　のら」	There's no telling how long you'll be able to stay awake this time.
+983	チラ之助[810]	「したがって、おいらは提案する」	So I have a suggestion for you.
+984	チラ之助[810]	「話の続きを聞くよりも前に、一刻も早くナンダーラガンダーラを\n　探すべきらとね」	Before you start worrying about the rest of the conversation, you should \nfind the Nandara Gandara.
+985	遊太[110]	「ナンダーラガンダーラって、ほんとにそんなもんあんのかよ！？」	Does the Nandara Gandara even exist, though?!
+986	チラ之助[810]	「ある！」	It does!
+987	遊太[110]	「やけに自信たっぷりだけど、その根拠は一体何なんだ！？」	You seem really confident. What's your proof?
+988	遊太[110]	「昨日、成木野の部屋で見つかったのは、ただの台本だったじゃね\n　えか！」	That thing in Narugino's room was just a script for a musical!
+989	チラ之助[810]	「あれはその、なんというか、いわゆる勘違いというやつで……」	That was, um... well... a misunderstanding.
+990	チラ之助[810]	「おいらはただの猫の幽霊」	I'm just a ghost cat, you see.
+991	チラ之助[810]	「全知全能な存在というわけではないのら」	I'm not all-knowing and all-powerful.
+992	遊太[110]	「なんとも心もとない発言だな……」	That's kind of depressing to hear.
+993	チラ之助[810]	「キサマが肉体を取り戻しさえすれば、すべてがまるっと解決す\n　る！」	As long as you get your body back, everything will be okay!
+994	チラ之助[810]	「さあ｛征；ゆ｝くのら、遊たん！　人類の明るい未来のために！」	Now go, Yutan! For the sake of humanity's bright future!
+995	遊太[110]	「やれやれ……」	Sheesh...
+996	明香[410]	「うーん、やっぱりないなぁ……」	Hmm... It's not here.
+997	明香[410]	「あの本、確かにこの本棚にしまったはずやねんけど……」	I was sure I put that book on this shelf.
+998	明香[410]	「どういうわけか、昨日から見当たらんのや……」	But I haven't seen it since yesterday.
+999	明香[410]	「ラブラのやつ、えらい落ち込んどったからなぁ……」	Rabura was really depressed.

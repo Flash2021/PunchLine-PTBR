@@ -1,0 +1,200 @@
+6200	明香[410]	「インターセプト作戦は成功することになるから、なんの心配もな\n　いことになる」	Operation Intercept will work fine. There's nothing to worry about.
+6201	明香[410]	「いや、時間的にはもう成功しとるはずや」	No, by this time, it should have already succeeded.
+6202	明香[410]	「核ミサイルはすでに発射され、ＶＲ１は粉々に砕け散っとるはず\n　……」	The nuclear missiles will have been launched, and VR-1 should be destroyed.
+6203	ラブラ[510]	「だったらどうして、テレビでもネットでもなんの報道もされない\n　の？」	Then how come there's nothing about it on the internet or on TV?
+6204	明香[410]	「『実はＱ－ｍａｙ会が言ってたことは事実でした』」	“What the Qmay Group said was actually true.”
+6205	明香[410]	「『今まで隠してたのは、万が一の場合に備えて、政府が選んだ要\n　人たちをシェルターへと避難させるためでした』」	“We just didn't tell you, so that we could get our chosen people to \nthe shelters if something bad happened.”
+6206	明香[410]	「って、そんなこと、米国政府が発表すると思うか？」	Do you think the US government could announce something like that?
+6207	明香[410]	「ありえへんやろ、絶対に……」	No way. That's impossible.
+6208	明香[410]	「それから、もうひとつ別の可能性もある」	And there's one other possibility.
+6209	明香[410]	「そもそも最初から、ＶＲ１は地球にぶつかることなんてなかった\n　って可能性や」	Maybe VR-1 never was on a collision course for the Earth.
+6210	明香[410]	「ほんなら、報道されないのは当然ってことに……」	That would explain why it was never reported.
+6211	ラブラ[510]	「うーん……」	Hmm...
+6212	明香[410]	「いずれにせよ、明日はちゃんとやって来るから心配すな」	But either way, tomorrow will come. So don't worry.
+6213	明香[410]	「あと数時間で来年や」	The new year will be here in a few hours.
+6214	明香[410]	「神社に大量の人々が押し寄せて、富士山からの初日の出の中継が\n　あって、８チャンで爆笑ビッグパレードが始まるで」	People will swarm shrines all over Japan, they'll show the first sunrise \nover Mt. Fuji on TV, and Channel 8 will run the Big Comedy Parade.
+6215	明香[410]	「いつもと同じ元日の朝、新しい１年の始まり」	It'll be New Year’s morning, the same as always.
+6216	明香[410]	「みんなでお｛屠蘇；とそ｝飲んで、餅食べて、羽根つきしようや、な？」	We'll drink some toso, eat some mochi, and play some hanetsuki.
+6217	ラブラ[510]	「ねえ、ちょっと待って」	Wait a second.
+6218	ラブラ[510]	「最後にひとつだけ、聞いておきたいことがあるの」	There's one last thing I wanted to ask you.
+6219	ラブラ[510]	「なんで、｛ＡＦＳｐａＣ；アフスパック｝のサーバにハッキングを仕掛けたりした\n　の？」	Why'd you hack AFSpaC?
+6220	明香[410]	「なんでって、自分で頼んだんやろが」	Why? Because you asked me.
+6221	明香[410]	「２８日の未明――グリーゼとミヤケンのひと悶着があったあとの\n　ことや」	It was on the morning of the 28th, right after the fight between Gliese \nand Miyaken.
+6222	明香[410]	「あのあとウチらはケンカして、気まずい感じになって……」	After that we had our fight, and things got awkward.
+6223	明香[410]	「せやけど、それからしばらくしてから、おまえが突然ウチの部屋\n　にやって来て……」	But a while after that, you suddenly came to my room.
+6224	ラブラ[510]	「お願い、私の頼みを聞いて……」	Please, listen to me.
+6225	ラブラ[510]	「どうしても、グリーゼ様が嘘を言ってるようには思えないの……」	I just can't believe that Gliese is lying to me.
+6226	明香[410]	「あんなことまでされたら、引き受けんわけにはいかんやろ」	You were so serious I couldn't possibly turn you down.
+6227	ラブラ[510]	「でも、あのときはＯＫしてくれなかったじゃない」	But you didn't say you were going to do it.
+6228	ラブラ[510]	「ただ、しばらく考えさせてくれって言っただけで……」	You just said you were going to think about it.
+6229	明香[410]	「まあ、ケンカした直後のことやったさかいな」	Well, it was right after our fight.
+6230	明香[410]	「それに、あんな荒唐無稽な話、そう簡単には信じられへんかって\n　ん」	And that whole story was so crazy, I just couldn't believe it.
+6231	明香[410]	「最終的に背中を押してくれたんは、グリーゼやったんや」	It was Gliese who finally pushed me into it.
+6232	ラブラ[510]	「グリーゼ様と……会ったの？」	You met Gliese?
+6233	明香[410]	「ああ、おまえが部屋を出て行ってからすぐのことや」	Yeah. Right after you left the room.
+6234	明香[410]	「入れ替わるようにあいつがやって来て……」	He came in right after you left.
+6235	グリーゼ[710]	「ラブラさんから、話はうかがっているかと思います」	I assume Rabura already told you what's going on.
+6236	グリーゼ[710]	「お願いします、明香さん」	Please, Meika.
+6237	グリーゼ[710]	「あなただけが頼りなのです」	You're our only hope.
+6238	グリーゼ[710]	「迎撃のタイミングは非常にシビアです」	There's an extremely narrow launch window for the missiles.
+6239	グリーゼ[710]	「そのチャンスはまもなく訪れます」	That chance is almost upon us.
+6240	グリーゼ[710]	「それを逃せば、ミサイルがＶＲ１に命中することはありません」	If we miss it, the missiles will never hit VR-1.
+6241	グリーゼ[710]	「仮に当たったとしても、そのときにはもう手遅れなのです」	And even if they do, by that time, it will be too late.
+6242	明香[410]	「ちゅうわけで、時間がなくてな」	So I didn't have time, you see.
+6243	明香[410]	「じっくりと考えとる余裕なんてなかったんや」	There wasn't really any time to think about it.
+6244	ラブラ[510]	「それで、ハッキングを……」	So you hacked the servers?
+6245	明香[410]	「とりあえず、真偽のほどはさておき、調べるだけ調べてみたろう\n　思て……」	I figured that whether it was true or not, I should at least look.
+6246	ラブラ[510]	「だけど、ウイルスはなかったのよね？」	But there was no virus, right?
+6247	ラブラ[510]	「Ｑ－ｍａｙ会が送り込んだっていう……」	The one the Qmay Group supposedly sent.
+6248	明香[410]	「せやからウチは、なんもしとらんねん」	That's why I didn't do anything.
+6249	明香[410]	「ただ、サーバの中をのぞいただけでな」	I just took a look at the servers.
+6250	明香[410]	「なんや、まだ納得でけへんのかいな……」	What, you're still not convinced?
+6251	明香[410]	「ほんなら、これを言うたら安心してもらえるか……？」	Then what about this?
+6252	明香[410]	「｛Ｗ；ダブリュー｝のことや」	Think about the Ws.
+6253	明香[410]	「ってことは、Ｗがおらへんかったら、人類を滅ぼす必要もないっ\n　てことになるやろ？」	Which means that unless he's got the Ws, he doesn't need to destroy \nhumanity, right?
+6254	明香[410]	「ところでＷっておるん？　もう完成したん？」	So what about these Ws? Are they complete?
+6255	ラブラ[510]	「いえ、まだだと思うわ」	No, I don't think so.
+6256	ラブラ[510]	「それを生み出すには、ムヒの存在が必要不可欠だって言ってたか\n　ら……」	He said he needed Muhi to do it.
+6257	明香[410]	「せやろ？」	Right?
+6258	明香[410]	「でもムヒはここにおる」	But Muhi's here.
+6259	明香[410]	「ここにおるってことは……」	And if he's here...
+6260	明香[410]	「まあ、そういうこっちゃ」	Well, there you go.
+6261	明香[410]	「ラブラ、気にしすぎやねんて……」	Rabura, you're worrying too much.
+6262	明香[410]	「会の開催は、もうまもなくやで？」	It's almost time for the party!
+6263	明香[410]	「大晦日だよ、明香えもんの会！」	The “It's New Years Eve, Meikaemon!” party!
+6264	明香[410]	「みんなでやるって決めたやろ？」	We said we'd all do it together, right?
+6265	明香[410]	「今ごろ成木野が、年越しそばをこしらえとるはずや」	Narugino should be getting the New Year’s soba noodles ready right now.
+6266	明香[410]	「それをみんなで食べて、屋上で花火して……」	We'll all eat it, then light fireworks on the roof.
+6267	明香[410]	「せっかくの大晦日なんや」	It's gonna be a fun New Year’s Eve.
+6268	明香[410]	「この数日間いろんなことがあったけど、今日ぐらいは全部忘れ\n　て、パーッと盛り上がっていこうや！」	A lot's happened the last few days, but let's forget about it all and have \na big party!
+6269	ラブラ[510]	「楽観的なのね……」	You're an optimist, huh?
+6270	明香[410]	「現実主義者なだけやて」	I'm just a realist.
+6271	ラブラ[510]	「…………」	...
+6272	明香[410]	「ったく、しゃーないなぁ……」	Oh, fine.
+6273	明香[410]	「こうなったらもう、取っておきのやつ、出したるわ」	I guess I'll have to bust out the big guns!
+6274	ラブラ[510]	「バカ……」	Dummy.
+6275	パイン[1130]	「ちよ子、またここに来てたのか……」	Chiyoko, you came back here, huh?
+6276	ぐり子[1120]	「探したんだからね」	We've been looking for you, you know.
+6277	パイン[1130]	「もう泣くなよ……」	Don't cry anymore.
+6278	ちよ子[1110]	「だって……だって……」	But... But...
+6279	ちよ子[1110]	「石形さん、ミケは絶対に、実験には使わないって、言ってたのに\n　……」	Mr. Ishigata promised he wouldn't use Callie for experiments!
+6280	パイン[1130]	「石形さんのせいじゃないだろ……？」	It's not his fault, right?
+6281	パイン[1130]	「他の研究員が勝手に……」	One of the other scientists did it without telling him.
+6282	ちよ子[1110]	「そうだけど……」	That's true, but...
+6283	ぐり子[1120]	「ねえ、ちよ子、知ってた……？」	Hey, Chiyoko, did you know?
+6284	ぐり子[1120]	「猫にはね、９つの命があるんだって……」	They say cats have nine lives.
+6285	ぐり子[1120]	「だからきっと、いつかまた、どこかで……」	So I'm sure you'll see him again somewhere, someday.
+6286	パイン[1130]	「９つの命……？」	Nine lives?
+6287	ぐり子[1120]	「余計なことは言わないでいいの！」	Keep your mouth shut!
+6288	パイン[1130]	「いや、そうじゃなくてさ……」	No, that's not it.
+6289	パイン[1130]	「俺、命って、ずっと続いていくものなんじゃないかって、最近、\n　そう思うようになって……」	Lately, I've started to think that maybe life just goes on and on.
+6290	パイン[1130]	「９つとかじゃなくてさ」	It's not like there's nine lives or anything.
+6291	パイン[1130]	「たった１つの命が、魂が、永遠に……」	There's just one life, one soul, and it goes on forever.
+6292	ぐり子[1120]	「あれ？　こないだは『魂なんてない』って言ってなかった？」	Huh? Didn’t you say there was no such thing as a soul?
+6293	パイン[1130]	「変わったんだよ、考えが……」	I changed my mind.
+6294	パイン[1130]	「ほら、このまえ俺、ユーバ化とかいうやつ、しただろ？」	Remember how I did that Uberfication thing?
+6295	パイン[1130]	「あのとき俺、なんか、自分の姿を上から見下ろしてるような、不\n　思議な感じになって……」	When that happened, I felt this strange feeling, like I was looking down \non my body from above.
+6296	パイン[1130]	「それで、そのことを石形さんに話したら、こんなことを……」	And when I told Mr. Ishigata about it, he said...
+6297	石形[1610]	「きみはたぶん幽体離脱をしたんだね」	You probably had an out-of-body experience.
+6298	石形[1610]	「ユーバ化による副次的な効果で……」	It's a secondary effect of the Uberfication.
+6299	パイン[1130]	「……？」	...?
+6300	石形[1610]	「わかりやすく説明しよう」	I'll put it in simpler terms.
+6301	石形[1610]	「人間の中には大きく分けてふたつの意識がある」	Humans have two minds.
+6302	石形[1610]	「表の意識と、裏の意識だ」	A mind that's out in the open and a hidden mind.
+6303	石形[1610]	「表の意識とは、きみが『自分は自分だ』と思うときの普通の意識\n　のこと」	The mind that's out in the open is the mind you use when you think things \nlike, “I am me.” It's the normal mind.
+6304	石形[1610]	「自我と言ってもいい」	You could call it your “self.”
+6305	石形[1610]	「一方、裏の意識というのは……」	And the hidden mind...
+6306	石形[1610]	「ああ、きみは今、眉をひそめて、頭を掻いたね？」	Look, you just scratched your head and narrowed your eyebrows, right?
+6307	石形[1610]	「だが『よーし、これから眉をひそめるぞー』と思って、眉をひそ\n　めたわけじゃないだろう」	But you didn't think, “Okay, I'm about to narrow my eyebrows,” did you?
+6308	石形[1610]	「同じように『よーし、これからポリポリと頭を掻くぞー』と意識\n　して、頭を掻いたわけでもないはずだ」	And you didn't think, “Okay, I'm about to scratch my head,” either.
+6309	石形[1610]	「それらの行動は、無意識のうちに行われたはず……」	These actions were done unconsciously.
+6310	石形[1610]	「そう、無意識――それこそが、裏の意識の正体だ」	That's right. The unconscious. That's your hidden mind.
+6311	石形[1610]	「きみの体のコンディションを調べ、機能を調節し、適切なタイミ\n　ングで適切な行動を行なうよう体を操っている影の支配者」	It controls your body, constantly evaluating your condition, adjusting your \nbodily functions, and making sure you do the right thing at the right time.
+6312	石形[1610]	「ユーバ化には、この影の支配者を表に出す作用があるんだよ」	Uberfication brings that hidden mind out into the open.
+6313	石形[1610]	「表の意識を押しのけてね」	Moving the other mind aside, you see.
+6314	石形[1610]	「その結果、押しのけられた表の意識は、体から｛乖離；かいり｝しやすくなる」	As a result, the other mind, the normal mind, is more easily separated \nfrom the body.
+6315	石形[1610]	「表の意識とは、きみの中で起こる精神現象の核となる部分のこと」	The normal mind is the core of all the psychological phenomena that occur \nwithin you.
+6316	石形[1610]	「魂や幽体と呼ばれるものの本質はこれなんじゃないかと、ぼくら\n　はそう考えてるんだ」	We think this is what people are really talking about when they talk about \nthe soul and astral bodies.
+6317	石形[1610]	「つまり……」	In other words...
+6318	石形[1610]	「ごめん、ちょっと難しかったかな……？」	I'm sorry, was that a little too complicated?
+6319	パイン[1130]	「ううん、わかるよ」	No, I understand.
+6320	パイン[1130]	「要するに、ユーバ化すると、幽体が押しのけられて、影の支配者\n　のほうが表に出て来る」	Basically, when you Uberfy, your astral body gets squeezed out, and \nthe unconscious mind takes over, right?
+6321	パイン[1130]	「だから、押しのけられた幽体は、体から離れやすくなっちゃうっ\n　てことでしょ？」	It makes it easier for that pushed-out astral body to be separated from \nthe real body.
+6322	石形[1610]	「うん、そのとおり」	Yeah, that's right.
+6323	石形[1610]	「きみはなかなか賢いね」	You're pretty smart.
+6324	ちよ子[1110]	「えーと、よくわかんなかったんだけど……」	Um, I didn’t really understand.
+6325	ちよ子[1110]	「つまりミケは、消えたわけじゃないってこと？」	But basically, Callie's not really gone?
+6326	パイン[1130]	「うん」	Yeah.
+6327	パイン[1130]	「ぐり子が言ったように、きっとまた、いつかどこかで会えるよ」	Just like Guriko said, we'll see him again someday.
+6328	ちよ子[1110]	「ほんとに……？」	Really?
+6329	パイン[1130]	「ああ、ほんとだ」	Yeah, really.
+6330	遊太[110]	「なあチラ之助、本当に大丈夫なのかな……？」	Hey, Chiranosuke, are we really going to be okay?
+6331	遊太[110]	「もしもＶＲ１が落ちて来るとしたら、そのタイムリミットまでに\n　は、あと３時間と４０分ほどしかないことになるけど……」	If VR-1's going to hit, there's only three hours and 40 minutes left before \nit does...
+6332	チラ之助[810]	「キサマは……どう思うのら？」	What do you think?
+6333	遊太[110]	「正直、俺にはもうわからない……」	To be honest, I'm not sure...
+6334	遊太[110]	「俺の体を乗っ取ってるのは、Ｑ－ｍａｙ会の教祖――｛壺内Ｑ冥；つぼうち・きゅうめい｝じ\n　ゃなかった」	It wasn't Kyumei Tsubouchi who was possessing my body.
+6335	遊太[110]	「だったらどうして、俺が興奮することで人類が滅亡することにな\n　るのか……」	So why does humanity go extinct when I get excited?
+6336	遊太[110]	「因果関係がさっぱり読めないから、もう推理のしようが……」	I don't understand the cause and effect, so there's no way I can...
+6337	遊太[110]	「って、ちょっと待てよ……」	Wait a second.
+6338	遊太[110]	「雪が……ない……」	There's no snow...
+6339	チラ之助[810]	「え……？」	Huh?
+6340	遊太[110]	「この映像をよく見ろ！」	Look at this video!
+6341	遊太[110]	「窓の外の景色、まったく雪が積もってないだろ！？」	There's no snow outside the windows at all!
+6342	チラ之助[810]	「ふむ、確かに……」	Yes, you're right.
+6343	遊太[110]	「まさかこれは、リアルタイムの映像じゃなかったっていうのか…\n　…」	Don't tell me this isn't a real time video.
+6344	遊太[110]	「事前に録画された映像が、ニコ生に配信されてただけで……」	It's just a pre-recorded video being livestreamed on Nico.
+6345	遊太[110]	「おい、どうなんだ、チラ之助！」	Hey, what's going on here, Chiranosuke?!
+6346	チラ之助[810]	「遊たん、前にこんなことを言ってたら？」	Yutan, remember what you said before?
+6347	チラ之助[810]	「自分の幽体と肉体は魂の緒でつながっている」	Your astral body is connected to your physical one via a Soul Cord.
+6348	チラ之助[810]	「だから自分が興奮すると、その魂の緒を伝わって」	You thought maybe that's why when you get excited, that emotion travels \nthrough the cord,
+6349	チラ之助[810]	「体を乗っ取っている誰かのことも同時に興奮させてしまうことに\n　なるんだろうって……」	and excites whoever's taken over your body as well, you'd said.
+6350	チラ之助[810]	「その推測は正しいのら」	Your hypothesis is correct.
+6351	チラ之助[810]	「でも、それだけじゃない」	But that's not all.
+6352	チラ之助[810]	「キサマが２度続けて興奮すると、キサマの体に取り憑いてる人物\n　は……死んでしまうのらよ」	If you get excited twice in a row, the person who's possessing your body... \nwill die.
+6353	遊太[110]	「死ぬ……！？」	Die?!
+6354	チラ之助[810]	「幽体というのは言うまでもなく魂のこと」	The astral body is, of course, the soul.
+6355	チラ之助[810]	「では肉体とはなにか？」	So what about the physical body?
+6356	チラ之助[810]	「それは魂の乗り物であり、｛殻；から｝であり、外界の刺激から魂を守る｛鎧；よろい｝\n　みたいなものであるとも言えるのら」	It's the vessel of the soul. It's a shell, an armor to protect it from \nthe stimuli of the outside world.
+6357	チラ之助[810]	「その鎧を失った魂は、いわば生身の状態」	Without that armor, you're exposed.
+6358	チラ之助[810]	「非常に敏感で、傷つきやすく、ナイーブになっている」	You're extremely delicate and easily hurt.
+6359	チラ之助[810]	「それが限界を越えて興奮するとどうなるか……？」	And what happens if you get over-excited?
+6360	チラ之助[810]	「とんでもない量の興奮エナジーが、キサマの肉体に注ぎ込まれ…\n　…」	An incredible amount of energy is poured into your body.
+6361	チラ之助[810]	「その結果、キサマの肉体は機能を停止することに……」	And as a result, it shuts down.
+6362	遊太[110]	「いや、だけど……それで？」	But... But what then?
+6363	遊太[110]	「そのことと、この映像が録画だってことと、一体なんの関係が…\n　…」	What's that got to do with the fact that this video is a recording?
+6364	遊太[110]	「だから吹けないなら吹くなよ！」	No whistling! You don't know how to whistle!
+6365	チラ之助[810]	「とにかく、おいらがこれまで言ってきたことは首尾一貫してるの\n　ら」	Anyway, I've been telling you the solution this whole time.
+6366	チラ之助[810]	「肉体を取り戻したければ、ナンダーラガンダーラを手に入れろ」	If you want your body back, find the Nandara Gandara.
+6367	遊太[110]	「大晦日になってまで、まだそれを言い続けるのか……」	It's New Year’s Eve, and you're still telling me that?
+6368	チラ之助[810]	「大晦日、だからこそらよ」	I'm saying it because it's New Year’s Eve.
+6369	チラ之助[810]	「今宵こそが運命の分かれ道、大事な大事な夜なのら」	Tonight's a very important night, when your fate will be decided.
+6370	チラ之助[810]	「ナンダーラガンダーラのありかはすでにわかっている」	You know where the Nandara Gandara is.
+6371	チラ之助[810]	「１０３号室――キサマの部屋ら」	It's in Room 103, your room.
+6372	チラ之助[810]	「あとは、どうやってそれを手に入れるかだけで……」	The question now is how you get it out.
+6373	チラ之助[810]	「まあ、まだそれなりに時間はある」	Well, you still have some time.
+6374	チラ之助[810]	「いつものようにみんなの部屋をまわって、じっくりと考えてみる\n　といいのら」	Go around to everyone's room like always, and think.
+6375	愛[310]	「明香、体のほうは大丈夫なの……？」	Meika, how's your body doing?
+6376	明香[410]	「ああ、ゆうべ徹夜で修理したからな、バッチリや」	I stayed up all night doing repairs, so I'm fine.
+6377	明香[410]	「それより……｛愛；いと｝のほうは？」	More importantly... What about you?
+6378	愛[310]	「まあ、なんとか……」	I'm okay, I guess.
+6379	愛[310]	「今日だけは、全部忘れることにしたの」	I've decided that for today, at least, I'm just going to forget about it all.
+6380	愛[310]	「だって『大晦日だよ、明香えもんの会』は、私を元気づけるため\n　に開いてくれるんでしょ？」	The whole point of this “It's New Years Eve, Meikaemon” party is to cheer \nme up, right?
+6381	明香[410]	「自意識過剰や、おまえのためだけやない」	You're overthinking it. It's not just for you.
+6382	明香[410]	「みんな、ここ数日のあいだにいろいろあったさかいな……」	Everybody's had a lot to deal with these past few days.
+6383	明香[410]	「そのいろいろのための、慰労会みたいなもんで……」	It's kind of like a party to celebrate making it through okay.
+6384	愛[310]	「だったらなおさら、ふさぎこんでなんかいられないよ」	That's all the more reason not to get down.
+6385	愛[310]	「私が落ち込んでたら、会全体が盛り下がっちゃうし……」	If I'm down, it'll ruin the mood at the party.
+6386	明香[410]	「ふむ、なかなかいい心がけや」	Yup, that's what I want to hear.
+6387	明香[410]	「で、なにしに来たん……？」	So, why'd you come visit?
+6388	愛[310]	「ああ、そうだった」	Oh, right.
+6389	愛[310]	「えーとね、｛器；うつわ｝を探しに来たの」	Um... I was looking for bowls.
+6390	明香[410]	「器？」	Bowls?
+6391	愛[310]	「おそばを入れるための器」	Bowls for the soba noodles.
+6392	愛[310]	「みかたんのところにも、私のところにも、なかなか手ごろなサイ\n　ズのがなくて……」	Mikatan doesn't have any that are the right size, and neither do I.
+6393	愛[310]	「あ、これは？」	Oh, what about this?
+6394	明香[410]	「ダメダメ、そんなん使こうたらあかん」	No, you can't use that.
+6395	明香[410]	「それは、ウチの大事な発明品のひとつなんやから」	That's one of my inventions.
+6396	愛[310]	「なんなの、これ……？」	What is this?
+6397	明香[410]	「ラブメイカーっちゅうてな、文字通り、ラブをメイクできる機械\n　や」	It's called the Love-Maker. Just like the name suggests, it makes love.
+6398	愛[310]	「イカガワシイ……」	Naughty...
+6399	明香[410]	「ちゃ、ちゃうわ！　そういう趣旨のもんやない！」	N-No! I didn't mean it like that!

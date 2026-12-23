@@ -1,0 +1,200 @@
+2200	みかたん[210]	「頼みますよ」	I'm counting on you.
+2201	ラブラ[510]	「もしかして、遊太に気があるとか？」	Do you have a crush on Yuta or something?
+2202	みかたん[210]	「ち、ちが、違いますよ、そんなんじゃ――！」	N-No! It's nothing like that—!
+2203	ラブラ[510]	「ほんとかなぁ～、うりうり、うりうり……」	Are you sure? Poke, poke, poke, poke!
+2204	みかたん[210]	「ちょ、ちょっと変なとこ触んないでくださいよぉ！　酔ってるん\n　ですか？」	Hey, stop poking me there! Are you drunk?
+2205	ラブラ[510]	「よっへなんか、ひまへんよぉ～ら」	I'm not as think as you drunk I am!
+2206	みかたん[210]	「思いっきり泥酔してるじゃないですか……」	You're totally drunk!
+2207	愛[310]	「なんなの、これ……」	What is this?
+2208	【システム】[0]	人類滅亡マデ アト...８日	Time Until Humanity is Destroyed... 8 Days.
+2209	明香[410]	「じゃじゃーん！　明香えもんの新発明！」	Ta-dah! It's Meikaemon's new invention!
+2210	明香[410]	「名づけて――【｛透；とう｝メイカー】！」	I call it the Invisi-Maker!
+2211	みかたん[210]	「っていうか、イカだよね？」	This is a squid, isn't it?
+2212	明香[410]	「ただのイカやと｛侮；あなど｝るなかれ」	Yes, but this is no ordinary squid!
+2213	明香[410]	「この着ぐるみには、超ハイテク光学迷彩ステルス機能が搭載され\n　とるんや」	This costume is equipped with a super-high-tech optical camouflage stealth \nsystem.
+2214	みかたん[210]	「でも、なんでイカなの？」	But why is it a squid?
+2215	明香[410]	「あれ、知らんの？　イカは光学迷彩の天才なんやで？」	Oh, you didn't know? Squids are masters of optical camouflage.
+2216	みかたん[210]	「だけど……かわいくないよね、それ」	But... it's not cute, is it?
+2217	明香[410]	「かわいくする必要なんてないやろが」	It doesn't have to be cute.
+2218	明香[410]	「どのみちスイッチを入れたら、見えなくなってまうんやから」	Once you flip the switch, nobody will be able to see it, anyway.
+2219	みかたん[210]	「だったらイカにすることもなかったんじゃないかと……」	Then there was no reason to make it look like a squid, was there?
+2220	明香[410]	「ええから、着てみ？」	Just try it on, would you?
+2221	みかたん[210]	「ちょ、ちょっと待って」	H-Hang on a second.
+2222	みかたん[210]	「なんで私が着なきゃいけないの？」	Why do I have to put it on?
+2223	明香[410]	「そんなん決まっとるやないか」	Isn't it obvious?
+2224	明香[410]	「これはストレンジジュースの戦闘をサポートするために作ったも\n　んや」	I made this to help support Strange Juice in her fight against evil.
+2225	明香[410]	「おまえが着なくて、誰が着るっちゅーねん」	If you don't wear it, who will?
+2226	みかたん[210]	「いや、自分で着てるし……」	No, you're wearing one yourself.
+2227	みかたん[210]	「とにかくいいよ、遠慮しとく」	Anyway, I'll pass.
+2228	みかたん[210]	「だって、気持ち悪いもん」	Because it's creepy.
+2229	明香[410]	「せやからぁ――！」	I told you...
+2230	明香[410]	「あー、もう、百聞は一見にしかずや！　見とき？」	Oh, forget it. It's faster to show you! Just watch!
+2231	みかたん[210]	「き……消えた……」	Sh-She disappeared...
+2232	明香[410]	「な？　すごいやろ？」	See? Amazing, huh?
+2233	みかたん[210]	「うん、すごい……」	Yeah, it's amazing.
+2234	みかたん[210]	「確かにすごい……」	It really is amazing.
+2235	みかたん[210]	「でも……やっぱりいいよ」	But I still don't want to wear it.
+2236	みかたん[210]	「なんか、そういうの着て戦うの、卑怯な気がするし」	It feels kind of cowardly to wear it when you fight.
+2237	明香[410]	「なんでやねん、せっかく作ったのにぃ……」	I went to a lot of trouble to make it.
+2238	みかたん[210]	「ねえ、それより例の件だけど……考えなおしてくれた？」	Forget that. Are you sure you won't reconsider?
+2239	明香[410]	「例の件……？」	Reconsider what?
+2240	みかたん[210]	「クリスマスパーティの件だよ」	The Christmas party.
+2241	明香[410]	「ああ……」	Yeah...
+2242	みかたん[210]	「参加してくれるよね？」	You'll come, right?
+2243	明香[410]	「うーん……」	Hmm...
+2244	明香[410]	「このカラオケは――緊急事態発生の合図！」	This karaoke... It's the emergency signal!
+2245	みかたん[210]	「もう、なんでこんなときに！」	Jeez! Why now?
+2246	みかたん[210]	「明香、ラブラさんが戻って来たら、ちょっと遅れるかもって伝え\n　てもらえる？」	Meika, once Rabura comes back, can you tell her I might be a little late?
+2247	明香[410]	「ええけど、ウチはまだ参加するって決めたわけや――」	Sure, but I didn't say I'm gonna go.
+2248	みかたん[210]	「いいから、お願い！」	Just help me out, okay?
+2249	明香[410]	「しゃーないな、言うとくわ」	Fine. I'll tell her.
+2250	みかたん[210]	「ありがとう」	Thanks.
+2251	みかたん[210]	「それじゃあ、始めるよ！」	Okay, let's get started!
+2252	明香[410]	「あれ？　もしかしてまた太ったんちゃう？」	Huh? Have you put on more weight?
+2253	ストレンジジュース[220]	「うるさい！」	Shut up!
+2254	明香[410]	「なあ、透メイカーは……？」	Hey, what about the Invisi-Maker?
+2255	ストレンジジュース[220]	「必要ないと言っただろう？」	I told you I don't need it, right?
+2256	明香[410]	「そうか……」	I see.
+2257	ストレンジジュース[220]	「ではブリーフィングのほう、よろしく頼むぞ」	Okay, give me the briefing on the way.
+2258	明香[410]	「ああ、気ぃつけてな」	Yeah, take care.
+2259	明香[410]	「成木野、ほんまは気づいとんのやろ……？」	Narugino knows, right?
+2260	明香[410]	「そろそろ限界が……近づいてるって……」	She's really close... to hitting her limit.
+2261	愛[310]	「怪しい……」	Suspicious...
+2262	ちよ子[1110]	「ねえ、見て見て、ぐりちゃん、パイン！」	Hey, hey, look! Guri! Pine!
+2263	ちよ子[1110]	「じゃじゃーん！」	Ta-dah!
+2264	ぐり子[1120]	「どうしたの、それ……？」	What is that?
+2265	ちよ子[1110]	「石形さんにもらったの！」	Mr. Ishigata gave it to me!
+2266	ちよ子[1110]	「実験用の猫、１匹だけ、飼っていいって！」	He said I could have one of the cats they used for the experiments!
+2267	パイン[1130]	「…………」	...
+2268	ぐり子[1120]	「…………」	...
+2269	ちよ子[1110]	「あれ……？　嬉しく、ない……？」	Huh? You're not... happy?
+2270	パイン[1130]	「１匹だけだろ……？」	It's just one, right?
+2271	パイン[1130]	「実験用の動物って、他にもたくさんいるし……」	There are a lot of other animals they use for experiments, right?
+2272	パイン[1130]	「そいつだけじゃ、なんか……」	I don't know about just having this one.
+2273	ちよ子[1110]	「そっか……」	I see.
+2274	ぐり子[1120]	「でも、とりあえず、１匹だけでもいいんじゃない？」	But I guess it's okay, even if it's just one.
+2275	ぐり子[1120]	「仲間が増えたんだもん、喜ばなくちゃ」	We should be happy to have a new friend.
+2276	ぐり子[1120]	「名前、決めてあげようよ！」	Let's give him a name!
+2277	ちよ子[1110]	「えーと、ミケっていうのは？」	Um... How about Callie?
+2278	パイン[1130]	「ミケ……？」	Callie?
+2279	ぐり子[1120]	「どっからどう見ても黒猫だけど……」	This cat's black, though.
+2280	ちよ子[1110]	「ほえ？」	Huh?
+2281	ぐり子[1120]	「あ、もしかして、意味わかってない？」	Oh, did you maybe not know?
+2282	ぐり子[1120]	「ミケっていうのは、普通三毛猫につける名前なんだよ」	Callie is a name you give to calico cats.
+2283	ぐり子[1120]	「この子は黒猫でしょ？　だから……」	This is a black cat. So we'll name him...
+2284	パイン[1130]	「クロだな」	Blackie.
+2285	ちよ子[1110]	「嫌だよぅ、クロなんて……」	I don't want to name him Blackie.
+2286	ぐり子[1120]	「じゃあ、ミケにしよっか」	Then we'll name him Callie.
+2287	ぐり子[1120]	「この子の名前はミケ！　それで決まり！」	His name's Callie! It's settled!
+2288	ちよ子[1110]	「よろしくね、ミケ」	Nice to meet you, Callie!
+2289	ミケ[6510]	「にゃ～お」	Meow!
+2290	遊太[110]	「あー、わからん！」	Aah! I don't get it! 
+2291	遊太[110]	「わからんわからんわからんわからん！」	I don't get it! I don't get it! I don't get it!
+2292	チラ之助[810]	「ちょ、ちょっと遊たん、落ち着くのら」	H-Hey! Yutan! Calm down!
+2293	チラ之助[810]	「一体なにがわからないって言うのら？」	What don't you get?
+2294	遊太[110]	「なにもかもがに決まってんだろうが、このバカ猫め！」	I don't get everything, you stupid cat!
+2295	チラ之助[810]	「たとえば……？」	For example?
+2296	遊太[110]	「｛愛；いと｝のＰＣに表示された不可解な動画のこと」	The weird video on Ito's computer.
+2297	遊太[110]	「同じく｛愛；いと｝のスマホに届いた不穏なメールのこと」	The eerie message on her phone.
+2298	遊太[110]	「さらに｛愛；いと｝が雨の日に拾ったとかいうあの子熊――ムヒのこと」	And then that baby bear she says she picked up on a rainy day... Muhi.
+2299	遊太[110]	「それから――」	And then...
+2300	チラ之助[810]	「全部、｛愛；いと｝関連のことなんらね」	It's all got to do with Ito, huh?
+2301	遊太[110]	「ああ、だけどそれだけじゃない」	Yeah, but that's not all.
+2302	遊太[110]	「最も深刻なのはＱ－ｍａｙ会に関することだ」	What's most important is the Qmay Group.
+2303	遊太[110]	「どうして教団の幹部、寺岡龍都は俺の体を乗っ取ったのか……？」	Why did one of their leaders, Ryuto Teraoka, take my body?
+2304	遊太[110]	「肉体が奪われてから、今日で４日目……」	I'm on my fourth day without a body.
+2305	遊太[110]	「あいつは一体、俺の部屋でなにをしてるっていうんだ！」	What's he doing in my room?
+2306	チラ之助[810]	「｛ＤＮＮ．ＣＯＭ；ディーエヌエヌドットコム｝でエロ動画を見まくってる……」	Watching adult videos all day on dnn.com.
+2307	チラ之助[810]	「というわけではないと思うのら」	Or probably not, I guess.
+2308	遊太[110]	「そもそもあいつはどうやってここに……？」	How'd he get here, anyway?
+2309	遊太[110]	「（俺自身の姿形をしてるのに『あいつ』って言うのも変な感じが\n　するけど……）」	(It feels weird to say 'him' when he's using my body, though.)
+2310	チラ之助[810]	「財布の中に、免許かなにかが入ってたんらない？」	You had a license or something in your wallet, right?
+2311	遊太[110]	「ああ、確かに、原付の免許が……」	Yeah, I do have a scooter license.
+2312	遊太[110]	「すると、そこに記された住所を頼りに、あいつはここまでやって\n　来たってわけか」	So he used the address in it to get here?
+2313	チラ之助[810]	「かもしれないね」	Maybe.
+2314	チラ之助[810]	「いずれにせよ、キサマの肉体が奪われたあの日、奴が自力でここ\n　までたどりついたのは間違いないのら」	Either way, it's clear that after he took your body, he found his way here.
+2315	チラ之助[810]	「おいらは知っているのら」	I know what happened.
+2316	チラ之助[810]	「奴がキサマの魂を風船みたいに｛牽引；けんいん｝しながら１０３号室に入って\n　行ったのを……」	He came into Room 103, dragging your soul behind him like a balloon.
+2317	遊太[110]	「なるほど……」	I see...
+2318	遊太[110]	「その後、風船は天井をすり抜けて、１０３号室の真上にあるこの\n　部屋へ……」	Afterward, the balloon slipped through the ceiling and into this room, \nwhich is directly above Room 103.
+2319	遊太[110]	「だから俺は、初日に意識を取り戻したとき、ここにいたのか……」	That's why I was here the first day I woke up?
+2320	遊太[110]	「でも、どうしてあいつはここに？」	But what's he doing here?
+2321	遊太[110]	「インターセプト作戦を阻止するのがあいつの狙いだとするなら、\n　わざわざ俺の部屋にやって来る必要なんて……」	If he wants to stop Operation Intercept, there's no need for him to come to \nmy room.
+2322	遊太[110]	「くっ……もう完全にあったまきた」	Tch... This is ticking me off.
+2323	チラ之助[810]	「どこに行くつもりら！」	Where are you going?!
+2324	遊太[110]	「おまえが教えてくれないなら、自分で調べるまでだ」	If you're not going to tell me, I'll find out on my own.
+2325	チラ之助[810]	「どうやって……？」	How?
+2326	遊太[110]	「Ｑ－ｍａｙ会の本部にでも行きゃあ、なにかわかんだろ」	If I go to the Qmay Group's HQ, I should learn something, right?
+2327	チラ之助[810]	「あ、ちょ、待つのら、遊たん！」	Hey, wait! Yutan!
+2328	チラ之助[810]	「はい、ストォォォ――――ップ！」	Okay, stop!
+2329	チラ之助[810]	「これ以上は絶対に行かせないのら！」	I won't let you go another inch!
+2330	遊太[110]	「どけ！」	Move!
+2331	チラ之助[810]	「ダメなのら！」	No!
+2332	チラ之助[810]	「これより先に進んだら、キサマは――」	If you go any further, you'll—
+2333	チラ之助[810]	「キサマはもう二度と、もとの肉体には戻れなくなってしまうの\n　ら！」	You'll never be able to go back to your body!
+2334	遊太[110]	「なん、だと……？」	What?
+2335	チラ之助[810]	「魂の緒の｛有効伸張限界距離；ゆうこうしんちょうげんかいきょり｝はおよそ２１６ｍ――」	The maximum stretching distance of a Soul Cord is 216 meters.
+2336	チラ之助[810]	「それよりも遠くへ行こうとすると、魂の緒は耐え切れなくなっ\n　て、ブチッと千切れてしまうのら」	If you go any further, the Soul Cord won't be able to take the strain, \nand it will snap.
+2337	チラ之助[810]	「これがなにを意味するか、言わなくてもわかるら？」	You don't need me to tell you what that means, do you?
+2338	遊太[110]	「要するに俺は……死んじまうってことか……」	You mean... I die?
+2339	チラ之助[810]	「知ってのとおり、古来館のまわりは緑豊かな公園によって囲まれ\n　ている」	As you know, Korai House is surrounded by a tree-filled park.
+2340	チラ之助[810]	「公園全体の面積は10万坪――約33万平方ｍ」	The park is 330,000 square meters.
+2341	チラ之助[810]	「東京ドーム７個分ぐらいの広さがあるのら」	You could fit 7 Tokyo Domes inside it.
+2342	チラ之助[810]	「そのど真ん中に、キサマらが住んでいるアパート――古来館は建\n　っている」	And Korai House, where you live, is smack dab in the middle of it.
+2343	チラ之助[810]	「ポツンと一軒だけ、周辺の住宅街から完全に孤立した状態で……」	It's just this one building, and it's completely isolated from the surrounding \nresidential area.
+2344	遊太[110]	「じゃあ俺が行ける建物は、あの古来館だけしかないっていうのか\n　……？」	Then the only place I can go is Korai House?
+2345	チラ之助[810]	「あとは、公園の中にある｛石乃狩；いしのがり｝神社だけらね」	And Ishinogari Shrine in the park.
+2346	チラ之助[810]	「もっとも、あそこに行っても人が住んでるわけじゃないから、な\n　んの意味もないけど……」	Of course, there's nobody living there, so there's no point in visiting it.
+2347	チラ之助[810]	「ああ、だけど、肉体がキサマの部屋を離れたら、もちろん話は別\n　だよ？」	Oh, but of course, if your body moves from your room, things change.
+2348	チラ之助[810]	「肉体が古来館を出て移動すれば、当然それにあわせて幽体も引っ\n　ぱられていく」	If your body leaves Korai House, of course, your astral body will be pulled \nalong with it.
+2349	チラ之助[810]	「さっき言った風船のたとえみたいに、２１６ｍ以内の距離を保ち\n　ながらね」	Staying within a radius of 216 meters, like the balloon in the example \nI gave before.
+2350	遊太[110]	「だけど、あいつを部屋から追い出すことはできない」	But I can't get him out of the room.
+2351	遊太[110]	「結界に｛阻；はば｝まれてるから、どうすることも……」	The barrier's blocking me, so there's nothing I can do.
+2352	チラ之助[810]	「とにかく、今はやれることをやるしかないのら」	Anyway, you'll just have to do what you can.
+2353	チラ之助[810]	「ナンダーラガンダーラを見つけて、肉体を取り戻すこと」	Find the Nandara Gandara, and take back your body.
+2354	チラ之助[810]	「それがキサマに課せられた使命であり、それだけがキサマにでき\n　る唯一の抵抗なのら」	That is your task, and it's the one way you have to resist.
+2355	遊太[110]	「抵抗……？」	Resist?
+2356	チラ之助[810]	「運命に対する、抵抗ってことらよ」	Resist fate.
+2357	チラ之助[810]	「んじゃ、がんばって」	Anyway, good luck.
+2358	遊太[110]	「運命に対する、抵抗か……」	Resist fate?
+2359	明香[410]	「はぁ……せっかく作ったのになぁ……」	Sigh... I worked so hard to make it.
+2360	明香[410]	「成木野のやつ、なんで使こうてくれへんねん、この透メイカー」	Why won't Narugino use my Invisi-Maker?
+2361	明香[410]	「２０年にも及ぶウチの発明人生の集大成やっちゅーのに……」	It's the result of over twenty years of research.
+2362	遊太[110]	「に、２０年！？」	T-Twenty years?!
+2363	遊太[110]	「なに言ってんだよ、こいつ……」	What's she talking about?
+2364	遊太[110]	「発明人生が２０年なら、生まれてからの全人生は、それよりもさ\n　らに長いことになる」	If she's been working as an inventor for twenty years, that means she has \nto be older than that.
+2365	遊太[110]	「仮に１０歳から発明を始めたとしても、今年で３０ってことに…\n　…」	Even if she started inventing at age ten, that means she'd be 30 this year.
+2366	遊太[110]	「バカな……ありえない……」	No way. That's impossible.
+2367	遊太[110]	「この見た目で｛三十路；みそじ｝なんて、そんなこと……」	There's no way she can be thirty and look like that.
+2368	明香[410]	「ただ稼働時間が短いのが玉にキズやねんな……」	The problem with it is that it doesn't last long.
+2369	明香[410]	「フル充電でも８分だけしか透明になってられへん」	Even at full charge, you can only go invisible for eight minutes.
+2370	明香[410]	「もっともストレンジジュースにとっては８分もあれば、お釣りが\n　くるぐらいやけど……」	Of course, for Strange Juice, eight minutes is more than enough.
+2371	明香[410]	「とはいえ、万が一に備えて、稼働時間は長めにしておくに越した\n　ことはない」	Still, it would be better to make it last longer, just in case.
+2372	明香[410]	「まだまだ改良の余地はあるってことや」	There's still room for improvement.
+2373	遊太[110]	●「室内にラブラの姿はない」	●Rabura's not in her room.
+2374	遊太[110]	●「まだグリーゼとのデートから戻って来ていないということか……」	●She's not back from her date with Gliese yet, I guess.
+2375	遊太[110]	「また戻って来たのか……」	You're here again?
+2376	チラ之助[810]	「別にかまわないら？　ここはおいらの部屋なんらから」	Who cares? This is my room.
+2377	遊太[110]	「家賃ちゃんと払ってんだろうな？」	You're paying rent, right?
+2378	チラ之助[810]	「やちんちんは洗ってるのら」	If by “paying rent” you mean “washing my dick,” then yes.
+2379	遊太[110]	「家賃！　ちゃんと！」	I didn’t! I asked if you were paying rent!
+2380	チラ之助[810]	「で、なにしに来たのら？」	So what are you doing here?
+2381	遊太[110]	「なにしにって……ナンダーラガンダーラを探すついでに立ち寄っ\n　ただけだよ」	What am I doing here? I just stopped in while I was looking for the Nandara \nGandara.
+2382	チラ之助[810]	「そうか」	I see.
+2383	遊太[110]	「なあ、チラ之助」	Hey, Chiranosuke,
+2384	遊太[110]	「肉体を取り戻すには、本当にナンダーラガンダーラが必要なの\n　か？」	do I really need the Nandara Gandara to get my body back?
+2385	チラ之助[810]	「どういう意味ら？」	What do you mean?
+2386	遊太[110]	「たとえば、霊力を上手く使って、俺の体を結界の外へと追い出す\n　ことができれば……」	Like, if I could somehow use my spirit power to drive my body outside \nthe barrier,
+2387	遊太[110]	「そうすれば、ナンダーラガンダーラがなくても、もとの肉体に戻\n　れるんじゃ……」	I could get it back without using the Nandara Gandara, right?
+2388	チラ之助[810]	「いや、それは無理なのら」	No, that's impossible.
+2389	チラ之助[810]	「結界があろうとなかろうと、ナンダーラガンダーラがなければ肉\n　体を奪還することはできない」	With or without the barrier, there's no way for you to steal back your body \nwithout the Nandara Gandara.
+2390	チラ之助[810]	「それに、そもそも１０３号室の内部に向かって、霊力を行使する\n　のも不可能なのら」	And it's impossible for you to use your spirit power on Room 103.
+2391	チラ之助[810]	「なぜなら結界は、霊力による念さえも弾き返してしまうからら」	The barrier keeps it from working.
+2392	遊太[110]	「じゃあ、ナンダーラガンダーラを使ったときはどうなるんだ？」	Then what happens when I use the Nandara Gandara?
+2393	遊太[110]	「俺のこの幽体は、結界を突破することができるのか？」	Does my astral body break through the barrier?
+2394	チラ之助[810]	「突破なんてする必要はないのら」	There's no need to break through.
+2395	チラ之助[810]	「ナンダーラガンダーラには、結界を決壊へと導く力も備わってい\n　るからら」	The Nandara Gandara also contains a power that will be the burier of \nthe barrier!
+2396	チラ之助[810]	「あ、今の、ダジャレじゃないからね」	Oh, and that wasn't just a pun.
+2397	遊太[110]	「わかってる……」	I know.
+2398	チラ之助[810]	「というわけで、まあ、いろいろとがんばってみてよ」	So yeah, hang in there and keep at it.
+2399	チラ之助[810]	「それじゃあね」	Bye.

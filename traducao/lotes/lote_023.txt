@@ -1,0 +1,200 @@
+4600	グリーゼ[710]	「久しぶり……？」	It's been a while?
+4601	グリーゼ[710]	「誰ですか、あなたは……？」	Who are you?
+4602	宮沢賢治[120]	「一日ニ玄米四合ト、味噌ト少シノ野菜ヲタベ」	Every day, four bowls of brown rice, with miso and some vegetables to eat.
+4603	宮沢賢治[120]	「アラユルコトヲ、ジブンヲカンジョウニ入レズニ」	In everything, count yourself last and put others before you.
+4604	宮沢賢治[120]	「ヨクミキキシワカリ、ソシテワスレズ」	Watching and listening, and understanding, and never forgetting.
+4605	宮沢賢治[120]	「野原ノ松ノ林ノ蔭ノ、小サナ萓ブキノ小屋ニヰル」	In the shade of the woods of the pines of the fields, living in a little \nthatched hut. 
+4606	宮沢賢治[120]	「正義のスーパーお助けマン――宮沢賢治見参！」	The super helper-man of justice, Kenji Miyazawa, is here!
+4607	グリーゼ[710]	「……は？」	Huh?
+4608	宮沢賢治[120]	「ちょっとな、おまえに話があるんだよ」	I have a question for you.
+4609	グリーゼ[710]	「話とは……？」	A question?
+4610	宮沢賢治[120]	「宇宙に大気は存在するのか――」	Is there atmosphere in space?
+4611	宮沢賢治[120]	「その件について、ぜひともご意見をうかがいたくてね」	I'd love to get your opinion on that.
+4612	宮沢賢治[120]	「くっ……！　逃がすかぁ――っ！」	Tch! You won't get away!
+4613	宮沢賢治[120]	「必殺！　クラムボンバァァァ―――ッ！」	Special Move! Clam Bomber!
+4614	ラブラ[510]	「グリーゼ様ぁ――っ！」	Gliese!
+4615	宮沢賢治[120]	「うっ……ううっ……」	Ugh... Ow...
+4616	ラブラ[510]	「グリーゼ様！　大丈夫ですか！？」	Gliese! Are you okay?
+4617	グリーゼ[710]	「え、ええ……」	Y-Yes...
+4618	ラブラ[510]	「さあ早く、逃げてください！」	Hurry, run away!
+4619	グリーゼ[710]	「いや、しかし……」	No, but...
+4620	ラブラ[510]	「こいつ、本気を出すと、ものすごい力を――！」	When he gets serious, he's incredibly strong!
+4621	ラブラ[510]	「だから早く！　今のうちに――！」	So hurry! While you still can!
+4622	宮沢賢治[120]	「ううっ……くっそ……」	Ow... Damn it...
+4623	グリーゼ[710]	「このお礼は後日あらためて……」	I'll repay you for this someday soon.
+4624	宮沢賢治[120]	「ラブラ、テメエ……とんでもないことしてくれたな……」	Rabura... Damn it, do you know what the hell you just did?
+4625	ラブラ[510]	「とんでもないことをしたのは、あなたのほうでしょ！」	What about you? Do you know what you just did?
+4626	ラブラ[510]	「一体どういうつもりなのよ！」	What the hell are you doing?
+4627	宮沢賢治[120]	「どういうつもりもなにもない……」	I know exactly what I'm doing!
+4628	宮沢賢治[120]	「あいつは……あいつはなぁ……！」	He's... He's...
+4629	宮沢賢治[120]	「とにかく、早くあいつを追わないと！」	Anyway, I need to chase after him!
+4630	ラブラ[510]	「あ、ちょ、待ちなさいよ！」	Hey, wait!
+4631	みかたん[210]	「ラブラさーん！」	Rabura!
+4632	愛[310]	「ラブラー！」	Rabura!
+4633	みかたん[210]	「きゃっ！」	Kyah!
+4634	みかたん[210]	「もう、なんなのよ、今の風は！」	What was that wind just now?
+4635	明香[410]	「なあ、一体どないしたん？」	Hey, what's going on here?
+4636	愛[310]	「なにがあったの？」	What happened?
+4637	ラブラ[510]	「話は……中でするわ」	I'll tell you inside.
+4638	明香[410]	「うーん、それだけやと、ようわからんなぁ……」	Hmm... That's not enough to really tell me anything.
+4639	明香[410]	「宮沢賢治にも、なにか事情があったんとちゃう？」	Kenji Miyazawa must've had his reasons, right?
+4640	ラブラ[510]	「事情なんてないわよ」	No. There was no reason.
+4641	明香[410]	「事情もないのに赤の他人をボコボコにしたりするか？」	Would you really just beat up some guy you'd never met for no reason?
+4642	ラブラ[510]	「虫の居所が悪かったんじゃない？」	Maybe he was in a bad mood?
+4643	明香[410]	「あいつはそんなやつやない」	He's not that kind of guy.
+4644	ラブラ[510]	「なんでわかるの？」	How can you tell?
+4645	明香[410]	「それは……」	It's because...
+4646	ラブラ[510]	「はは～ん、わかった」	Haha, I know.
+4647	ラブラ[510]	「クリスマスイブの日に、なんかあったんでしょ？」	Something happened on Christmas Eve, right?
+4648	ラブラ[510]	「ほら、あいつにお姫様抱っこされて、運ばれて行ったときのこと」	You know, when he carried you out of the room.
+4649	ラブラ[510]	「だから、あいつのことをそんなふうにかばうんだ」	That's why you're defending him.
+4650	明香[410]	「ちゃうわ！　ミヤケンとはなんもあらへん！」	No! There's nothing between me and Miyaken.
+4651	ラブラ[510]	「ミヤケンって……」	Miyaken?
+4652	ラブラ[510]	「そのなれなれしい呼び方がすべてを物語ってるじゃない」	The fact that you've got a nickname for him tells me everything I need \nto know.
+4653	明香[410]	「なあラブラ、どないしたん？」	Hey, Rabura, what's wrong?
+4654	明香[410]	「なんでそないにからんでくるん？」	Why are you in such a bad mood over this?
+4655	ラブラ[510]	「ふんっ、私の気持ちも知らないで……」	Hmph. You don't know how I feel.
+4656	ラブラ[510]	「ああ、そっか、気持ちなんてわかるわけないわよね？」	Oh, right. There's no way you could know how I feel, is there?
+4657	ラブラ[510]	「だってあなた……ロボットだもの」	Because you're a robot.
+4658	みかたん[210]	「ちょ、ちょっとラブラさん……」	W-Wait, Rabura...
+4659	明香[410]	「ほぅ～、言うてくれるやないけぇ」	Heh, you think so, huh?
+4660	明香[410]	「ほな、ロボットとして、冷徹な分析を披露したるわ」	Then as a robot, let me give you some cold, rational analysis.
+4661	明香[410]	「どうせグリーゼとかいうあのおっさんと、上手くいかんかったん\n　やろ？」	Things didn't go well with you and that Gliese guy, did they?
+4662	明香[410]	「せやからウチに当たっとんのや、せやろ？」	That's why you're taking it out on me. Right?
+4663	ラブラ[510]	「くっ……！」	Tch!
+4664	みかたん[210]	「もう、やめてよ、明香も……」	Stop it! Meika, you too.
+4665	みかたん[210]	「今は、みんなで団結しなきゃいけないときでしょう？」	We need to all come together right now, right?
+4666	みかたん[210]	「亀男の件も、｛愛；いと｝ちゃんの件も、まだなにもわかってないんだから\n　……」	There's so much we don't know about Turtle Man and what's going on with \nIto, too.
+4667	明香[410]	「後者に関しては、なんとなくわかったで」	I'm pretty sure I've got a good idea of what's going on with the latter.
+4668	明香[410]	「あれからいろいろとネットで調べてみてん」	After what happened, I did a bunch of research on the net.
+4669	明香[410]	「そしたらな、動画を作った犯人が判明したんや」	And then I found the person who made the video.
+4670	ラブラ[510]	「動画……？」	The video?
+4671	明香[410]	「『以上が今年の犠牲者です』っちゅう不穏なメッセージで終わる\n　気色悪い動画のことや」	That creepy video that ended with the list of “this year's victims.”
+4672	みかたん[210]	「それで、犯人っていうのは……？」	So who's behind it?
+4673	明香[410]	「｛愛；いと｝……おまえやな？」	Ito... It's you, right?
+4674	愛[310]	「違う、違う……」	No... No, it's not.
+4675	明香[410]	「とぼけんでもええ」	There's no need to try and lie to me about it.
+4676	明香[410]	「ウチはなんでもお見通しや」	I know everything.
+4677	明香[410]	「動画はすでにネット内に拡散しとるが」	The video's already out there, spreading on the net,
+4678	明香[410]	「そのオリジナルとなった最初の動画は、間違いなく｛愛；いと｝のマシンの\n　ＩＰアドレスから送信されとった」	but the original version was definitely first uploaded from the IP address \nof your machine.
+4679	明香[410]	「動画を作ったんは、ただの悪ふざけっちゅうか、本人的には冗談\n　のつもりやったんとちゃうか？」	You just made it as a joke at first, right? A little prank?
+4680	明香[410]	「ところがそれがほんまのことになってもうた」	But then it was real.
+4681	明香[410]	「たぶん、偶然やったんやと思う」	You probably thought it was a coincidence, I bet.
+4682	明香[410]	「偶然、動画のリストに載っとった｛井路芽子；しょうろ・めいこ｝っちゅう女の子が亡く\n　なってもうたんや」	You figured it was a coincidence that Meiko Shoro, the girl whose name \nwas on the list, died.
+4683	愛[310]	「違う、違うんだよ、そうじゃなくて――」	No... No, that's not it.
+4684	明香[410]	「なにが違うっちゅうねん！」	All right, so explain, then!
+4685	明香[410]	「ほんならおまえが｛井路芽子；しょうろ・めいこ｝を殺したとでも言うんか！」	Are you telling me that you killed Meiko Shoro?
+4686	みかたん[210]	「ひどい、どうしてそんなこと……」	That's so awful. How could you say that?
+4687	みかたん[210]	「おかしいよ、明香……！」	You're acting weird, Meika!
+4688	明香[410]	「ふんっ、おかしいのはみんなも同じやろ」	Hmph. So are all of you guys.
+4689	明香[410]	「そもそもこの古来館は、あの子熊――ムヒが来てからおかしくな\n　ってもうたんや」	Everything at Korai House has gone crazy since that baby bear, Muhi, \nappeared.
+4690	明香[410]	「あいつが来てからというもの、ろくなことがない」	All this bad stuff started once he arrived.
+4691	明香[410]	「ちゅうことは、あいつを拾うて来た人物こそが、最大の元凶って\n　ことに……」	Which means that the real cause of this is the person who picked him up \nout of a box and brought him here!
+4692	みかたん[210]	「言いがかりもいいとこだよ！」	That's not fair at all!
+4693	みかたん[210]	「｛愛；いと｝ちゃん、相手にしちゃダメだからね？」	Ito, just ignore her, okay?
+4694	愛[310]	「わかってる」	I know.
+4695	愛[310]	「でも、これだけは言わせて」	But at least let me say this.
+4696	愛[310]	「ムヒは……私が拾って来たわけじゃないから」	I didn't find Muhi in a box.
+4697	愛[310]	「本当は｛従兄弟；いとこ｝からあずかったの」	I actually got him from my cousin.
+4698	愛[310]	「ラブラの弟――｛蘭堂；らんど｝兄ちゃんから……」	Rabura's younger brother, Rando.
+4699	ラブラ[510]	「な、なにバカなこと言ってんのよ……」	Wh-What are you talking about? That's stupid.
+4700	愛[310]	「バカなことじゃないよ、本当のこと」	It's not stupid. It's true.
+4701	愛[310]	「あの事故が起こる直前のことだった」	It was right before that accident.
+4702	愛[310]	「蘭堂兄ちゃん、ムヒを抱えながら私のところにやって来て、こう\n　言ったの」	Rando came to me, holding Muhi, and told me this.
+4703	愛[310]	「『しばらくこいつをあずかってほしい』」	“I want you to hang on to him for a while.”
+4704	愛[310]	「『でも俺に頼まれたことは、誰にも言わないでくれ』って……」	“But don't tell anybody I told you this.”
+4705	ラブラ[510]	「はぁ……この子ったら、まったく……」	Sigh... That's your problem, you know?
+4706	ラブラ[510]	「追い詰められると、すぐこんなふうに虚言癖みたいなデタラメを\n　……」	When you're backed into a corner, you just start making up lies.
+4707	愛[310]	「虚言癖……？」	Lies?
+4708	愛[310]	「虚言を並べ立てて生きてきたのはどっちよ！」	Which of us is living a lie?
+4709	愛[310]	「これまでどれだけ多くの人をだまして、金をむしり取ってきたっ\n　ていうの！？」	How many people have you conned out of their money in your life?
+4710	愛[310]	「ふんっ、なにが霊媒師よ！」	Hmph! A medium? Yeah, right!
+4711	愛[310]	「ただのペテン師のくせに！」	You're just a fraud!
+4712	ラブラ[510]	「あなたになにがわかるって言うの？」	What do you know?
+4713	ラブラ[510]	「学校にも行けない意気地なしのくせに、生意気なこと言わないで」	Don't you talk to me that way! You're just a coward who's too scared to \ngo to school!
+4714	愛[310]	「ペテン師……」	Fraud...
+4715	みかたん[210]	「やめて！」	Stop it!
+4716	みかたん[210]	「もう、いい加減にしてよ！」	Enough of this!
+4717	みかたん[210]	「みんな、どうしちゃったって言うの！」	What has gotten into you all?
+4718	みかたん[210]	「こんなの絶対おかしいよ……」	This doesn't make sense!
+4719	みかたん[210]	「クリスマスパーティのときは、みんな仲良くやってたじゃない…\n　…」	We were all getting along so well during the Christmas Party.
+4720	みかたん[210]	「なのに、どうして……」	So why?
+4721	ラブラ[510]	「とにかく、帰ってよ……」	Just leave.
+4722	ラブラ[510]	「考えなきゃいけないこともあるし……」	There's something I have to think about.
+4723	明香[410]	「なんやねん、考えなきゃいけないことって……」	Yeah? What's that?
+4724	ラブラ[510]	「あなたには想像もつかないような途方もないことよ……」	Something you could never even imagine.
+4725	明香[410]	「ふんっ、ほな、勝手にしたらええわ」	Fine, whatever.
+4726	ラブラ[510]	「あなたたちも……」	You guys, too.
+4727	みかたん[210]	「｛愛；いと｝ちゃん、行こう……」	Ito, let's go.
+4728	評論家[4410]	「だからその、Ｑ－ｍａｙ会の教祖の……」	So the founder of the Qmay Group...
+4729	ミネヤマ[5210]	「『｛亀結明；きゆう・あきら｝』――通称『｛壺内Ｑ冥；つぼうち・きゅうめい｝』のことですか？」	You mean Akira Kiyu, a.k.a. Kyumei Tsubouchi?
+4730	評論家[4410]	「そうそう、その壺内がね、すべてを画策してたんじゃないかっ\n　て、私はそう思ってるんですよ」	That's right. I think he planned the whole thing.
+4731	ミネヤマ[5210]	「しかし、壺内はすでに亡くなっていますが……」	But he's already dead, isn't he?
+4732	ミネヤマ[5210]	「１ヶ月ほど前に、信者数十人を引き連れて……」	He died about a month ago, along with several dozen of his followers.
+4733	評論家[4410]	「例の集団自殺ね、ひどいことをするもんだ」	That mass suicide, right? That was horrible.
+4734	ミネヤマ[5210]	「背景には、彼独自の終末思想があったものとみられています」	It's believed that his unique apocalyptic beliefs were in the background \nof that event.
+4735	評論家[4410]	「その終末思想が厄介なんだよ」	That apocalypse stuff is the problem.
+4736	評論家[4410]	「Ｑ－ｍａｙ会の中には、いまだ彼の教義を｛頑；かたく｝なに信じ続けている\n　者たちが、たくさんいるわけでしょう？」	There are lots of people in the Qmay Group who still really believe in \nhis teachings, right?
+4737	評論家[4410]	「そいつらが、亡くなった壺内の遺志を継いでっていうのは、十分\n　考えられると思うんですよね」	It's quite possible that they're trying to carry on his legacy.
+4738	ミネヤマ[5210]	「つまり、今後も引き続きテロは起こり続けると……」	In other words, there could be more terrorist attacks?
+4739	評論家[4410]	「可能性は高いんじゃないですか？」	I think it's quite likely, don't you?
+4740	評論家[4410]	「なにしろ壺内の本懐は、全人類を皆殺しにすることにあったわけ\n　ですから……」	He wanted to slaughter all of humanity, after all.
+4741	【システム】[0]	人類滅亡マデ アト...３日	Time Until Humanity Is Destroyed... 3 Days.
+4742	明香[410]	「はぁ……しんど」	Sigh... I'm so tired.
+4743	明香[410]	「あのジャンクショップ、軍の横流し品を提供してくれるのはあり\n　がたいねんけど、遠いのがな……」	I'm glad that junk shop gives me a place to buy illegal military stuff, \nbut it's so far away.
+4744	明香[410]	「いくらイリーガルなもんを｛扱；あつこ｝うてるからって、今どき港の倉庫て\n　……」	Illegal or not, who uses a warehouse at a wharf to do anything these days?
+4745	明香[410]	「まあ、ええねんけどな」	Well, I guess it doesn't matter.
+4746	明香[410]	「おかげでこうして、最新式のＧＥエレメント・モジュール――」	Thanks to them, I was able to get the latest GE Element Module...
+4747	明香[410]	「Ｘパーツを手に入れることができてんから」	...Part X. 
+4748	明香[410]	「というわけで、さっそくやけど、いま嵌めとるＣパーツを取りは\n　ずして……」	Now, I just have to take out the Part C I've got installed me right now, \nand...
+4749	明香[410]	「って、誰やねん……？」	Who is it?
+4750	明香[410]	「｛愛；いと｝……？」	Ito?
+4751	愛[310]	「ああ、明香、大変なの！」	Meika! I need your help!
+4752	明香[410]	「なんや、どないしてん？」	Huh? What's wrong?
+4753	愛[310]	「みかたんが……みかたんが……」	Mikatan... Mikatan...
+4754	愛[310]	「倒れたの！」	She fell unconscious!
+4755	明香[410]	「な――なんやて！？」	Wh-What?!
+4756	愛[310]	「晩ご飯の準備、一緒にしてたら急に苦しみ出して……」	We were getting dinner ready when she suddenly doubled over in pain.
+4757	明香[410]	「わかった！　すぐ行く！」	Fine! I'll be right there!
+4758	愛[310]	「あ、ちょっと待っ――！」	H-Hey, wait!
+4759	明香[410]	「なんや、おらんやんけ……」	What, she's not here?
+4760	明香[410]	「そうか、｛愛；いと｝んとこか！」	Oh, right! She'd be in Ito's room!
+4761	明香[410]	「どういうこっちゃ……」	What's going on here?
+4762	愛[310]	「もう、なんで切っちゃうの！」	Hey, why'd you hang up?
+4763	明香[410]	「今どこにおんねん！」	Where are you right now?
+4764	愛[310]	「駅前の病院だよ！」	The hospital in front of the station!
+4765	愛[310]	「救急車で運んでもらったの！」	I had an ambulance take her!
+4766	明香[410]	「っ……なにバカなことしてくれとんねん！」	What the hell do you think you're doing?
+4767	明香[410]	「あいつを病院なんか連れてったって意味ないわ！」	There's no point in taking her to a hospital!
+4768	明香[410]	「あいつの体は、普通の人間とは――！」	Her body isn't like a normal person’s!
+4769	明香[410]	「とにかく、それで、意識はあるんか！？」	Anyway, is she awake?!
+4770	愛[310]	「ない……と思う」	No... I think.
+4771	明香[410]	「思う～！？」	You think?!
+4772	愛[310]	「今そばにいるわけじゃないからわからないんだよ」	I'm not right next to her now, so I can't tell.
+4773	愛[310]	「お医者さんに診てもらってるの」	The doctors are looking at her.
+4774	明香[410]	「ああー、ったく……！」	Oh, damn it all!
+4775	明香[410]	「ほんなら｛愛；いと｝、今すぐ成木野んとこ行って、薬を飲ませるんや！」	Okay, Ito! Go to her right now, and give her the pills!
+4776	愛[310]	「薬……？」	Pills?
+4777	明香[410]	「あいつがいつも首に付けとるやつあるやろ！？」	You know that thing she's always got on her neck, right?
+4778	明香[410]	「そんなかに、赤と白のカプセル剤が入っとる！」	There's red and white pills in it!
+4779	愛[310]	「わかった、それを飲ませればいいんだね？」	Got it! I just need to give her those, right?
+4780	明香[410]	「ああ、頼んだで！」	Yeah, thanks!
+4781	明香[410]	「どうや、｛愛；いと｝、上手くいったか！？」	Well, Ito? Did it work?
+4782	みかたん[210]	「私、私だよ……」	I-It's me...
+4783	明香[410]	「成木野……！」	Narugino!
+4784	明香[410]	「大丈夫なんか！？」	Are you okay?!
+4785	みかたん[210]	「それが、もう、ダメみたい……」	No... I think this is the end.
+4786	みかたん[210]	「明香、今まで、いろいろと、ありがとう……」	Meika, thank you for everything.
+4787	みかたん[210]	「あとのことは、よろしく、頼んだか……ら……」	I leave it all in your hands.
+4788	明香[410]	「成木野！！！」	Narugino!
+4789	明香[410]	「成木野――――っ！！！」	NARUGINO!
+4790	みかたん[210]	「というのは、ウッソぴょ～ん♪」	Just kidding, pyo~n♪!
+4791	みかたん[210]	「おかげさまで、超絶元気になったよー！」	Thanks to you, I'm doing great!
+4792	明香[410]	「お、おんどれ……」	Wh-Why, you...
+4793	みかたん[210]	「いや～、それにしてもあの薬、ほんとよく効くね～」	Man, that medicine really works, though!
+4794	みかたん[210]	「『自信をなくした男性へ！』みたいなやつと同じぐらいよく効く\n　よー」	It works as well as that stuff they give to “men who have lost their \nself-confidence.”
+4795	明香[410]	「精力剤と同じにすな！」	Don't compare it to Viagra!
+4796	みかたん[210]	「とにかくまあそういうわけだから、心配しないで」	Anyway, I'm doing just fine.
+4797	みかたん[210]	「｛愛；いと｝ちゃんとヴィレヴァン寄ってから、帰るから」	I'm gonna hit up Village Vanguard with Ito and then head home.
+4798	明香[410]	「なに言うとんねん！　今すぐ帰って来い！」	What are you talking about? You're coming home right now!
+4799	みかたん[210]	「えー、でもせっかく駅前まで来たんだしぃ……」	What? But I'm already right near the station.

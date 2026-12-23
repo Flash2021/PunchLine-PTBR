@@ -1,0 +1,200 @@
+3600	明香[410]	「膿む膿む、膿むに決まっとるやろが」	It would give birth to a nasty infection, yeah!
+3601	みかたん[210]	「化膿するってことだよね？」	You mean they'd get sick, right?
+3602	明香[410]	「ああ、化膿や」	Yeah, it's possible.
+3603	愛[310]	「明香、やっぱり生むつもりなんだ……」	Meika's intending to give birth.
+3604	ラブラ[510]	「可能だってきっぱり言い切ってたから、それなりの覚悟はあるみ\n　たいね」	She said it was possible, which means she's really thinking about going \nthrough with it.
+3605	ラブラ[510]	「応援してあげましょう」	Let's cheer her on.
+3606	愛[310]	「うん！」	Yeah!
+3607	みかたん[210]	「それにこれ、なんて言うか、見た目がグロテスクだよね？」	And it looks... pretty grotesque, too, right?
+3608	みかたん[210]	「いいの？　こんなの部屋に置いといて……」	Are you okay with having something like this in your room?
+3609	明香[410]	「おい、ちょっと待て！　ストップストップ！」	Hey, wait a second. Stop! Stop!
+3610	みかたん[210]	「ほら、やっぱり明香も苦手なんじゃん」	See, you don't like it either, do you?
+3611	明香[410]	「ううっ……気持ちわる……」	Ugh... I feel sick.
+3612	明香[410]	「なんか……吐きそうや……」	Like I'm going to throw up.
+3613	愛[310]	「もしかして、つわり……？」	Is it morning sickness?
+3614	ラブラ[510]	「だったら介護してあげないと！」	Then we need to help her!
+3615	ラブラ[510]	「行くわよ、｛愛；いと｝！」	Let's go, Ito!
+3616	みかたん[210]	「もう大丈夫だよ、置いたから」	It's okay. I put it back.
+3617	明香[410]	「ほんま堪忍してぇな……」	Really, give me a break.
+3618	明香[410]	「そういうの、苦手やねんて……」	I can't handle that stuff.
+3619	みかたん[210]	「だったら育てなきゃいいのに……」	Then you shouldn't raise it.
+3620	明香[410]	「いやいや、せっかくお土産にってくれたんやさかい、そういうわ\n　けにも……」	No, it was a gift, so I kind of have to.
+3621	明香[410]	「って、どないしたん、成木野……」	Wait, what's wrong, Narugino?
+3622	みかたん[210]	「明香、お腹……」	Meika, your stomach...
+3623	明香[410]	「うわ、なんでや、コードがはみ出しとるやんけ」	Huh? Why's there cords sticking out?
+3624	明香[410]	「ああ、そうか、お腹のパカパカするところが｛開；あ｝いてもうたんや」	Oh, I see.  The latch on it is open.
+3625	みかたん[210]	「どうして……？」	Why?
+3626	明香[410]	「交換したＣパーツ、ちょっと大きかってん」	The Part C I switched in was a little too big.
+3627	明香[410]	「せやから無理やり押し込んだんやけど、きっとそのせいで……」	So I kinda crammed it in. That has to be why.
+3628	愛[310]	「明香！」	Meika!
+3629	ラブラ[510]	「大丈夫！？」	Are you okay?!
+3630	明香[410]	「あかん！　ラブラと｛愛；いと｝や！」	No! It's Rabura and Ito!
+3631	みかたん[210]	「早く！　早く隠して！」	Hurry! Hurry and hide them!
+3632	明香[410]	「うわっ、くっ、ダメや……！」	Uwah... Tch! It's no good!
+3633	明香[410]	「上手いこと収まらん！」	They won't fit!
+3634	明香[410]	「えーい、もうこうなったら……！」	I guess I'll have to try something different!
+3635	愛[310]	「え！」	Eeeeh!
+3636	ラブラ[510]	「うそぉーん！」	No way!
+3637	ラブラ[510]	「いつのまにそんなに大きくなったの！？」	When did it get that big?
+3638	明香[410]	「な、なにが……？」	When did what get that big?
+3639	ラブラ[510]	「そのお腹よ！」	Your belly?
+3640	明香[410]	「あ、ああ、これか？」	O-Oh, this?
+3641	明香[410]	「これは、その、ちょっと食べ過ぎてもうてな」	This is, um... I ate too much?
+3642	明香[410]	「栄養つけよう思て……」	I wanted to make sure I was getting enough nutrition.
+3643	愛[310]	「栄養……」	Nutrition...
+3644	ラブラ[510]	「そっかそっか、大事よね、そういうのって」	I see, I see. That stuff's really important, right?
+3645	ラブラ[510]	「ちょっと、さわってもいい？」	Can I touch it?
+3646	明香[410]	「あかん！　ダメや！」	No! No!
+3647	明香[410]	「ここは、なんちゅうか、デリケートな部分なんやから……」	This is... It's a very delicate part!
+3648	ラブラ[510]	「ああ、そうよね、ごめんなさい……」	Yeah, you're right. I'm sorry.
+3649	みかたん[210]	「ねえ明香、もうこの際だから、思い切って言っちゃったらどう？」	Hey, Meika, why don't you just come out and tell them?
+3650	明香[410]	「な、なに言うてんねん、成木野……！」	Wh-What are you talking about, Narugino?
+3651	みかたん[210]	「だって、私がストレンジジュースだっていうのも、ふたりにはも\n　うバレちゃってるわけだしさ」	I mean, they already know that I'm Strange Juice.
+3652	明香[410]	「せやけど……」	That's true, but...
+3653	みかたん[210]	「大丈夫だって」	It'll be fine.
+3654	みかたん[210]	「ラブラさんと｛愛；いと｝ちゃんなら、きっとわかってくれる、受け入れて\n　くれる」	I'm sure Rabura and Ito will understand and accept you!
+3655	みかたん[210]	「だから、勇気を出して、自信を持って、見てもらおうよ、そのお\n　腹を……」	So work up your courage and show them your stomach.
+3656	みかたん[210]	「そしてこう言うの」	And say this.
+3657	みかたん[210]	「『Ｃのやつ、はめたらこうなっちゃいました、テヘペロ♪』って\n　……」	“This is what happened when I was careless about what parts I put inside \nme!”
+3658	みかたん[210]	「『はめた結果がこれです、どうぞご覧あれ』って……」	“This is the result of me being careless. Please take a look.”
+3659	愛[310]	「Ｃのやつ……」	What she put inside of her...
+3660	ラブラ[510]	「はめたらって、ちょっと……」	She was being careless....
+3661	明香[410]	「わかった、成木野の言うとおりや」	Okay. You're right, Narugino.
+3662	明香[410]	「思い切って、見せたるわ」	I'll show them.
+3663	明香[410]	「ウチのすべてを……」	I'll show them my big secret.
+3664	明香[410]	「お腹ん中の、大切なもんを……」	I'll show them the important things inside my stomach.
+3665	ラブラ[510]	「い、いやいやいやいや、中までは見せなくても――」	N-No, no, no. There's no need to see what's inside.
+3666	明香[410]	「ええねん！　見てもらいたいんや！」	It's fine! I want you to see it!
+3667	ラブラ[510]	「でも――！」	But...
+3668	明香[410]	「ええか？　ほんならいくで？」	Ready? Here I go!
+3669	明香[410]	「３……２……１！」	Three... Two... One!
+3670	ラブラ[510]	「嘘……」	Impossible...
+3671	みかたん[210]	「ちょ、ちょっとラブラさん！　大丈夫！？　しっかりして！」	W-Wait, Rabura! Are you okay?! Hang in there!
+3672	みかたん[210]	「ラブラさん！　ラブラさん！」	Rabura! Rabura!
+3673	みかたん[210]	「ラブラさぁぁぁ――――ん！」	Raburraaaaa!
+3674	明香[410]	「ここに置いてある発明品は、ほとんどすべてウチが作ったもんな\n　んや」	I made almost all the inventions here.
+3675	明香[410]	「透メイカー、ラブメイカーに、フェイスメイカー、火の玉メイカ\n　ー」	The Invisi-Maker. The Love-Maker. The Face-Maker. The Fireball-Maker.
+3676	明香[410]	「ボイスメイカー、スルメイカー、おまえの歌ウメイカーから、暴\n　力主義的革メイカーの部品まで、全部な」	The Voice-Maker. The Squid-Maker. The Your Song is Amaze-Maker, \nthe Revol-Maker. All of them.
+3677	明香[410]	「せやけどこの部屋に、ウチが作ったんとちゃう発明品がふたつだ\n　けある」	But there are two things in this room that I didn't make.
+3678	明香[410]	「ひとつは霊界画像交信機――霊像交」	One is the Underworld Graphic Communicator.
+3679	明香[410]	「そしてもうひとつは……」	And the other is...
+3680	明香[410]	「ウチや」	Me.
+3681	明香[410]	「ウチを作ったんは台初天華博士」	It was Dr. Tenga Daihatsu who made me.
+3682	明香[410]	「戸籍上は祖父ってことになっとるけど、もちろん本当の祖父やな\n　い」	According to all government documents that exist, he's my grandfather, \nbut of course he isn't really.
+3683	明香[410]	「各種官庁のサーバにハッキングを仕掛けて、データを書き換えた\n　んや」	I hacked all the municipal servers and overwrote the data.
+3684	明香[410]	「ウチはこの古来館で生まれた」	I was born here in Korai House...
+3685	明香[410]	「そこに置いてある作業台の上で……」	On that worktable right there.
+3686	明香[410]	「今から２０年前、雪の降りしきる寒い日のことやった」	It was on a snowy day twenty years ago.
+3687	明香[410]	「生まれたっちゅうか、初めて意識が芽生えたんがそのときやって\n　ん」	By “born,” I mean that was the first moment I became self-aware.
+3688	明香[410]	「まぶたを開くと、すぐ目の前におじいのシワくちゃの顔があった」	I opened my eyes, and saw Grandpa's wrinkly face.
+3689	明香[410]	「おじいはその顔を、さらにくしゃくしゃにしてこう言うた」	His face got even more wrinkly as he said...
+3690	明香[410]	「ようこそ、古来館へって……」	“Welcome to Korai House.”
+3691	明香[410]	「おじい、これはなんや……？」	Grandpa, what's this?
+3692	天華博士[1310]	「それはな、雪っちゅうもんや」	It's called snow.
+3693	明香[410]	「雪……」	Snow...
+3694	明香[410]	「食べられるんか？」	Can you eat it?
+3695	天華博士[1310]	「ははっ、食べてみたらええ」	Haha. Try it.
+3696	天華博士[1310]	「おまえには、ちゃんと消化器官もついとるさかいな」	You've got digestive organs, after all.
+3697	天華博士[1310]	「ただし人間の場合とはちょっと｛違；ちご｝うて、食べた有機物を原子にま\n　で分解し――」	But you're a little different than humans. The organic material you eat \ngets dissolved into atoms.
+3698	天華博士[1310]	「どや？　美味いか？」	Well? Is it good?
+3699	明香[410]	「うーん……ようわからん」	Hmm... I dunno.
+3700	明香[410]	「ただ、口ん中がひゃっこいだけや」	But my mouth feels really cold.
+3701	天華博士[1310]	「そう、ひゃっこい」	Yup. Cold.
+3702	天華博士[1310]	「それが雪の味や」	That's the taste of snow.
+3703	明香[410]	「おじいは、塩からいな」	You taste salty, Grandpa.
+3704	明香[410]	「塩からくて、ぬくいわ」	Salty and warm.
+3705	天華博士[1310]	「ははっ、そうか、塩からくて、ぬくいか」	Haha, I see. Salty and warm, huh?
+3706	天華博士[1310]	「ぬくいんは、ええこっちゃ」	It's good to be warm.
+3707	天華博士[1310]	「生きてる｛証；あかし｝やさかいな」	It means you're alive.
+3708	明香[410]	「ぬくい……ええこと……」	Warm... is good.
+3709	明香[410]	「生きてる……証……」	Proof... you're alive.
+3710	明香[410]	「ほんなら、雪は悪いこと？」	Then is snow bad?
+3711	天華博士[1310]	「いや、雪もええことや」	No, snow's good, too.
+3712	天華博士[1310]	「ひゃっこいけどな、ええことなんや」	It's cold, but it's good.
+3713	明香[410]	「ひゃっこいけど……ええこと……」	It's cold... but it's a good thing.
+3714	明香[410]	「なんや、難しいな……」	It's kinda complicated.
+3715	天華博士[1310]	「せやろ？　それでええねん」	Right? But that's fine.
+3716	天華博士[1310]	「人間っちゅうのは難しいもんなんや」	Humans are complicated.
+3717	天華博士[1310]	「論理では決して説明でけへん」	You can't explain them with logic, no matter how hard you try.
+3718	天華博士[1310]	「嫌いやけど好き、醜いけど美しい、間違っとるけど正しい」	They hate, but they love; they're ugly, but they're beautiful; they're \nwrong, but they're right.
+3719	天華博士[1310]	「世の中にはそないなもんがたくさんある」	There's lots of stuff like that in the world.
+3720	天華博士[1310]	「そういう感情が、人の中にはある」	Those feelings exist inside people.
+3721	天華博士[1310]	「せやから人は……人なんや」	That's... That's what makes them human.
+3722	明香[410]	「それから数年かけて、おじいにはいろいろと教えてもろた」	Over the next several years, Grandpa taught me all kinds of things.
+3723	明香[410]	「学問的な知識から、一般的な常識まで、世の中のありとあらゆる\n　事柄をな」	Everything from specialized academic knowledge to how to get by in daily \nlife.
+3724	明香[410]	「せやけど、教えてもらえへんかったことが、ひとつだけある」	But there was one thing he didn't teach me how to do.
+3725	明香[410]	「仮に教えてもろたとしても、意味のないことやってんけど……」	Even if he had taught me, it would've been pointless, though.
+3726	天華博士[1310]	「明香、なにしとんねん」	Meika, what are you doing?
+3727	明香[410]	「逆立ちの、練習や！」	Practicing my handstands!
+3728	天華博士[1310]	「逆立ち？」	Handstands?
+3729	明香[410]	「なんでウチ、逆立ちも、でけへんねん！」	Why can't I do a handstand?
+3730	明香[410]	「いや、逆立ちだけやない！」	No, it's not just handstands!
+3731	明香[410]	「ボールを投げるのも苦手やし、走るのも、跳ぶのも、踊ることさ\n　え上手くでけへん！」	I can't throw a ball well, or run, or jump, or dance good, either!
+3732	明香[410]	「なんでや！　ウチ、ロボットなんやろ！？」	Why? I'm a robot, right?
+3733	天華博士[1310]	「ロボットやから、なんでもかんでもできると思うたんか？」	Did you think a robot could do anything?
+3734	天華博士[1310]	「ロボットやから、百万馬力のパワーがあって」	Did you think that a robot could have a million horsepower,
+3735	天華博士[1310]	「空を飛び、弾丸をよけ、悪い奴らをバッタバッタとなぎ倒すこと\n　ができると思うたんか？」	and fly through the air, dodge bullets, and beat up the bad guys?
+3736	天華博士[1310]	「だとしたら明香、それは大間違いやで」	If so, Meika, you're very wrong.
+3737	天華博士[1310]	「ある特定の仕事を効率よくこなすために生み出された機械――そ\n　れがロボットや」	A robot is a machine made to do a single job very efficiently.
+3738	天華博士[1310]	「自動車工場を見てみ？」	Look at an auto factory.
+3739	天華博士[1310]	「そこにおるロボットたちにサッカーができるか？」	Can the robots there play soccer?
+3740	天華博士[1310]	「会話ができるか？　歌を唱ったり、老人の介護をしたりできる\n　か？」	Can they converse with other people? Can they sing or take care of the \nelderly?
+3741	天華博士[1310]	「彼らには、与えられた仕事があり、役割がある」	They have a job and a role they've been given.
+3742	天華博士[1310]	「その範囲内のことしか、彼らにはでけへんねん」	They can only do the things that help them with that job.
+3743	天華博士[1310]	「ロボットとは本来、そういうもんなんや」	That's what a robot is supposed to be.
+3744	天華博士[1310]	「せやけどな、明香、悲観することはないで？」	But that's no reason to feel down, Meika.
+3745	天華博士[1310]	「人間も、同じやからや」	Humans are the same.
+3746	天華博士[1310]	「人間にも、ロボットと同じように得意不得意がある」	Humans, just like robots, have things they're good at and things they're \nbad at.
+3747	天華博士[1310]	「わしはオムレツを作ることがでけへん」	I can't make an omelet,
+3748	天華博士[1310]	「せやけど明香を作ることはできた」	but you could.
+3749	天華博士[1310]	「そういうこっちゃ」	That's how it is.
+3750	明香[410]	「ほんなら、ウチの得意なもんは何なん？」	So what am I good at, then?
+3751	天華博士[1310]	「ふむ……」	Hmm...
+3752	天華博士[1310]	「その前に、どうしてわしがおまえを作ったのか、その理由を教え\n　たろう」	Before I answer that, let me tell you why I made you.
+3753	天華博士[1310]	「実はな、おまえにはひとつの使命があるんや」	You have a big job to do, you see.
+3754	明香[410]	「使命……？」	A job?
+3755	天華博士[1310]	「今から数年後、おまえはひとりの少女に会うことになる」	Several years from now, you're going to meet a girl.
+3756	天華博士[1310]	「やがて世界を救うことになる『ジャスティスパンチ』のうちのひ\n　とりや」	She'll be a part of the group Justice Punch, which will someday save \nthe world.
+3757	天華博士[1310]	「その少女を保護し、育成し、支援してやるのが、おまえに課せら\n　れた使命」	Your job will be to protect that girl, to raise her, and to support her.
+3758	天華博士[1310]	「いや、天命と言うたほうがええかもわからんな」	No, you could say that this is what heaven wants you to do.
+3759	明香[410]	「天命……」	What heaven wants me to do...
+3760	天華博士[1310]	「そのためにわしは、おまえに３つの能力を授けた」	And for you to do that, I've given you three abilities.
+3761	天華博士[1310]	「１つめは、情報処理の能力」	First, the ability to process information.
+3762	天華博士[1310]	「２つめは、技術開発の能力」	Second, the ability to develop new technology.
+3763	天華博士[1310]	「そして最後、３つめは――人の心を理解する能力や」	And finally—the ability to understand people's hearts.
+3764	明香[410]	「ふぇ～」	Huh...
+3765	天華博士[1310]	「もっとも、３つめについてはまだまだ育成の段階で、完璧なもの\n　にはなっとらんけども」	Of course, the third one still has a ways to go. It's not perfect yet.
+3766	天華博士[1310]	「ともかく、それらの能力を盛り込むだけでも至難の業やってん」	But even giving you those abilities was incredibly hard.
+3767	天華博士[1310]	「もう、いっぱいいっぱいでな」	You're already full to capacity, you see.
+3768	天華博士[1310]	「せやからおまえには、最低限人間っぽい活動ができる程度の運動\n　能力しかないんや」	So you only have the bare minimum of physical abilities necessary to lead \na human-like life.
+3769	天華博士[1310]	「逆立ちがでけへんのはそのため」	That's why you can't do a handstand.
+3770	天華博士[1310]	「まあ、あきらめてもらうしかないな」	Well, you'll just have to give up.
+3771	明香[410]	「ふにゅ～」	Grr...
+3772	天華博士[1310]	「ただな、明香、欠点があることを嘆く必要はないで？」	But Meika, there's no need to be sad because you have flaws.
+3773	天華博士[1310]	「欠点のない人間なんて人やない」	All humans have flaws.
+3774	天華博士[1310]	「人は欠点があるからこそ、誰かの痛みや苦しみに共感することが\n　できる」	It's because of those flaws that they can sympathize with other people's \nsuffering and pain.
+3775	天華博士[1310]	「欠けたところがあるからこそ、互いにそれを埋めるために、協力\n　しあうことができるんや」	It's because of those flaws that they can work together and try to overcome \nthem.
+3776	愛[310]	「ねえ、ひとつ聞きたいことがあるんだけど……」	Hey, there's something I wanted to ask you.
+3777	愛[310]	「情報処理の能力に長けてるってことは、要するにコンピュータを\n　扱うスキルが高いってことだよね？」	If you're good at information processing, that basically means you're good \nwith computers, right?
+3778	明香[410]	「まあ、そうやな」	Yeah, I suppose it does.
+3779	愛[310]	「じゃあ、たとえば、たとえばだけどさ」	Then, just hypothetically... Just hypothetically, you know...
+3780	愛[310]	「ＰＣでネトゲーをしてる人の画面に、突然なにかの動画を表示す\n　るなんてことも、明香だったらできちゃったりする？」	Would you be able to hack into somebody's PC while they're playing \nan online game and display a video all of a sudden?
+3781	明香[410]	「そんなもん、楽勝や」	That'd be easy.
+3782	明香[410]	「せやけど、なんでそないなこと聞くねん？」	But why are you asking me about that?
+3783	愛[310]	「いや、ちょっと……」	No real reason.
+3784	愛[310]	「知り合いが、そういう被害にあったことがあるみたいで……」	Somebody I know had that happen to them, I guess.
+3785	明香[410]	「それはかわいそうやなぁ」	Sorry to hear that.
+3786	明香[410]	「なんなら、ウチがその人の代わりに仕返ししたろか？」	Want me to get revenge for them?
+3787	愛[310]	「仕返し……？」	Revenge?
+3788	明香[410]	「敵のＰＣに逆ハックを仕掛けて、嫌がらせしたるねん」	I can hack back into the enemy's PC and play tricks on them.
+3789	愛[310]	「そんなこと、できるの……？」	You can do that?
+3790	みかたん[210]	「できるできる」	Sure can.
+3791	みかたん[210]	「明香だったらそんなの、朝飯前どころか、先週のお昼ごはん前ぐ\n　らいな感じだよ」	It's a piece of cake for Meika! And not even a big piece! A small piece!
+3792	みかたん[210]	「明香がその気になれば、世界中の核ミサイルを発射することだっ\n　てできちゃうんだから」	If Meika wanted to, she could launch every nuclear missile on Earth.
+3793	愛[310]	「｛怖；こわ｝っ……」	That's scary.
+3794	みかたん[210]	「それに明香、あの世界最高峰のハッキングコンテスト――\n　｛ＤＥＦＣＯＮ；デフコン｝で優勝したこともあるしね」	And Meika's won DEFCON, the toughest hacking contest in the world, too.
+3795	明香[410]	「そんなん言わんでええねん」	You don't need to tell them that.
+3796	明香[410]	「あれはウチにとっての黒歴史なんやから……」	That's a part of my past I want to forget.
+3797	明香[410]	「ほんま、なんで参加してもうたんやろな……」	Why'd I even participate in it, anyway?
+3798	明香[410]	「魔が差したとしか言いようがないわ」	It was just a terrible idea.
+3799	みかたん[210]	「まあ、きっかけを作ったのは私なんだけどね」	Well, it was my idea to start with.

@@ -1,0 +1,200 @@
+4200	ラブラ[510]	「成木野も……みかたんもよく聞いて」	Narugino, you too... er, I mean, Mikatan, you listen, too.
+4201	ラブラ[510]	「大事な話があるの」	There's something important I have to tell you.
+4202	ラブラ[510]	「実は、｛愛；いと｝のことなんだけど……」	It's about Ito.
+4203	明香[410]	「なんや、気味が悪いな……」	That's kind of creepy.
+4204	ラブラ[510]	「ええ……」	Yeah.
+4205	みかたん[210]	「そのことは｛愛；いと｝ちゃんに？」	Did you tell Ito?
+4206	ラブラ[510]	「ううん、まだ、これから伝えに行くところ」	No, I'm about to go tell her.
+4207	明香[410]	「ほな、ウチはネットで、いろいろと調べてみるわ」	I'll look up stuff online, then.
+4208	みかたん[210]	「それじゃあ私は、古来館のまわりを見てくる」	I'll go search around Korai House.
+4209	みかたん[210]	「誰か不審者がいないかどうか……」	I'll see if there's anybody suspicious.
+4210	ラブラ[510]	「ああ、頼んだぞ」	Yeah. You do that.
+4211	ラブラ[510]	「頼んだわよ～」	I mean... please do that!
+4212	ラブラ[510]	「『聖書』と『きみのパン積みたいよ』って曲！」	The Bible and “I Wanna Stack Your Buns.”
+4213	みかたん[210]	「え、ほんとに！？」	Huh? Really?!
+4214	みかたん[210]	「うわ～、なんか嬉しいなぁ～♪」	Wow, that kind of makes me happy!
+4215	みかたん[210]	「気に入ってもらえたんですね！　私たちの、シーズメイの曲！」	You like a She's May's song, huh?
+4216	ラブラ[510]	「『大相撲スーパー力士名鑑』と『津軽観光ごり推し記』！」	Super Sumo Encyclopedia and “Get Yer Butt to Tsugaru”!
+4217	みかたん[210]	「え、ラブラさんも、あの曲好きだったんですか！？」	Huh? Rabura, you like that song, too?!
+4218	みかたん[210]	「なんだぁ、だったらもっと早く言ってくれればよかったのに……」	You should've told me.
+4219	ラブラ[510]	「｛愛；いと｝、ニュースは見た！？」	Ito, did you see the news?!
+4220	ラブラ[510]	「まだみたいね……」	I guess not.
+4221	ラブラ[510]	「実はあなたに――」	Actually, you're...
+4222	愛[310]	「あー、ちょっとタンマ！」	Wait, hold on!
+4223	愛[310]	「その前に、ラブラに聞いておきたいことがあるんだよね」	First, there's something I need to ask you.
+4224	ラブラ[510]	「それってもしかして、私が好きな映画のこと？」	Is it my favorite movie?
+4225	愛[310]	「あれ、なんで知ってるの？」	Huh? How did you know?
+4226	ラブラ[510]	「それからもうひとつは、私が怒ったときにどんな言葉をかけられ\n　たら機嫌を直すか……でしょ？」	And also, you want to know what words to say if I get mad, right?
+4227	愛[310]	「そ、そうだけど……」	Th-That's right, but...
+4228	ラブラ[510]	「時間がないから手短に答えてあげる」	There's no time, so I'll answer quickly.
+4229	ラブラ[510]	「私が好きな映画と、機嫌を直す言葉は……」	My favorite movie, and the words to put me in a better mood are...
+4230	【システム】[0]	＠『死霊のパワハラ』と『バルス』＠『死霊のパラパラ』と『ヤングエグゼクティブ』＠『司遼馬太郎のパラパラ』と『ペロペロ』	＠Phantom Power Harassment and “Balse.”＠Phantom Power Lawnmower and “Young executive.”＠Pantomime Power Lawnmower and “Lickety-lick.”
+4231	ラブラ[510]	「『死霊のパワハラ』と『バルス』よ！」	Phantom Power Harassment and “Balse.”
+4232	愛[310]	「『死霊のパワハラ』と『バルス』……」	Phantom Power Harassment and “Balse”...
+4233	ラブラ[510]	「さあ、答えたからもういいわよね？」	I answered your question, okay?
+4234	ラブラ[510]	「あなたに、大至急伝えなきゃいけないことがあるの」	Now, there's something I need to tell you that's really important.
+4235	愛[310]	「なに……？」	What is it?
+4236	ラブラ[510]	「あなたのクラスに｛井路芽子；しょうろ・めいこ｝って子がいるでしょう？」	There's a girl named Meiko Shoro in your class, right?
+4237	ラブラ[510]	「その子がね、昨日……」	Last night, she...
+4238	ラブラ[510]	「亡くなったみたいなの」	She died, it looks like.
+4239	愛[310]	「嘘……」	No, that can't be.
+4240	愛[310]	「ちょ、ちょっとラブラ、どうしたの！？」	W-Wait, Rabura! What happened?!
+4241	愛[310]	「大丈夫！？　しっかりして！」	Are you okay?! Hang in there!
+4242	ラブラ[510]	「｛愛；いと｝……」	Ito...
+4243	ラブラ[510]	「あれ……？」	Huh?
+4244	ラブラ[510]	「なんで私……こんなところに……」	What am I doing here?
+4245	遊太[110]	「くそっ！　タイムリミットか……」	Damn it! I ran out of time.
+4246	チラ之助[810]	「でも、言いたいことはちゃんと伝わったと思うのら」	But she heard what you wanted to say.
+4247	チラ之助[810]	「あとは｛愛；いと｝が自分で調べるだろうし……」	Now, Ito will probably look into the rest herself.
+4248	遊太[110]	「だといいんだけど……」	I hope so.
+4249	ラブラ[510]	「『死霊のパラパラ』と『ヤングエグゼクティブ』よ！」	Phantom Power Lawnmower and “Young executive”!
+4250	愛[310]	「『死霊のパラパラ』と『ヤングエグゼクティブ』……」	Phantom Power Lawnmower and “Young executive”...
+4251	ラブラ[510]	「『｛司遼馬太郎；しりょう・うまたろう｝のパラパラ』と『ペロペロ』よ！」	“Pantomime Power Lawnmower” and “Lickety-lick”!
+4252	愛[310]	「『｛司遼馬太郎；しりょう・うまたろう｝のパラパラ』と『ペロペロ』……」	“Pantomime Power Lawnmower” and “Lickety-lick”...
+4253	ラブラ[510]	「はーい」	Hello?
+4254	グリーゼ[710]	「私です、グリーゼです」	It's me, Gliese.
+4255	ラブラ[510]	「グリーゼ様……」	Gliese...
+4256	ラブラ[510]	「どうぞ、あがってください」	Please, come in.
+4257	グリーゼ[710]	「では、おじゃまします」	Thank you.
+4258	ラブラ[510]	「ようこそ、グリーゼ様」	Welcome to my humble abode, Gliese.
+4259	グリーゼ[710]	「様はよしてくださいよ」	No need to be so formal.
+4260	ラブラ[510]	「いえいえ、そういうわけにはまいりません」	No, no. I have to be.
+4261	ラブラ[510]	「グリーゼ様には恩がありますから」	I owe you a great debt.
+4262	グリーゼ[710]	「あの件についてなら、どうかお気になさらず」	If you're referring to what I think you are, then don't let it bother you.
+4263	ラブラ[510]	「ささ、立ち話もなんですから、座ってください」	There's no sense standing here. Please, sit down.
+4264	グリーゼ[710]	「いえ、その前に、お渡ししたいものが……」	No, first, there's something I want to give you.
+4265	グリーゼ[710]	「少々お待ちいただけますか？」	Can you wait a moment?
+4266	グリーゼ[710]	「今、持って来ますので」	I'll bring it now.
+4267	グリーゼ[710]	「どうぞ、お受け取りください」	Please, take this.
+4268	グリーゼ[710]	「私からラブラさんへの、ささやかなプレゼントです」	It's a small token of my esteem for you.
+4269	ラブラ[510]	「まあ、嬉しい！　なにかしら？」	Oh, how wonderful! What could it be?
+4270	グリーゼ[710]	「開けてみてください」	Open it up.
+4271	ラブラ[510]	「うわ～、シンプルで素敵な壺ですね～」	Wow, it's such a splendidly simple pot.
+4272	ラブラ[510]	「白くて、なめらかで……」	It's white and smooth.
+4273	ラブラ[510]	「有田焼ですか？」	Is it Arita porcelain?
+4274	グリーゼ[710]	「よくおわかりになりましたね？」	You have a good eye.
+4275	グリーゼ[710]	「有名な窯元で作ってもらったものです」	I had it made by a famous potter.
+4276	ラブラ[510]	「中に……なにか入ってるみたいですけど……」	It looks like there's something inside.
+4277	グリーゼ[710]	「灰です」	It's ashes.
+4278	ラブラ[510]	「ハイ？」	Ashes?
+4279	グリーゼ[710]	「人間の……」	Human ashes.
+4280	ラブラ[510]	「こ、こ、こ、こんなものいただけません！」	I, I, I... I can't take this!
+4281	グリーゼ[710]	「いえいえ、遠慮なさらずに」	No, please take it.
+4282	ラブラ[510]	「だ、だ、だ、だってこれ、骨壺ですよね！？」	B-But this is a cremation urn, right?
+4283	グリーゼ[710]	「ああ、やはり中身が入っていたのがマズかったですかな？」	Oh, I suppose I shouldn't have brought one that was full, should I?
+4284	グリーゼ[710]	「時間がなかったもので、つい先日亡くなった祖父のものをお持ち\n　したのです」	There was no time, so I brought the one containing my grandfather, who \npassed away just a few days ago.
+4285	ラブラ[510]	「そんなの、なおさら受け取れないですよ！」	I definitely can't take it, then!
+4286	ラブラ[510]	「いや、そうじゃなくても受け取れないですけどね！」	I mean, I couldn't take it either way, but...
+4287	グリーゼ[710]	「お気に召しませんでしたか……？」	It's not to your liking?
+4288	グリーゼ[710]	「そうですか……」	I see.
+4289	グリーゼ[710]	「おかしいなぁ……」	That's strange.
+4290	ラブラ[510]	「え？」	Huh?
+4291	グリーゼ[710]	「いや、なんでもありません、こちらの話です」	No, nothing. Don't worry about it.
+4292	ラブラ[510]	「っ……これは……」	Is this...
+4293	グリーゼ[710]	「セミの抜け殻です」	Cicada husks.
+4294	ラブラ[510]	「う、うわあー、ほしかったんだあー、セミの抜け殻ー」	W-Wow, I always wanted cicada husks!
+4295	グリーゼ[710]	「それはそれは、気に入っていただけたようでなによりです」	I'm happy you like it, though.
+4296	グリーゼ[710]	「いや～、それにしても苦労しましたよ、手に入れるの」	It was quite hard to find!
+4297	グリーゼ[710]	「この時期にセミの抜け殻なんて、そうそう見つかるものではあり\n　ませんからね」	Cicada husks aren't exactly easy to come by this time of year.
+4298	グリーゼ[710]	「そこで目をつけたのが、漢方薬のお店です」	I ended up going to a Chinese herbalist’s shop.
+4299	グリーゼ[710]	「セミの抜け殻は、古くから漢方薬の材料として使われていて」	Cicada husks have been used as part of Chinese medicine for many, many \nyears.
+4300	グリーゼ[710]	「なんでも、熱を下げたり、かゆみを止めたりする作用があるとか\n　……」	They're said to lower fever and stop itching.
+4301	グリーゼ[710]	「いやはや、勉強になりました」	You learn something new every day, huh?
+4302	ラブラ[510]	「は、はぁ……」	I... I see.
+4303	グリーゼ[710]	「というわけで、さっそくですが、どうぞ」	Now go on. Go ahead.
+4304	ラブラ[510]	「……へ？」	Huh?
+4305	グリーゼ[710]	「さあさあ、遠慮なさらずに、お召し上がりください」	Don't worry about it. Eat up.
+4306	ラブラ[510]	「いや、その、大丈夫ですよ！」	No, um... I'm all right.
+4307	ラブラ[510]	「私、特にかゆいところなんてないですし、体温も、たぶん平熱だ\n　と思いますし……！」	I'm not really itchy, and I don't think I have a fever.
+4308	グリーゼ[710]	「では、どうしてセミの抜け殻を……？」	So why cicada husks, then?
+4309	ラブラ[510]	「（それはこっちが聞きたいんですけど……）」	(That's what I’d like to know.)
+4310	グリーゼ[710]	「え？」	Huh?
+4311	ラブラ[510]	「いえ、なんでも……」	N-No, it’s nothing.
+4312	ラブラ[510]	「な……なんですか、これ？」	Wh-What is this thing?
+4313	グリーゼ[710]	「おや？　ご存知ない」	Oh, you don't know it?
+4314	グリーゼ[710]	「ショクダイオオコンニャクという花なのですが……」	It's a corpse flower.
+4315	ラブラ[510]	「花……これが……」	This thing is a flower?
+4316	グリーゼ[710]	「７年に１度、２日間しか咲かないとても貴重な花です」	It's a very valuable flower that only blooms once for two days every seven \nyears.
+4317	グリーゼ[710]	「いや～、探すのに苦労しましたよ」	It was quite hard to find.
+4318	ラブラ[510]	「それはそれは……」	I see.
+4319	グリーゼ[710]	「どうなさいました？」	Is something wrong?
+4320	ラブラ[510]	「いえ、その、とても素敵な香りが、するものですから……」	It has... a very wonderful smell.
+4321	グリーゼ[710]	「死んだ獣の臭いです」	It's the smell of dead animals.
+4322	ラブラ[510]	「っ……」	...
+4323	グリーゼ[710]	「ショクダイオオコンニャクは、この臭いを放つことでハエを呼\n　び、花粉を運ばせるのです」	The smell of the corpse flower draws flies, which it uses to carry pollen.
+4324	ラブラ[510]	「そ、そうですか……博識ですのね……」	I, I see... You're very well informed.
+4325	グリーゼ[710]	「それにしてもラブラさん、本当にご存知ないのですか？」	But Rabura, did you really not know about this?
+4326	グリーゼ[710]	「うーむ、それは妙だなぁ……」	Hmm, that's strange.
+4327	ラブラ[510]	「あの……この花、外に置いてもいいですか？」	Um, can I put this outside?
+4328	グリーゼ[710]	「お気に召しませんでしたか？」	Is it not to your liking?
+4329	ラブラ[510]	「いえ、そういうわけじゃないんですけど……」	No, that's not it, but...
+4330	ラブラ[510]	「あまりにも立派な花なので、ひとり占めするのはもったいないな\n　ぁって……」	It's such a wonderful flower that I wouldn't want to keep it all to myself.
+4331	グリーゼ[710]	「わかりました」	I see.
+4332	グリーゼ[710]	「では、私が外に運びましょう」	Then I'll carry it outside.
+4333	ラブラ[510]	「すみません……」	Sorry...
+4334	グリーゼ[710]	「いえいえ、お気になさらず」	No, it’s fine. 
+4335	グリーゼ[710]	「ああ、なんだか、気まずい感じになってしまいましたね……」	Well, we're off to kind of an awkward start, huh?
+4336	グリーゼ[710]	「しかし、ご安心ください」	But don't worry.
+4337	グリーゼ[710]	「プレゼントは他にもご用意しておりますので」	I have other presents.
+4338	ラブラ[510]	「そんな、もう十分ですよ……」	No, that's quite enough.
+4339	グリーゼ[710]	「いや、せっかくですから……」	But I insist.
+4340	ラブラ[510]	「本？　なんの本ですか？」	A book? What book is this?
+4341	グリーゼ[710]	「それは読んでからのお楽しみということで……」	You'll have to read it and find out.
+4342	グリーゼ[710]	「ああ、まだ手には取らないでくださいよ」	Oh, don't take it yet.
+4343	グリーゼ[710]	「これから私が朗読してさしあげますので」	I will now read to you from it.
+4344	グリーゼ[710]	「とはいえ、ただ普通に読むだけでは｛趣；おもむ｝きがありませんよね？」	But it would be boring to just read from it, right?
+4345	グリーゼ[710]	「なにか雰囲気のあるＢＧＭがあったほうがいい」	We should have some background music for atmosphere.
+4346	グリーゼ[710]	「そこで今回は、ラブラさんに気に入っていただけそうな曲をチョ\n　イスして、ＣＤを持って来ました」	I've selected a song you're sure to like and brought a CD.
+4347	ラブラ[510]	「まあ、素敵♪　楽しみですわ」	How wonderful! I can't wait!
+4348	グリーゼ[710]	「このコンポ、お借りしてもよろしいですか？」	May I use your stereo?
+4349	ラブラ[510]	「もちろん」	Of course.
+4350	グリーゼ[710]	「これでよし、と……」	Okay, all set.
+4351	グリーゼ[710]	「さあ、ラブラさん、そこの椅子に……」	Now, Rabura, sit down in that chair.
+4352	グリーゼ[710]	「では、始めましょう」	And let us begin.
+4353	グリーゼ[710]	「『ダ、ダメだよ、タカシくん、こんなところで……』」	“N-No, Takashi! Not here!”
+4354	グリーゼ[710]	「『いいだろ、ノブオ、ちょっとだけだからさ』」	“It'll be fine, Nobuo. It's just the tip.”
+4355	グリーゼ[710]	「『リュウジ先輩が来ちゃうよ……』」	“But Ryuji's coming.”
+4356	グリーゼ[710]	「『ふっ、それが俺の狙いさ。あいつに見せつけてやろうぜ』」	“Heh. That's what I'm after. I want him to see the two of us.”
+4357	グリーゼ[710]	「『そう言ってタカシくんは、ぼくのズボンのベルトに手をかけ―\n　―』」	“And then Takashi reached a hand out for my belt...”
+4358	ラブラ[510]	「あ、あの……ちょっといいですか？」	Um, excuse me?
+4359	ラブラ[510]	「いろいろと聞きたいことがあるんですけど……」	I have a lot of questions, but...
+4360	ラブラ[510]	「まずはその、本について……」	First, about this book.
+4361	ラブラ[510]	「何なんですか、その本……？」	What is it, exactly?
+4362	グリーゼ[710]	「私もよくは知らないのですが、｛醐醍院獰；ごだいいん・どう｝という作家の新刊のよう\n　です」	I don't really know, but it's supposed to be the latest work from an author \nnamed Indyan Hollytex.
+4363	グリーゼ[710]	「ご存知ありませんか？」	Have you not heard of them?
+4364	ラブラ[510]	「ああ、知ってます……」	Oh, I’ve heard of them.
+4365	ラブラ[510]	「最近、小説も書き始めたんですよね？」	They started to write novels recently, right?
+4366	グリーゼ[710]	「そのようですな」	So it seems.
+4367	ラブラ[510]	「じゃあ、曲のほうは……？」	Then the song?
+4368	グリーゼ[710]	「デスメタルで有名なメルヘン・メタル・メンヘラーというバンド\n　の曲です」	It's by the famous death metal band, Marchin' Metal Märchen.
+4369	ラブラ[510]	「ああ……」	Oh...
+4370	グリーゼ[710]	「合いませんでしたか……？」	Do they not go together?
+4371	ラブラ[510]	「え、ええ、ちょっと……」	N-No, not really.
+4372	グリーゼ[710]	「『私はまた、もうひとりの力強い天使が、雲を身にまとい、天か\n　ら降って来るのを見た』」	“And I saw another mighty angel come down from heaven, clothed with \na cloud.”
+4373	グリーゼ[710]	「『頭には虹をいただき、顔は太陽のようで、足は火の柱のようで\n　あり、手には開いた小さな巻物を持っていた』」	“And a rainbow was upon his head, and his face was as it were the sun, \nand his feet as pillars of fire. And he had in his hand a little book open,”
+4374	グリーゼ[710]	「『そして右足で海を、左足で地を踏まえて、獅子が吠えるような\n　大声で叫んだ』」	“and he set his right foot upon the sea, and his left foot on the earth, and \ncried with a loud voice, as when a lion roareth.”
+4375	ラブラ[510]	「今のって、シーズメイの曲ですよね……？」	This is a She's May song, isn't it?
+4376	グリーゼ[710]	「はい」	Yes.
+4377	ラブラ[510]	「それはそれでいいんですが、えーと、なんと言うか、世界観がイ\n　マイチつかめなくて……」	That's fine, but I'm kind of not getting the association here.
+4378	ラブラ[510]	「たとえると、回転寿司のお店に入ったら、プリンアラモードのお\n　皿しかまわって来なかった、みたいな……」	It's like going to a conveyor belt sushi bar, but there's nothing out on \nthe belt except plates of pudding.
+4379	グリーゼ[710]	「つまりミスマッチということですかな？」	In other words, there's a mismatch?
+4380	ラブラ[510]	「簡単に言うと、そうなのかな……？」	Yeah, a little?
+4381	グリーゼ[710]	「では、別々にしましょうか？」	Shall I do the recitation on its own, then?
+4382	ラブラ[510]	「いや、そういう問題でもなく……」	No, that's not the issue.
+4383	グリーゼ[710]	「オホンッ、まずは歴代の横綱から……」	Ahem. I will begin with the historical yokozunas.
+4384	グリーゼ[710]	「『初代、｛明石志賀之助；あかし・しがのすけ｝――出身地、宇都宮藩』」	“First, Shiganosuke Akashi, from Utsunomiya Province.”
+4385	グリーゼ[710]	「『２代目、｛綾川五郎次；あやがわ・ごろうじ｝――出身地、栃木県』」	“Second, Goroji Ayagawa, from Tochigi Prefecture.”
+4386	グリーゼ[710]	「『３代目、｛丸山権太左衛門；まるやま・ごんだざえもん｝――出身地、宮城県』」	“Third, Gondazaemon Maruyama, from Miyagi Prefecture.”
+4387	グリーゼ[710]	「横綱に昇進したのは１７４９年のことだそうです」	He became a yokozuna in 1749, it says.
+4388	グリーゼ[710]	「続けて、４代目は……」	Fourth...
+4389	ラブラ[510]	「それってもしかして、今の７０代目ぐらいまで続きます……？」	Are you going to read all seventy or so of them?
+4390	グリーゼ[710]	「やはり、現役力士のほうがお好みでしたかな？」	Do you prefer the more modern sumo wrestlers?
+4391	ラブラ[510]	「いえ、そういうことではなく……」	No, that's not it.
+4392	ラブラ[510]	「選曲の趣旨も、イマイチ理解できないですし……」	I don't understand the music selection, either.
+4393	グリーゼ[710]	「ふむ、そうですか……」	Hmm. I see.
+4394	グリーゼ[710]	「では気を取り直して……映画でも見ませんか？」	Let's do something else. Want to watch a movie?
+4395	ラブラ[510]	「ああ、いいですね、映画！」	Oh, a movie! That's a great idea!
+4396	ラブラ[510]	「レンタルショップで借りて来ましょうか？」	Should I get one from a rental place?
+4397	グリーゼ[710]	「いえ、その必要はありません」	No, there's no need for that.
+4398	ラブラ[510]	「ふふっ、なにからなにまで準備万端なんですね、グリーゼ様」	Heheh. You're ready for anything, huh, Gliese?
+4399	グリーゼ[710]	「前半は上手くいかなかったようですが……」	It seems like my first attempts were a failure.

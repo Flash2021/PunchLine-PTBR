@@ -1,0 +1,200 @@
+7400	遊太[110]	●「最大の課題は『小惑星ＶＲ１がなぜ地球に落ちて来ることになっ\n　たのか？』――その原因を突き止めることにあった」	●The biggest problem facing me is figuring out why VR-1 hits Earth.
+7401	遊太[110]	●「原因がわからなければ、対処のしようがないからだ」	●Unless I know that, there's no way for me to find out.
+7402	遊太[110]	●「おそらくインターセプト作戦が実行されなかったのだと思うが、\n　その理由はなんだ……？」	●It's probably got to do with the fact that Operation Intercept never \nhappens, but why?
+7403	遊太[110]	●「どうして衛星から核ミサイルは発射されなかった……？」	●Why aren't the nuclear missiles fired?
+7404	遊太[110]	●「それとも発射はされたが、ＶＲ１には当たらなかったってことか\n　……？」	●Or were they fired, and they missed?
+7405	遊太[110]	●「チラ之助は、別の俺が人類保存計画に失敗したからだと言ってい\n　たが、それは原因の説明にはなっていない」	●Chiranosuke said it was because the other me failed with the Humanity \nPreservation Project, but that doesn't explain the real cause.
+7406	遊太[110]	「そもそも人類保存計画って何なんだよ……！」	What is the Humanity Preservation Project, anyway?
+7407	遊太[110]	●「俺はその内容をまったく知らされていなかった」	●I wasn't told anything about it.
+7408	遊太[110]	●「チラ之助はまだ戻って来ない」	●Chiranosuke's not back yet, either.
+7409	遊太[110]	●「今日はもう姿を見せるつもりはないのかもしれなかった」	●He may not plan on coming back for the rest of today.
+7410	遊太[110]	●「俺はコタツにもぐり込み、これからなにをなすべきかを考えた」	●I snuck under the blanket and tried to think about my next steps.
+7411	遊太[110]	●「まずはその取っ掛かりとして、明日以降に起こるであろう出来事\n　を、ざっくりと予定表にまとめてみることにした」	●First, I decided to make a list of what was going to happen starting \ntomorrow, so I'd have a guide.
+7412	遊太[110]	「さしあたって重要なのは２４日と２７日ってことになるな……」	The 24th and 27th are particularly important, huh?
+7413	遊太[110]	●「ＶＲ１関連の件については、古来館の住人たちはほとんどなにも\n　知らない」	●The people at Korai House don't know much of anything about VR-1.
+7414	遊太[110]	●「知ってるのは、壺内に憑依された友田と、グリーゼのふたり……」	●The only people who know are Tomoda, who's possessed by Tsubouchi, \nand Gliese.
+7415	遊太[110]	●「そのふたりがここにやって来るのが２４日と２７日なのだ」	●They'll be here on the 24th and the 27th.
+7416	遊太[110]	「とにかく、可能な限り調べてみよう、ふたりのことを……」	I guess I'll just have to find out everything I can about them.
+7417	報道アナ[4210]	「今日発生したバスジャック事件についてです」	And now an update on the bus hijacking.
+7418	報道アナ[4210]	「事件を起こした犯行グループの首謀者とみられる男は、現在も行\n　方がわかっておらず、依然逃亡を続けているとみられています」	The man believed to be responsible for the hijacking remains at large, \nand his whereabouts are unknown.
+7419	報道アナ[4210]	「逃走中の男は、Ｑ－ｍａｙ会幹部、寺岡龍都容疑者で、警察では\n　全国に指名手配をして男の行方を追っています」	The police have put out a nationwide arrest warrant for the man, whose \nname is Ryuto Teraoka, and who is one of the leaders of the Qmay Group.
+7420	ラブラ[510]	「｛痛；い｝ったぁ……」	That hurt...
+7421	遊太[110]	「ふぅーっ……危ないところだった」	Whew... That was close.
+7422	ラブラ[510]	「ぶつかっといて、なによ、それ！」	What? You hit me!
+7423	遊太[110]	「そっちがぶつかって――！」	You hit me!
+7424	遊太[110]	「いいからそれ、なんとかしてくれないか……？」	Anyway, can you do something about that?
+7425	ラブラ[510]	「それ？」	That?
+7426	遊太[110]	「スカートのことだよ……」	Your skirt...
+7427	ラブラ[510]	「っ……見たのね……！？」	You saw it, didn't you?
+7428	遊太[110]	「見たくて見たんじゃねえし！」	I didn't want to see it!
+7429	ラブラ[510]	「なに……？」	What?
+7430	遊太[110]	「いや、別に……」	No, never mind...
+7431	遊太[110]	「それより、確認したいことがある」	Anyway, there's something I want to check.
+7432	遊太[110]	「今おまえは食パンをくちにくわえて、右手でスマホを操り、左の\n　わきに塩の袋を抱えながら歩いてたんだよな？」	As you walked in, you had a slice of bread in your mouth. You were playing \nwith your phone in your right hand, and had a bag of salt in your left, right?
+7433	ラブラ[510]	「そうだけど……？」	That's right. Why?
+7434	遊太[110]	「ぶつかって当然だろ、そんなもん！」	Of course you'd run into me!
+7435	ラブラ[510]	「しょうがないじゃない、急いでたんだから」	I couldn't help it. I'm in a hurry.
+7436	遊太[110]	「これから除霊に行くところか？」	You're going to do an exorcism?
+7437	ラブラ[510]	「なんで、知ってるの……？」	How did you know?
+7438	遊太[110]	「スマホをいじってたのは、ある男にメッセージの返信を送るため\n　だった」	You were using your phone to send a message to a certain person.
+7439	遊太[110]	「内容は、自分が霊媒師であることのカミングアウト」	You were telling him for the first time that you're a medium.
+7440	ラブラ[510]	「ちょ、ちょっとやめてよ、気持ち悪い……」	W-Wait, stop it. This is creepy.
+7441	遊太[110]	「ただ、その食パンのことだけはわからない」	But I don't understand the bread.
+7442	遊太[110]	「何なんだよ、それ……」	What's with that?
+7443	ラブラ[510]	「なにって……朝食だけど？」	Huh? It's breakfast.
+7444	ラブラ[510]	「さっきみかたんからもらったの」	Mikatan just gave it to me.
+7445	ラブラ[510]	「『友だちがたくさん送ってきたから、おすそ分け』って……」	She said her friends sent her a bunch, so she was sharing it with me.
+7446	遊太[110]	「塩の袋と同じか……」	Same thing as the bag of salt, huh?
+7447	ラブラ[510]	「もう、一体なんなの！？」	What's all this about, anyway?
+7448	ラブラ[510]	「なんで知ってるのよ、そんなこと！」	How do you know this?
+7449	遊太[110]	「俺はかつて幽体だったから……」	Because I was once an astral body.
+7450	遊太[110]	「って言ったら、信じるか？」	If I told you that, would you believe me?
+7451	ラブラ[510]	「……は？」	Huh?
+7452	遊太[110]	「だよな……」	Yeah, of course not.
+7453	ラブラ[510]	「ところで遊太、学校は……？」	By the way, Yuta, shouldn't you be at school?
+7454	ラブラ[510]	「今日、終業式じゃなかったっけ？」	Isn't today the closing ceremony?
+7455	遊太[110]	「いろいろとやらなきゃいけないことがあって」	I have a lot to do.
+7456	ラブラ[510]	「この不良学生め」	You delinquent.
+7457	ラブラ[510]	「終業式だって、ちゃんと行かなきゃダメじゃない」	You have to go to the closing ceremony too, you know?
+7458	遊太[110]	「あ、そうだ」	Oh, right.
+7459	遊太[110]	「実は、ラブラに頼みたいことが……」	There was something I wanted your help with.
+7460	ラブラ[510]	「なによ？」	What is it?
+7461	遊太[110]	「ラブラがさっき返信を送ろうとしてた男……」	The man you were about to send a message to...
+7462	遊太[110]	「そいつ、今すぐここに呼び出してもらえないかな？」	Can you bring him here now?
+7463	遊太[110]	「じゃなかったら、連絡先を教えてくれるだけでもいいんだけど…\n　…」	Or at least tell me how to get in touch with him?
+7464	ラブラ[510]	「あんた、なに言ってんの？」	What are you talking about?
+7465	遊太[110]	●「今日一日、手がかりを求めて東京中をさまよい歩いたが、結局す\n　べて徒労に終わった」	●I spent the whole day looking around Tokyo for clues and came up empty.
+7466	遊太[110]	●「まずは友田に会うべく、｛愛；いと｝の高校に行ってみた」	●First, I went to Ito's high school to see Tomoda.
+7467	遊太[110]	●「だが残念ながら、友田は不在だった」	●But he wasn't there, unfortunately.
+7468	遊太[110]	●「｛愛；いと｝の高校は先週末に終業式を終えており、すでに冬休みに入って\n　いたのだ」	●Ito's high school had already had its closing ceremony and was on winter \nbreak.
+7469	遊太[110]	●「それでも教師は何人か来ていたから、あらゆる手を尽くして友田\n　の住所を聞き出した」	●There were some teachers there, though, so I did everything I could to \nfind out where Tomoda lived.
+7470	遊太[110]	●「しかし、そこにもやはり友田の姿はなく……」	●But he wasn't there, either.
+7471	遊太[110]	●「ならば方向性を変えて、Ｑ－ｍａｙ会のほうから探ってみるか…\n　…」	●So I decided to change methods and hit up the Qmay Group.
+7472	遊太[110]	●「そう思って教団の本部へと足をのばしてみたのだが、門前には報\n　道陣が群がっており、突破するのは困難だった」	●But the media was camped out in front of their headquarters, and I couldn't \nget inside.
+7473	遊太[110]	●「グリーゼについては、ラブラだけが唯一の取っ掛かり――」	●Rabura was my one lead on Gliese.
+7474	遊太[110]	●「そこでラブラから奴の連絡先を……と思ったのだが、結果は今朝\n　のとおりだ」	●So I tried to get his contact information from her, but the result was what \nhappened this morning.
+7475	遊太[110]	「これだけ歩きまわって収穫ゼロかよ……」	All this walking, and no luck at all?
+7476	遊太[110]	●「俺はひとまず古来館へと帰還することにした」	●I decided to head back to the Korai House for now.
+7477	遊太[110]	●「足取りは、鉛の塊を引きずるように重かった」	●My legs were as heavy as lead.
+7478	チラ之助[810]	「ちょ、ちょっと待つのら、遊たん！」	W-Wait, Yutan!
+7479	遊太[110]	「なんだ！　邪魔すんじゃねえよ！」	What? Don't get in my way!
+7480	チラ之助[810]	「今はまだそのときじゃないのら！」	Now's not the right time!
+7481	チラ之助[810]	「勝手に歴史を変えないでほしいのら！」	Don't just go around changing history!
+7482	遊太[110]	「うるせえ！　どけ！」	Shut up! Move!
+7483	遊太[110]	「はぁはぁ……」	Pant... pant...
+7484	遊太[110]	「くそっ！　見失ったじゃねえか！」	Damn it! I lost him!
+7485	遊太[110]	「一体どういうつもりなんだ、チラ之助！」	What are you thinking, Chiranosuke?
+7486	チラ之助[810]	「やれやれ……」	Sheesh...
+7487	チラ之助[810]	「とりあえず、古来館に戻ろうか」	For now, let's go back to Korai House.
+7488	チラ之助[810]	「話は中でしよう」	We'll talk inside.
+7489	チラ之助[810]	「『このまま歴史が同じように進んだら、結末も変わらないことに\n　なるんじゃないか』」	If history repeats itself, the result's not going to change, right?
+7490	チラ之助[810]	「キサマは昨日、そんなことを言ってたよね？」	That's what you said yesterday.
+7491	遊太[110]	「ああ、だけどおまえはこのままでもいいって……」	Yeah. But you said things were okay this way.
+7492	遊太[110]	「なんでなんだ……？」	Why?
+7493	チラ之助[810]	「ちょっと拍子抜けするかもしれないけど、簡単に言うと、いいと\n　こ取り作戦なのら」	This might not be the grand answer you were expecting, but basically, \nthe plan's to just take the good parts.
+7494	遊太[110]	「いいとこ取り作戦……？」	The good parts?
+7495	チラ之助[810]	「いい歴史はそのままに、悪い歴史のみを修正する作戦」	We'll take the good parts from history, and fix the bad parts.
+7496	遊太[110]	「そんな都合のいいことできんのかよ？」	Can you really do something like that?
+7497	チラ之助[810]	「もちろん、そう簡単にはいかないけどね」	Of course, it won't be easy.
+7498	チラ之助[810]	「１本のピアノ線を渡るようなもので……」	It's like walking on a tightrope.
+7499	チラ之助[810]	「最高にハッピーでピースフルな未来は、そのピアノ線の先にしか\n　存在しない」	But if you want the happiest, most peaceful future, it's only found at \nthe end of that tightrope.
+7500	チラ之助[810]	「逆に言うと、そこからそれたら終わりってこと」	If you fall off the tightrope, it's over.
+7501	チラ之助[810]	「これまでに何十億というキサマたちが、そのピアノ線から足を踏\n　みはずして落ちていった」	Billions of you have fallen off that tightrope so far.
+7502	チラ之助[810]	「失敗したのらよ、そいつらは……」	They all failed.
+7503	チラ之助[810]	「だけど、成功した者もいる」	But one succeeded.
+7504	チラ之助[810]	「ピアノ線を最後まで渡り切り、最高にハッピーでピースフルな未\n　来へとたどりついたキサマが……」	One reached the happiest, most peaceful future that's at the end of \nthe tightrope.
+7505	チラ之助[810]	「だからこそ、おいらはこうして存在することができてるのら」	And that's why I exist.
+7506	遊太[110]	「……？」	...?
+7507	チラ之助[810]	「言ったよね？　おいらは未来からやって来たって……」	I told you, right? I came from the future.
+7508	チラ之助[810]	「その未来を作ってくれたのが、ピアノ線を無事に渡り切ったキサ\n　マなのら」	The person who made that future was you, when you made it to the end.
+7509	チラ之助[810]	「って、言ってることわかる？」	Do you understand what I'm saying?
+7510	遊太[110]	「要するに、わき道にそれるなってことだろ？」	Basically, you're telling me not to get sidetracked.
+7511	チラ之助[810]	「まあ、そういうこと」	Yeah, that's right.
+7512	チラ之助[810]	「そのために、守ってもらわなきゃならないことが２つある」	And there's two things I need you to do for that.
+7513	チラ之助[810]	「チラ之助の｛掟；おきて｝――その１」	Chiranosuke's Rule #1:
+7514	チラ之助[810]	「おいらが許可しない限り、歴史を変えてはならない」	No changing history without my permission.
+7515	チラ之助[810]	「チラ之助の｛掟；おきて｝――その２」	Chiranosuke's Rule #2:
+7516	チラ之助[810]	「他の人間には一切真実を伝えてはならない」	No telling other people the truth.
+7517	チラ之助[810]	「かつて成功したキサマがそうしてたからら」	Because that's how the you who succeeded behaved.
+7518	遊太[110]	「それって理由になるか……？」	Is that a reason?
+7519	チラ之助[810]	「なるでしょー」	Sure it is.
+7520	チラ之助[810]	「ピアノ線を渡り切るための必須条件だよ」	It's what you need to make it to the end of the tightrope.
+7521	チラ之助[810]	「守ってもらわないと……」	If you don't...
+7522	チラ之助[810]	「あ、もしかして納得いってない？」	Oh, are you not satisfied?
+7523	チラ之助[810]	「だったらみんなに本当のことを言ってもらってもかまわないよ？」	Feel free to go tell the others the truth, then.
+7524	チラ之助[810]	「これまでに６３億７３１５万３７４２人のキサマたちがこの掟を\n　破り、失敗していった」	6,373,153,742 of you have broken the rules and failed.
+7525	チラ之助[810]	「次の６３億７３１５万３７４３人目になりたいなら……好きにす\n　るといいさ」	If you want to be #6,373,153,743, be my guest.
+7526	チラ之助[810]	「ただし、これだけは覚えておいてほしい」	But at least remember this.
+7527	チラ之助[810]	「もし仮に失敗しても、今のキサマはやり直すことなんてできない\n　からね」	If you do fail, the you that's in front of me right now doesn't get to \nstart over.
+7528	チラ之助[810]	「ＶＲ１が落ちて来たら、そこで終了――」	Once VR-1 falls, it's over.
+7529	チラ之助[810]	「今のキサマは天に召されることになる」	You'll be sent to heaven.
+7530	チラ之助[810]	「残念らけど、仕方がないよね」	Unfortunately, it's the truth.
+7531	チラ之助[810]	「そうなったらそうなったで、おいらは次の可能性にかけるだけら」	And if that happens, I'll just bet on the next possibility.
+7532	遊太[110]	「次の可能性……？」	The next possibility?
+7533	チラ之助[810]	「魂の緒の先にいる、もうひとりの遊たんのことらよ」	The Yutan that's at the other end of that Soul Cord.
+7534	遊太[110]	「なあ、チラ之助……」	Hey, Chiranosuke...
+7535	遊太[110]	「魂の緒の｛有効伸張限界距離；ゆうこうしんちょうげんかいきょり｝が、およそ２１６ｍっていうのは、本\n　当なんだよな？」	The maximum range a Soul Cord can extend is 216 meters, right? 
+7536	チラ之助[810]	「そんなことで嘘なんかついてどうするのら」	Why would I lie about that?
+7537	遊太[110]	「じゃあ俺は、今日一日中、俺の幽体を引っぱりながら歩き続けて\n　きたってわけだ……」	So I've spent the whole day dragging my astral body around.
+7538	遊太[110]	「だけど、なんでなんだ……」	But why?
+7539	遊太[110]	「いや、素朴な疑問なんだけど、どうして魂の緒が、つながってる\n　のかなぁと思って……」	I mean, maybe this is a stupid question, but why's the Soul Cord connected \nat all?
+7540	遊太[110]	「知ってるだろ……？」	You know, right?
+7541	遊太[110]	「俺のこの体……もともとは、俺のものじゃ、なかったんだ……」	That this body wasn't originally mine.
+7542	遊太[110]	「本来は、ちよ子のもので……」	It originally belonged to Chiyoko.
+7543	パイン[1130]	「ちよ子、ぐり子、今、石形さんに会って来た」	Chiyoko, Guriko, I just met with Mr. Ishigata.
+7544	パイン[1130]	「今夜……決行するらしい」	He says... he's doing it tonight.
+7545	ぐり子[1120]	「今夜！？」	Tonight?
+7546	ちよ子[1110]	「えー、まだ荷物まとめてないよー」	I'm not packed, though!
+7547	パイン[1130]	「どんだけ持ってくつもりなんだ、おまえ……」	How much are you planning on taking?
+7548	パイン[1130]	「カバンひとつで十分だ」	All you need is a single bag.
+7549	パイン[1130]	「それ以外のものは全部――」	Everything else...
+7550	石形[1610]	「みんな、聞いてくれ、予定が変わった……」	Listen, everyone, the plan's changed.
+7551	石形[1610]	「他の研究員たちに勘づかれてしまったみたいだ」	The other scientists found out.
+7552	ぐり子[1120]	「え、それじゃあ、脱出は……」	B-But then, when are we leaving?
+7553	ちよ子[1110]	「延期ってこと……？」	Are we pushing it back?
+7554	石形[1610]	「いや、違う」	No.
+7555	石形[1610]	「今すぐ――決行だ」	We're doing it now.
+7556	石形[1610]	「すまんな……」	I'm sorry.
+7557	石形[1610]	「これまでのこと、悪く思ってる……」	I feel really bad about everything that we did to you.
+7558	石形[1610]	「これはせめてもの、罪滅ぼしだ……」	This is the least I can do to atone.
+7559	石形[1610]	「ぼくはもう、長くはないから……」	I don't have much time left.
+7560	ちよ子[1110]	「石形さん、後ろ！」	Mr. Ishigata, look back there!
+7561	ちよ子[1110]	「すぐ後ろまで追って来てる！」	They're almost on top of us!
+7562	石形[1610]	「くっ……！」	Tch!
+7563	ぐり子[1120]	「危ない！！！」	Watch out!
+7564	ちよ子[1110]	「はぁはぁ……」	Pant... pant...
+7565	ちよ子[1110]	「おーい！　ちよ子ー！　ぐり子ー！」	Hey! Chiyoko! Guriko!
+7566	ちよ子[1110]	「おい、なんだよ、あれ……」	Hey, what's that?
+7567	秋奈[1210]	「ふぅーっ……よかった」	Whew... I'm glad.
+7568	秋奈[1210]	「やっと気がついたみたいね」	You're finally awake.
+7569	ちよ子[1110]	「ここは……」	Where am I?
+7570	秋奈[1210]	「川の近くにある山小屋」	A mountain hut next to the river.
+7571	秋奈[1210]	「じっちゃんが、川原に横たわってたあなたを見つけて運んで来た\n　の」	Grandpa found you lying next to the river and carried you here.
+7572	ちよ子[1110]	「ありがとう……」	Thank you.
+7573	秋奈[1210]	「だから、助けたのは私じゃないんだって」	I told you, I wasn't the one who saved you.
+7574	秋奈[1210]	「お礼なら、じっちゃんに言って？」	Thank Grandpa, not me.
+7575	秋奈[1210]	「今、外で薪割りしてるから」	He's outside chopping firewood.
+7576	秋奈[1210]	「歩ける？」	Can you walk?
+7577	ちよ子[1110]	「うん、どうにか……」	Yeah, I think.
+7578	ちよ子[1110]	「って……ちょっと……待って……」	Hey, wait...
+7579	ちよ子[1110]	「なんで俺……こんな服……着てんだ……」	Why am I wearing this outfit?
+7580	ちよ子[1110]	「っていうか、手も、足も……」	And my arms and legs...
+7581	ちよ子[1110]	「え……？　ええっ……！？」	Huh? Huh?!
+7582	秋奈[1210]	「どうしたの……？」	What's wrong?
+7583	ちよ子[1110]	「そんな……」	No...
+7584	ちよ子[1110]	「なんで……ちよ子が……」	Why is Chiyoko...
+7585	遊太[110]	「たぶん俺たち３人は、こんな感じで、それぞれの体が入れ替わっ\n　たんだと思う」	I think the three of us ended up inside each other's bodies.
+7586	遊太[110]	「俺の幽体はちよ子の体に、ちよ子の幽体はぐり子の体に……」	My astral body entered Chiyoko's physical body, and hers entered \nGuriko's...
+7587	遊太[110]	「そしてぐり子の幽体は、かつての俺――パインの体に憑依したん\n　だ」	And Guriko possessed my original body, Pine's body.
+7588	遊太[110]	「まだ、断言はできないけどな……」	I can't say for sure, though.
+7589	遊太[110]	「当時の俺の体――パインの体は行方不明だから……」	There's no telling where my—Pine's—body is right now.
+7590	遊太[110]	「俺はダムに落ちたとき、沈みゆく車の中でユーバ化したことを覚\n　えてる」	I remember Uberfying in the car as it sank beneath the dam.
+7591	遊太[110]	「きっと、ふたりも同じだったんだろう」	I'm sure the other two did the same thing.
+7592	遊太[110]	「ぐり子も、ちよ子も、ユーバ化してたんだ」	Both Gurko and Chiyoko Uberfied.
+7593	遊太[110]	「そのため俺たち３人の魂は、肉体から｛乖離；かいり｝しやすい状態にあった」	That made it easy for our souls to be separated from our bodies.
+7594	遊太[110]	「そこに雷が落ちて、その衝撃で……」	And then the lightning hit, and the shock from that...
+7595	チラ之助[810]	「キサマたち３人の幽体は、それぞれ別々の体に取り憑くことにな\n　ったと……」	...caused your astral bodies to possess each other.
+7596	遊太[110]	「ああ、たぶんな」	Yeah, I think so.
+7597	チラ之助[810]	「で、なんの話だったっけ……？」	So, what were we talking about?
+7598	遊太[110]	「魂の緒の話だよ」	The Soul Cord.
+7599	遊太[110]	「俺の体はもともとちよ子のものだった」	This body originally belonged to Chiyoko.

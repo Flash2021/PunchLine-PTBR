@@ -1,0 +1,200 @@
+4000	明香[410]	「まあとにかく、そのボイスメイカーとフェイスメイカーのうちの\n　いくつかが、どっかに消えてもうてん」	Anyway, several of my Voice-Makers and Face-Makers have disappeared.
+4001	明香[410]	「誰かが持ってったんか……？」	Did someone take them?
+4002	明香[410]	「せやけど誰が……？」	But who?
+4003	明香[410]	「それに、いつからないのかもわからん」	And I don't know when they went missing, either.
+4004	明香[410]	「昨日はあったか……？」	Were they here yesterday?
+4005	明香[410]	「いや、昨日はすでになかったような気もする」	No, I think they were gone yesterday.
+4006	明香[410]	「ほな、いつからや？」	Then when, though?
+4007	明香[410]	「いつからなくなっとんのやろう……」	When did they disappear?
+4008	明香[410]	「電話……」	A phone call...
+4009	明香[410]	「誰や？　知らん番号からやけど……」	Who is it? I don't know this number.
+4010	明香[410]	「もしもし」	Hello?
+4011	明香[410]	「はあ……はあ……ふむ……なるほど……」	Hmmm... Hmm... Hm. I see.
+4012	明香[410]	「わかったわ」	Understood.
+4013	明香[410]	「あんたの話、なんとなく聞いとるさかい協力したる」	I've heard a bit about you, so I'm willing to help.
+4014	明香[410]	「ラブラのほしいもんを聞き出せばええんやな？」	I just have to ask what Rabura likes, right?
+4015	明香[410]	「任しとき、そんなのお茶の子さいさいや」	Leave it to me. It'll be easy.
+4016	ラブラ[510]	「約束の時間まで、あと２時間か……」	Just two more hours until it's time, huh?
+4017	ラブラ[510]	「はぁ……早く来ないかなぁ、グリーゼ様」	Sigh... I can't wait for Gliese to get here.
+4018	遊太[110]	「チラ之助は……」	Chiranosuke is...
+4019	遊太[110]	「いないな……」	...not here.
+4020	みかたん[210]	「あ、電話だ……」	Oh, a phone call.
+4021	みかたん[210]	「誰だろう？」	Who's it from?
+4022	みかたん[210]	「アドレス帳には登録されてない番号だけど……」	It's not a number in my contacts.
+4023	みかたん[210]	「もしもし、どちら様ですか？」	Hello, who is this?
+4024	みかたん[210]	「はい……はい……」	Yes... Yes...
+4025	みかたん[210]	「ああー、あの！」	U-Um!
+4026	みかたん[210]	「お噂はかねがねうかがっております」	I've heard a lot about you!
+4027	みかたん[210]	「ふむ……ふむ……」	Hmm... Hmm...
+4028	みかたん[210]	「なるほど、わかりました」	I see. I understand.
+4029	みかたん[210]	「ラブラさんの好きな本と音楽を、調べればいいんですね？」	You want me to find out what books and music Rabura likes, right?
+4030	みかたん[210]	「大丈夫ですよ、任せてください！」	Okay, leave it to me!
+4031	遊太[110]	「電話の相手は誰だったんだ……？」	Who was on the phone?
+4032	遊太[110]	「あのグリーゼってやつか……？」	Was it that Gliese guy?
+4033	遊太[110]	「うーむ……気にはなるけど……」	Hmm... I'm curious, but...
+4034	遊太[110]	「とりあえずその前に、シナモンの粉末を探さないとな」	First, I need to find that ground cinnamon.
+4035	遊太[110]	「とはいえ、成木野の部屋にあったやつは前回使っちゃったからな\n　……」	But I used the stuff that was in Narugino's room last time.
+4036	遊太[110]	「もうここにはないと思うけど……」	I don't think there's any more here.
+4037	遊太[110]	「っておい！　あんじゃねえか！」	Wait, there is!
+4038	遊太[110]	「しかも２本も……！」	And two bottles of the stuff, too!
+4039	遊太[110]	「なくなったから補充したってことか……？」	Did she get more after she ran out?
+4040	遊太[110]	「とにかく今回も、この成木野のやつを使わせてもらうことにしよ\n　う」	I'll just use Narugino's again.
+4041	愛[310]	「電話……？」	A phone call?
+4042	愛[310]	「見覚えのない番号だけど……誰だろう？」	I don't know this number. Who is it?
+4043	愛[310]	「ふぅーっ……なんだ、ラブラの……」	Oh, you're Rabura's...
+4044	愛[310]	「うん……うん……」	Yeah... Yeah...
+4045	愛[310]	「ラブラの好きな映画？」	Rabura's favorite movie?
+4046	愛[310]	「うーん、聞いたことないけどなぁ……」	No, I've never asked.
+4047	愛[310]	「え？　ラブラを怒らせちゃったときに、どんな言葉をかけたら機\n　嫌を直してくれるかって？」	Huh? What could you say to Rabura to make her feel better after you've \nticked her off?
+4048	愛[310]	「そんなの知らないよ……」	I don't know.
+4049	愛[310]	「うん……うん……わかった」	Yeah... Yeah... Got it.
+4050	愛[310]	「じゃあ、いちおう聞くだけ聞いてみるね」	Okay, I'll try asking her, at least.
+4051	遊太[110]	●「昨日の明香の発言によると、ナンダーラガンダーラはこの部屋の\n　どこかにあるようだ」	●From what Meika said yesterday, the Nandara Gandara is somewhere in this \nroom.
+4052	遊太[110]	●「しかし俺は、この中に入ることはできない」	●But I can't go inside.
+4053	遊太[110]	●「結界はいまだなお健在だからだ」	●The barrier's still fully functional.
+4054	遊太[110]	「くそっ、歯がゆいな……」	Damn it... This is so frustrating
+4055	遊太[110]	「解決の糸口は、すぐ目の前にあるかもしれないっていうのに……」	The key to solving this whole thing might be just a few feet away!
+4056	チラ之助[810]	「トゥットゥルー♪　チラしぃだよー」	Tutturu♪! It's Chirashii!
+4057	遊太[110]	「堂々とパクってんじゃねえよ！」	No ripping off other franchises!
+4058	チラ之助[810]	「えへっ♪」	Ehehe♪!
+4059	チラ之助[810]	「で、シナモンの粉末は見つかったのら？」	So, did you find the ground cinnamon?
+4060	遊太[110]	「ああ、すぐそこのキッチンに……」	Yeah, it's right there in the kitchen.
+4061	チラ之助[810]	「うぉぉぉ――――っ！　でかしたのらぁぁぁ――――っ！　遊た\n　ぁぁぁ――――んっ！」	Whooooaa! You did it, Yutaaaaaan!
+4062	遊太[110]	「すごい喜びようだな……」	You seem really happy.
+4063	チラ之助[810]	「なんか、このタイミングで叫んでおかないと、しっくりこなくて\n　ね」	It felt like I had to yell that now.
+4064	チラ之助[810]	「とにかくキッチンに移動するのら」	Anyway, let's move to the kitchen.
+4065	遊太[110]	「ああ、成木野の部屋に……」	Yeah, in Narugino's room.
+4066	チラ之助[810]	「とにかくみかたんの部屋――１０１号室に移動するのら」	Anyway, let's move to Mikatan's room, Room 101.
+4067	チラ之助[810]	「これらな？」	Is this it?
+4068	遊太[110]	「ああ、どうやら成木野のやつ、補充してたみたいで」	Yeah. Looks like Narugino got some more.
+4069	チラ之助[810]	「ふむふむ」	Yes, yes.
+4070	チラ之助[810]	「それじゃあ、あとは簡単ら？」	Okay, so that means the rest is simple, right?
+4071	遊太[110]	「ラブラをこの部屋まで連れて来ればいいんだな？」	I just have to bring Rabura to this room, right?
+4072	遊太[110]	「もしくは誰かを上手く操って、このシナモンの粉末が入ったビン\n　を、ラブラの部屋まで持って行かせるか……」	Or maybe get someone else to take the bottle of ground cinnamon to \nRabura's room.
+4073	遊太[110]	「とにかく、ラブラのいるところで、このビンの中身をぶちまけれ\n　ばいいと……」	Either way, I need to spill the contents of this bottle near Rabura.
+4074	チラ之助[810]	「でもその前に――」	But first...
+4075	遊太[110]	「わかってる、ぶっ魂集めだろ？」	I know. I need to get Soul Fragments, right?
+4076	遊太[110]	「霊力レベルを『７』以上にしないと、ラブラに取り憑くことはで\n　きない」	I need at least a spirit power level of 7 in order to possess Rabura.
+4077	チラ之助[810]	「霊力レベルを『７』以上にしてから、ラブラのいるところでシナ\n　モンの粉末をばらまくのら！」	Get your spirit power level to at least 7, and then go spill cinnamon near \nRabura!
+4078	チラ之助[810]	「おお、さすがなのら、遊たん！」	Great work, Yutan!
+4079	チラ之助[810]	「『霊力レベル』がアップして『７』になったのら！」	Your spirit power level went up! It is now 7.
+4080	チラ之助[810]	「称号のランクも１段階上がって『霊騎士０７』に！」	Your title went up a rank, too! It is now “Spirit Knight 07”!
+4081	遊太[110]	「これで憑依できるようになったってわけだな」	Now I can possess people, right?
+4082	チラ之助[810]	「あとは、ラブラのいるところでシナモンの粉末をばら撒けば……」	So now, if you can just spill cinnamon near Rabura...
+4083	ラブラ[510]	「ちょ、ちょっとなによ、これ……！」	W-What the heck?!
+4084	ラブラ[510]	「またシナモン……！？」	More cinnamon?!
+4085	チラ之助[810]	「遊たん！　今ら！」	Yutan, now!
+4086	遊太[110]	「了解！」	Roger!
+4087	明香[410]	「お、おい、どないしたんや、ラブラ！　しっかりせい！」	H-Hey! What's wrong, Rabura? Snap out of it!
+4088	明香[410]	「だ、大丈夫、か……？」	A-Are you okay?
+4089	ラブラ[510]	「よし、上手くいったぞ！」	Yes, it worked!
+4090	ラブラ[510]	「明香、時間がない、聞いてくれ！」	Meika, there's no time! Listen to me!
+4091	ラブラ[510]	「｛愛；いと｝の身が……危険なんだ！」	Ito... Ito's in danger!
+4092	ラブラ[510]	「あいつのクラスメイトの｛井路芽子；しょうろ・めいこ｝ってやつが、昨日死んだ」	One of her classmates, a girl named Meiko Shoro, died yesterday.
+4093	ラブラ[510]	「もしかしたら殺されたのかもしれない」	She might've been killed.
+4094	ラブラ[510]	「もしもそうだとすると、次に狙われるのは――」	And the next target might be—
+4095	明香[410]	「ちょちょちょ、ちょっと待ちぃな」	W-Wait! Hold on!
+4096	明香[410]	「なにがなんやら、ようわからんわ」	I don't know what you're talking about.
+4097	明香[410]	「最初から順番に説明してくれへんと……」	You need to tell me more about what you're talking about.
+4098	遊太[110]	●「俺は｛愛；いと｝の部屋で見た動画の件について、明香に伝えた」	●I told Meika about the video I saw in Ito's room.
+4099	明香[410]	「なるほど、話はわかった」	I see. I understand.
+4100	明香[410]	「せやけど、なんでそないなこと、ラブラが知っとんねん」	But how do you know that, Rabura?
+4101	ラブラ[510]	「知ってるから知ってるんだよ！」	I know, because I know!
+4102	明香[410]	「答えになっとらんわ」	That's not an answer.
+4103	明香[410]	「それに、なんやねんな、その言葉づかい……」	And how come your voice is different?
+4104	明香[410]	「いつものラブラとちゃうやんけ」	You don't sound like you usually do.
+4105	明香[410]	「さっき倒れたとき、頭でも打ったんか？」	Did you hit your head when you fell?
+4106	ラブラ[510]	「ああー、くそっ！」	Aah, damn it!
+4107	ラブラ[510]	「どうやら話を信じてもらうには、一から説明するしかなさそうだ\n　な」	Looks like if I want you to believe me, I'll have to start from the beginning.
+4108	ラブラ[510]	「明香、驚かずに聞いてくれ」	Meika, listen to me.
+4109	ラブラ[510]	「実はな……」	Actually...
+4110	遊太[110]	●「俺は、自分が伊里達遊太であり」	●I explained that I was actually Yuta Iridatsu.
+4111	遊太[110]	●「なぜか突然、何者かによって体を乗っ取られてしまったがため\n　に、魂が弾き出されて幽体離脱をするはめになり」	●I told her that for some reason, my body was suddenly taken over by \nsomeone else, and I became an astral body.
+4112	遊太[110]	●「その結果、いろいろあって、今はラブラの体に取り憑いているの\n　だと明香に伝えた」	●And that now, after a lot of things happened, I was possessing Rabura.
+4113	遊太[110]	●「すると明香は糸のように目を細め……」	●And then Ito's eyes narrowed.
+4114	明香[410]	「あかん、こいつは重症やわ……」	This is not good. She's in bad shape.
+4115	明香[410]	「よっぽど強く頭打ったんやろな……」	She must've hit her head really hard.
+4116	ラブラ[510]	「違う、違うんだ、信じてくれ！」	N-No, please. Believe me.
+4117	明香[410]	「そんなん言われても、信じられるわけないやろが……」	I don't think that's possible.
+4118	明香[410]	「そんな荒唐無稽な話、アホらしくて聞いてられへんわ」	What you're saying is so stupid, I can't believe it.
+4119	ラブラ[510]	「どうして……」	Why...
+4120	ラブラ[510]	「なんでだよ、明香……」	Why, Meika?
+4121	ラブラ[510]	「わかった、もういい」	Fine. Forget it.
+4122	ラブラ[510]	「おまえが信じてくれないなら、｛愛；いと｝のところに行って直接話すまで\n　だ」	If you won't believe me, I'll have to go to Ito and tell her myself.
+4123	ラブラ[510]	「じゃあな」	Bye.
+4124	遊太[110]	「な、なんで……」	Wh-Why...
+4125	チラ之助[810]	「もう、だから言ったのにぃ……」	I told you.
+4126	チラ之助[810]	「タイムリミットら」	Time's up.
+4127	チラ之助[810]	「憑依していられる時間は７分がやっとって言ったら？」	I told you that you can only possess someone for seven minutes, right?
+4128	遊太[110]	「それじゃあもう一度――！」	Okay, I'll do it again!
+4129	チラ之助[810]	「無理なのら」	Impossible.
+4130	チラ之助[810]	「連続して同じ体に取り憑くためにはインターバルが必要なのら」	You need some time to pass before you can possess her again.
+4131	遊太[110]	「インターバルって、どれぐらい……」	About how long?
+4132	チラ之助[810]	「だいたい……１時間ぐらいかな？」	Maybe... an hour or so?
+4133	チラ之助[810]	「ただしインターバルが必要なのは、宿主のほうであって憑依体の\n　ほうではない」	But the person who needs the interval is the host, not the one possessing \nthem.
+4134	チラ之助[810]	「つまり、キサマ自体に連続憑依の制限が課せられてるわけじゃな\n　いってこと」	In other words, there's no restrictions on how many times you can possess \nsomeone.
+4135	チラ之助[810]	「だからぁ、過去にさかのぼっちゃえばいいんらよ」	All you have to do is go back in time.
+4136	チラ之助[810]	「ラブラに取り憑く前の時間に……」	Go back to before you tried to possess Rabura.
+4137	遊太[110]	「そうすれば、ふたたびラブラに憑依することが……？」	Then I can possess Rabura again?
+4138	チラ之助[810]	「うん、できる」	Yup, you can.
+4139	チラ之助[810]	「幽霊や幽体には、時間に関する物理法則は適応されない」	Physical laws involving time don't apply to ghosts and astral bodies.
+4140	チラ之助[810]	「もう何度も何度も言ってるとおりなのら」	I've said this again and again and again.
+4141	遊太[110]	「だけど、おまえはこうも言ってたぞ？」	But you also said this, right?
+4142	遊太[110]	「現在に近い過去のうち、時間的引力の強いポイントにしか飛び移\n　ることはできないって……」	If I'm going somewhere in the recent past, I can only go to points with \na strong temporal attraction.
+4143	チラ之助[810]	「それはキサマの霊力レベルが低かったときの話ら」	That was only when your spirit power level was low.
+4144	チラ之助[810]	「今はそれなりにレベルが上がってるから、ちょっとは融通がきく\n　ようになってる」	Now that your level's gone up a bit, you have more leeway.
+4145	チラ之助[810]	「時間的引力の強いポイントから、ある程度離れたところにもジャ\n　ンプすることができるのらよ」	You can jump to places that are a bit separated from points of strong temporal \nattraction.
+4146	遊太[110]	●「というわけで……」	●And so...
+4147	明香[410]	「ウ、ウチはなにもしとらんで！」	I... I didn't do it!
+4148	明香[410]	「シナモンのビンが勝手に……！」	The cinnamon bottle moved on its own!
+4149	チラ之助[810]	「なにをボケッとしてるのら！」	Why are you spacing out?
+4150	チラ之助[810]	「早く！　早くラブラの体に……！」	Hurry! Hurry up and possess Rabura!
+4151	遊太[110]	「あ、ああ、わかった」	Y-Yeah. Right.
+4152	遊太[110]	「ラブラ、悪いがもう一度、体を貸してもらうぜ」	Rabura, sorry, but lend me your body again.
+4153	明香[410]	「お、おい！　どないしたんや、ラブラ！」	H-Hey, what's wrong, Rabura?!
+4154	明香[410]	「ラブラ！　ラブラ！　しっかりせい！」	Rabura! Rabura
+4155	ラブラ[510]	「ふぅーっ……」	Whew...
+4156	ラブラ[510]	「どうやら、上手くいったみたいだな」	Looks like it worked, huh?
+4157	明香[410]	「……え？」	What?
+4158	ラブラ[510]	「いや、なんでもない、気にしないでくれ」	No, nothing.
+4159	明香[410]	「な、なんやねんな、その言葉づかい……」	Wh-What happened to your voice?
+4160	遊太[110]	●「しまった……」	●Oh no...
+4161	遊太[110]	●「このままだと、もとの｛木阿弥；もくあみ｝だ」	●At this rate, it'll end up just like last time.
+4162	遊太[110]	●「ここはひとまず、ラブラのふりをして……」	●I need to pretend to be Rabura.
+4163	ラブラ[510]	「あら、私としたことがお恥ずかしい、オホホホホホ……」	Oh my, how embarrassing! Ahahaha!
+4164	明香[410]	「だ、大丈夫か……？」	A-Are you okay?
+4165	ラブラ[510]	「大丈夫大丈夫、ぜんっぜん大丈夫なのよ～」	I'm fine! I'm fine! Just fine!
+4166	ラブラ[510]	「それよりも明香、大変なのだわ！」	More importantly, there's big trouble, Meika!
+4167	明香[410]	「あー、ちょっと待った！」	Wait, hold on a second.
+4168	明香[410]	「実はその前に、聞かせてもらいたいことがあんねん」	First, there's something I want to ask you.
+4169	ラブラ[510]	「なんだよ！」	What?
+4170	明香[410]	「え？」	Huh?
+4171	ラブラ[510]	「なにかしら～？」	Whatever could it be?
+4172	明香[410]	「あのな、ラブラが今、ほしいものってなにかなぁ～思て……」	Um, is there anything you want?
+4173	ラブラ[510]	「ほしいもの……？」	Something I want?
+4174	遊太[110]	●「そうか、あの電話の……」	●I see. That was the question she was asked on the phone.
+4175	遊太[110]	●「だが、まともに答えている時間はない」	●But I don't have time to come up with a real answer.
+4176	遊太[110]	●「さっさとこの話題を切り上げて、本題に入らなければ……！」	●I need to get her off this topic to discuss what really matters.
+4177	ラブラ[510]	「私が今ほしいものは……」	What I want right now is...
+4178	【システム】[0]	＠骨壷＠セミの抜け殻＠ショクダイオオコンニャク	＠A cremation urn.＠A cicada husk.＠A corpse flower.
+4179	ラブラ[510]	「『骨壺』よ！」	A cremation urn!
+4180	明香[410]	「『骨壺』……？」	A cremation urn?
+4181	ラブラ[510]	「さあ、次は私の番ね」	Okay, now it's my turn.
+4182	ラブラ[510]	「実は……」	You see...
+4183	みかたん[210]	「ラブラさん！」	Rabura!
+4184	みかたん[210]	「ちょっと聞きたいことがあるんですけど、いいですか！？」	There's something I want to ask you. Do you have a second?
+4185	ラブラ[510]	「あー、もう、なによ！」	Oh, jeez. What do you want?
+4186	みかたん[210]	「ラブラさんの好きな本と音楽を、教えてほしいんです！」	Tell me your favorite book and music!
+4187	遊太[110]	●「チッ、またかよ……！」	●Tch. Again?
+4188	遊太[110]	●「そんなことはどうでもいい！」	●It doesn’t matter!
+4189	遊太[110]	●「適当に答えて、早く本題を……！」	●I need to come up with some quick answer so I can get to the point.
+4190	ラブラ[510]	「私が好きな本と音楽……？」	My favorite book and music?
+4191	ラブラ[510]	「そんなもの、決まってるじゃない！」	You know the answer to that!
+4192	【システム】[0]	＠『ＢＬ』と『デスメタル』＠『聖書』と『きみのパン積みたいよ』＠『大相撲スーパー力士名鑑』と『津軽観光ごり推し記』	＠BL and Death Metal.＠The Bible and “I Wanna Stack Your Buns.”＠Super Sumo Encyclopedia and “Get Yer Butt to Tsugaru.”
+4193	ラブラ[510]	「『セミの抜け殻』よ！」	A cicada husk!
+4194	明香[410]	「『セミの抜け殻』……？」	A cicada husk?
+4195	ラブラ[510]	「『ショクダイオオコンニャク』よ！」	A corpse flower!
+4196	明香[410]	「『ショクダイオオコンニャク』……？」	A corpse flower?
+4197	ラブラ[510]	「『ＢＬ』と『デスメタル』よ！」	BL and Death Metal!
+4198	みかたん[210]	「『ＢＬ』と『デスメタル』……」	BL and Death Metal...
+4199	ラブラ[510]	「さあ、もういいわね」	Okay, enough of that, right?

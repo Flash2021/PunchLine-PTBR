@@ -1,0 +1,200 @@
+10800	チラ之助[811]	「今回のイタゴラは、明香がラブラの部屋にアップルパイとシナモ\n　ンを無事届けたところで中断したよね？」	This Trick Chain failed when Meika successfully delivered the cinnamon \nand apple pie to Rabura's room, right?
+10801	チラ之助[811]	「だったらさ。それを邪魔できたら、結果が変わるんじゃない？」	So if you were to interfere with that process, wouldn't things turn out \ndifferently?
+10802	チラ之助[811]	「たとえば、これまで使ってきたイタズラの定番ネタって、なんら\n　ったっけね？」	Maybe, for example, by using something you've used in a lot of other tricks.
+10803	遊太[111]	「今回は当然｛愛；いと｝の部屋でだな」	This time it's Ito's room, of course. 
+10804	遊太[111]	「いるのは明香とムヒか。ちょっと新鮮だな」	Both Muhi and Meika are here.  That's kind of new.
+10805	チラ之助[811]	「それじゃぁフレッシュな気持ちで頑張るのら」	Time to get started, then!
+10806	明香[411]	「ムヒのやつ、ミルク飲んで満腹になったから眠りおった」	Muhi drank his fill of milk and went to sleep.
+10807	明香[411]	「やっと大人しくなったし、ウチも戻ろか」	He's finally calmed down, so I guess I'll head back.
+10808	明香[411]	「Xパーツへの換装を急がなあかんしな」	I need to get Part X swapped in, too.
+10809	明香[411]	「ま、まあ……時間もあるし……もう少しだけ、ここでゆっくりし\n　ておこかなー」	W-Well... I do have some time. I guess I could stay here a bit.
+10810	明香[411]	「べ、べつにムヒが気になっとるわけやないで……」	I-I'm not curious about Muhi or anything.
+10811	明香[411]	「休憩や休憩。うん……」	I'm just taking a little break. Yeah.
+10812	明香[411]	「ひぃっ！　なんで、これがこんなところに！？」	Wh-What's this doing here?
+10813	明香[411]	「お、おどろかさんといてや……」	Don't scare me like that.
+10814	明香[411]	「うわあっ！　いきなり開いたで？」	It just opened all of a sudden!
+10815	明香[412]	「なんで落ちんねん！　｛愛；いと｝のやつ、積み過ぎやで」	Why did it fall down? Ito's got too much stuff.
+10816	明香[412]	「これでよしっと。｛愛；いと｝には気づかれんやろ」	That'll do it. I don't think Ito will notice.
+10817	遊太[112]	「驚かせるんじゃなくて、怒らせただけみたいだ……」	Looks like I didn't scare her. I just ticked her off.
+10818	明香[412]	「おや？　ＰＣ立ち上がっとるな？」	Huh? The computer's on?
+10819	明香[412]	「｛愛；いと｝のやつ、無駄に電気使いすぎやで」	Ito's wasting electricity.
+10820	明香[411]	「おや？　開いとるな？」	Huh? It's open?
+10821	明香[411]	「開けっ放しにしっとたかな……？」	Did she leave it open?
+10822	明香[411]	「な、なんや、これは……？」	Wh-What?
+10823	明香[411]	「や、やめんか、ムヒ。やめーや！　くすぐったい……！」	S-Stop it, Muhi! Stop it! That tickles!
+10824	明香[411]	「ふぅ……やっと落ち着いて眠ってくれたか」	Whew... He finally calmed down.
+10825	明香[411]	「危うく、殺されるかと思ったで」	I thought I was done for.
+10826	明香[411]	「それにしても妙な現象やったな。この部屋、ポルターガイストと\n　か起きるんか？」	That was weird, though. Is there a poltergeist in this room or something?
+10827	チラ之助[810]	「称号のランクも２階級特進で『｛霊妖波；れい・あやなみ｝』に！」	Your rank's gone up two levels to “Absolute Terror Spirit!”
+10828	遊太[111]	「きっと『プレゼント』を見つけるにも、イタゴラが必要なんだよ\n　な」	I'm gonna need a Trick Chain to find this present, aren't I?
+10829	チラ之助[811]	「そうら」	Yup.
+10830	チラ之助[811]	「キサマの霊力レベルなら、パソコンの操作とか、複雑なこともで\n　きちゃうのら」	With your current spirit power level, you can do complicated things like \nuse computers.
+10831	チラ之助[811]	「｛愛；いと｝のパソコンをいじって、けしからん画像とか、いかがわしい動\n　画を探しちゃうことも……できるらよ？」	You can use Ito's computer to look for all kinds of naughty pictures, too.
+10832	遊太[111]	「やらねーよ」	Not happening!
+10833	明香[411]	「ムヒのやつ、なかなか起きひんな」	Muhi's not waking up.
+10834	明香[411]	「ウチ、いつまでここにおらなあかんのやろ？」	How long am I supposed to stay here?
+10835	明香[411]	「っていうか、もう戻ってもええんちゃうか？」	Wait, I could probably go back, couldn't I?
+10836	明香[411]	「ま、こういうのも、たまにはええか」	I guess this is a nice change of pace, though.
+10837	明香[411]	「ムヒの寝顔……。なんや成木野の小さい頃みたいやな」	Muhi looks kinda like how Narugino used to look when she was asleep.
+10838	明香[411]	「穏やかで。心の底から信頼してるみたいで……」	So peaceful. Like he trusts you from the bottom of his heart.
+10839	明香[411]	「……信頼……か……」	Trust, huh...
+10840	龍之進[5410]	「さあ抜け、虎八、その三本目の刀を！　一戦まじえようではない\n　か！」	Now, Torahachiro, draw your third sword! Let us fight!
+10841	明香[410]	「愛の健全なる成長を妨げるような有害コンテンツは断固として…\n　…」	I can't let her have anything that could damage her healthy mental \ndevelopment...
+10842	ムヒ[911]	「ふぎゃ！？」	Hgyah?!
+10843	ムヒ[911]	「ふぎゃぎゃ！？」	Hgyahgyah?
+10844	明香[411]	「な、なんやムヒ、どうしたんや！？」	Wh-What's wrong, Muhi?
+10845	明香[411]	「大丈夫かムヒ！？」	Are you okay, Muhi?
+10846	明香[411]	「な、なんと！？」	Wh-What?!
+10847	明香[411]	「ひゃーーーっ！」	Aaaah!
+10848	明香[411]	「い、いつつ……！」	Ow...
+10849	明香[411]	「ん？　シンクの下になんかあるな……？」	Huh? There's something under the sink.
+10850	明香[411]	「こ、これは……！！」	Th-This is...
+10851	遊太[112]	「このＰＣから明香にメールを送って、直接伝えてみるか」	I'll try sending a message directly from this computer, I guess.
+10852	遊太[112]	「『プレゼントを、探せ』……と」	“Find the present.” There we go.
+10853	遊太[112]	「送信！」	Send!
+10854	明香[412]	「……そういや、ウチが使ってるメールサーバ、今日メンテナンス\n　やったな」	Come to think of it, all my mail servers are undergoing maintenance right \nnow.
+10855	明香[412]	「早くメンテ終わってくれんと、メール受け取れんで」	I won't be able to get any emails until the maintenance is over.
+10856	遊太[112]	「ここにメッセージを書いて、直接伝えてみるか」	I guess I'll try writing a message to tell her directly.
+10857	遊太[112]	「『プレゼントを――』……」	“Find the present.” There we go.
+10858	遊太[112]	「だめだ……インク切れだ……」	It's no good. I ran out of ink.
+10859	遊太[112]	「でも、これまでの経験則上、こういう直接的な方法はうまくいか\n　ないんだよな」	I've learned from experience that the direct way usually doesn't work.
+10860	遊太[112]	「他の方法を探すか……」	I'll look for another method, I guess.
+10861	ムヒ[911]	「ふぎゅ～……」	Hgyuh...
+10862	明香[411]	「おー……」	O-Ooohh...
+10863	明香[411]	「こ、こんな……」	Th-This is...
+10864	明香[411]	「いかん……ちょっと排熱装置に支障きたしてきたで……！」	Uh-oh. My heat sink is starting to act up.
+10865	明香[411]	「おや？　ムヒはどこいった？」	Huh? Where'd Muhi go?
+10866	明香[411]	「……まあ、ええか。ドアも閉まっとるし、外にはいかんやろ」	Well, whatever. The door's shut, so he can't get outside.
+10867	明香[411]	「そんなことよりも、この破廉恥でかつ少年少女に有害なコンテン\n　ツをきっちりと検閲せんと……」	Anyway, I need to take a closer look at this to make sure it's not even \nmore indecent than I thought.
+10868	明香[411]	「おっ、おー……」	O-Ooohh...
+10869	遊太[111]	「どうやれば、｛愛；いと｝に送られた『プレゼント』を探せたんだ……？」	How could I have gotten her to find the “present” that Ito was sent?
+10870	明香[411]	「はぁ……なんや身体があつなってきたわ」	Wow... My body's getting all hot.
+10871	明香[411]	「火照ってきたっちゅうか、なんや身体の調子が悪いで」	I'm feeling flushed. I don't feel so good at all.
+10872	明香[411]	「ひょっとして、あの亀男に殴られた後遺症で、冷却装置イカれて\n　しもたんか？」	Maybe there's some aftereffects from when Turtle Man hit me?
+10873	明香[411]	「ちょっと開けて見てみよか」	I guess I'll take a look.
+10874	チラ之助[811]	「今回のイタゴラは、明香に蹴り起こされたムヒがまた寝てしまっ\n　たところで中断したよね？」	This Trick Chain failed when Muhi went back to sleep, right?
+10875	チラ之助[811]	「だったらさ。ムヒが寝ないように何かに関心を向けさせれば、結\n　果が変わるんじゃない？」	So wouldn't things change if you gave Muhi something to attract his \nattention?
+10876	チラ之助[811]	「食いしん坊のムヒなら、何か食べ物がいいかもらね。何か匂いの\n　漂ってくるような……」	Muhi loves to eat, so maybe some food would be good. Something you could \nreally smell.
+10877	チラ之助[811]	「今回のイタゴラは、ムヒがキッチンに移動したところで中断した\n　よね？」	This Trick Chain failed when Muhi went to the kitchen, right?
+10878	チラ之助[811]	「だったらさ。そこでムヒが一騒動起こせば、結果が変わるんじゃ\n　ない？」	Then wouldn't things turn out differently if Muhi caused a ruckus there?
+10879	チラ之助[811]	「たとえば、これまで使ってきたイタズラの定番ネタ、また使って\n　みる？」	For example, why not use the thing you used it in all those other tricks?
+10880	遊太[111]	「成木野の部屋か」	Narugino's room, eh?
+10881	遊太[111]	「時間がないから、速攻でやるぞ」	There's not much time. I'll have to do this fast.
+10882	チラ之助[812]	「うむ。モタモタしていると｛愛；いと｝が外に出てしまうから、今回はタイ\n　ムリミットがあるのら」	Yeah, if you're not quick, Ito will leave. So there's a time limit.
+10883	チラ之助[811]	「とはいえ、くれぐれも人類を滅亡させないよう、慌てずに急いで\n　やるのら」	But be careful, so you don't wipe out humanity!
+10884	みかたん[211]	「♪ウンベイジ～ニ、ニョプラサ～ラ～、君に魔法をかけてあげる」	Unbejini Nyprasarah! I'll put a spell on you.
+10885	みかたん[211]	「♪ウンベイジ～ニ、ニョプラク～ラ～、君の魔物を食べてあげる」	Unbejini Nyprakurah! I'll eat your demons for you.
+10886	みかたん[211]	「元気が出るおまじない……今日は全然きかないや」	The magic spell's supposed to make me feel better, but it's not working \ntoday.
+10887	みかたん[211]	「はぁ……どうしたらいいんだろう……」	What am I supposed to do?
+10888	みかたん[216]	「わっ、いぎなりテレビが点いた！」	The TV just turned on!
+10889	みかたん[216]	「壊れてるのかな……」	Is it broken, I reckon?
+10890	みかたん[216]	「きゃっ！　いぎなり動いだ！？」	It just turned on outta nowhere!
+10891	みかたん[216]	「壊れてまった……？」	Is it broke, I reckon?
+10892	みかたん[211]	「あれ？　何か落ちてきた」	Huh? Something fell.
+10893	みかたん[211]	「これでよしっと」	There we go.
+10894	みかたん[211]	「おや？」	Huh?
+10895	みかたん[211]	「なんだったんだろう、これ？」	What was that?
+10896	みかたん[216]	「ひゃっ！　いぎなり動いだ！？」	Aah! It just turned on on its own!
+10897	みかたん[211]	「おかしいな……タイマーにしてたっけな？」	That's strange. Did I have the timer set?
+10898	みかたん[211]	「まあ、いいや。今、それどころじゃないし……」	Well, whatever. I don't have time to think about it now, anyway.
+10899	チラ之助[810]	「『霊力レベル』はひとつアップして、ついにふた桁の『１０』に\n　――」	Your spirit power level went up! It is now 10.
+10900	遊太[111]	「｛愛；いと｝の外出を防ぐためには、またイタゴラが必要なのか？」	Do I need another Trick Chain to stop Ito from leaving?
+10901	チラ之助[811]	「その通りら」	That's right.
+10902	遊太[111]	「くそっ、どうやったらいいんだよ……」	Damn it! What am I supposed to do?
+10903	遊太[111]	「｛愛；いと｝に『外に出るな危険』とか、直接メッセージで伝えられたら楽\n　なんだけど……」	It would be easy if I could just write her a message that says, “Don't go \noutside, it's dangerous!”
+10904	遊太[111]	「｛愛；いと｝の部屋は散らかりすぎていて、メモを書いても埋もれそうだし\n　……」	But Ito's room is such a mess that she probably wouldn't even see it.
+10905	チラ之助[811]	「ねえねえ、遊たん。結露した窓にイタズラ書きしたことない？」	Hey Yutan, did you ever draw anything on a fogged window with your \nfinger?
+10906	チラ之助[811]	「相合い傘書いたりとかー、えっちな言葉を書いたりとかー」	Like stick figures or a dirty joke?
+10907	遊太[111]	「いきなりなんだよ。そんな話、今関係ないだろ」	What? What's that got to do with anything?
+10908	遊太[111]	「……ん？　結露した窓、か……」	Hmm? A fogged-up window, huh?
+10909	チラ之助[812]	「わかってると思うけど、今回のイタゴラはタイムリミットがある\n　から注意ら」	I'm sure you understand this, but there's a time limit for this Trick Chain, \ntoo. Be careful.
+10910	愛[311]	「けじめ、つけなきゃね……」	I need to take responsibility for this, don't I?
+10911	愛[311]	「全部、私のせいなんだから……」	It's all my fault.
+10912	愛[311]	「みんなには、言えないの……」	I can't tell the others.
+10913	愛[311]	「これは私の問題だし、それに……」	This is my problem. And...
+10914	明香[411]	「あかん……やっぱり集中でけへん」	It's no good. I can't concentrate at all.
+10915	明香[411]	「成木野がもっと楽できるように、新兵器『足止メイカー』を作ろ\n　う思っとるのに」	I'm trying to make a Delay-Maker to make Narugino's life easier.
+10916	明香[411]	「おじい？　なんでウチはロボットやのに、すぱっと悩み解決でけ\n　へんねん？」	Grandpa, how come I can't solve problems quickly, even though I'm \na robot?
+10917	遊太[111]	「よし、結露した窓に、｛愛；いと｝に向けたメッセージを……」	Okay, time to write a message to Ito on the fogged-up window.
+10918	遊太[111]	「って、あれ？　窓が……結露してない……！」	Huh? There's no fog on the window!
+10919	遊太[111]	「あっ！　お、俺の姿が……ガラスに映ってる！？」	Wait, I can see myself in the glass!
+10920	チラ之助[811]	「今のキサマの霊力レベルなら、鏡や窓ガラスといった反射物に姿\n　を映せるのらよ」	At your current spirit power level, you can show your reflection in mirrors \nand windowpanes.
+10921	チラ之助[811]	「ただし時間が止まってる間だけの現象で、普通の人間には時間が\n　動き出す間際の、ほんの一瞬しか見えないけどね」	But it only takes place when time has stopped, so normal people will only \nsee you for an instant when time starts moving again.
+10922	チラ之助[811]	「あ、ほら。言ってる間に、そろそろ時間が動き出すらよ」	See? Time's starting to move.
+10923	遊太[111]	「い、いけね……！」	O-Oh no!
+10924	愛[311]	「あれ？　カーテンが開いてる……？」	Huh? The curtains are open?
+10925	愛[311]	「え？　遊太……！？」	Huh? Yuta?!
+10926	愛[311]	「き、きゃぁぁぁぁぁぁぁぁぁぁーーーーーーっ！！！！！」	K-Kyaaah!
+10927	遊太[111]	「よし。あとは、成木野宛てにメールを送信っと」	Okay, now to send a message to Narugino.
+10928	遊太[111]	「よし。あとは、霊像交宛てにＦＡＸを送信っと」	Okay, now to send a fax to the Underworld Graphic Communicator.
+10929	遊太[112]	「……このまま放置すると火事になってしまう気がするな」	This'll probably cause a fire if nobody puts it out.
+10930	遊太[112]	「これはやめよう」	Better not.
+10931	愛[312]	「……あ、落ちてる」	Oh, it fell.
+10932	愛[312]	「不吉な感じ……」	That feels kind of ominous.
+10933	愛[312]	「やっぱり、行くと良くないことが起きるかな……」	I bet if I go, something bad's probably going to happen.
+10934	明香[411]	「｛愛；いと｝か……？　何かあったんか？」	Ito? What's up with her, I wonder?
+10935	明香[411]	「心配やし、ちょっと様子見てくるか」	I'm worried. Maybe I'll go take a look.
+10936	明香[411]	「あ！　霊像交にＦＡＸが届いとるやないか！」	Oh, I've got a fax on the Underworld Graphic Communicator?
+10937	明香[411]	「なになに……『｛愛；いと｝が危ない』……」	What's this say... “Ito's in danger”?
+10938	明香[411]	「な、なんやて！」	Wh-What?
+10939	明香[411]	「――｛愛；いと｝！！」	Ito!
+10940	明香[411]	「｛愛；いと｝！　無事か！？」	Ito, are you okay?
+10941	愛[311]	「な、何……？　どうしたの？」	W-What? What's wrong?
+10942	明香[411]	「何って……。さっき悲鳴あげてたやろ？」	Huh? You were just screaming, right?
+10943	愛[311]	「あ、ああ……あれね。あれは……気にしないで」	Oh, that was... Don't worry about that.
+10944	愛[311]	「たぶん、見間違えっていうか……幻覚を見たんだと思う」	I think I just imagined it. Or maybe it was a hallucination.
+10945	愛[311]	「そんなことより、私、急いで出かけなきゃいけないの」	Anyway, I've gotta go.
+10946	愛[311]	「どいてくれない？」	Can you get out of the way?
+10947	明香[411]	「ほんまか？　ほんまに平気なんか？」	Really? You're really okay?
+10948	愛[311]	「しつこいなあ。大丈夫だって言ってるでしょ」	Leave me alone. I said I'm fine.
+10949	愛[311]	「いいから、そこ、どいて」	Just move.
+10950	明香[411]	「いや、そうはいかん。さっきな、気になるＦＡＸが届いたんや」	Not happening. I just got a fax that really worried me.
+10951	明香[411]	「おまえの身に危険が迫ってるっちゅう内容のメッセージやった」	It says you're in danger.
+10952	愛[311]	「……っ！」	...!
+10953	明香[411]	「その顔、心当たりあるんやな？」	From the look on your face, you know what I'm talking about, huh?
+10954	明香[411]	「待っとれよ！　｛愛；いと｝！」	Just hang in there, Ito!
+10955	明香[411]	「お、おう……」	O-Okay.
+10956	明香[411]	「……行ってしまったか」	She left, huh?
+10957	明香[411]	「ほんまに、大丈夫だったんかな……？」	I wonder if she really was okay.
+10958	愛[311]	「……くっ！」	Tch!
+10959	愛[311]	「どいて！！」	Move!
+10960	明香[411]	「うわっ！」	Uwah!
+10961	みかたん[211]	「……ＦＡＸ？」	A fax?
+10962	明香[411]	「さっき霊像交に届いたんや」	This just arrived on the Underworld Graphic Communicator.
+10963	みかたん[211]	「これって……！」	Is this...
+10964	明香[411]	「――｛愛；いと｝！　行ったらあかん！　｛愛；いと｝ーーーーっ！！！」	Ito! Don't go! Ito!
+10965	明香[411]	「くっ！　こんなとき、成木野がいてくれたら……」	If only Narugino were here...
+10966	明香[411]	「成木野のやつ、どこに行ってんねん……！」	Where is she, anyway?
+10967	遊太[111]	「どうやれば、｛愛；いと｝の外出を防げたんだ……？」	How could I have stopped Ito from leaving?
+10968	遊太[111]	「くそっ！　時間をさかのぼって、やりなおしだ！」	Damn it! I'm going back in time and doing it over!
+10969	遊太[111]	「｛愛；いと｝！　今度こそ、助けてやるからな！」	Ito! This time I'm going to save you for sure!
+10970	チラ之助[811]	「今回のイタゴラは、明香が｛愛；いと｝のピンチに気づけなくて中断したよ\n　ね？」	This Trick Chain failed when Meika didn't realize Ito was in trouble, right?
+10971	チラ之助[811]	「だったらさ。明香に｛愛；いと｝の危機を知らせてあげたら、結\n　果が変わるんじゃない？」	So wouldn't things turn out differently if Meika knew about that?
+10972	チラ之助[811]	「疑り深い明香が、何よりも信じてるもの。心から尊敬してる人の\n　発明品。それって、なんらったっけね？」	Meika doesn't believe in much, but there's one thing she believes in more \nthan anything. What was that again?
+10973	チラ之助[811]	「今回のイタゴラは、明香１人では｛愛；いと｝を足止めできなくて中断した\n　よね？」	This Trick Chain failed when Meika couldn't stop Ito on her own, right?
+10974	チラ之助[811]	「だったらさ。あの場にもう１人いたら、結果が変わるんじゃな\n　い？」	Then wouldn't things turn out differently if someone else was there?
+10975	チラ之助[811]	「たとえば、ヒーローに助けを呼んでみるとか？」	Maybe some kind of superhero?
+10976	遊太[111]	「なあ？　イタゴラを使えば、２人に作戦を伝えることができるん\n　だよな？」	Hey, if I use a Trick Chain, I can tell them the plan, right?
+10977	チラ之助[811]	「言わずもがな、なのら」	You know the answer to that already.
+10978	遊太[111]	「もういろんなイタズラはできるし、２人しかいないし、楽勝だな」	I can do all kinds of tricks now, and there's only two of them, so this \nwill be easy.
+10979	チラ之助[811]	「ただし、今の２人がケンカ中ってことを忘れちゃダメら」	But don't forget, the two of them are fighting right now.
+10980	チラ之助[811]	「気まずくて顔を合わせづらい者同士を連携させるとなると、けっ\n　こう知恵を絞ることになるらよ？」	If you want to bring two people who are feeling awkward around each other \ntogether, you're gonna have to use your head.
+10981	チラ之助[811]	「それに……」	And...
+10982	チラ之助[811]	「ラブラは今、自暴自棄になってて無気力ら」	Rabura's in no mood to do anything right now.
+10983	遊太[111]	「そうか、厄介だな……」	I see. That's gonna be hard.
+10984	チラ之助[812]	「わかってると思うけど、今回のイタゴラにもタイムリミットがあ\n　るから注意ら」	I think you understand this, but there's a time limit on this Trick Chain, too.
+10985	チラ之助[812]	「ちんたらしてると、亀男がやってきてしまうらよ」	If you're not quick, Turtle Man will get here before you're ready.
+10986	明香[411]	「ああ、くそっ。焦ると手元が狂ってまうわ」	Aah, damn it. My hands keep slipping.
+10987	明香[411]	「落ち着かないかんのに、どうしても苛立ってしまう」	I need to calm down, but I just keep getting frustrated.
+10988	明香[411]	「早よう修理を終わらせて、｛愛；いと｝とムヒを探しに行かんと\n　……！」	I need to finish my repairs, then go look for Ito and Muhi.
+10989	明香[411]	「ああっ、ますます腹が立ってきたわ、ラブラのあほんだら！」	Gah! I'm getting even angrier! Stupid Rabura!
+10990	ラブラ[511]	「もう、どうでもいいのよ……」	I just don't care.
+10991	ラブラ[511]	「どうなったっていいの……」	I don't care what happens anymore.
+10992	ラブラ[511]	「でも……」	But...
+10993	ラブラ[511]	「どうせ死ぬにしても、仲直りくらいは、しておきたかったな……」	If I'm going to die anyway, I wish I could've at least made up with her first.
+10994	遊太[111]	「今回も天華博士の名前をまた使わせてもらおう」	I'm going to use Dr. Tenga's name again.
+10995	遊太[111]	「まずは紙にさっきの作戦を書いて……」	First, I'll write that plan out on a sheet of paper.
+10996	遊太[111]	「よしっ！　無事に霊像交宛てに送信できたみたいだ」	Yes! Looks like it went to the Underworld Graphic Communicator okay.
+10997	ラブラ[511]	「あら？　いつの間にかＦＡＸが送信されてるじゃない？」	Huh? Did I send a fax?
+10998	ラブラ[511]	「何かしら？」	What's this?
+10999	ラブラ[511]	「…………え？」	Huh?

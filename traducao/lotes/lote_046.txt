@@ -1,0 +1,200 @@
+9200	寺岡[610]	「そのときぼくは思った」	And then I realized
+9201	寺岡[610]	「きっとふたりは、ぼくのところに戻って来てくれるはず……」	that the two of you would come back to me.
+9202	寺岡[610]	「そしたらもう、ぼくはひとりじゃなくなるんだって……」	And then I wouldn't be alone anymore.
+9203	寺岡[610]	「ずっと一緒にいられるんだって……」	I could be with you forever.
+9204	寺岡[610]	「だから、こうして……」	And that's why...
+9205	みかたん[210]	「ねえぐりちゃん、今度キャッチボールしようよ」	Hey, Guri. Let's play catch soon.
+9206	寺岡[610]	「……え？」	Huh?
+9207	みかたん[210]	「私ね、上手くなったんだよ、キャッチボール」	I've gotten a lot better at catch.
+9208	みかたん[210]	「ぐりちゃんにも見てもらいたいなぁ～」	I want to show you, Guri.
+9209	みかたん[210]	「ほら、あの桜の木の下でさ、ミケも一緒に……！」	Maybe under that cherry blossom tree, with Callie!
+9210	寺岡[610]	「ミケはもう、この世には……」	Callie is gone.
+9211	みかたん[210]	「あれ？　おかしいなぁ～」	Huh? That's strange.
+9212	みかたん[210]	「ぐりちゃん、猫には９つの命があるって言ってたじゃん」	Guri, you said that cats have nine lives.
+9213	みかたん[210]	「だからきっと、いつかまた、どこかで会えるって……」	And that we'd see him again someday.
+9214	寺岡[610]	「ちよ子……」	Chiyoko...
+9215	みかたん[210]	「夏になったらノコをつかまえてぇ～」	We can catch bugs in summer,
+9216	みかたん[210]	「秋になったら、どんぐり姫の劇、やるの」	and in fall, we can do the Acorn Princess play.
+9217	みかたん[210]	「ぐりちゃんは魔女の役、私はどんぐり姫で、パインは家来」	You'll be the witch, I'll be the princess, and Pine will be my servant.
+9218	みかたん[210]	「『ガラガラガラ……ただいまんどりるー！』」	Clatter-clatter-clatter! I'm backety-back!
+9219	みかたん[210]	「『おかえりんどばーぐ！』ってさ」	Welcome backety-back!
+9220	みかたん[210]	「やろうよ、ね……？」	Let's do it again, okay?
+9221	みかたん[210]	「一緒にやろう？　どんぐり姫」	Let's do the Princess Acorn play.
+9222	寺岡[610]	「やめろ……！　やめてくれ……！」	Stop it! Stop!
+9223	みかたん[210]	「私、ずっと会いたかったんだよ、ぐりちゃんに……」	I missed you so much, Guri.
+9224	みかたん[210]	「会ったらさ、一緒にお買い物とかして、ケーキ食べて……」	Once I met you, I wanted to go shopping together, or go eat cake.
+9225	みかたん[210]	「どこのお店にしようかなって、悩んだりして……」	I kept thinking about what places we should go to.
+9226	みかたん[210]	「なのに……なのに……」	But... But...
+9227	みかたん[210]	「こんなのってないよ……！」	You can't do this!
+9228	みかたん[210]	「こんなふうに会いたくなかった……！」	This isn't how I wanted to see you again!
+9229	寺岡[610]	「わかった……」	I understand.
+9230	寺岡[610]	「ＶＲ１が落ちて来るまで、あと２日ある……」	There's two days until VR-1 hits.
+9231	寺岡[610]	「そのあいだに、もう一度よく考えてみてほしい……」	Think about it again, in the time you still have.
+9232	みかたん[210]	「待って、ぐりちゃん……！」	Wait, Guri!
+9233	みかたん[210]	「ぐりちゃん……」	Guri...
+9234	みかたん[210]	「ねえパイン、なんでだろう……？」	Hey, Pine, what's wrong?
+9235	みかたん[210]	「おまじない、全然効かないんだ……」	This spell isn't working at all.
+9236	みかたん[210]	「どうしてかなぁ……？」	Why?
+9237	みかたん[210]	「教えてよ、パイン……」	Tell me, Pine.
+9238	みかたん[210]	「Ｗってなんなの……？」	What's a W?
+9239	遊太[110]	「おまえはなにも、気にする必要はない……」	You don't have to worry about a thing!
+9240	みかたん[210]	「気にしないわけにはいかないんだよ！」	You know I can't do that!
+9241	みかたん[210]	「だって私は――ヒーローだから！」	I'm a hero!
+9242	みかたん[210]	「人類を救うのが、私の使命だから！」	Saving humanity is my job!
+9243	みかたん[210]	「なのに……ダメなの……」	But... it's no good.
+9244	みかたん[210]	「ヒーローなのに……怖くて……」	I'm a hero... but I'm scared.
+9245	みかたん[210]	「怖くて怖くて仕方がないんだ！」	I'm too scared to do anything!
+9246	みかたん[210]	「ねえ、私、どうすればいいの……？」	What should I do?
+9247	みかたん[210]	「ぐりちゃんのこととか、体のこととか……」	Guri, my body...
+9248	みかたん[210]	「もういろんなことがぐちゃぐちゃになっててわからないんだよ…\n　…！」	So much is going on that I just don't know anymore!
+9249	遊太[110]	●「俺は……」	●I...
+9250	【システム】[0]	＠すべての人類を守る！＠すべての希望を捨てる	＠I'll protect all of humanity!＠I'll give up all hope.
+9251	遊太[110]	●「すべての希望を捨てることにした……」	●I decide to give up all hope.
+9252	遊太[110]	●「いや、そんなもの、｛端；はな｝から持ってはいなかった」	●No, I never had any hope to begin with.
+9253	遊太[110]	●「昨日ハッキングが成功してしまったとわかった瞬間に、俺の希望\n●　は無残に打ち砕かれたのだ」	●My hopes had been dashed yesterday, the moment the hacking succeeded.
+9254	遊太[110]	●「もうどうすることもできない……」	●There was nothing left for me to do.
+9255	遊太[110]	●「どうすることも……どうすることも……」	●Nothing... Nothing at all.
+9256	遊太[110]	●「ただひとつ、一縷の望みがあるとすれば、次の遊太にしっかりと\n●　バトンを託すこと――それしかなかった」	●If I had one hope, it was to pass the baton on to the next Yuta.
+9257	遊太[110]	●「だから俺は、そのお膳立てを整えるために、その後の歴史をでき\n●　る限り忠実に再現していき、そして……」	●So I did everything I could to recreate history after that, and then...
+9258	遊太[110]	「ごめん、ちよ子……」	I'm sorry, Chiyoko.
+9259	遊太[110]	「俺は間違ってた……」	I was wrong.
+9260	遊太[110]	「なにもかも、あきらめようとしてたんだ……」	I was about to give up on everything.
+9261	遊太[110]	「もうどうにもならないって、思ってた……」	I thought there was nothing left that I could do.
+9262	遊太[110]	「だけど、違うんだ、そうじゃないんだ……」	But I was wrong.  
+9263	遊太[110]	「この世の中に、どうにもならないことなんてないんだよ！」	There's nothing in the world that you just have to accept!
+9264	遊太[110]	「ピアノ線は１本しかない……？」	There's only one tightrope?
+9265	遊太[110]	「そこから落ちたら終わり……？」	If you fall off that, it's finished?
+9266	遊太[110]	「冗談じゃない！！！」	Hell no!
+9267	遊太[110]	「だったら俺が２本目を作ってやる！！！」	Then I'll make a second one!
+9268	遊太[110]	「新たな歴史を切り｛拓；ひら｝いてみせる！！！」	I'll open the path to a new future!
+9269	遊太[110]	「ちよ子、決しておまえを死なせたりなんてしない！」	Chiyoko, I won't let you die!
+9270	遊太[110]	「俺が必ずおまえを守ってやる！」	I'll protect you, no matter what!
+9271	遊太[110]	「ラブラも、明香も、｛愛；いと｝も、ムヒも、他の７０億の人間も！　全員\n　だ！」	Rabura, Meika, Ito, Muhi, and all seven billion people, too... I'll protect \nthem all!
+9272	遊太[110]	「すべての人類を――この俺が守る！！！」	I'll protect all of humanity!
+9273	みかたん[210]	「ありがとう、パイン……」	Thank you, Pine.
+9274	遊太[110]	「明香、ちょっといいか……？」	Meika, you got a second?
+9275	遊太[110]	「話があるんだ……」	I need to talk to you.
+9276	明香[410]	「なんやねん……？」	What is it?
+9277	グリーゼ[710]	「彼女の腕をもってすれば、世界中のＩＣＢＭ――大陸間弾道ミサ\n　イルを発射することだって不可能ではないだろう」	With her skills, she would be able to launch all the ICBMs, intercontinental \nballistic missiles, in the world.
+9278	遊太[110]	「パンプキンチェア――」	Pumpkin Chair...
+9279	遊太[110]	「人類を救うために、おまえの力を貸してもらいたい」	I need your help to save humanity.
+9280	遊太[110]	「これは、宮沢賢治としての……頼みだ」	I'm asking you... as Kenji Miyazawa.
+9281	【システム】[0]	最終決戦マデ アト...２日	Time Until Humanity Is Destroyed... 2 Days.
+9282	明香[410]	「なあ、そろそろ眠ったほうがええんちゃうか？」	Hey, shouldn't you get some sleep?
+9283	明香[410]	「泥人形みたいな顔になっとるで？」	Your face looks like a bad clay sculpture of you.
+9284	遊太[110]	「ああ、｛一昨日；おととい｝の夜も寝てないからな……」	Yeah, I didn't get any sleep the night before last, either.
+9285	明香[410]	「明日は大事な決戦の日や」	Tomorrow's the big day.
+9286	明香[410]	「その前に倒れられたら困る」	I can't have you collapsing before then.
+9287	明香[410]	「しばらく休め」	Get some rest.
+9288	遊太[110]	「わかった……」	Okay...
+9289	遊太[110]	「あ、ちょっと待ってくれ、明香」	Oh, wait, Meika.
+9290	遊太[110]	「最後にひとつだけ、聞きたいことが……」	There's one last thing I wanted to ask you.
+9291	遊太[110]	「ゆうべ、俺はひと晩かけて、おまえにすべてを打ち明けた」	Last night, I spent the whole night telling you everything.
+9292	遊太[110]	「幽体離脱のこと、最初の１１日間になにがあったのか……」	About my out of body experience, and the first eleven days...
+9293	遊太[110]	「友田、壺内、蘭堂、ぐり子、あいつらから聞いた話も全部……」	About Tomoda, Tsubouchi, Random, Guriko, and everything they told me.
+9294	遊太[110]	「なんで、信じてくれたんだ……？」	Why'd you believe me?
+9295	明香[410]	「ふむ、理由は３つある」	Hmm. There are three reasons.
+9296	明香[410]	「まず１つめ――」	First.
+9297	明香[410]	「ゆうべ、おまえから話を聞いたときに、いったんウチの部屋に戻\n　って、ＡＦＳｐａＣのサーバに再侵入したやろ？」	Last night, while I was talking to you, I went back to my room and hacked \nback into the AFSpaC server, remember?
+9298	明香[410]	「ほんで、いろいろと調べてみたら、すべておまえが言うたとおり\n　やった」	And I looked around and saw that everything you said was true.
+9299	明香[410]	「サーバの中には確かに、軍事衛星から核ミサイルが発射されたと\n　いう記録がしっかりと残っとったし」	Sure enough, there were records on the server that the missiles had been \nlaunched.
+9300	明香[410]	「現在進行形で、放たれた核弾頭も追跡されとった」	The missiles were also being tracked in real time.
+9301	明香[410]	「その行く手にあったのは――小惑星ＶＲ１」	Their target was asteroid VR-1.
+9302	明香[410]	「って、こんなこと、おまえに説明するまでもないな」	But I don't need to tell you this.
+9303	明香[410]	「おまえはあんとき、ウチのすぐ隣におったんやから……」	You were right next to me at the time.
+9304	明香[410]	「とにかくこれが１つめの理由や」	Anyway, that's reason one.
+9305	明香[410]	「次――２つめ」	Next, the second reason.
+9306	明香[410]	「おまえはウチしか知りえないようなことをぎょうさん知っとった」	You knew about lots of things that only I should know.
+9307	明香[410]	「それこそ、数え上げたらキリがないぐらいにぎょうさん……」	Too many to count, really.
+9308	明香[410]	「フェイスメイカーや、ラブメイカー、Ｘパーツのこと……」	The Face-Maker. The Love-Maker. Part X.
+9309	明香[410]	「おじいとの想い出の話……」	My memories of Grandpa...
+9310	明香[410]	「まだ誰にも話したことがない成木野との過去のこと……」	My past with Narugino, which I hadn't told anybody about.
+9311	明香[410]	「そんなことまでズバリと言い当てられたら、信じざるをえんやろ」	After hearing all that, I had no choice but to believe.
+9312	明香[410]	「で、最後、３つめは――」	And lastly...
+9313	明香[410]	「これがなんで理由になるのかは、もう言うたはず……」	I already told you why this is a good reason.
+9314	明香[410]	「明日の作戦に向けて、いろいろと準備せなあかんからな」	I have to get ready for the mission tomorrow.
+9315	明香[410]	「ん……？」	Hmm?
+9316	遊太[110]	「ありがとう」	Thanks.
+9317	明香[410]	「お礼なんてすな」	Don't thank me.
+9318	明香[410]	「今回の件は、ウチが撒いた種でもあるんや」	This whole thing is my fault.
+9319	明香[410]	「そうである以上、きっちりと刈り取りはさせてもらう」	And so I need to fix it.
+9320	明香[410]	「せやないと、偉大なるアシモフ先生に申し訳が立たんさかいな」	Otherwise, how am I going to face the great Dr. Asimov?
+9321	明香[410]	「これはロボットとしての――ウチの｛矜持；きょうじ｝や」	This is for my pride as a robot.
+9322	明香[410]	「では、これより作戦概要の再確認を行なう」	All right, let's go over the plan one more time.
+9323	明香[410]	「作戦名は『ピースメイカー作戦』」	The operation's name is Operation Peace-Maker.
+9324	明香[410]	「現在、地球に向かって接近中の小惑星ＶＲ１を撃破し」	The primary goal of this mission is to destroy Asteroid VR-1 before it \nhits Earth,
+9325	明香[410]	「最高にハッピーでピースフルな未来をもたらすことが、本作戦の\n　主な目的となる」	and bring about the happiest, most peaceful future.
+9326	明香[410]	「次に、作戦の具体的な内容について説明する」	I will now explain the primary mission parameters.
+9327	明香[410]	「現在世界には、核弾頭を搭載したＩＣＢＭ、およびＳＬＢＭが数\n　多く作戦配備されている」	There are presently a great number of ICBM and SLBMs loaded with \nnuclear missiles throughout the world.
+9328	明香[410]	「ＩＣＢＭとは大陸間弾道ミサイルのこと、ＳＬＢＭとは潜水艦発\n　射弾道ミサイルのことで、両者を合わせた総数は約１８００基」	An ICBM is an intercontinental ballistic missile, and an SLBM is a submarine \nlaunched ballistic missile. In total, there are 1,800 of them.
+9329	明香[410]	「それらに搭載された核弾頭の合計数は、およそ３６００発と見積\n　もられている」	The total number of nuclear warheads loaded aboard these missiles is \nestimated at 3,600.
+9330	明香[410]	「これらは作戦配備されているもの、すなわち、すぐにでも発射可\n　能な状態として準備されている核弾頭の数だ」	These weapons are at operational readiness, which means they can be \nlaunched immediately.
+9331	明香[410]	「今回我々は、これら３６００発の核弾頭をすべて――」	We will take all of these missiles,
+9332	明香[410]	「小惑星ＶＲ１にたたき込む」	and smash them into VR-1.
+9333	明香[410]	「これが、本作戦の作戦目標となる」	This is the primary goal of this mission.
+9334	明香[410]	「ところで宮沢伍長……」	By the way, Corporal Miyazawa...
+9335	遊太[110]	「伍長……？」	Corporal?
+9336	明香[410]	「キサマ、自分の階級も忘れたのか！」	Have you forgotten your rank?
+9337	遊太[110]	●「そ、そうか、俺は伍長という設定なのか……」	●Th-That's right. I'm supposed to be a corporal.
+9338	明香[410]	「キサマが作戦内容をしっかりと把握しているかどうか確かめてや\n　る」	Let's see how well you understand the mission.
+9339	明香[410]	「これからいくつか質問をするから、答えてみろ」	I'm going to ask you a series of questions. Answer them.
+9340	明香[410]	「まずはＩＣＢＭやＳＬＢＭについてだが、これらを宇宙空間まで\n　飛ばすことは可能か？」	First, the ICBMs and SLBMs. Are these capable of going into space?
+9341	遊太[110]	「はい、可能であります」	Yes, they are.
+9342	遊太[110]	「そもそも大陸間弾道弾とは、一度宇宙空間まで飛翔してから、再\n　度大気圏へと突入し、標的に向かって降下する兵器のことです」	IBCMs are designed to go into space, and then re-enter the atmosphere \nbefore descending on their target.
+9343	遊太[110]	「基本的な構造は、人工衛星などを打ち上げるロケットと変わりあ\n　りません」	Their basic design is identical to the rockets used to launch satellites.
+9344	明香[410]	「ならば、今すぐ発射すればよいではないか」	Then couldn't we launch them now?
+9345	明香[410]	「小惑星を撃破するタイミングは、早ければ早いに越したことはな\n　いはずだ」	If we want to destroy the asteroid, the sooner, the better.
+9346	遊太[110]	「確かにおっしゃるとおりでありますが、今すぐミサイルを発射し\n　てもＶＲ１に命中させることはできません」	That's true, but if we launch the missiles now, they won't hit VR1.
+9347	遊太[110]	「ＩＣＢＭやＳＬＢＭは、第２宇宙速度を超えることができないか\n　らです」	ICBMs and SLBMs can't go faster than second cosmic velocity.
+9348	明香[410]	「第２宇宙速度とは？」	And what's second cosmic velocity?
+9349	遊太[110]	「地球の重力を振り切るのに必要な速度――秒速にして、およそ１\n　１．２ｋｍの速さのことです」	It's the speed needed to escape the Earth's gravity well, approximately \n11.2 kilometers a second.
+9350	遊太[110]	「さらに補足させて頂きますと、これらのミサイルは第１宇宙速度\n　――秒速約７．９ｋｍという速さも超えることはできません」	In addition, these missiles cannot exceed first cosmic velocity, which \nis 7.9 kilometers a second.
+9351	遊太[110]	「第１宇宙速度とは、人工衛星などが地球のまわりをぐるぐると周\n　回するに必要な速度のことです」	First cosmic velocity is the speed needed for satellites and things to orbit \naround the Earth.
+9352	明香[410]	「つまりミサイルは、宇宙空間へと射出することはできるが、いず\n　れ地球に向かって落ちて来てしまうということだな？」	In other words, the missiles can be shot into space, but eventually they'll \nfall back down to Earth, right?
+9353	遊太[110]	「そのとおりであります」	That's correct.
+9354	明香[410]	「ではどうすればいい？」	So what do we do?
+9355	遊太[110]	「小惑星ＶＲ１を、ギリギリまで引き寄せてから撃破する以外に方\n　法はありません」	The only way is to let VR-1 get as close as possible.
+9356	明香[410]	「そのギリギリとは？」	And how close is that?
+9357	遊太[110]	「高度１２００ｋｍの宇宙空間のことです」	An altitude of 1,200 kilometers.
+9358	明香[410]	「それがギリギリなのか？」	Is that close?
+9359	遊太[110]	「宇宙的な尺度で考えれば、かなりの近距離と言えます」	In terms of astronomical measurements, it's very close.
+9360	遊太[110]	「顔面に向かって飛んで来た弾丸を、鼻先３ｃｍのところで撃ち落\n　とすようなものです」	It's like shooting down a bullet heading for your face three centimeters \nbefore it hits your nose.
+9361	明香[410]	「勝算は？」	Is it possible?
+9362	遊太[110]	「もちろんあります」	Of course!
+9363	遊太[110]	「我々には、神レベルの天才プログラマー、パンプキンチェア少尉\n　がついておりますので……」	We have Ensign Pumpkin Chair, the genius programmer.
+9364	明香[410]	「バカもん！」	Idiot!
+9365	明香[410]	「上官の階級を間違えるとは何事か！」	How could you get your superior officer's rank wrong?
+9366	遊太[110]	「えーと、なんでしたっけ……？」	Um... what was it again?
+9367	明香[410]	「ふんっ、大佐に決まっておろうが……」	Hmph. Colonel, of course.
+9368	遊太[110]	「大佐……」	Colonel...
+9369	遊太[110]	「（チッ、自分だけめちゃめちゃ偉い設定にしやがって……）」	(Tch. She picked a really high rank for herself.)
+9370	明香[410]	「なにか言ったか？」	Did you say something?
+9371	遊太[110]	「いえ、なにも……」	No, nothing.
+9372	遊太[110]	「とにかく、大佐の神がかり的な計算能力とプログラミングスキル\n　をもってすれば」	Anyway, with your godlike calculating abilities and programming skills,
+9373	遊太[110]	「３６００発の核弾頭を、すべて高度１２００ｋｍの一点へと集結\n　させ、いっせいに起爆させることが可能です」	it's possible to bring all 3,600 nuclear missiles to a point 1,200 kilometers \nabove the Earth and detonate them all at once.
+9374	遊太[110]	「ちょうどそれと同じタイミングで、小惑星ＶＲ１がその地点に到\n　達――」	VR-1 will reach them at the exact same time...
+9375	遊太[110]	「猛烈な電磁波や粒子線を浴びたＶＲ１は」	And be bathed in an incredible amount of particle rays and EM waves.
+9376	遊太[110]	「局所的な｛相転移；そうてんい｝から内部崩壊を起こし、その場で木っ端微塵に砕\n　け散ることになります」	It will then undergo a series of localized phase changes and shatter into \npieces right there.
+9377	遊太[110]	「目標撃破の予定時刻は【｛明日；みょうにち｝――｛２３；フタサン｝：｛５０；ゴーマル｝】」	The target will be destroyed at 11:50 PM tomorrow.
+9378	遊太[110]	「これをもって、本作戦の任務はすべて完了となります」	This will conclude the operation.
+9379	明香[410]	「ふむ、上出来や」	Hmph. Well done.
+9380	明香[410]	「正直そこまで頭にたたき込んどるとは思わんかったわ」	I didn't think you'd gotten all that into your head, honestly.
+9381	遊太[110]	「すべて大佐のおかげです」	It's all thanks to you, Colonel.
+9382	明香[410]	「もうロールプレイはええて……」	Enough with the role playing.
+9383	明香[410]	「せやけどひとつだけ、今の話ん中で足りないもんがあった」	But there's one thing you missed out on.
+9384	明香[410]	「ピースメイカー作戦を遂行する上で、最も重要な任務……」	The most important job in making Operation Peace-Maker a success.
+9385	遊太[110]	「この古来館を、守り抜くことだな……？」	Protecting Korai House, right?
+9386	明香[410]	「ＶＲ１の撃破に使用するミサイルは世界中に拡散しとる」	The missiles we need to destroy VR-1 are scattered all over the world.
+9387	明香[410]	「それらを一箇所に集めて同時に爆発させるには、発射のタイミン\n　グをそれぞれ別々に設定する必要がある」	I need to set the launch time for each of them individually if I want them \nto all reach the same point at once.
+9388	明香[410]	「最初の１基目を撃ち始めるのは明日の２２時１０分、最後の１基\n　を撃ち終わるのは２３時４０分」	I'll be launching the first one tomorrow at 10:10 PM, then the last one \nwill be off by 11:40 PM.
+9389	明香[410]	「その９０分のあいだに、ウチは世界各国の軍や潜水艦のサーバに\n　ハッキングを仕掛け」	I'll be hacking the servers of militaries and submarines all over the world \nduring those ninety minutes.
+9390	明香[410]	「平均して３秒に１基のペースで、次々とミサイルを発射していか\n　なあかん」	I'll need to be firing about one missile every three seconds.
+9391	明香[410]	「このときに侵入の痕跡を消し去るのは容易ではない」	It would be hard to cover my tracks.
+9392	明香[410]	「時間がないさかい、そこまでしとる余裕はないんや」	I'm just not going to have the time.
+9393	明香[410]	「おそらく最初の発射から３０分もすれば、警察の連中が大挙して\n　押し寄せて来ることになるやろう」	The police will probably be here en masse thirty minutes after the first \nlaunch.
+9394	明香[410]	「残りは６０分――」	For the remaining sixty minutes...
+9395	明香[410]	「この６０分間を、どうにかして無事に切り抜けないとあかん」	For those sixty minutes, I need you to protect me.
+9396	明香[410]	「警察の突入を防ぎ、なんとしてでもハッキングを継続せな……」	Keep the police out, and make sure I can keep hack—
+9397	遊太[110]	「大丈夫だ、任せとけ！」	It'll be fine! Leave it to me!
+9398	遊太[110]	「俺が必ずひとりで食い止めてみせる！」	I'll stop them all on my own!
+9399	遊太[110]	「成木野の力は、借りられないからな……」	I'm not letting Narugino help me.

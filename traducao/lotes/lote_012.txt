@@ -1,0 +1,200 @@
+2400	アオイ[1410]	「これで３度目だなぁ、Ｑ－ｍａｙ会の人質事件！」	This is the third time them Qmay fellas have taken hostages!
+2401	みかたん[215]	「んだね」	Yup.
+2402	アオイ[1410]	「今回もストレンジジュースの大活躍で、事件は無事に解決！」	An’ once again, Strange Juice saved the day!
+2403	アオイ[1410]	「ほんと、かっこいいよねぇ～ストレンジジュースって！」	Dang, that Strange Juice is so cool!
+2404	みかたん[215]	「いやぁ～、それほどでもねぇし……」	Naw, I ain't that cool.
+2405	アオイ[1410]	「……え？」	Huh?
+2406	みかたん[215]	「あ、ああ、えーと、そんなに、かっこいいがなぁど思って……」	Oh, uh... I mean, I don't rightly know if she's that cool.
+2407	アオイ[1410]	「かっこいいし！　かっこいいに決まってらし！」	She sure is cool! Of course she's cool!
+2408	アオイ[1410]	「みかたん、テレビ、見でねの？」	Mikatan, ain't you been watchin’ TV?
+2409	みかたん[215]	「ん、んだね、あんまし……」	Hmm... N-Nah, not really.
+2410	みかたん[215]	「最近は舞台の稽古で忙しくて……」	I've been so busy practicin’ for the musical lately.
+2411	アオイ[1410]	「んだば、教団の本部に、警察の強制捜査が入ったのも知らね？」	Then you don't know ‘bout how the cops raided the Qmay HQ?
+2412	みかたん[215]	「それはさすがに知ってらよ」	Now, I know that!
+2413	みかたん[215]	「おとどいのこどだべ？」	It was a coupla days ago, right?
+2414	みかたん[215]	「だばって、信者が全員捕まったわげじゃねいんだいね？」	But it ain’t like all of ‘em got arrested, right?
+2415	みかたん[215]	「実行部隊っていうの？」	There's them... enforcers, I think?
+2416	みかたん[215]	「そういう｛人；ひど｝だぢがまだまだいっぺいで、都内のあちこちで潜伏続\n　げでらとが……」	There's still a bunch of ‘em lurkin’ round the city.
+2417	アオイ[1410]	「したばって、時間の問題だど思う」	Aw, it's just a matter of time.
+2418	アオイ[1410]	「きっとストジューが、みんなまどめでやっつけでけるって！」	Ol’ SJ is gonna get ‘em all!
+2419	みかたん[215]	「そった簡単にいぐがなぁ……」	I don't know if it'd be all that easy.
+2420	みかたん[215]	「どっか１箇所に｛固；かだ｝まってけだら、ストジューが出動して一網打尽\n　にってごどもでぎるど思うんだばって」	If they was all in one place, SJ could just show up an’ beat ‘em all up.
+2421	みかたん[215]	「バラバラさ散らばってらんだば、どすこども……」	But if they get all split up, I dunno what she could do.
+2422	アオイ[1410]	「んだがなぁ……？」	Yeah?
+2423	アオイ[1410]	「とごろで声明の動画は見だ？」	By the way, did you see that video they made?
+2424	みかたん[215]	「ああ、うん、わんつかだげ」	Yeah, just a little.
+2425	アオイ[1410]	「あれってほんとなんずな……？」	Is it true?
+2426	アオイ[1410]	「小惑星ＶＲ１が落ぢで来るってやづ」	Is that VR-1 thing gonna hit Earth?
+2427	みかたん[215]	「まさがぁ、ほんとなわけねぇし！」	No way. Of course it ain’t!
+2428	みかたん[215]	「官房長官もわざわざ会見まで開いで否定したったし、ＮＡＳＡの\n　人も｛絶対；ぜってぇ｝にありえねって……」	The Chief Cabinet Secretary said it wasn’t durin' his press conference, \nan’ people from NASA said it weren’t possible.
+2429	アオイ[1410]	「だよねぇ～」	I guess that’s right.
+2430	アオイ[1410]	「あんなの信じでまる人いるんず？」	Are there any people who believe it?
+2431	みかたん[215]	「一部の人はデモみてなこと、してるみてぇだばって、ほとんどの\n　人は相手にしてねぇんでね？」	I guess some people are protestin’, but most people ain’t concerned ‘bout \nit.
+2432	みかたん[215]	「｛少；すぐ｝なくとも、こっちはいつも通りだよ」	Nothin's changed here, at least.
+2433	みかたん[215]	「パニックとがさはなってねぇ」	Ain’t no panic or anything.
+2434	アオイ[1410]	「そっか、安心したじゃぁ」	I see. Glad to hear that.
+2435	アオイ[1410]	「来年の『パンチパーマとちらし寿司』――観られねぐなったら困\n　るもん！」	I don't want anythin’ stoppin’ me from seein’ Punch Perms and Chirashi \nSushi next year!
+2436	みかたん[215]	「あはは、ありがとう」	Haha! Thanks!
+2437	アオイ[1410]	「あ、わり、なんが、おっかぁ呼んでら」	Oh, sorry. Momma's callin’ me.
+2438	みかたん[215]	「うん、わがった、んじゃねぇ」	Yeah, okay. Bye.
+2439	アオイ[1410]	「へばねぇ」	Talk to you later.
+2440	みかたん[215]	「それにしても、ラブラさん、遅ぇなぁ……」	Man, Rabura's taking her time.
+2441	みかたん[215]	「出動がら戻って来ても、まだ帰って来てねなんて……」	I got back, and she's still not here.
+2442	みかたん[215]	「パーティ、もうとっくに始まってらもんだと思ったったばって…\n　…」	I thought the party would've started a long time ago.
+2443	みかたん[215]	「ほんと、なにしてるんだべ……？」	What's she doin’?
+2444	愛[310]	「昨日のメール……なんだったんだろう……？」	What was that message I got yesterday?
+2445	愛[310]	「誰かのイタズラ……？」	Somebody's idea of a prank?
+2446	愛[310]	「だよね……そうに決まってる……」	Yeah... It has to be.
+2447	愛[310]	「でも、それじゃあ、あの動画は……？」	But then what about that video?
+2448	愛[310]	「だってあの動画は……」	I mean, that video was...
+2449	少年Ａ[5010]	「あ、あの、ストレンジジュースさん、サインしてください！」	Um, Strange Juice, can I have your autograph?
+2450	少年Ａ[5010]	「ぼく、ストレンジジュースさんの大ファンなんです！」	I'm a huge fan!
+2451	ストレンジジュース[220]	「ああ、いいとも」	Yes, of course.
+2452	ストレンジジュース[225]	「わぃっ……なしてよりによって……」	Wah... Of all the things...
+2453	ストレンジジュース[225]	「めいわぐだばって、｛他；ほが｝にペン持ってねんず？」	Sorry, sugar, but do you got another pen handy?
+2454	少年Ａ[5010]	「……え？」	Huh?
+2455	ストレンジジュース[220]	「ああ、すまない……」	Oh, uh, I'm sorry.
+2456	ストレンジジュース[220]	「このペンではなくて、他にペンは持っていないかと……」	Do you have another pen besides this one?
+2457	少年Ａ[5010]	「えーと、これだけしか……」	No, this is the only one.
+2458	ストレンジジュース[220]	「そ、そうか……」	I... s-see.
+2459	ストレンジジュース[220]	「なに！？　サンタクロースが改宗のために高野山に向かっただと\n　！？」	What's that?! Santa Claus has converted to Buddhism and is heading for \na Zen monastery?!
+2460	ストレンジジュース[220]	「わかった、すぐに行く！」	Got it! I'm on my way!
+2461	ストレンジジュース[220]	「……というわけだ、少年」	So sorry, kiddo!
+2462	ストレンジジュース[220]	「悪いが、サインはまた今度な」	I'll have to give you an autograph some other time.
+2463	少年Ａ[5010]	「えー、そんなぁ……」	What? But...
+2464	ストレンジジュース[220]	「では、さらばだ！」	Farewell!
+2465	愛[310]	「亀……？」	A turtle?
+2466	遊太[110]	●「結界の力は依然として衰えることなく、部屋全体を包み込むよう\n　に効き続けている」	●The barrier's as strong as ever, and it covers the whole room.
+2467	遊太[110]	●「一体寺岡はこの部屋に閉じこもってなにをしているというのだろ\n　う？」	●What's Teraoka doing inside?
+2468	遊太[110]	●「いや、待て……」	●No, wait.
+2469	遊太[110]	●「本当に寺岡はずっとこの中に閉じこもったままなのか……？」	●Was Teraoka really inside the whole time?
+2470	遊太[110]	●「もしかして、俺が意識を失っているあいだに外に出てるんじゃ…\n　…」	●Maybe he's been going outside when I'm unconscious?
+2471	遊太[110]	●「もしもそうだとしたら――最悪だ」	●If that's what's going on... that's awful.
+2472	遊太[110]	●「俺の肉体が、俺の意志とは無関係に、外で勝手に行動してるなん\n　て……」	●My body's out there doing things, and I have no control over it.
+2473	遊太[110]	●「なにか妙なことをしていなければいいのだが……」	●I hope he's not doing anything weird.
+2474	遊太[110]	「わぁぁぁぁ――――っ！！！」	Waaaaaaah!
+2475	チラ之助[810]	「ぎゃぁぁぁ――――っ！！！」	Gyaaaaaaah!
+2476	遊太[110]	「ふっ、仕返しだ」	Heh. Got you back.
+2477	遊太[110]	「毎度毎度同じ手が通用すると思うなよ！」	Don't think you can use the same trick on me every time!
+2478	チラ之助[810]	「くゎっくゎっくゎっ、これは一本取られたわい」	Kwahkwahkwah! You got me there!
+2479	遊太[110]	「誰だよ、おまえ……」	Is that an impression or something?
+2480	チラ之助[810]	「ところで、なにか収穫は？」	By the way, learn anything new?
+2481	遊太[110]	「いや、それが……今回は本当になんの手がかりもなくてな……」	No... I really don't have a single clue this time.
+2482	遊太[110]	「いよいよ手詰まりって感じだ」	I'm out of ideas.
+2483	チラ之助[810]	「ま、そんなこったろうと思ったよ」	Yeah, I figured that might be the case.
+2484	チラ之助[810]	「ついて来るのら」	Follow me.
+2485	遊太[110]	「どこに……？」	Where are we going?
+2486	チラ之助[810]	「行けばわかる」	You'll know when we get there.
+2487	遊太[110]	「これは――シナモンの粉末！」	This is... ground cinnamon!
+2488	チラ之助[810]	「うむ」	Indeed.
+2489	チラ之助[810]	「もうじきラブラが帰って来るだろう」	Rabura will be back soon.
+2490	チラ之助[810]	「そのラブラが真っ先に向かうであろう場所は、今夜のパーティ会\n　場として指定されている｛愛；いと｝の部屋」	And the first place she'll head for is Ito's room, where the party tonight \nwill be held.
+2491	チラ之助[810]	「そこにこいつをばら撒いておけば、ラブラとコンタクトを取るこ\n　とが可能に……」	If you use this, you'll be able to make contact with Rabura.
+2492	遊太[110]	「で、ナンダーラガンダーラに関する情報を聞き出せばいいってわ\n　けか」	And then I can ask her about the Nandara Gandara?
+2493	遊太[110]	「だけど、どうやって聞けばいい？」	But how do I ask her?
+2494	遊太[110]	「俺にできるのは、物を動かすことだけだけど……」	All I can do is move things.
+2495	チラ之助[810]	「そのへんは頭を使うのら」	Use your head for that.
+2496	チラ之助[810]	「たとえば、雑誌かなにかに印刷された文字を、鉛筆の先端で指し\n　示していくとか……」	For example, you could use the point of a pencil to point at words in \na magazine or something.
+2497	遊太[110]	「なるほど」	I see.
+2498	遊太[110]	「ところで、なんでラブラなんだ？」	By the way, why Rabura?
+2499	遊太[110]	「シナモンの粉末をばら撒きさえすれば、コンタクトの相手は誰で\n　もいいんじゃ……」	If I spread the cinnamon into the air, I should be able to talk to anyone, \nright?
+2500	チラ之助[810]	「いいや、ラブラじゃなきゃダメなのら」	No, it has to be Rabura.
+2501	チラ之助[810]	「正確にいうと、ラブラがいないと、だけど」	More precisely, Rabura has to be there.
+2502	チラ之助[810]	「時間を止めずに霊力を使うには、シナモンの他に、もうひとつの\n　要素が必要なのら」	If you want to use your spirit power without stopping time, there's one \nother thing you need in addition to cinnamon.
+2503	チラ之助[810]	「それが、ラブラに生まれつき備わった――霊能力」	It's the power of a medium. The power Rabura was born with.
+2504	チラ之助[810]	「その霊力と共鳴しない限り、この前やったみたいなことはできな\n　いのら」	Unless you can resonate with her spirit power, you won't be able to do \nwhat you did before.
+2505	遊太[110]	「なんだよ……」	What?
+2506	遊太[110]	「それじゃあラブラは、自分には霊能力がないって思い込んでるだ\n　けで、本当は……」	So Rabura thinks she has no power as a medium, but actually...
+2507	チラ之助[810]	「うむ、カエルの子はカエルってやつらよ」	Yup. Like mother, like daughter.
+2508	チラ之助[810]	「｛愛；いと｝の部屋にシナモンの粉末をばら撒くのら！」	Go spread cinnamon in Ito's room!
+2509	遊太[110]	「例によって、ぶっ魂集めから開始か……」	I guess I just start by collecting Soul Fragments like always, huh?
+2510	チラ之助[810]	「『霊力レベル』がアップして『４』になったのら！」	Your spirit power level went up! It is now 4.
+2511	チラ之助[810]	「称号のランクも１段階上がって『超高校級霊術師』に！」	Your title went up a rank, too! It is now “Teen Spirit Power User”!
+2512	チラ之助[810]	「うぷぷぷぷ」	Upupupupu!
+2513	みかたん[210]	「う、うーん……」	Ugh... 
+2514	みかたん[211]	「あれ？　亀の薄い本は？」	Huh? Where's that dojin about turtles?
+2515	愛[311]	「見えないところに仕舞った」	I put it somewhere you can't see it.
+2516	愛[310]	「ねえ、それよりも聞きたいことがあるんだけど……」	Hey, forget that. There's something I wanted to ask you.
+2517	愛[310]	「みかたん、私たちになにか隠してることない？」	Mikatan, is there something you're keeping from us?
+2518	みかたん[210]	「か、隠してること……？」	K-Keeping from you?
+2519	みかたん[210]	「さあ～、特にないと思うけど……」	No, I don't really think so.
+2520	愛[310]	「ほんとかな？」	Are you sure?
+2521	愛[310]	「あなたはたぶん２つのことを隠してる」	You're probably keeping two secrets from us.
+2522	みかたん[215]	「｛隠；かぐ｝してなんかいねぇって！」	I ain't keepin' nothin' from you!
+2523	愛[310]	「はい、それがひとつめ」	See? There's the first one.
+2524	愛[310]	「シーズメイのオフィシャルサイト、見せてもらったの」	I saw the official She's May site.
+2525	愛[310]	「みかたん、プロフィール上は東京出身ってことになってるけど、\n　ほんとは青森でしょ？」	Mikatan, your profile says you're from Tokyo, but you're actually from \nAomori, aren't you?
+2526	みかたん[210]	「な、なに言ってやがんでい、べらぼうめい！」	I... d-dunno nothin' about that!
+2527	みかたん[210]	「こちとら、ちゃきちゃきの江戸っ子でい！」	I'm a dyed in the wool Tokyo gal!
+2528	愛[310]	「じゃあ、東京のどこ出身なのか言ってみて？」	So, where in Tokyo are you from?
+2529	みかたん[210]	「えーと……東松山？」	Uh... Higashimatsuyama?
+2530	愛[310]	「それ、埼玉のど真ん中」	That's in the middle of Saitama.
+2531	みかたん[210]	「ああ、間違えた間違えた、東村山だった」	Oops, I said the wrong thing. I meant Higashimurayama.
+2532	愛[310]	「残念、それも埼玉だから」	Sorry. That's also Saitama.
+2533	みかたん[210]	「東村山はれっきとした東京都だよ！」	Higashimurayama is definitely part of Tokyo City!
+2534	愛[310]	「ま、そんなことはどうでもいいの」	Well, that doesn't matter anyway.
+2535	愛[310]	「重要なのはふたつめのほう」	What's important is the second one.
+2536	愛[310]	「単刀直入に聞かせてもらうけど、みかたん……」	I'll just come out and ask. Mikatan—
+2537	愛[310]	「あなた――ストレンジジュースじゃない？」	Are you... Strange Juice?
+2538	みかたん[215]	「バ、バガなこど言わねんでける！？」	D-Don't be an ignoramus!
+2539	みかたん[215]	「わがストレンジジュースさ見えるってらの！？」	Do I look at all like ol’ Strange Juice?
+2540	愛[310]	「うん、見えない」	Nope, you don't.
+2541	みかたん[210]	「だよねぇ～」	Right?
+2542	愛[310]	「だけど、状況証拠ならいくつもあるんだ」	But there's plenty of circumstantial evidence.
+2543	愛[310]	「まずその１――」	First...
+2544	愛[310]	「最近みかたんの部屋から、変な曲が聞こえてくることがあるんだ\n　よね」	I've been hearing this weird song from your room lately.
+2545	愛[310]	「たぶん演歌かなにかのカラオケだと思うんだけど……」	I think it's a karaoke version of some classical Japanese song or something.
+2546	愛[310]	「それからしばらく経つと、いつも決まってストレンジジュースが\n　現れたっていう報道が流れる」	But whenever I hear it, Strange Juice always shows up on the news a few \nminutes later.
+2547	愛[310]	「これって偶然かな？」	Is that just a coincidence?
+2548	みかたん[210]	「偶然も偶然！　偶然もいいところだよ！」	It's a total coincidence!
+2549	愛[310]	「そう……」	I see...
+2550	愛[310]	「それじゃあ次――２つめ」	Okay, then, on to the second one.
+2551	愛[310]	「最初の方言の話に戻るけど、さっきニコ動に面白い動画が流れて\n　たの」	This goes back to your dialect, but there's an interesting video up on \nNico Videos.
+2552	愛[310]	「ひとりの少年がストレンジジュースに向かってサインを求める動\n　画」	In the video, a young boy asks Strange Juice for an autograph.
+2553	愛[310]	「その動画の中で、ストレンジジュースはこう言ってた」	And this is what she says.
+2554	愛[310]	「『めいわぐだばって、｛他；ほが｝にペンは持ってねんず？』」	Sorry, sugar, but do you got another pen handy?
+2555	愛[310]	「これって津軽弁だよね？」	That’s Tsugaru dialect, isn't it?
+2556	みかたん[210]	「さあ～、どうだろう……？」	Is it? I wouldn't know.
+2557	みかたん[210]	「似たような方言なら他にもたくさんあるし……」	There are a lot of similar dialects out there.
+2558	愛[310]	「じゃあ、ちょっと切り口を変えてみようかな」	Then let me ask a different question.
+2559	愛[310]	「ストレンジジュースはどうして『他にペンは？』なんて聞いたん\n　だろう？」	Why did Strange Juice ask if he had another pen?
+2560	愛[310]	「ペンを握りもしないで……」	She didn't even try the one he was holding.
+2561	愛[310]	「答えは簡単」	The answer's simple.
+2562	愛[310]	「少年が差し出したペンには亀のマスコットがついてたから」	The pen he offered her had a turtle on it.
+2563	愛[310]	「ストレンジジュースはきっと亀が苦手なんだよ」	Strange Juice must not like turtles.
+2564	愛[310]	「これが３つめ――」	This is number three.
+2565	愛[310]	「だってみかたんも、同じでしょう？」	I mean, you don't like turtles either, right?
+2566	みかたん[210]	「わ、私は全然、亀とか平気だけど……」	I... d-don't mind turtles at all.
+2567	みかたん[210]	「むしろポケットに入れて、いつも持ち歩きたいぐらいだし……」	If I could, I'd put one in my pocket and carry it around all day.
+2568	愛[310]	「嘘つかないで」	Don't lie to me.
+2569	愛[310]	「昨日言ってたじゃん」	Remember what you said yesterday?
+2570	愛[310]	「それに、ついさっきだって……」	And what happened just a moment ago, too.
+2571	みかたん[210]	「だからなんだって言うの？」	So what? 
+2572	みかたん[210]	「亀嫌いの津軽弁をしゃべる女の子なんて、世の中にたくさん――」	There are lots of girls in the world who hate turtles and speak with \na Tsugaru dialect.
+2573	愛[310]	「うん、いるね」	Yeah, I'm sure there are.
+2574	愛[310]	「だけど、亀嫌いの津軽弁をしゃべる女の子の中で、ラブラのこと\n　を知ってるのはたぶん、ひとりしかいないんじゃない？」	But out of all those turtle-hating girls with Tsugaru dialects, I'm pretty \nsure there's only one who knows Rabura, right?
+2575	愛[310]	「これを見て？」	Look at this.
+2576	愛[310]	「いい加減、観念したら？」	Why not just admit it?
+2577	みかたん[210]	「わかったよ、白状する……」	Fine, I confess.
+2578	みかたん[210]	「実はね、私、ストレンジジュースの友だちなんだ」	I'm actually a friend of Strange Juice's.
+2579	愛[310]	「ほぅ……そうきましたか」	Oh, so that's how you're going to play this, huh?
+2580	みかたん[210]	「青森に住んでた頃からの付き合いで、それでふたりとも、たまに\n　津軽弁が……」	We've both known each other since we lived in Aomori, and sometimes we \nboth revert to speaking in the local dialect.
+2581	みかたん[210]	「出会ったのは、亀がうじゃうじゃといる水族館のプールだった」	We met at an aquarium pool that was swarming with turtles.
+2582	みかたん[210]	「その中にふたり一緒に落ちちゃって、亀嫌いはそこから始まった\n　の」	The two of us fell in together, and that's when we started hating turtles.
+2583	愛[310]	「なるほど」	I see.
+2584	愛[310]	「じゃあ、今すぐここに呼んでよ、ストレンジジュースを」	Then call Strange Juice here right now.
+2585	愛[310]	「そうしたら、信じてあげる」	Then I'll believe you.
+2586	みかたん[210]	「というわけなんだよ、明香えもん！」	So that's what happened, Meikaemon!
+2587	みかたん[210]	「どうすればいいかなぁ！？」	What do we do?!
+2588	明香[410]	「ふむ……」	Hmm...
+2589	みかたん[210]	「あ、そうだ！　いいこと考えた！」	Oh, I know! I've got an idea!
+2590	みかたん[210]	「明香がストレンジジュースの格好をすればいいんだよ！」	You can just dress up like Strange Juice!
+2591	みかたん[210]	「で、私と一緒に｛愛；いと｝ちゃんのところに行けば……！」	And then you can come see Ito with me.
+2592	明香[410]	「無理や、成木野とウチでは背格好が違いすぎる」	No way. You and I look nothing alike.
+2593	明香[410]	「ウチがストレンジジュースのコスを着ても、ぶかぶかで一発でバ\n　レてまうわ」	If I wore Strange Juice's outfit, the thing would be so baggy, it wouldn't \nfool anyone.
+2594	みかたん[210]	「それじゃあどうすれば……」	Then what do we do?
+2595	明香[410]	「あれや！　あれを使えば上手くごまかせるかもしれん！」	I know! We can use that! 
+2596	みかたん[210]	「イカ……？」	The squid?
+2597	明香[410]	「透メイカーって呼んでぇな」	Call it the Invisi-Maker.
+2598	みかたん[210]	「やだやだやだやだ、あんな気持ち悪いの、着たくないー！」	No, no, no! It's creepy! I don't want to wear it!
+2599	明香[410]	「ほんなら｛愛；いと｝に正体をバラすか？」	Then are you gonna tell Ito who you really are?

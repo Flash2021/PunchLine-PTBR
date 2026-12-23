@@ -1,0 +1,200 @@
+9600	明香[410]	「せやけどおまえが初っ端から前線に出て行ったら、余計な混乱を\n　招くだけや」	But if we send you out from the start, you'll just make things more \nconfusing than they have to be.
+9601	明香[410]	「そこでおまえは、最後の手段として使わせてもらうことにする」	So we're going to use you as our final weapon.
+9602	明香[410]	「宮沢賢治とストレンジジュース――もしもこのふたりだけではど\n　うにもならなくなったら、おまえの手を借りることにしよう」	If Kenji Miyazawa and Strange Juice can't handle it on their own, we'll \ncome to you for help.
+9603	愛[310]	「それじゃあ私も、メンバーに入れてくれるんだね？」	Then you'll let me join the team too, right?
+9604	明香[410]	「どうせ断ったって、古来館に居座るつもりやったんやろ？」	You're planning on staying at Korai House even if I refuse, right?
+9605	明香[410]	「ほな、しゃーないわ……」	Then fine.
+9606	愛[310]	「やったー！」	Yay!
+9607	遊太[110]	「すると残るはラブラのみ、か……」	So all that's left is Rabura, huh?
+9608	ラブラ[510]	「もちろん私も協力するわよ？」	Of course, I'm helping, too.
+9609	ラブラ[510]	「みんなが戦ってるっていうのに、黙って見てるわけにはいかない\n　もの」	I can't just sit back while everyone else is fighting.
+9610	みかたん[210]	「でも、ラブラさん、なにするんですか……？」	But Rabura, what are you going to do?
+9611	ラブラ[510]	「えーと、そうねぇ……」	Um, hmm...
+9612	ラブラ[510]	「おにぎり作ったりとか？」	Make rice balls?
+9613	遊太[110]	「そんなもんは要らん！」	We don't need rice balls!
+9614	ラブラ[510]	「だったら、お祈りでもしてようかしら」	Then maybe I'll pray.
+9615	ラブラ[510]	「一心不乱に般若心経とか唱えて……」	I'll chant the lotus sutra as best I can.
+9616	ラブラ[510]	「うそうそ、冗談よ」	Aw, that was just a joke.
+9617	ラブラ[510]	「私も体を張るわ」	I'll fight with the rest of you.
+9618	ラブラ[510]	「ただし――７分間だけね」	But... just for seven minutes.
+9619	みかたん[210]	「７分……？」	Seven minutes?
+9620	明香[410]	「な、なんや、この粉……」	What is this powder?
+9621	みかたん[210]	「この匂いは……」	This smell...
+9622	遊太[110]	「シナモンだ……！」	It's cinnamon!
+9623	ラブラ[510]	「さあ、おいでませ、もうひとりの伊里達遊太！」	Now, come on out, other Yuta Iridatsu!
+9624	ラブラ[510]	「あなたの言葉で、思いのたけをぶちまけるのよ！」	Tell them exactly how you feel!
+9625	みかたん[210]	「ラ、ラブラさん……！？」	R-Rabura?!
+9626	明香[410]	「大丈夫か！」	Are you okay?
+9627	ラブラ[510]	「話は全部、聞かせてもらった」	I heard everything you just said.
+9628	明香[410]	「まさか……」	It can't be.
+9629	みかたん[210]	「パインの、幽体……？」	Pine's astral body?
+9630	ラブラ[510]	「そのとおり……」	That's right...
+9631	ラブラ[510]	「俺はもうひとりの伊里達遊太」	I'm the other Yuta Iridatsu.
+9632	ラブラ[510]	「そこに立ってる男の――幽体だ」	The astral body of the boy standing there.
+9633	ラブラ[510]	「おい、なんとか言ったらどうなんだ？」	Hey, why not say something?
+9634	遊太[110]	「どうも、こんばんは……」	Uh... hi?
+9635	ラブラ[510]	「くっ、ふざけてんのか、おまえ！　というか俺！」	Hey, are you screwing around? I mean, am I screwing around?
+9636	ラブラ[510]	「俺がこれまでどれだけ苦労してきたと思ってんだ！」	Don't you know how much work I've had to do?
+9637	遊太[110]	「悪いがこっちは、おまえの倍以上は苦労してきてんだよ！」	Sorry, but I've done twice as much work as you!
+9638	遊太[110]	「先輩を｛敬；うやま｝え、先輩を！」	Respect your elders!
+9639	ラブラ[510]	「チッ……」	Tch...
+9640	遊太[110]	「それよりさっきのこと、もう少し詳しく聞かせてくれ」	Anyway, tell me more.
+9641	ラブラ[510]	「ゆうべ屋上で、明香と話してただろ？」	You were talking with Meika on the roof yesterday, right?
+9642	ラブラ[510]	「あのとき俺はその場にいたんだ」	I was there.
+9643	ラブラ[510]	「で、ごっそりと丸ごと話を聞かせてもらったんだよ」	And so I heard the whole thing.
+9644	ラブラ[510]	「それからすぐに俺はチラ之助のもとへと向かった」	And then I went right to Chiranosuke.
+9645	ラブラ[510]	「２０３号室へ……」	To Room 203...
+9646	ラブラ[510]	「するとあいつは待ちかまえていたかのように部屋にいて……」	And then he was there, as if he'd been waiting for me.
+9647	チラ之助[810]	「仕方がない……」	Fine.
+9648	チラ之助[810]	「これ以上はもう隠しきれないのら」	I guess I can't hide it anymore.
+9649	ラブラ[510]	「俺が問い詰めるまでもなく、あいつはなにもかも白状したんだ」	He confessed the whole thing, without me having to ask.
+9650	遊太[110]	●「マジかよ……」	●Seriously?
+9651	遊太[110]	●「チラ之助のやつ、一体なにを考えてるんだ……」	●What is Chiranosuke thinking?
+9652	遊太[110]	「それで、おまえ、どうするつもりなんだ……？」	So what are you going to do?
+9653	ラブラ[510]	「さっきラブラが言ってただろ？」	Just what Rabura said.
+9654	ラブラ[510]	「この体を借りて、俺もおまえらと一緒に戦う」	I'm going to use this body to fight with you.
+9655	ラブラ[510]	「ただし、憑依していられる時間は７分だけだけどな」	But I can only possess her for seven minutes.
+9656	ラブラ[510]	「とにかく、がんばってくれよな、俺」	Anyway, just hang in there, me.
+9657	ラブラ[510]	「おまえが警官たちを食い止めてくれさえすれば、ラブラの体を使\n　わずに済むかもしれない」	If you can hold back the cops, I might not have to use Rabura's body.
+9658	ラブラ[510]	「だから、頼んだぞ」	So I'm counting on you.
+9659	ラブラ[510]	「えーと……」	Um...
+9660	ラブラ[510]	「終わったの、かな？」	Is it over?
+9661	明香[410]	「はぁ……しゃーないな……」	Sigh... Fine.
+9662	明香[410]	「これも運命ってやつなのかもわからん」	Maybe this is fate.
+9663	明香[410]	「みんな、手、出してくれ」	Everybody, put out your hands.
+9664	明香[410]	「ほな、成木野、あとは任せた」	Okay, Narugino, you do the rest.
+9665	みかたん[210]	「え……？　私……？」	Huh? Me?
+9666	明香[410]	「ウチはただの参謀にすぎん」	I'm just the strategist.
+9667	明香[410]	「このチームのリーダーは、ストレンジジュース――おまえや」	You're the leader, Strange Juice.
+9668	みかたん[210]	「えーと、それじゃあ……」	Um, okay...
+9669	みかたん[210]	「なんて言えばいいのか、よくわからないけど……」	I don't know what to say.
+9670	みかたん[210]	「私、みんなのこと、大好きだから……」	I love you all.
+9671	みかたん[210]	「古来館のことも、大好きだから……」	I love Korai House, too.
+9672	みかたん[210]	「だから、みんなで一緒に、来年を、迎えたいと、思ってて……」	So I want to make it to next year with all of you.
+9673	みかたん[210]	「もちろん、来年だけじゃなくて、再来年も、３年後も、４年後も\n　……」	Of course, not just next year, but the year after, and the one after that, \nand the one after that.
+9674	みかたん[210]	「ずっとずっと、みんなで、一緒に……」	I want us to be together forever.
+9675	遊太[110]	「そうだな」	That's right.
+9676	みかたん[210]	「よし、それじゃあいくよ！」	Okay, let's go!
+9677	みかたん[210]	「せーの！」	Ready...
+9678	ラブラ[510]	「ちょっと待ったぁ！」	Hold it!
+9679	ラブラ[510]	「これって『みんなでいっせいに掛け声を……』的なやつよね？」	This is one of those things where we all shout at once, right?
+9680	愛[310]	「だね」	Yeah.
+9681	ラブラ[510]	「なんて言えばいいの……？」	What do you usually say?
+9682	明香[410]	「こういうときは普通『えいえいおー！』ちゃうか？」	It's usually, “Hip, hip, hooray!” or something, right?
+9683	ラブラ[510]	「それってなんか、古臭くない？」	Isn't that kind of old?
+9684	愛[310]	「今っぽい感じで言うなら、チーム名のあとに『Ｈｅｒｅ　ｗｅ　\n　ｇｏ！』とかじゃないかな？」	Nowadays, you usually say the team name and then, “Here we go!” right?
+9685	ラブラ[510]	「『Ｈｅｒｅ　ｗｅ　ｇｏ』か……」	Here we go, huh?
+9686	ラブラ[510]	「まあ、それはいいとして、だったらチーム名のほうは……？」	Yeah, that's fine, but what's the team name?
+9687	遊太[110]	「そいつはもう決まってる」	That's already been decided.
+9688	遊太[110]	「俺たちのチーム名は――」	Our team name is...
+9689	明香[410]	「秘密部隊――」	Secret Force...
+9690	みかたん[210]	「プリティーキューティーミンキームーンだよ！」	Pretty Cutie Minky Moon!
+9691	明香[410]	「ちゃうわ！」	No!
+9692	みかたん[210]	「もう、わかってるって……」	Aw, I know.
+9693	みかたん[210]	「では、あらためまして……」	Okay, let's do it again.
+9694	みかたん[210]	「今ここに、我は高らかに宣言する！」	I now declare...
+9695	みかたん[210]	「秘密部隊ジャスティスパンチの結成を！」	The formation of the secret team of warriors, Justice Punch!
+9696	みかたん[210]	「そして誓おう！」	And we swear...
+9697	みかたん[210]	「明日の決戦、必ずや我らが勝利を収めんことを！」	That tomorrow, we will be victorious!
+9698	みかたん[210]	「７０億の人類のために！」	For the sake of all seven billion people on this Earth!
+9699	みかたん[210]	「最高にハッピーでピースフルな未来のために！」	For the happiest, most peaceful future!
+9700	みかたん[210]	「我らが牙城――古来館をなんとしてでも守り抜く！」	We will protect our fortress, Korai House, no matter what!
+9701	みかたん[210]	「秘密部隊ジャスティスパンチ！」	Secret Force Justice Punch!
+9702	みかたん[210]	「Ｈｅｒｅ　ｗｅ――！」	Here we—
+9703	ＭＩＸ[1810]	「ｇｏ！！！」	Go!
+9704	愛[310]	「ああ、ごめんごめん、言い忘れてた」	Oh, sorry. I forgot to mention.
+9705	愛[310]	「打ち上げ花火、遅延発射するように設定しといたの」	I set the rocket to go off on a delay.
+9706	明香[410]	「そ、そうか……」	Oh, I see.
+9707	遊太[110]	「曇ってて……」	It's cloudy.
+9708	ラブラ[510]	「なにも見えないじゃない！！！」	You can't see anything!
+9709	【システム】[0]	最終決戦マデ アト...１日	Time Until the Final Battle... 1 Day.
+9710	チラ之助[810]	「壺内Ｑ冥は低級霊なのらよ」	Kyumei Tsubouchi is a lesser spirit.
+9711	チラ之助[810]	「だから、自分が死んだあとの記憶についてはあいまいなのら」	So his memories after death are confused.
+9712	チラ之助[810]	「あいつがはっきりと覚えているのは、死ぬ直前までの事柄のみ」	All he remembers clearly is what happened before his death.
+9713	チラ之助[810]	「ほら、自殺した人間の霊って、自分が死んだことには気づかずに」	You know how they say spirits of people who commit suicide don't realize \nthey’ve died?
+9714	チラ之助[810]	「その場にやって来た人物に憑依して、何度も何度も自殺を繰り返\n　そうとするって言うでしょ？」	They possess anybody who comes to them and repeat their suicide over \nand over?
+9715	チラ之助[810]	「それと同じようなものなのら」	It's the same as that.
+9716	チラ之助[810]	「ただし壺内の場合は自殺したわけじゃないから、自分が死んだっ\n　ていう自覚だけはあるみたいらけど」	But since Tsubouchi didn't commit suicide, he does realize he's dead, \nif nothing else.
+9717	チラ之助[810]	「とまあ、そういうわけ」	So that's the situation.
+9718	チラ之助[810]	「あいつが寺岡龍都こと、ぐり子の｛企；たくら｝みに気づいてないのは……」	The reason he doesn't realize what Guriko, a.k.a. Ryuto Teraoka, is up to...
+9719	遊太[110]	「要するに、壺内の中の記憶は死んだ瞬間で止まってるってことか\n　……」	...is because his memories stopped at the moment of his death.
+9720	遊太[110]	「だからあいつは、Ｗがすでに完成してることも、ＶＲ１が地球に\n　向かって接近してることも知らないと……」	So he doesn't know that the Ws are complete, or that VR-1 is headed for \nEarth.
+9721	チラ之助[810]	「ところで、本当にやるつもりなのら？　ピースメイカー作戦……」	By the way, are you really going through with Operation Peace-Maker?
+9722	チラ之助[810]	「こんな歴史、おいらは初めてなのら」	I've never seen this before.
+9723	チラ之助[810]	「もう何十億回も、この年の大晦日を経験してきたっていうのに…\n　…」	Even though I've seen billions of New Year's Eves.
+9724	遊太[110]	「だからこそ、やる価値があるんだよ」	That's why it's worth doing.
+9725	遊太[110]	「ただ決められたレールの上を走るだけなんて、つまらないだろ？」	It's boring to just follow the path someone else laid out for you, right?
+9726	遊太[110]	「俺が絶対にもう１本のピアノ線を作ってやる」	I'm going to make another tightrope.
+9727	遊太[110]	「いや、俺がじゃない」	No, not just me.
+9728	遊太[110]	「俺たち５人がだ」	The five of us.
+9729	遊太[110]	「俺たちジャスティスパンチが必ずや、新しい未来を切り｛拓；ひら｝いてみ\n　せる」	Justice Punch is going to open a path to a new future.
+9730	遊太[110]	「おまえが知ってる最高にハッピーでピースフルな未来――それを\n　上まわる、とびきりの未来をな」	A better future than even the happiest, most peaceful one you know.
+9731	チラ之助[810]	「わかった……」	Fine.
+9732	チラ之助[810]	「だったらもう、なにも言わないのら」	Then I've got nothing left to say to you.
+9733	チラ之助[810]	「だからおいらは、なにもしてやることができないけど……」	So there's nothing I can do for you.
+9734	チラ之助[810]	「それじゃあまた、いつかどこかで会おう」	Then let's meet again, someday.
+9735	チラ之助[810]	「その日が訪れるのを、楽しみにしてるのら」	I look forward to that.
+9736	チラ之助[810]	「いや、楽しみにしてろ、かな……？」	No, maybe I should say that you should look forward to it?
+9737	チラ之助[810]	「というわけで伊里達遊たん――キサマに最後の、本当に最後の最\n　後のシレイを下す」	Anyway, Yutan Iridatsu, this is your final, and I do mean final, order.
+9738	チラ之助[810]	「なんとしてでも作戦を成功させ、とびきりハッピーでピースフル\n　な未来を作るのら！」	Make this operation a success no matter what, and make a happier, more \npeaceful future than I can imagine!
+9739	チラ之助[810]	「では、健闘を祈る――さらばら」	Farewell, and good luck.
+9740	愛[310]	「本当に、もう行っちゃうの……？」	You're really leaving?
+9741	みかたん[130]	「なんだか寂しくなるね……」	It's gonna be sad without you.
+9742	ラブラ[510]	「そこに代役がいるだろ？」	You've got a replacement right there, right?
+9743	遊太[620]	「誰が代役だって？」	Who are you calling a replacement?
+9744	ラブラ[510]	「俺にとっては、この俺自身が主人公なんだよ」	To me, I'm the main character.
+9745	ラブラ[510]	「人生という長い物語のな」	The hero of the long story called life.
+9746	遊太[620]	「ふんっ、なにかっこつけてんだよ、その見た目で……」	Hmph. Don't try and show off when you're wearing a pigeon head.
+9747	明香[410]	「心の準備は……？」	Are you ready?
+9748	ラブラ[510]	「もちろんできてる」	Of course.
+9749	ラブラ[510]	「このひと月半のあいだに、必要な情報は全部頭に叩き込んだから\n　な」	I've memorized every single thing I need to do over the last month and \na half.
+9750	明香[410]	「ほな、頼んだで」	Okay, I'm counting on you.
+9751	明香[410]	「すべてはおまえにかかっとんのやからな」	Everything's depending on you.
+9752	ラブラ[510]	「大丈夫だ、任せとけ」	It's fine. Leave it to me.
+9753	遊太[620]	「最後にひとつだけ、いいか……？」	Can I ask you one last thing?
+9754	ラブラ[510]	「ん……？」	Hmm?
+9755	遊太[620]	「おまえはこれから２５年前へとさかのぼり、ひとつの任務を行な\n　う」	You're going back 25 years to complete a certain mission.
+9756	遊太[620]	「で、それが完了したら、今度は去年の１２月２１日へと飛ぶこと\n　になってるはずだ」	And then you're going December 21st of last year.
+9757	ラブラ[510]	「ああ、だから……？」	Yeah. So?
+9758	遊太[620]	「いや、その、本当に、聞かなくてもいいのかと思ってな……」	No, um... don't you want to hear it?
+9759	遊太[620]	「俺からの、アドバイスを……」	My advice...
+9760	遊太[620]	「なにしろ俺は、人類保存計画を成功へと導いた立役者なわけで…\n　…」	I'm the one who lead the Humanity Preservation Project to success.
+9761	ラブラ[510]	「だから、そのことについてはさんざん言っただろ？」	I've told you that a bunch already, right?
+9762	ラブラ[510]	「聞きたくないんだよ」	I don't want to hear it.
+9763	ラブラ[510]	「俺は自分のこの手で、最高にハッピーでピースフルな未来を切り\n　｛拓；ひら｝いてみせる！」	I'll make the happiest, most peaceful future myself!
+9764	ラブラ[510]	「３本目のピアノ線を作るのは、この俺だ！」	I'll be the one to make the third tightrope!
+9765	遊太[620]	「まあ、そう言うと思ったけどな……」	Well, I figured you'd say that, but...
+9766	ラブラ[510]	「それじゃあみんな、元気で」	Okay, bye everyone.
+9767	ラブラ[510]	「また会おう」	Let's meet again.
+9768	ラブラ[510]	「ああ、この『また』っていうのは、俺にとっての『また』って意\n　味で――」	Oh, by “again,” I mean “again” for me.
+9769	遊太[620]	「いいから、さっさと行けよ」	Just go.
+9770	ラブラ[510]	「チッ……じゃあな！」	Tch... Bye!
+9771	ラブラ[510]	「えーと……遊太の幽体は……？」	Um... did Yuta's astral body...
+9772	愛[310]	「行っちゃったみたいよ？」	Looks like it's gone.
+9773	ラブラ[510]	「もう、なんなのよ、あいつ！」	Jeez, what's with that guy?
+9774	ラブラ[510]	「お礼も別れの言葉もなしに行くなんて！」	He didn't even say goodbye!
+9775	ラブラ[510]	「このひと月半で、あいつが一番世話になったのはこの私なのよ！」	I'm the one who took care of him more than anyone over the last month and \na half.
+9776	遊太[620]	「まあ、無理もないんじゃないか……？」	Well, it makes sense, right?
+9777	遊太[620]	「あいつにとっちゃあ、永遠の別れでもなんでもないんだからな」	For him, it's not an eternal goodbye or anything.
+9778	遊太[620]	「中でも特にラブラとはそっこうで会えるわけだし……」	He'll be seeing you almost immediately, for one thing.
+9779	ラブラ[510]	「って言っても、それは５歳のときの私でしょう？」	But that's when I'm five, right?
+9780	遊太[620]	「そうだけど……」	Yeah, but...
+9781	愛[310]	「ねえ、それじゃあさ、今のラブラも５歳のときに、遊太の幽体に\n　会ってたの？」	Hey, so did Rabura meet Yuta's astral body when she was five?
+9782	ラブラ[510]	「会ってたって言うのかしらね、あれ……？」	I don’t' know if you'd call it a meeting.
+9783	みかたん[130]	「そのＦＡＸの送信先が、霊像交だったんだね？」	You were faxing them to the Underworld Graphic Communicator, right?
+9784	みかたん[130]	「だから天華博士は未来のことをいろいろと知ってたんだ」	That's how Dr. Tenga knew about the future.
+9785	みかたん[130]	「明香に与えた指令についてもそう……」	And the orders that were given to Meika, too.
+9786	みかたん[130]	「もとを正せば、そもそもその指令は私たちが下したもので……」	Originally, we were the ones to come up with those orders.
+9787	愛[310]	「なんか、いろいろとぐるぐるまわってるんだね」	It's all kind of going around in a loop huh?
+9788	ラブラ[510]	「ぐるぐるまわってると言えば、明香の存在についてもそうよね？」	Speaking of things that go in a loop, so does Meika, right?
+9789	ラブラ[510]	「私が５歳のときに書いた図面や数式……」	The formulas and diagrams from when I was five...
+9790	ラブラ[510]	「あれって、明香の設計図だったんでしょう？」	Those were the plans for Meika, right?
+9791	ラブラ[510]	「それを天華博士がＦＡＸで受け取って、明香を作った……」	Dr. Tenga got the fax and used them to build Meika.
+9792	明香[410]	「うむ……」	Yeah...
+9793	愛[310]	「だったら、最初に明香を作ったのは、誰だったのかなぁ？」	Then who made Meika first?
+9794	明香[410]	「たぶん……運命や」	It was probably... fate.
+9795	レポーター[4110]	「成木野みかたんさんが亡くなってから、およそひと月半が経ちま\n　す」	It's been about a month and a half since the death of Mikatan Narugino.
+9796	レポーター[4110]	「こちらのお寺では今、成木野さんの四十九日の法要がしめやかに\n　営まれています」	Her 49th day memorial ceremony is being held at this temple.
+9797	レポーター[4110]	「成木野さんは、人気アイドルグループ『シーズメイ』のメンバー\n　で……」	Narugino was a member of the popular idol group She's May.
+9798	みかたん[130]	「ああ、なんだろう、このモヤモヤした感じ……」	Man, this just feels weird.
+9799	みかたん[130]	「上手く言葉にできないけど、胸が痛くて……」	My heart aches, but I can't say why.

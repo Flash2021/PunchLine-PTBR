@@ -1,0 +1,39 @@
+﻿PUNCH LINE - TRADUÇÃO PT-BR v1.0
+================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/PunchLine-PTBR
+
+Jogo original: Punch Line, de MAGES. / 5pb. (versão Steam).
+Traduzido a partir do texto japonês, com honoríficos e nomes na ordem japonesa.
+
+O QUE É TRADUZIDO
+- Todos os diálogos da história.
+- Menus, opções, avisos, tutoriais, manual e tela de ajuda do teclado.
+- Imagens com texto: jornais, cartas, celulares, cartões de episódio e outras.
+
+A dublagem continua em japonês. Artes em japonês que a versão em inglês
+também não traduz ficaram como no original.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "Game.exe" (ou clique em Procurar e selecione o executável na
+   pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam. A tradução ocupa o lugar do inglês.
+
+São necessários cerca de 800 MB livres durante a instalação.
+O instalador confere se o arquivo do jogo é da versão esperada antes
+de mexer em qualquer coisa.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Punch Line - Tradução PT-BR".
+O arquivo do jogo volta a ser exatamente o original.
+(Também funciona usar "Verificar integridade dos arquivos" na Steam.)
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: basta
+executar o instalador de novo. Se o instalador disser que o arquivo
+não é da versão esperada, o jogo recebeu uma atualização e a
+tradução precisa ser ajustada para a nova versão.

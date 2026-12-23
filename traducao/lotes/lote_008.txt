@@ -1,0 +1,200 @@
+1600	明香[410]	「アレルギー反応かいな？」	Like an allergy?
+1601	愛[310]	「そう、それ！」	Yeah, that's right.
+1602	明香[410]	「せやけど、奇声を発するアレルギー反応なんて聞いたことない\n　で？」	But I've never heard of an allergy that makes you make weird noises.
+1603	愛[310]	「世界に１０件ぐらいしかない症例みたいだから……」	There are only ten cases confirmed worldwide.
+1604	明香[410]	「そりゃまた難儀やな」	I'm sorry to hear that.
+1605	愛[310]	「うん、そうなんだ、というわけで――」	Yeah, that's how it is. So...
+1606	明香[410]	「おい、ちょっと待てぇー！　今度はなんや！」	Hey, hang on! What was that?!
+1607	愛[310]	「あー、体かゆい、体かゆいなぁー」	Aah, my body itches! It itches so much!
+1608	明香[410]	「掻きすぎやろ！　そない掻いたら血ぃ出るで！」	You're scratching way too much! You're gonna start bleeding!
+1609	愛[310]	「平気平気、こう見えても肌、丈夫なほうだから」	I'm fine! I'm fine! My skin's actually really tough!
+1610	明香[410]	「丈夫とか丈夫やないとか、そういうレベルちゃうやろ……」	I think you're gonna need a bit more than “tough” skin if you're scratching \nit that much...
+1611	明香[410]	「お、おい、愛！　いくらなんでもそれは――！」	H-Hey, Ito! There's no way you're telling me—
+1612	愛[310]	「だから大丈夫だって！」	I'm fine, I said!
+1613	愛[310]	「ちょっとカサブタが取れただけだし！」	I just took a scab off!
+1614	明香[410]	「ごっつでっかいの取れたなぁ……」	Sounds like it was a pretty big scab.
+1615	愛[310]	「あー、湯気が喉にしみるー、熱々の水蒸気がのどちんこを刺激す\n　るー！」	Oh man, this steam's really getting in my throat! It's really making my \nuvula itch!
+1616	明香[410]	「ぬるくしたらええやん！」	Turn down the water temperature!
+1617	愛[310]	「体かゆいー、超かゆくてたまらないー！」	My body itches! It itches so much!
+1618	明香[410]	「もう掻くなって！　肌ボロボロになるで！？」	Stop scratching it! You're gonna scratch up your skin!
+1619	愛[310]	「ふぅーっ……」	Whew...
+1620	愛[310]	「もう大丈夫、落ち着いたから……」	I'm fine now. I've calmed down.
+1621	明香[410]	「な、なんやようわからんけど、とにかく病院行ったほうがええ\n　で？」	I... I'm not really sure I understand what's going on, but I think you \nshould go to the hospital.
+1622	明香[410]	「若いんやから、体大事にせんと……」	You're young, so you need to take care of yourself.
+1623	愛[310]	「うん……」	Yeah...
+1624	明香[410]	「ウチはこれから買い物に行かなあかんさかい、なんかあったら成\n　木野かラブラに相談しぃや」	I've gotta go shopping, so if you need something, talk to Narugino or \nRabura, okay?
+1625	愛[310]	「わかった」	Got it.
+1626	愛[310]	「はぁ……びっくりした」	Sigh... Whew.
+1627	愛[310]	「どうにか切り抜けたみたいだけど……」	I made it through that somehow, but...
+1628	愛[310]	「ムヒ、鳴いちゃダメだってあれほど言ったでしょ！」	Muhi, I told so many times not to make noise.
+1629	愛[310]	「バレたら一緒にいられなくなっちゃうんだよ！？」	You won't be able to live here anymore if she finds you!
+1630	愛[310]	「もう……」	Oh, jeez...
+1631	愛[310]	「バカ」	You dummy.
+1632	ちよ子[1110]	「それじゃあ、ぐりちゃんが女王様に化けた魔女の役ね？」	Okay, so Guriko's gonna be the witch who transforms into the queen, right?
+1633	ちよ子[1110]	「パインは家来、私はどんぐり姫をやるから」	Pine is her servant, and I'll play Princess Acorn.
+1634	パイン[1130]	「どんぐり姫ってなんだよ……？」	Who's Princess Acorn?
+1635	ちよ子[1110]	「どんぐりのお姫様のことだよ」	She's the princess of acorns.
+1636	ちよ子[1110]	「さあ、いくよ～」	Okay, here we go.
+1637	ちよ子[1110]	「ガラガラガラ……ただいまんどりるー！」	Clatter-clatter-clatter! I'm backety-back!
+1638	ぐり子[1120]	「おかえりんどばーぐ！」	Welcome backety-back!
+1639	ちよ子[1110]	「あー、お腹へったー」	Oh wow, I'm so hungry.
+1640	ぐり子[1120]	「今日のお夕飯は、どんぐりのスープに、どんぐりのサラダに、ど\n　んぐりのジェノベーゼ風ホイル包みよ～」	Tonight's dinner is acorn soup, acorn salad, and acorn served Genovese \nstyle and wrapped in foil.
+1641	ちよ子[1110]	「わーい、やったー♪」	Yay! Hooray!
+1642	ちよ子[1110]	「ごくごく……ぱくぱく……」	Glug, glug... Chomp, chomp...
+1643	パイン[1130]	「（どんぐりが、どんぐり食べるんだ……）」	(I guess acorns eat acorns.)
+1644	ちよ子[1110]	「う、ううっ……｛苦；くる｝……しい……」	Ugh... It hurts...
+1645	ちよ子[1110]	「バタッ……」	Ka-thud.
+1646	ぐり子[1120]	「イヒヒヒヒヒヒッ……！」	Mwahahaha!
+1647	ぐり子[1120]	「今おまえが食べた料理には、毒が盛ってあったのさ！」	The food you just ate was poisoned!
+1648	ぐり子[1120]	「これで私が世界一の美女に！」	Now I'm the prettiest woman in the world!
+1649	パイン[1130]	「（なんかいろいろ混ざってないか……？）」	(Are we getting our stories mixed up?)
+1650	ちよ子[1110]	「と、そこにやって来たのは白馬に乗った王子様！」	And then, a prince arrives on a white horse!
+1651	ちよ子[1110]	「パカラッパカラッパカラッパカラッ……ヒヒィーン！」	Clacka-clacka-clacka-clacka... Neigh!
+1652	ちよ子[1110]	「キサマが悪い魔女だな！　この私が成敗してくれよう！」	You're the bad witch, right? I will defeat you!
+1653	ぐり子[1120]	「なにを～、こしゃくなー！」	No, I won't let you stop me!
+1654	ちよ子[1110]	「えーい！」	Hiiyah!
+1655	ぐり子[1120]	「とぉー！」	Toh!
+1656	パイン[1130]	「なあ……」	Hey...
+1657	パイン[1130]	「家来って……いつ出て来んの？」	When does the servant show up?
+1658	遊太[110]	「くそっ、またかよ！」	Damn it! Again?
+1659	遊太[110]	「また丸一日ぶん時間が飛んでる！」	I lost another day!
+1660	チラ之助[810]	「だから言ったら？」	I told you before, right?
+1661	チラ之助[810]	「肉体を離れたばかりの幽体は、生まれたての赤ん坊みたいなもの\n　らって」	A spirit that's just separated from its body is like a newborn baby.
+1662	チラ之助[810]	「いつ目覚めて、いつ眠りに就くのかは誰にもわからないのら」	Nobody knows when it will wake up or when it will go to sleep.
+1663	遊太[110]	「それじゃあ、任意の時間にさかのぼることも……？」	Then I can't go back to any specific time yet, either?
+1664	チラ之助[810]	「うん、まだまだレベルが足りないから無理らね」	Yup. Your spirit power level still isn't high enough.
+1665	チラ之助[810]	「というわけで――」	Which means...
+1666	遊太[110]	「待てよ」	Wait a second.
+1667	遊太[110]	「どうせまたナンダーラガンダーラを探せって言うつもりなんだ\n　ろ？」	You're just going to tell me to find the Nandara Gandara again, right?
+1668	遊太[110]	「だけどその前に聞いておきたいことがある」	But first, there's something I want to ask you.
+1669	遊太[110]	「昨日の話の続きだ」	It's about what we were talking about yesterday.
+1670	遊太[110]	「Ｑ－ｍａｙ会の目的の目的とはなんなのか？」	What was the point of what the Qmay Group was doing?
+1671	遊太[110]	「なんで連中は、小惑星のことや、軍事衛星のことや、シェルター\n　のことを、人々に暴露しようと思ったのか？」	Why are they trying to reveal the truth about the asteroid, the military \nsatellites, and the shelters?
+1672	遊太[110]	「おまえの考えを聞かせてくれ」	Tell me what you think.
+1673	チラ之助[810]	「そんなに知りたい？」	Do you really want to know?
+1674	遊太[110]	「ああ、知りたいね」	Yeah, I do.
+1675	チラ之助[810]	「ふむ、わかった」	Hmm. Okay.
+1676	チラ之助[810]	「それじゃあ手短に教えてやるのら」	All right, I'll give you the short version.
+1677	チラ之助[810]	「Ｑ－ｍａｙ会が、独自の終末思想を教義とする宗教団体だってい\n　うのは知ってるよね？」	You're aware that the Qmay Group has their own unique apocalyptic \nreligious beliefs, right?
+1678	チラ之助[810]	「彼らは世界の破滅を待ち望んでいる」	They want the world to be destroyed.
+1679	チラ之助[810]	「人類なんて、ひとり残らず死んじゃえばいいのにって、そう思っ\n　ているのら」	They think it would be better if every single human died.
+1680	チラ之助[810]	「つまり連中にとっては、小惑星ＶＲ１が地球に落ちてくれたほう\n　が都合がいいってこと」	In other words, they want asteroid VR-1 to crash into the Earth.
+1681	遊太[110]	「そんなバカな……」	But that's stupid.
+1682	チラ之助[810]	「バカだからこそ、あんな｛胡散；うさん｝くさいへっぽこな宗教にハマっちゃ\n　うのらよ」	They're stupid people, which is why they got involved with that weird, \ntiny religious cult.
+1683	チラ之助[810]	「とにかく連中は今、どうにかしてＶＲ１を地球に落とそうと画策\n　している」	Anyway, they're trying to find some way to make VR-1 hit Earth.
+1684	チラ之助[810]	「で、もしもその計画が上手くいったとして、そのとき連中にとっ\n　て邪魔な存在になるのはなんらと思う？」	And if their plan works, what's likely to get in their way?
+1685	遊太[110]	「もしかして、シェルターか……？」	Do you mean the shelters?
+1686	チラ之助[810]	「奴らの究極の目的は、この地球上からひとり残らず人類を抹殺す\n　ることにある」	Their ultimate goal is to wipe every human being off the face of the planet.
+1687	チラ之助[810]	「なのに誰かがシェルターの中に逃げ込んだままでは、その目的は\n　達成されないかもしれない」	So if somebody escapes into the shelters, their plan might fail.
+1688	チラ之助[810]	「仮にＶＲ１が地球に衝突したとしても、シェルターへと避難した\n　者たちが生き延びてしまったら意味がないのら」	Even if VR-1 does hit the Earth, there's no point if people are still alive \ninside the shelters.
+1689	チラ之助[810]	「そこで連中は――」	That's why they—
+1690	遊太[110]	「米国政府の｛企；たくら｝みについて、暴露することにしたのか……」	They decided to reveal the US government's plot?
+1691	遊太[110]	「そうすれば、シェルターには人々が押し寄せ、まわりは集まった\n　群衆によって取り囲まれることになるだろうからな」	Now, the shelters will be swarmed with people and surrounded.
+1692	遊太[110]	「するとその人垣に｛阻；はば｝まれ、選ばれた者たちが中へと入るのは不可\n　能になる」	And the ones chosen to be admitted to the shelters won’t be able to get \ninside.
+1693	遊太[110]	「でも、待ってくれ」	But wait...
+1694	遊太[110]	「それじゃあ、インターセプト作戦はどうなる？」	What about Operation Intercept, then?
+1695	遊太[110]	「米国は衛星から核ミサイルを発射することでＶＲ１を破壊するつ\n　もりだって、言ってたけど……」	They said the US Government plans to destroy VR-1 with nuclear missiles \nlaunched from a satellite.
+1696	チラ之助[810]	「Ｑ－ｍａｙ会の連中は、どうにかしてＶＲ１を地球に落とそうと\n　画策している……おいらはそう言ったのら」	The Qmay Group is trying to bring VR-1 down to Earth somehow. That's \nwhat I just told you.
+1697	遊太[110]	「つまり連中は、核ミサイルの発射を阻止しようとしてるっていう\n　のか！？」	In other words, they're trying to stop the nuclear missile launch?
+1698	遊太[110]	「だけど、どうやってそんなことを……」	But how?
+1699	チラ之助[810]	「手段がわからなくても、因果関係についてならわかるんじゃな\n　い？」	Even if you don't know how, you should be able to figure out the cause \nand effect relationship, right?
+1700	チラ之助[810]	「誰が、どうすると、ＶＲ１は落ちて来ることになるのか……？」	Who has to do what to bring VR-1 on a collision course with Earth?
+1701	チラ之助[810]	「それをもう一度よーく考えてみるといいのら」	Think about that carefully.
+1702	チラ之助[810]	「ほいじゃあね」	Buh-bye.
+1703	遊太[110]	「あ、おい、ちょっと待てよ！」	H-Hey, wait!
+1704	遊太[110]	「くそっ……」	Damn it...
+1705	遊太[110]	「明香はどこかに出かけたみたいだ」	Looks like Meika went somewhere.
+1706	遊太[110]	「誰もいない……」	There's nobody here.
+1707	ラブラ[510]	「メッセージ？」	A message?
+1708	ラブラ[510]	「送信者は……グリーゼ様だ！」	It's from... Gliese!
+1709	グリーゼ[710]	「ラブラさん、返信ありがとうございます」	Rabura, thank you for your answer.
+1710	グリーゼ[710]	「では明日、１７時、ご指定の場所でお待ちしております」	I'll be waiting at the designated spot tomorrow at 5:00 PM.
+1711	ラブラ[510]	「明日は２４日――クリスマスイブ」	Tomorrow's the 24th... Christmas Eve.
+1712	ラブラ[510]	「聖なる夜にグリーゼ様とデートなんて……」	A date on Christmas Eve! With Gliese!
+1713	ラブラ[510]	「きゃー！　やべー！　どうしよー！」	Oh, wow! What do I do?!
+1714	ラブラ[510]	「絶対に告られる告られる告られる告られる告られちまうぅー！」	He's gonna tell me he likes me! He's gonna tell me he likes me! He's gonna \ntell me he's in love!
+1715	ラブラ[510]	「はっ……これってもしかして、勝負ナントカってやつを身につけ\n　て行くべき展開？」	Sigh... Does that mean I should wear some naughty, well... you know?
+1716	ラブラ[510]	「んもう、やだぁ～！　グリーゼ様ったらぁ～ん、気が早いんだか\n　らぁ～ん！」	Oh, no! Gliese! It's too soon for that!
+1717	遊太[110]	「それにしても、グリーゼって奴は一体何者なんだ……？」	Who's this Gliese guy, anyway?
+1718	遊太[110]	「ラブラが好意を寄せてる人物であることは間違いなさそうだけど\n　……」	It's pretty clear that Rabura's got a crush on him, but...
+1719	遊太[110]	「うーむ……どうにかして、昨日のようにラブラとコミュニケーシ\n　ョンを取ることはできないものだろうか？」	Hmm... I wonder if I can communicate with her, like I did yesterday?
+1720	遊太[110]	「会話が成立すれば、グリーゼのことだけじゃなくて、他にもいろ\n　いろと聞き出すことができるはず……」	If I could have a conversation with her, I could probably ask her about \na lot of other things, not just Gliese.
+1721	遊太[110]	●「俺は試しに霊力を使ってバナナの皮やパナマのおっさんを動かし\n　てみようとした」	●I tried moving the banana peel and Panama hat guy.
+1722	遊太[110]	●「だが、昨日のようには上手くいかず……」	●But it didn't work like it did yesterday.
+1723	遊太[110]	「やっぱりダメか……」	I should've known.
+1724	遊太[110]	●「チラ之助の話が確かなら、時間を止めずに霊力を使うには、室内\n　にシナモンの粒子が充満している必要があるらしい」	●If what Chiranosuke said is right, to move things without stopping time, \nI needed the room to be full of cinnamon.
+1725	遊太[110]	●「なんでもシナモンには、霊力を高めてくれる不思議な作用がある\n　のだとか……」	●He said that cinnamon had a strange effect that enhanced spirit power.
+1726	遊太[110]	●「だが丸一日経って、この部屋の空気はすっかりときれいになって\n　しまっている」	●But after a full day, the air in the room was totally clean.
+1727	遊太[110]	「仕方がない……」	Oh well...
+1728	遊太[110]	「ひとまずあきらめるしかなさそうだな」	I guess I'll have to give up for now.
+1729	遊太[110]	「おい、なんでいんだよ！」	Hey, what are you doing here?
+1730	チラ之助[810]	「いちゃ悪い？」	Am I not supposed to be here?
+1731	チラ之助[810]	「さっきの宿題の答えを聞きにきたのら」	I came to hear your answer to the homework problem I gave you.
+1732	遊太[110]	「答えなら……わかってる」	I know the answer.
+1733	遊太[110]	「俺が２度続けて興奮すると、だな？」	It's what happens if I get excited twice, right?
+1734	遊太[110]	「だけどその理由はわからない」	But I don't know why.
+1735	遊太[110]	「なんでそうなると、ＶＲ１が落ちて来ることになるのか……」	How does that cause VR-1 to hit Earth?
+1736	遊太[110]	「インターセプト作戦が失敗するからか？」	Is it because Operation Intercept fails?
+1737	遊太[110]	「だとしても、なにがどう関係してその結果をもたらすのか……」	But if that's the case, then what's the relationship that causes that result?
+1738	遊太[110]	「だってそうだろう？」	I mean, think about it.
+1739	遊太[110]	「作戦を阻止しようとしてるのはＱ－ｍａｙ会であって、俺とはな\n　んの接点も――」	It's the Qmay Group that's trying to stop Operation Intercept. I have \nnothing to do with it.
+1740	遊太[110]	「そうか、あったんだ……」	Wait... there is a connection.
+1741	遊太[110]	「俺とＱ－ｍａｙ会には接点が……」	There's a connection between me and the Qmay Group.
+1742	遊太[110]	「俺の体に取り憑いてるのは、おそらくＱ－ｍａｙ会の幹部――寺\n　岡龍都！」	It's probably one of the Qmay Group's leaders, Ryuto Teraoka, who's \npossessing my body!
+1743	遊太[110]	「なるほど、そうか、そういうことか……」	I see. So that's it.
+1744	遊太[110]	「だんだん読めてきたぞ……」	I'm starting to figure this out.
+1745	遊太[110]	「チラ之助、おまえはこう言ってたな？」	Chiranosuke, this is what you told me, right?
+1746	遊太[110]	「幽体である俺と俺の肉体とは『魂の緒』でつながってるって……」	My astral body is connected to my physical one by what's called a Soul \nCord.
+1747	遊太[110]	「ってことは、幽体である俺の精神状態は、その『魂の緒』を伝っ\n　て、俺の肉体にもなんらかの影響を及ぼすと考えられる」	Which means that it's possible that the mental state of my astral body can \ntravel through that cord and cause some kind of effect on my physical body.
+1748	遊太[110]	「もしもそうだとすると、俺がパンツを見て興奮することによって」	If that's the case, then when I get excited by seeing panties,
+1749	遊太[110]	「結果的には、俺の体を乗っ取ってるあいつの心も興奮させてしま\n　うことに……」	that ends up exciting the guy who's taken over my body.
+1750	遊太[110]	「そういうことなんじゃないのか？」	Is that it?
+1751	遊太[110]	「しばき倒すぞ、キサマ！」	I'm gonna pound you into kitty litter, you stupid cat!
+1752	チラ之助[810]	「ああ、ごめんごめん、ちょっと爆睡してただけらから」	Oh, sorry, sorry. I was just having a nice nap.
+1753	遊太[110]	「なんの言い訳にもなってないな……」	That's not even an excuse.
+1754	チラ之助[810]	「でも、大丈夫らよ、ちゃんと話は聞いてたし」	But don't worry. I heard what you said.
+1755	チラ之助[810]	「うん、そうらね、今の話でほぼ正解かな？」	Yeah, that's mostly accurate.
+1756	遊太[110]	「ほぼってなんだよ……？」	What do you mean, “mostly”?
+1757	チラ之助[810]	「園児の面倒をみるおっぱいの大きいお姉さんのこと」	Mostly, as in you didn't get it exactly right.
+1758	遊太[110]	「小さい人もいるけど……」	But how, though?
+1759	チラ之助[810]	「とにかく、ほとんどは正しいってことらよ」	It was almost right, but not quite.
+1760	遊太[110]	「正しくないのは……？」	What's not right about it?
+1761	チラ之助[810]	「おパンツ様のことをパンツと称したところとか」	You didn't show enough respect when you said the word “panties.”
+1762	遊太[110]	「くっ……」	Grr...
+1763	チラ之助[810]	「まあいずれにせよ、幽体であるキサマが興奮すると、肉体もあわ\n　せて興奮してしまうっていうのは確かなのら」	Well, either way, it's true that when your astral body gets excited, your \nphysical body does, too.
+1764	チラ之助[810]	「その結果、エロエロあって、ＶＲ１が落ちて来ることに……」	And the result of all the stuff that happens after that is that VR-1 falls \nto Earth.
+1765	遊太[110]	「エロエロってなんだよ！」	But what stuff happens?!
+1766	チラ之助[810]	「いろいろって言ったのら」	Stuff. You know.
+1767	遊太[110]	「エロエロって言っただろ！」	But what stuff?!
+1768	チラ之助[810]	「いいから！」	Moving on!
+1769	チラ之助[810]	「キサマは余計なことなど考えず、ただひたすら肉体を取り戻すこ\n　とだけに専念していればいいのら！」	You just need to not worry about it, and focus on getting your body back.
+1770	チラ之助[810]	「何度も言うようだけど、キサマがもとの肉体に戻りさえすれば、\n　なにもかもが円満無事に解決するのらからね！」	I've said this plenty of times before, but if you get your body back, this \nwhole thing will be resolved.
+1771	チラ之助[810]	「わかった？」	Got it?
+1772	チラ之助[810]	「これは命令らよ？」	That's an order.
+1773	遊太[110]	「ふんっ、命令だと……？」	Hmph... An order?
+1774	遊太[110]	「一体何様のつもりなんだ、あいつは……」	Who the hell does he think he is?
+1775	みかたん[210]	「ううっ……ううっ……」	Sob... Sob...
+1776	みかたん[215]	「やっぱりボラえもんは泣げるいなぁ」	Boraemon always makes me cry.
+1777	みかたん[215]	「｛特；とぐ｝に６巻は最高だっきゃ～」	Especially volume six!
+1778	愛[310]	「お手」	Paw.
+1779	愛[310]	「おかわり」	Other paw.
+1780	愛[310]	「クマー」	Bear!
+1781	愛[310]	「よしよし」	Good boy.
+1782	遊太[110]	●「それにしても、｛愛；いと｝が子熊と同居していたとは驚きだ」	●I'm still surprised Ito's living with a bear.
+1783	遊太[110]	●「いや、驚きだとか、びっくりだとか、そんな言葉ではとても形容\n　しきれないぐらいの衝撃的な事実だった」	●I mean, it goes beyond surprising. It's kind of hard to put into words \nhow shocking it is.
+1784	遊太[110]	●「だって……熊なんだぜ！？」	●I mean, it's a bear!
+1785	遊太[110]	●「犬とか猫とか亀とかならまだしも！」	●I can understand a dog or a cat or a turtle.
+1786	遊太[110]	●「そんなのありえないだろ、常識的に考えて……」	●But a bear? Who keeps a bear as a pet?
+1787	遊太[110]	●「一体どんな経緯で飼い始めることになったのか、はなはだ不可解\n　きわまりなかった」	●I've got no idea how she came to live with that thing.
+1788	愛[310]	「たーんとお食べ」	Eat up.
+1789	愛[310]	「まだまだたくさんあるからねー」	There's still plenty more for you.
+1790	遊太[110]	●「不可解と言えば、ゆうべ｛愛；いと｝のＰＣに表示されたあの動画もそうだ\n　った」	●Speaking of things I've got no idea about, there's also that message that \nwas on her computer screen last night.
+1791	遊太[110]	●「『以上が今年の犠牲者です』――あれは一体なにを意味していた\n　のか」	●“This year's victims.” What the hell did that mean?
+1792	遊太[110]	●「その直前に表示された人物たちが、なんらかの犠牲になるという\n　ことだろうか？」	●Were those people on the list going to be victims of something?
+1793	遊太[110]	●「つまり、あの動画は犯行予告みたいなものだったと……」	●In other words, that video's like an advance notice?
+1794	遊太[110]	●「もしもそうなら｛愛；いと｝の身が危険ということになる」	●If it is, then that means Ito's in danger.
+1795	遊太[110]	●「なぜならリストの最後には、彼女の名前が記されていたのだから\n　……」	●Her name was at the end of the list.
+1796	愛[310]	「｛友田；ともだ｝からだ……」	It's from Tomoda.
+1797	愛[310]	「そうだ、きっと友田なら、なにか知ってるはず……」	That's right. Tomoda should know something.
+1798	友田[1010]	「ふぅーっ……やっと出たか」	Whew... You finally picked up, huh?
+1799	友田[1010]	「ずっと心配してたんだぞ？」	I've been really worried about you.

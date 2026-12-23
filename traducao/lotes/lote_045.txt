@@ -1,0 +1,200 @@
+9000	遊太[110]	●「だが痛みを｛堪；こら｝えれば、指を動かすことも不可能ではない」	●But if he's willing to endure the pain, it's possible for him to move his \nfingers.
+9001	遊太[110]	●「きっと爆弾の設置を後悔して、病床からこのメールを送ったんだ\n●　ろう」	●He probably regretted setting the bomb and sent this message from his \nhospital bed.
+9002	遊太[110]	●「｛愛；いと｝に解除用のパスナンバーを知らせるために……」	●To tell Ito the key to the detonator.
+9003	みかたん[210]	「はぁはぁ……」	Pant... Pant...
+9004	遊太[110]	「どうしたんだ……？」	What's wrong?
+9005	みかたん[210]	「大変なの……」	Trouble...
+9006	遊太[110]	「なにが……？」	What happened?
+9007	みかたん[210]	「とにかく、これを見て！」	Just look at this!
+9008	遊太[110]	「メール……？」	A message?
+9009	みかたん[210]	「今届いたの……」	I just got it.
+9010	みかたん[210]	「ねえ、どういうこと……！？」	What does this mean?
+9011	みかたん[210]	「なんで私たちのこと知ってるの……！？」	How do they know about us?
+9012	みかたん[210]	「ちょっと待ってよ！　私も行く！」	Wait! I'll go, too!
+9013	遊太[110]	「おまえは来るな！」	You stay here!
+9014	みかたん[210]	「ねえ、パインはなにか知ってるの！？」	Pine, you know something, right?
+9015	みかたん[210]	「知ってるんでしょ！　教えてよ！」	So tell me!
+9016	遊太[110]	「しまった……」	Oh no...
+9017	みかたん[210]	「どうしたの……？」	What's wrong?
+9018	遊太[110]	「さっきのスマホ、持って来たか？」	Did you bring that phone?
+9019	遊太[110]	「よかった」	Good.
+9020	遊太[110]	「だったら大至急、明香に電話をかけてくれ」	Then call Meika, now.
+9021	みかたん[210]	「明香に？　なんで？」	Meika? Why?
+9022	遊太[110]	「いいから早く！」	Just do it!
+9023	明香[410]	「ああ、成木野か？　どないしてん？」	Hey, Narugino, what's up?
+9024	遊太[110]	「明香、俺だ、頼みがある！」	Meika, it's me! I need your help!
+9025	明香[410]	「伊里達……？」	Iridatsu?
+9026	遊太[110]	「ちょっと急用ができて、俺と｛愛；いと｝と成木野は外出しなきゃならなく\n　なった」	Ito, Narugino, and I have to head out out for an emergency.
+9027	遊太[110]	「だからムヒの面倒をみてやってくれ」	So take care of Muhi.
+9028	明香[410]	「はぁ～？」	Huh?
+9029	遊太[110]	「まだ晩ご飯をあげてないんだ、だから――」	He hasn't eaten dinner yet, so...
+9030	明香[410]	「ちょっと待てぇ！　なんでウチが――！」	Wait! Why do I have to...
+9031	遊太[110]	「ああ、そのときにひとつ、持って行ってもらいたいものがある」	Oh, and there's something else I want you to take then.
+9032	遊太[110]	「Ｘパーツだ」	A Part X.
+9033	遊太[110]	「絶対に、忘れるなよ！」	Don't forget, no matter what!
+9034	遊太[110]	●「人類保存計画は失敗した」	●The Humanity Preservation Project Has Failed.
+9035	遊太[110]	●「だが、だからこそ、次の遊太――俺の幽体へとバトンをつなげな\n●　ければならない」	●That's why the baton has to be passed to the next Yuta, my astral body.
+9036	遊太[110]	●「そのためには歴史を再現する必要があり……」	●And for that to happen, history needs to repeat.
+9037	みかたん[210]	「ねえ、なんだったの、今の……？」	Hey, what was that about?
+9038	遊太[110]	「ただの……リカバリーだ」	Just some recovery.
+9039	みかたん[210]	「リカバリー？」	Recovery?
+9040	みかたん[210]	「ああ、ちょっと待ってよ、もう！」	Hey, wait up!
+9041	遊太[110]	「どうして｛愛；いと｝をさらった……？」	Why did you kidnap Ito?
+9042	寺岡[610]	「きみらに頼みがあるんだ」	I want you to do something.
+9043	寺岡[610]	「もしその頼みを聞いてくれなかったら、あの子を撃つ」	If you don't do what I want, I'll shoot her.
+9044	遊太[110]	「今さら、なんの頼みがあるって言うんだ……」	What could you want at this point?
+9045	遊太[110]	「おまえらの計画はすでに――」	Your plan's already...
+9046	寺岡[610]	「そのとおり、もはや成功したも同然」	That's right. It's as good as succeeded.
+9047	寺岡[610]	「まもなく７０億の人間が死ぬ」	Soon seven billion people will die.
+9048	寺岡[610]	「だからこそ、聞いてもらいたいんだよ」	That's why I want you to hear me out.
+9049	みかたん[210]	「ねえ、なに言ってるの……？」	What's going on?
+9050	みかたん[210]	「７０億の人間が死ぬって、どういうこと……？」	What's this about seven billion people dying?
+9051	寺岡[610]	「なるほど、ちよ子はなにも知らないってわけか……」	I see... so Chiyoko doesn't know yet.
+9052	遊太[110]	「言ってみろ……」	Tell me.
+9053	遊太[110]	「なにが望みだ……？」	What do you want?
+9054	寺岡[610]	「Ｗに……なってもらいたいんだ」	I want you to become Ws.
+9055	寺岡[610]	「パインとちよ子、ふたりとも一緒に……」	Pine and Chiyoko, both of you.
+9056	みかたん[210]	「ちょ、ちょっと待ってよ……」	Wait a second.
+9057	みかたん[210]	「Ｗってなに……？」	What's a W?
+9058	遊太[110]	「いいからおまえは黙っててくれ」	Just shut up for a second.
+9059	みかたん[210]	「黙ってなんかいられないよ！」	I can't shut up now!
+9060	みかたん[210]	「ねえ、あなたほんとに、ぐりちゃんなの……？」	Are you really Guri?
+9061	みかたん[210]	「私の知ってるぐりちゃんは……ぐりちゃんは……」	The Guri I knew... The Guri I knew...
+9062	寺岡[610]	「ぼくは変わったんだよ……」	I've changed.
+9063	寺岡[610]	「心も、体も、名前も……」	My heart, my body, my name...
+9064	寺岡[610]	「ぼくはもう昔のぐり子じゃない」	I'm not Guriko anymore.
+9065	寺岡[610]	「｛寺岡龍都；てらおか・りゅうと｝として、話してるんだ」	I'm talking to you as Ryuto Teraoka.
+9066	寺岡[610]	「さあ、答えて」	Now answer me.
+9067	寺岡[610]	「Ｗになるか、ならないか……」	Will you become a W?
+9068	遊太[110]	「断ったら……？」	If I refuse?
+9069	寺岡[610]	「だから言ってるじゃないか」	I told you.
+9070	寺岡[610]	「あの子を殺すって……」	I'll kill her.
+9071	みかたん[210]	「銃を下ろして……」	Put down the gun...
+9072	みかたん[210]	「銃を下ろしなさい！」	Put down the gun!
+9073	遊太[110]	「ダメだ、ちよ子、よせ！」	No, Chiyoko! Don't!
+9074	寺岡[610]	「そうか、限界が近づいているんだね」	I see. You're reaching your limit, aren't you?
+9075	寺岡[610]	「でも、大丈夫だよ」	But don't worry.
+9076	寺岡[610]	「Ｗになれば、自然と体は回復する」	If you become a W, your body will naturally recover.
+9077	寺岡[610]	「それどころか、ずっとユーバ化した状態でいられるんだ」	Not only that, you can remain Uberfied forever.
+9078	遊太[110]	「信じるな、ちよ子！　どうせハッタリだ！」	Don't believe him, Chiyoko! It's a bluff!
+9079	遊太[110]	「Ｗになんてなれるわけがない！」	You can't become a W!
+9080	遊太[110]	「まだＷは、完成なんかしちゃいないんだからな！」	The Ws aren't completed yet!
+9081	寺岡[610]	「パイン、気づかないの？　この手のこと……」	Pine, you haven't noticed my hand?
+9082	遊太[110]	「俺が折ったはずの……小指が……」	I broke that finger.
+9083	寺岡[610]	「そう、ほんの数時間で治ったよ」	That's right. It healed in just a few hours.
+9084	寺岡[610]	「便利な体だ」	This body is quite convenient.
+9085	遊太[110]	「バカな……！　ありえない……！」	No... That's impossible!
+9086	寺岡[610]	「ふっ、あのおっさんはなにも知らなかったんだよ」	Hmph. That old guy didn't have a clue.
+9087	寺岡[610]	「Ｗはすでに完成してる」	The Ws were completed already.
+9088	寺岡[610]	「このぼくが、その｛証；あかし｝さ」	I'm proof.
+9089	寺岡[610]	「壺内には嘘の報告を上げてたんだ」	I gave fake reports to Tsubouchi.
+9090	寺岡[610]	「ラボはすでにぼくの配下にある」	The lab was already under my control.
+9091	寺岡[610]	「Ｑ－ｍａｙ会も同じ……」	It's the same with the Qmay Group.
+9092	寺岡[610]	「実質的に権力を｛掌握；しょうあく｝してるのは、このぼくなんだよ」	I'm the one who's actually in charge.
+9093	寺岡[610]	「ここまでのぼり詰めるのに、どれほど苦労したことか……」	Do you have any idea how hard I worked to make it to this point?
+9094	寺岡[610]	「Ｑ－ｍａｙ会の理念そのものは、とても素晴らしいものだった」	The Qmay Group's ideals were wonderful.
+9095	寺岡[610]	「成長とともにそれを学んでいったぼくは、その教義に深く共鳴\n　し、心酔した」	As I grew up, I learned more about their teachings, and I came to love \nthem.
+9096	寺岡[610]	「でもね、その教えを説いていた教祖自体は……クソだったんだ」	But the man who was actually preaching them was a piece of crap.
+9097	寺岡[610]	「よくある話さ」	It's an old story.
+9098	寺岡[610]	「感動的な名作の作者が極めて利己的な人物だったり、世界平和を\n　歌うアーティストの私生活が金にまみれていたりね」	The man who wrote the book that changed your life is a selfish jerk. \nThe artist who sings about world peace is obsessed with money.
+9099	寺岡[610]	「息子が不良の教育学者、権力闘争に明け暮れる共産主義者……」	Educators whose sons are delinquents. Communists who spend all their \ntime in power struggles.
+9100	寺岡[610]	「心を病んだ精神科医、恋なんて一度もしたことがないラブストー\n　リーの大御所作家……」	Psychologists with mental disorders. Romance authors who've never fallen \nin love.
+9101	寺岡[610]	「誰も彼も言っていることは正しく、その言葉を聞いた者、読んだ\n　者の心を強く揺さぶり、深い感銘を与える」	They all say the right things, and the people who hear and read them are \ndeeply moved.
+9102	寺岡[610]	「だけど必ずしも、本人自身がそれを実践できているとは限らない」	But that doesn't mean they practice what they preach.
+9103	寺岡[610]	「いや、むしろ実現不可能だからこそ、夢のような理想を思い描く\n　ことができるんだろう」	No, maybe it's because what they preach is impossible that it sounds so \nwonderful.
+9104	寺岡[610]	「Ｑ－ｍａｙ会の教祖――壺内Ｑ冥も同じだった」	The same was true of the founder of the Qmay Group, Kyumei Tsubouchi.
+9105	寺岡[610]	「奴は金に溺れ、肉欲にふける日々を送っていた」	His whole life revolved around money and women.
+9106	寺岡[610]	「あんなクソみたいなおっさんに、いつまでも組織の頂点に君臨さ\n　れていては困るんだよ」	I can't have somebody like that at the top of the organization forever.
+9107	寺岡[610]	「崇高なるＱ－ｍａｙ会の理念が、あいつのせいで｛穢；けが｝されてしまう\n　ことにもなりかねない」	He might end up tainting the pure ideals of the Qmay Group.
+9108	寺岡[610]	「ましてやＷになんてなられた日には……」	Especially if he ever became a W.
+9109	寺岡[610]	「そこでぼくは、彼にエレガントな幕引きを用意してあげたんだ」	So I gave him a very elegant ending.
+9110	みかたん[210]	「なにをしたの……？」	What did you do?
+9111	寺岡[610]	「殺してやったのさ、一服盛ってね……」	I killed him. Poisoned him.
+9112	寺岡[610]	「奴はさほど苦しまずにぽっくりと逝ったよ」	He died almost painlessly.
+9113	寺岡[610]	「もともと体が弱ってたからね」	His body was weak to begin with.
+9114	寺岡[610]	「たぶん死ぬ間際まで、毒を盛られたことには気づかなかったんじ\n　ゃないかな？」	I don't think he ever realized he was poisoned.
+9115	寺岡[610]	「あるいは死んだあとも……」	Maybe even after he died.
+9116	寺岡[610]	「ユーバ化の副作用で命が尽きたんだって、きっとそう思ってるは\n　ず……」	He probably thinks he died due to the side effects of Uberfication.
+9117	遊太[110]	「でも、報道では集団自殺したって……」	But the media said it was a mass suicide.
+9118	寺岡[610]	「あの男には、そんな度胸も美学もありはしなかった」	He didn't have the guts or the sense of aesthetics necessary for pulling off \nsomething like that.
+9119	寺岡[610]	「ぼくと一部の幹部が結託して、そう見せかけただけだ」	I and some of the other leaders came together to make it look like a mass \nsuicide.
+9120	寺岡[610]	「計画を実行するには、ハーキュリーウイルスの非感染者たちにも\n　協力してもらわなければならなかった」	To put the plan into effect, we needed people who weren't infected with \nthe Hercules Virus to help us.
+9121	寺岡[610]	「彼らを統率するには、魅力的な物語――伝説が必要だったんだよ」	And to keep them under our control, we needed an attractive story. \nA legend.
+9122	寺岡[610]	「『偉大なる教祖様と使徒の方々は、自らの命をかけて行く先を示\n　された』」	“Our great leader and his disciples sacrificed themselves to show us \nthe way.”
+9123	寺岡[610]	「『ならば我らもそれに従おうではないか』」	“And so we must do the same.”
+9124	寺岡[610]	「『輝かしい未来を築くための人柱となり、新たな歴史に殉教の名\n　を刻むのだ！』」	“We will be the martyrs of a new future, and our names will echo \nthroughout history!”
+9125	遊太[110]	「そのために、壺内以外の信者も殺したって言うのか……」	And that's why you killed all of them?
+9126	寺岡[610]	「いや、彼らが自殺したのは事実だ」	No, they committed suicide. That part was true.
+9127	寺岡[610]	「自ら志願して、その役を引き受けてくれたのさ」	They volunteered for the role.
+9128	寺岡[610]	「壺内なんかよりも、よっぽど肝っ玉のすわった連中だったよ」	They had a hell of a lot more guts than Tsubouchi.
+9129	みかたん[210]	「ぐりちゃん……どうして……？」	Guri... why?
+9130	みかたん[210]	「なんでそんなふうになっちゃったの……？」	Why did you end up like this?
+9131	みかたん[210]	「私は知ってるんだ……」	I know...
+9132	みかたん[210]	「本当のぐりちゃんは、そんなことするような子じゃないって……」	I know the real Guri would never do that.
+9133	みかたん[210]	「お願い……」	Please...
+9134	みかたん[210]	「目を覚ましてよ、ぐりちゃん……！」	Wake up, Guri!
+9135	寺岡[610]	「目を覚ますべきなのは、きみらのほうだ！」	You're the ones who need to wake up!
+9136	寺岡[610]	「きみらは現生人類の本質を知らなすぎる！」	You don't know enough about these humans!
+9137	寺岡[610]	「７０億の人間が、どれだけ薄汚い心を持って生きてるかってこと\n　を……！」	You don't know how filthy the hearts of all seven billion of them are!
+9138	寺岡[610]	「あのダムに落ちたあと、ぼくがなにをされたかわかるか……？」	Do you know what happened to me after I fell into the dam?
+9139	遊太[110]	「まさか、連れ戻されたのか……？」	Don't tell me... they took you back?
+9140	寺岡[610]	「ああ……」	Yeah.
+9141	寺岡[610]	「岸まで泳ぎついたぼくは、追って来たラボの連中に捕まり、そし\n　て……」	I swam to the edge of the water, and people from the lab caught me. And \nthen...
+9142	研究員Ａ[3810]	「石形と残りのふたりはどうなった……？」	What happened to Ishigata and the other two?
+9143	研究員Ｂ[3910]	「無事か……？　それともくたばったか？」	Are they safe? Or did they die?
+9144	パイン[1130]	「知らないよ、そんなの……」	I don't know.
+9145	研究員Ｃ[4010]	「もし逃亡の途中ではぐれた場合、落ち合う場所を決めていたはず\n　だ」	You must have picked a place to meet if you got separated during your \nescape.
+9146	研究員Ｃ[4010]	「それがどこなのか教えろ」	Tell us where.
+9147	パイン[1130]	「そんなの、決めてないし……」	We didn't do that.
+9148	パイン[1130]	「っ……！」	...!
+9149	パイン[1130]	「こんなことして、いいと思ってるの……？」	Do you think it's okay to do this?
+9150	研究員Ａ[3810]	「石形に言いつける、か……？」	Are you gonna tell Ishigata?
+9151	研究員Ｂ[3910]	「ふっ、残念ながら、お目付け役のあいつはもうここにはいない」	Sadly, your protector is gone.
+9152	研究員Ｃ[4010]	「むしろせいせいしたぜ」	I'm glad he's gone, actually.
+9153	研究員Ｃ[4010]	「これからは俺たちが好き勝手にできるんだからな」	Now we can do whatever want.
+9154	研究員Ａ[3810]	「なあ、俺たちは前からおまえのことが気に入らなかったんだよ、\n　パイン」	You know, we never liked you, Pine.
+9155	パイン[1130]	「私は――パインじゃない！」	I'm... I'm not Pine!
+9156	研究員Ｂ[3910]	「パインじゃないだとさ」	He says he's not Pine.
+9157	研究員Ｃ[4010]	「面白いことを言うなぁ」	That's interesting.
+9158	研究員Ａ[3810]	「だったら誰なのか言ってみろ」	Then who are you?
+9159	パイン[1130]	「私は……私はぐり子だよ！」	I'm... I'm Guriko!
+9160	研究員Ｂ[3910]	「ははっ、この顔のどこがぐり子だって言うんだ」	Haha! Look at this face and tell me it's Guriko!
+9161	パイン[1130]	「やめて！　放して！」	Stop it! Let me go!
+9162	研究員Ｃ[4010]	「いいねぇ～、迫真の演技じゃないか」	Man, that's some good acting.
+9163	研究員Ａ[3810]	「よし、ならば調べてやろう」	Okay, let's look.
+9164	研究員Ａ[3810]	「本当におまえが、ぐり子なのかどうか……」	Let's see if you're really Guriko.
+9165	研究員Ａ[3810]	「さあ、連れて行け」	Take him away.
+9166	パイン[1130]	「やだ！　やだ！　やめて！　放してよ！」	No! No! Stop it! Let me go!
+9167	パイン[1130]	「石形さん！！！　ちよ子！！！　パイン！！！」	Mr. Ishigata! Chiyoko! Pine!
+9168	寺岡[610]	「ぼくはずっとひとりだった……」	I was always alone.
+9169	寺岡[610]	「きみらがいなくなってからずっと……」	Ever since you guys left.
+9170	寺岡[610]	「石形さんもいなくなり、自由な時間は奪われ……」	After Mr. Ishigata was gone, they stopped letting me run free.
+9171	寺岡[610]	「唯一の実験体となったぼくの体は、研究のおもちゃにされ続けた」	I was the last subject they had left, and they kept using me as their toy.
+9172	寺岡[610]	「それでも、厳重な監視体制のもとでは逃げ出すことなどできず…\n　…」	But the security was so tight that I couldn't escape.
+9173	寺岡[610]	「ずっと、ずっと、ずっと……」	It went on and on and on.
+9174	寺岡[610]	「ぼくは暗闇の中を、たったひとりで生き続けてきたんだ」	I kept living, alone, within the darkness.
+9175	寺岡[610]	「そんな中、Ｑ－ｍａｙ会の教えに出会った」	And then I found the teachings of the Qmay Group.
+9176	寺岡[610]	「それはぼくにとっての、ただひとつの希望の光となった」	They were the one light of hope I had.
+9177	寺岡[610]	「その教義の中では、こんなことが説かれていた」	This is one of the things they taught.
+9178	寺岡[610]	「『人間とは不完全な生き物だ』」	Humans are imperfect creatures.
+9179	寺岡[610]	「『欠けたところがあるからこそ、それを埋め合わせるために搾取\n　し、争い、血を流す』」	They fight, pillage, and shed blood to fill the holes in themselves.
+9180	寺岡[610]	「『ゆえに人類は、完全体へと進化しなければならない』」	Humanity must evolve into perfect beings.
+9181	寺岡[610]	「まさにその通りだと思った」	I think that's exactly right.
+9182	寺岡[610]	「ぼくがＱ－ｍａｙ会への信仰に傾倒していったのは、演技でもな\n　んでもなかったんだよ」	My faith in the Qmay Group wasn't an act.
+9183	寺岡[610]	「だけど、組織の中にいる連中に対しては、憎悪の念を抱き続けて\n　いた」	But I continued to hate the people inside the organization.
+9184	寺岡[610]	「表では従順なふりを装いながら、虎視眈々と復讐の機会を狙い続\n　けてきたんだ」	I pretended to be obedient as I silently waited for my chance at revenge.
+9185	寺岡[610]	「そのために、奴らの知識と技術を利用させてもらうことにした」	And for that revenge, I decided to use their knowledge and technology.
+9186	寺岡[610]	「ぼくは自ら率先して研究を手伝い、その発展のために身を捧げる\n　ようになった」	I volunteered to help the research myself, and offered my own body up to \nadvance the technology.
+9187	寺岡[610]	「Ｑ－ｍａｙ会の教えについても、熱心に学び続けた」	I passionately studied the teachings of the Qmay Group.
+9188	寺岡[610]	「その結果、いつしかぼくは、教祖である壺内Ｑ冥に気に入られ、\n　愛弟子のひとりとなっていた」	As a result, Kyumei Tsubouchi took a liking to me, and I became one of \nhis favored students.
+9189	寺岡[610]	「彼から『寺岡龍都』という新たな｛聖名；せいめい｝を授かり、ついには組織の\n　実権を握るまでになった」	I gained a new holy name, Ryuto Teraoka, and at last gained de facto \ncontrol of the organization.
+9190	寺岡[610]	「そして……いよいよだ」	And now... it's time.
+9191	寺岡[610]	「いよいよ革命の時を迎える」	It's time for a revolution.
+9192	寺岡[610]	「それは同時に、ぼくの復讐が完成される時でもあるんだ」	And it's time for my revenge to be over.
+9193	寺岡[610]	「９年間――ぼくはひたすらこの時を待ち続けてきた」	For nine years, I've waited for this day.
+9194	寺岡[610]	「たったひとりで……」	All by myself.
+9195	寺岡[610]	「そんなとき、確か１２月２１日だったね？」	And then... it was on the 21st of December, right?
+9196	寺岡[610]	「ぼくはかつての仲間たちに出会ったんだ」	I finally met my old friends.
+9197	寺岡[610]	「もちろんそのときはまだ、確信を抱いていたわけじゃなかった」	Of course, I wasn't sure at first.
+9198	寺岡[610]	「あとになってから、いろいろと調べてみて、わかったんだ」	I did a lot of research later.
+9199	寺岡[610]	「きみらが、パインと、ちよ子だってこと……」	It was then I found out that you're Pine and Chiyoko.

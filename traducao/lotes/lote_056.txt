@@ -1,0 +1,38 @@
+11200	明香[411]	「きゃああああ！！！！」	Kyaaah!
+11201	愛[311]	「な、何、これ……？」	Wh-What is this?
+11202	みかたん[211]	「今の悲鳴は、明香？」	Was that scream Meika?
+11203	みかたん[211]	「私、行ってくる！」	I'll go look!
+11204	みかたん[211]	「明香っ！！」	Meika!
+11205	明香[411]	「げほっ、げほっ……！　おお、成木野……」	Cough, cough! Oh, Narugino!
+11206	明香[411]	「驚かせてすまんかったな。ちと手元が狂って火薬に引火させてし\n　もうてな」	Sorry for scaring you. My hand slipped, and I set off the chemicals.
+11207	みかたん[211]	「もう……。びっくりしたよ。また誰かが襲ってきたんじゃないか\n　って」	Jeez, you scared me. I thought somebody had attacked again.
+11208	みかたん[211]	「でも、まあ無事で良かった」	But I'm glad you're safe.
+11209	みかたん[211]	「あれ？　そういえば……何か大事なことを忘れてる気がする……」	Huh? Come to think of it, I think I forgot something important.
+11210	みかたん[211]	「……マスターキー？」	The master key?
+11211	みかたん[211]	「あ、そうだ！　明香、このマスターキー借りて良い？」	Oh, right. Meika, I'm going to borrow this master key.
+11212	明香[411]	「ええけど……何に使うん？」	Sure, but what are you going to use it for?
+11213	みかたん[211]	「えーと……ちょっとね」	Oh, uh... Nothing.
+11214	みかたん[211]	「大丈夫！　悪いことには使わないから。じゃあ、借りてくね」	Don't worry! I won't use it for anything bad. Bye!
+11215	みかたん[211]	「これで、ドアが開くはずよね」	I should be able to use this to open the door.
+11216	みかたん[211]	「遊太くん、入るよー……」	Yuta, I'm coming in.
+11217	みかたん[211]	「あ、いけない！」	Oh no!
+11218	みかたん[211]	「おそば茹でたままだった！」	The soba's still cooking!
+11219	みかたん[211]	「うわ～ん、のびちゃうよ～！」	Waah! It's gonna overcook!
+11220	遊太[110]	「上手くいったってことか……？	Does that mean it worked?
+11221	みかたん[210]	「いちおう頼まれたとおり、護符みたいなものを剥がしてきたけど\n　……」	I took down the talismans like I was asked, but...
+11222	遊太[110]	「自分の体に会いに行くっていうのも、なんだか気持ちが悪いけど\n　……」	It feels weird to go meet your own body, though.
+11223	遊太[110]	「だから、もしかしたらここにはいないかもって、そう思ってたん\n　だよ」	I thought my body might not be here.
+11224	遊太[111]	「どうやれば、成木野に護符を剥がさせることができたんだ……？」	How could I have gotten Narugino to take down the talismans?
+11225	みかたん[211]	「あ……っ！　スポンジ落としちゃった！」	Oh, I dropped the sponge!
+11226	チラ之助[811]	「今回のイタゴラは、ラブラがみかたんの部屋に行ったけど、特に\n　何も発展せずに中断したよね？」	This Trick Chain failed when Rabura went to Mikatan's room, but nothing \nelse really happened, right?
+11227	チラ之助[811]	「そもそもキサマは、みかたんに護符を剥がしてもらうお願いをま\n　だしてないのら」	You didn't actually ask Mikatan to take down the talismans, did you?
+11228	チラ之助[811]	「今のキサマの霊力レベルなら、空気を振動させて留守電に声を吹\n　き込むことも可能」	At your current spirit power level, you can vibrate the air to record your \nvoice on an answering machine.
+11229	チラ之助[811]	「ユー、どこかの電話使って、留守電ふきこんじゃいな」	Go find a phone, and use it to leave a message.
+11230	チラ之助[811]	「今回のイタゴラは、みかたんがキサマの部屋のドアを開けられず\n　に中断したよね？」	This Trick Chain failed when Mikatan couldn't open the door to your room, \nright?
+11231	チラ之助[811]	「確かに１０３号室には鍵がかかっていたけれど、ラブラのせいで\n　すぐに諦めたのが失敗の原因らと思う」	Room 103 is locked, sure, but she only gave up so fast because of Rabura.
+11232	チラ之助[811]	「だったらさ。そのラブラを黙らせることができたら、結果が変わ\n　るんじゃない？」	So if you could shut Rabura up, maybe things would change, right?
+11233	チラ之助[811]	「ここは、ラブラの従妹の｛愛；いと｝の協力を得よう」	You should get help from Ito, Rabura's cousin.
+11234	チラ之助[811]	「どうにかして、外出中の｛愛；いと｝を呼び寄せるのら」	Find some way to bring Ito back to Korai House.
+11235	チラ之助[811]	「今回のイタゴラは、明香の部屋に移動したみかたんが、そのまま\n　自分の部屋に帰ってしまって中断したよね？」	This Trick Chain failed when Mikatan went to Meika's room, but then went \nback to her own room, right?
+11236	チラ之助[811]	「だったらさ。帰る前に何かに気づかせれば、結果が変わるんじゃ\n　ない？」	Then wouldn't things turn out differently if you could make her notice \nsomething before she left?
+11237	チラ之助[811]	「たとえば、鍵のかかった１０３号室に入るためには、大家の部屋\n　にある何かが役立つよね」	For example, there's something in the landlady's room that would help her \nget past the locked door to Room 103.

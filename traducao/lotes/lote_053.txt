@@ -1,0 +1,200 @@
+10600	ゴン[6711]	「『君と話がしたい』」	“I want to talk to you.”
+10601	女優[6911]	「『話すことなんてないわ』」	“There's nothing to talk about.”
+10602	ゴン[6711]	「『話を聞いてくれ』」	“Listen to me.”
+10603	女優[6911]	「『聞こえない！　もうあなたはいない人よ』」	“I can't hear you! You're not here anymore.”
+10604	ラブラ[511]	「きたっ！　壁ドン♪」	There it is! He pushed her up against the wall!
+10605	ゴン[6711]	「『違う！　僕はここにいる！　僕の話を聞いてくれ！』」	“No! I'm right here! Listen to me!”
+10606	女優[6911]	「『やめて……』」	“Stop it!”
+10607	ゴン[6711]	「『僕を見て。ひととき常識は忘れるんだ。君には僕が見えるはず\n　だ』」	“Look at me. Forget about what you think you know. I know you can see \nme.”
+10608	ゴン[6711]	「『僕の声が聞こえるだろ？　僕の姿が見えるだろ？』」	“You can hear my voice, right? You can see me, right?”
+10609	女優[6911]	「『ええ……』」	“Yes...”
+10610	ゴン[6711]	「『僕は確かに、ここにいる！』」	“I'm right here!”
+10611	ゴン[6711]	「『だから聞いてほしいんだ……愛してるよ』」	“So listen to me. I love you.”
+10612	ラブラ[511]	「あぁ、いいなぁ、私もイケメンにこんなこと言われたいなぁ～」	Aw, she's so lucky. I wish I had a hot guy to tell me that stuff.
+10613	ラブラ[511]	「明日、グリーゼ様がうちに来るのよね」	Gliese is coming tomorrow, right?
+10614	ラブラ[511]	「ふふっ！　もしかしたら、私もグリーゼ様に壁ドンされちゃうか\n　も……♪」	Maybe Gliese will push me up against the wall.
+10615	ラブラ[511]	「そうだわ！　今日のうちに予行練習しておこうっと」	I know! I need to practice for that today.
+10616	ラブラ[511]	「『僕は確かに、ここにいる！　だから聞いてほしいんだ……愛し\n　てるよ』」	So listen to me! I love you.
+10617	ラブラ[511]	「あぁ～ん、グリーゼ様ぁ～～ん♪　私も愛していますぅ～♪」	Oh, Gliese! I love you, too!
+10618	明香[411]	「なんや？　騒がしいな。ラブラか？」	That's an awful lot of noise. Is that Rabura?
+10619	明香[411]	「ああ、うるさいなー！　文句言ってきたろ」	Oh, shut up already! I'll go tell her to keep it down.
+10620	明香[411]	「ラブラ！　おまえ、騒がしいで！」	Rabura! You're too loud!
+10621	ラブラ[511]	「あれ、明香？　私、そんなにうるさかった？」	Huh? Meika? Was I that loud?
+10622	明香[411]	「うるさかったで。これ以上騒ぎ立てるようなら、滞納中の家賃ぜ\n　んぶ払ってもらうからな」	You sure were! If you make any more noise, I'm gonna have you pay all \nthe back rent you owe me right now.
+10623	ラブラ[511]	「うっ、ごめんさい、もうしません、許してください」	Sorry. I won't be loud anymore. Please forgive me!
+10624	ムヒ[911]	「ふぎゃー！！！　ふぎゃー！！！　ふぎゃー！！！」	Hgyah! Hgyah! Hgyah!
+10625	明香[411]	「なんや？　今度は｛愛；いと｝の部屋か？」	What? Now it's Ito's room?
+10626	ラブラ[511]	「ムヒが暴れてるみたいね」	I guess Muhi's being loud, huh?
+10627	明香[411]	「ああっ、もう！　これだから獣を飼うのは反対したんや」	Oh, jeez! This is why I didn't want to keep animals!
+10628	明香[411]	「いっぺん、しめたろ！」	I'm gonna go tell her to shut it up!
+10629	愛[311]	「ちょ、ちょっと！　ムヒ、どうしちゃったの？」	H-Hey! Muhi! What's wrong?
+10630	愛[311]	「落ち着いて！　明香に知られたら追い出されちゃうよ！」	Calm down! If Meika hears that, she'll call the pound!
+10631	明香[411]	「こらぁ！　｛愛；いと｝、おまえええ加減にせいや！！」	Hey! Ito! Keep it down, damn it!
+10632	明香[411]	「いいな？　次やかましくしたら、容赦なく取り立てるからな、家\n　賃」	You sure you understand? One more time, and you're paying me back \neverything.
+10633	ラブラ[511]	「はい、肝に銘じます、大家さん」	Yes, I'll make sure to remember that, Miss Landlady.
+10634	明香[411]	「やかましいって言えば、今日は｛愛；いと｝のところは静かやな」	Speaking of loud, Ito's awfully quiet today.
+10635	みかたん[211]	「あれ？　なんだろう、このメモ？」	Huh? What's this message?
+10636	みかたん[211]	「『２２時までに事務所に電話』」	“Call the agency by 10:00 PM.”
+10637	みかたん[211]	「こんなメモ書いたっけ……？」	Did I write this?
+10638	みかたん[211]	「まあいいや、一応電話しておこうっと」	Well, whatever. I guess I'll call.
+10639	みかたん[211]	「……って、あれ？　電話がない」	Huh? Where's my phone?
+10640	みかたん[211]	「おかしいなぁ、どこかで落としたのかなぁ……」	That's strange. Did I drop it somewhere?
+10641	明香[411]	「その熊、さっさと静かにせんかい！！！」	Shut that bear up!
+10642	みかたん[211]	「明香、｛愛；いと｝ちゃんの部屋にいるのか」	Meika's in Ito's room?
+10643	みかたん[211]	「そうそう。そういえば、明香の部屋に行ったときまでは手元に携\n　帯あった気がする」	Oh, right. I know I had my phone when I went to Meika's room.
+10644	みかたん[211]	「きっと、明香の部屋で落としたんだ」	I must've dropped it there.
+10645	みかたん[211]	「ねえ、明香ー？　私の携帯知らないかな？」	Hey, Meika, you seen my phone?
+10646	明香[411]	「はぁ？　なんでウチがおまえの携帯の世話せなあかんのや」	Since when is it my job to keep track of your phone?
+10647	みかたん[211]	「気がついたら見当たらなくて。たぶん、明香の部屋で落としたん\n　だと思う」	I lost it somewhere. I think I dropped it in your room.
+10648	明香[411]	「いま取り込み中や。勝手に入って自分で探してくれや」	I'm busy now. Go look for it yourself.
+10649	みかたん[211]	「うん、わかった」	Okay, thanks.
+10650	明香[411]	「ほら｛愛；いと｝！　その熊、早く取り押さえーや！」	Ito! Grab that bear!
+10651	みかたん[211]	「毎日賑やかだよねぇ」	It's so lively all the time here.
+10652	みかたん[211]	「そういえば……何か忘れてるような……」	Come to think of it, am I forgetting something?
+10653	みかたん[211]	「というか、何か足りないような……」	It feels like I'm missing something.
+10654	みかたん[211]	「うーん、最近物忘れが激しいから、大事なことはメモしとかない\n　となあ」	I've been forgetting a lot of stuff lately, so I need to write down what’s \nimportant.
+10655	みかたん[211]	「えーと……どこで落としたんだろう……？」	Where did I drop it?
+10656	みかたん[211]	「ここで無くしたのは、間違いないんだけど……」	I know it's somewhere around here.
+10657	みかたん[211]	「…………ないなぁ……」	I can't find it.
+10658	みかたん[211]	「そうだ。このＦＡＸから私の携帯に電話すれば、着信音で在処が\n　わかるかも！」	I know. I'll use this fax machine to call my number, and use the ringtone \nto figure out where it is.
+10659	みかたん[211]	「えーと……」	Um...
+10660	みかたん[211]	「これでよし！」	Okay, that did it!
+10661	みかたん[211]	「あ、鳴ってる！　やっぱりここだ！」	It's ringing! I knew this was the right spot!
+10662	みかたん[211]	「どこだろう……？」	Where is it?
+10663	みかたん[211]	「……ん？　霊像交の下……？」	Huh? Under the Underworld Graphic Communicator?
+10664	みかたん[211]	「――あった！！」	I found it!
+10665	遊太[111]	「よし！　これで霊像交の番号がわかった！」	Yes! Now I know the number I need!
+10666	遊太[111]	「次にすべきは――」	My next move is...
+10667	遊太[111]	「あった！　このＦＡＸを使わせてもらおう」	Found it! I'll use this fax machine.
+10668	遊太[111]	「今の俺の霊力レベルなら、文字を書くのも余裕だ」	With my current spirit power level, it's easy to write messages.
+10669	遊太[111]	「さて、えーと……送る文面は……」	Hmm... What to send?
+10670	遊太[111]	「これでよしっと」	That'll do it.
+10671	遊太[111]	「霊像交だけじゃなくて、天華博士の名前も借りれば、より説得力\n　を持たせられるだろう」	If I use Dr. Tenga's name as well as the Underworld Graphic Communicator, \nit'll make it more believable.
+10672	遊太[111]	「明香なら必ず信じてくれるはず」	I know Meika will believe that.
+10673	遊太[111]	「あとは、これをラブラのＦＡＸを使って霊像交に送るだけだ」	Now, I just use Rabura's fax machine to send it.
+10674	遊太[111]	「霊像交の番号は、と……」	Just put in the number...
+10675	明香[411]	「ふぅ……やっとムヒのやつ、落ち着いてくれたわ」	Whew. Muhi finally calmed down.
+10676	明香[411]	「返事は……まだ来てないみたいやな」	Looks like I haven't gotten an answer yet.
+10677	明香[411]	「やれやれ……」	Sheesh...
+10678	遊太[111]	「もうすぐ届くはずだ……もうすぐ……」	It should be here any second. Any second...
+10679	みかたん[211]	「――あ、あった！！」	Oh, here it is!
+10680	みかたん[211]	「すぐ見つかって、よかったー」	I'm glad I found it so fast.
+10681	みかたん[211]	「どこかの下に潜り込んでたら、簡単には見つからなかったよぉ」	If it was under something, I never would've found it.
+10682	みかたん[211]	「それじゃ、部屋に戻って事務所に電話しよっと」	Time to go back to my room, and call the agency!
+10683	遊太[111]	「どうやれば、霊像交の番号を知ることができたんだ……？」	How could I have figured out the fax number?
+10684	遊太[111]	「ラブラのＦＡＸ番号なら知ってるのに……」	I know Rabura's fax number.
+10685	ラブラ[511]	「ああ、グリーゼ様が明日、うちに来る……」	Gliese is coming tomorrow!
+10686	ラブラ[511]	「うひゃーーー！！　ほんと、どうしよう！！　興奮して眠れねー\n　ーーっ！！！」	I don't know what to do! I'm so excited, I can't sleep!
+10687	チラ之助[811]	「今回のイタゴラは、明香がラブラの部屋に移動したものの、特に\n　何も発展せずに中断したよね？」	This Trick Chain ended when Meika went to Rabura's room, and then \nnothing else happened, right?
+10688	チラ之助[811]	「だったらさ。さらに明香がどこかへ移動するようになったら、結\n　果が変わるんじゃない？」	So if Meika went somewhere else afterward, wouldn't things turn out \ndifferently?
+10689	チラ之助[811]	「たとえば、ラブラの部屋の下は｛愛；いと｝の部屋らったね。｛愛；いと｝の部屋で騒\n　動を起こしてみたら？」	For instance, Ito's room is right under Rabura's, isn't it? Why not make \nsome noise there?
+10690	チラ之助[811]	「今回のイタゴラは、みかたんが隣で明香たちが騒いでるのに気づ\n　いただけで、特に何も発展せずに中断したよね？」	The Trick Chain failed when Mikatan heard the noise Meika was making and \ndidn't do anything, right?
+10691	チラ之助[811]	「だったらさ。みかたんに、他にも何かを気づかせてあげれば、結\n　果が変わるんじゃない？」	So wouldn't things change if Mikatan noticed something else?
+10692	チラ之助[811]	「たとえば、みかたんは明香の部屋に携帯電話を落としてる」	For example, Mikatan dropped her phone in Meika's room.
+10693	チラ之助[811]	「キサマは、文字を書くことができるようになってる」	And you can write things on paper now.
+10694	チラ之助[811]	「この２つから、何か思いつくことはないらか？」	Does that give you any ideas?
+10695	チラ之助[811]	「今回のイタゴラは、みかたんがあっさりと携帯電話を見つけてし\n　まって中断したよね？」	This Trick Chain failed when Mikatan found her phone easily, right?
+10696	チラ之助[811]	「だったらさ。すぐに見つからないようにできれば、結果が変わる\n　んじゃない？」	So wouldn't things turn out differently if she wasn't able to find it quite \nso easily?
+10697	チラ之助[811]	「携帯電話が見つからないとき、みんなは、どうやって探そうとす\n　るっけね……」	How do people look for their phones when they can't find them?
+10698	遊太[111]	「今回は｛愛；いと｝の部屋だな」	This time it's Ito's room, huh?
+10699	チラ之助[811]	「それでは、今日も元気に頑張るのら」	Look alive! It's time to get to work!
+10700	遊太[111]	「俺、死にかけてるけどな……」	I'm a ghost, though.
+10701	愛[311]	「お手」	Paw.
+10702	愛[311]	「おかわり」	Other paw.
+10703	愛[311]	「クマー」	Bear!
+10704	愛[311]	「よしよし」	Good boy.
+10705	愛[311]	「え！？　電話……？」	Huh?! A phone call?
+10706	愛[311]	「着信音だけ……？　いたずら？」	Just the ringtone? Is this some kind of prank?
+10707	愛[311]	「わっ、何か落ちてきた……！」	Something fell!
+10708	愛[311]	「びっくりした……」	That scared me.
+10709	愛[312]	「あーっ、またしても私の大切なフィギュアが！」	My figure! Not again!
+10710	愛[312]	「なんで落ちるかなあ……」	Why does it keep falling?
+10711	遊太[112]	「そうか。時間が止まってる間に音を鳴らしても、｛愛；いと｝には聞こえな\n　いんだ……」	Oh, right. If I make a sound when time's stopped, Ito won't hear it.
+10712	愛[311]	「ん？」	Hmm?
+10713	愛[311]	「なんなの、これ？」	What the heck?
+10714	愛[311]	「な、なによこれ？」	Wh-What the hell? 
+10715	愛[311]	「近づいて開けようとしたら、勝手に開いた！！」	I went to open it, and it opened on its own!
+10716	愛[311]	「ふぅ……びっくりした」	That scared me.
+10717	愛[311]	「きっとムヒの仕業ね。ムヒがドアを半開きにしてたんだよね」	It must be Muhi's fault. He must've left the door half-open.
+10718	愛[311]	「ムヒ、だめじゃない」	Bad Muhi.
+10719	ムヒ[911]	「ふ、ふぎゃ？」	H-Hgyah?
+10720	遊太[111]	「あとは、イタゴラを組んで、ラブラの部屋にシナモンを撒くだけ\n　だな」	Now, I just need to set up a Trick Chain to spill the cinnamon.
+10721	チラ之助[811]	「今のキサマの霊力レベルなら、霊媒体質の人間――つまりラブラ\n　に憑依できる」	At your current spirit power level, you can possess anybody who has \nthe power to be a medium, like Rabura.
+10722	遊太[111]	「その準備として、シナモンの粉が充満している必要があるんだよ\n　な」	I need to spread the cinnamon to prepare for that though, right?
+10723	チラ之助[811]	「うむ。それでは見事イタゴラを組んでみせよ」	That's right. Now go show me a nice Trick Chain.
+10724	遊太[111]	「なんだよ、偉そうに……」	Why are you so bossy?
+10725	みかたん[211]	「ラブラさんに頼まれたアップルパイはできあがったし、一緒に持\n　ってくシナモンも準備してあるし……」	The apple pie Rabura asked for is ready, and I've got the cinnamon to take \nwith me.
+10726	みかたん[211]	「あとは、最近掃除できてなかったこのシンクを磨いておくだけね」	All that's left is to clean up the sink. It's been a while.
+10727	みかたん[211]	「それにしてもこの汚れ、ガンコだなあ」	Man, this stain is so tough.
+10728	みかたん[211]	「落ちない、落ちないよぉ……」	It just... won't... come... out!
+10729	愛[311]	「チンチン」	Stand up.
+10730	愛[311]	「違ってるけど、よしよし」	Not quite right, but good boy.
+10731	明香[411]	「うーん……数が足りひんのは、どういうことなんやろ？」	Hmm... Why am I missing some?
+10732	明香[411]	「ウチの数え間違いか？」	Did I miscount?
+10733	明香[411]	「いやいや、ロボットであるウチに限って、それはない」	No, I'm a robot. That's impossible.
+10734	明香[411]	「やとしたら、なんでやろ？」	But then what happened?
+10735	ラブラ[511]	「はぁ……早く来ないかなぁ、グリーゼ様」	I hope Gliese is here soon.
+10736	ラブラ[511]	「待ち遠しすぎて、頻繁に時計を確認しちゃうわ」	I'm so anxious, I keep looking at the clock.
+10737	ラブラ[511]	「はぁ……それにしても、早く来ないかなぁ、グリーゼ様」	Oh, I just hope he gets here soon.
+10738	みかたん[211]	「きゃっ！　何これ！」	What the heck?
+10739	みかたん[211]	「バニラエッセンス……？」	Vanilla extract?
+10740	みかたん[211]	「うへぇ、甘臭～い……」	Bleh. It's so sweet, it stinks!
+10741	みかたん[211]	「髪の毛がバニラアイスの匂いになっちゃったよぉ……」	My hair smells like ice cream now.
+10742	みかたん[211]	「……これは耐えられない。シャワー浴びてこよう！」	No way am I putting up with this! Time to take a shower.
+10743	ラブラ[512]	「あれ？　亀西くん、ひっくり返っちゃったの？」	Huh? Kamenishi flipped over?
+10744	ラブラ[512]	「これでよしっと。亀西くん、これからは気をつけてね」	There you go. Kamenishi, be careful from now on, okay?
+10745	明香[411]	「ボイスメイカーとフェイスメイカー、どこにいったんかなあ」	What happened to my Voice-Makers and Face-Makers?
+10746	明香[411]	「おっかしいなあ……」	That's so weird.
+10747	明香[411]	「ん？　なんや、これ？」	Hmm? What's this?
+10748	明香[411]	「『フェイスメイカーは頂いた……怪盗ＳＪ』？」	“The Face-Maker is mine now. Signed, Lady Thief SJ.”
+10749	明香[411]	「なんや、成木野のやつ。なに遊んどんねん」	Oh, it was Narugino. What's wrong with that girl?
+10750	明香[411]	「問いただしてきたろ」	I'll go talk to her.
+10751	明香[411]	「思い出した。２２日の夜までは確かにあった」	I remember I definitely had them until the night of the 22nd.
+10752	明香[411]	「あの夜の停電のあと、原因を探るために発明品を全部チェックし\n　たんやった」	When the power went off, I checked all my inventions to find the cause.
+10753	明香[411]	「となると、誰かに盗まれたんか……？」	Which means somebody stole them?
+10754	明香[411]	「でも、誰が、何のために……？」	But who? And why?
+10755	明香[411]	「そもそも、ボイスメイカーとフェイスメイカーの存在を知っとる\n　人間は限られてる」	Hardly anyone even knows these things are here.
+10756	明香[411]	「成木野……それからラブラにも見せびらかしてやったことあった\n　な」	Narugino... And I also showed them to Rabura, too.
+10757	明香[411]	「あの２人が誰かに言いふらさん限り、誰も知らんはずや」	Unless they told other people, nobody should know about them.
+10758	明香[411]	「うーん……」	Hmm...
+10759	明香[411]	「怪盗でも現れたんかなあ？」	Maybe some kind of gentleman thief took them?
+10760	明香[411]	「なあ、成木野～？」	Hey, Narugino!
+10761	明香[411]	「ん？　シャワー、浴びとるんか？」	Hmm? You in the shower?
+10762	明香[411]	「おい、成木野～？　聞こえるか～？」	Hey, Narugino! Can you hear me?
+10763	みかたん[211]	「明香？　何ー？」	Meika? What's up?
+10764	明香[411]	「お遊びはおしまいや。ボイスメイカーとフェイスメイカー、返し\n　てくれへんか？」	Enough games. Can you give me back my Voice-Makers and Face-Makers?
+10765	みかたん[211]	「なんのこと？」	What are you talking about?
+10766	明香[411]	「隠したの、おまえの仕業やろ？　あのメモ見たで」	You were the one who hid them, right? I saw that note.
+10767	みかたん[211]	「あの……意味がわからないんですけど？」	Um... I don't know what you're talking about.
+10768	明香[411]	「ほんまに違うんか？」	Are you sure?
+10769	明香[411]	「まあ、おまえがあんなことする理由もないしな……」	Well, I guess you don't have any reason to do something like that.
+10770	みかたん[211]	「そんなことよりもさ、明香にお願いがあるんだけど」	Anyway, can you help me with something?
+10771	みかたん[211]	「そこに、アップルパイがあるでしょ？」	You see that apple pie?
+10772	みかたん[211]	「それをラブラさんの部屋に届けて欲しいの」	I want you to take it to Rabura's room.
+10773	明香[411]	「はぁ？　ウチが？　なんでそんなこと……」	Huh? Me? Why do I have to...
+10774	みかたん[211]	「ラブラさんに頼まれてたの。お客さんが来るから用意してくれっ\n　て」	Rabura wanted me to make it, since she's got company coming.
+10775	みかたん[211]	「もうそろそろお客さんがやってくる時間だから、届けなきゃいけ\n　ないんだけど」	It's almost time for her guest to get here, so I have to deliver it, but...
+10776	みかたん[211]	「ご覧の通り、いま手が離せないの」	As you can see, I'm kind of tied up right now.
+10777	みかたん[211]	「だからお願い、明香」	So can you help me out, Meika?
+10778	明香[411]	「ああ、ラブラの客って、例の男か……」	Oh, Rabura's guest is that man, right?
+10779	明香[411]	「はぁ、しゃあないな……持っていくだけやで？」	Oh, fine. I'm just going to take it to her. That's all, okay?
+10780	明香[411]	「丁度、ラブラに用事もあったしな」	I need to talk to Rabura anyway.
+10781	みかたん[211]	「一緒にシナモンの瓶も忘れずに持っていってね！　お好みでかけ\n　てもらった方が美味しいから」	Take the cinnamon too, okay?  Some people like it on their apple pie.
+10782	明香[411]	「へいへい……仰せの通りに」	Right, right... Whatever you say, mistress.
+10783	明香[411]	「邪魔するでー」	Excuse me!
+10784	ラブラ[511]	「あら？　明香？」	Huh ? Meika?
+10785	明香[411]	「成木野から、このアップルパイ届けるように頼まれてな」	Narugino asked me to bring you this apple pie.
+10786	ラブラ[511]	「サンキュー！　助かったわ」	Thanks! That's a huge help.
+10787	明香[411]	「なっ、なんや！？」	Wh-What the heck?!
+10788	明香[411]	「うわーーーっ！！！」	Uwaaah!
+10789	ラブラ[511]	「あ、ちょ、ちょっと待って！」	S-Stop!
+10790	明香[411]	「な、なんや？」	Wh-What?
+10791	ラブラ[511]	「なぜか今、明香が転んで、手に持ってる物をひっくり返すような\n　気がして」	I just had this feeling that you were going to fall and spill what you were \ncarrying everywhere.
+10792	明香[411]	「なんや、それ？　いくらウチが運動音痴かて、そんな簡単に転ん\n　でたまるか」	What the heck? I may be clumsy, but I'm not that clumsy.
+10793	明香[411]	「コントみたく、バナナの皮でも落ちてたら話は別やけどな」	Not unless there was a banana peel here, like in some old cartoon.
+10794	遊太[111]	「どうやれば、ラブラの部屋でシナモンの粉を撒けたんだ……？」	How could I have spilled the cinnamon all over Rabura's room?
+10795	愛[311]	「わ、ム、ムヒ！　あははっ、くすぐったいよぉ」	M-Muhi! Ahahaha! You're tickling me!
+10796	遊太[111]	「行き詰まって、なんとなく｛愛；いと｝の部屋に来てしまったが……」	I came to Ito's room for lack of a better idea, but...
+10797	チラ之助[811]	「今回のイタゴラは、明香が無くなった発明品を探してるところで\n　中断したよね？」	This Trick Chain failed when Meika was looking for her missing inventions, \nright?
+10798	チラ之助[811]	「だったらさ。その発明品を盗んだ犯人が見つかれば、結果が変わ\n　るんじゃない？」	Then wouldn't things change if she learned who stole them?
+10799	チラ之助[811]	「たとえば、誰かに犯人の汚名を着せるとか……」	For example, if you were to place the blame on someone else.

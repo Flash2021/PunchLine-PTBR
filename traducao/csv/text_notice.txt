@@ -1,0 +1,19 @@
+Verificando os troféus.
+Não desligue o aparelho.
+Verificando os dados do sistema.
+Os dados do sistema não foram encontrados.
+Os dados do sistema serão criados.
+Criando os dados do sistema.
+Não desligue o aparelho.
+Carregando os dados do sistema.
+Salvar os dados de jogo até aqui?
+Carregar o salvamento rápido?
+Os dados de jogo atuais serão perdidos.
+Os dados de jogo atuais que não foram salvos serão perdidos.
+Voltar à tela de título?
+Os dados do sistema estão corrompidos.
+Apagar os dados existentes e criar dados novos?
+Verificando os troféus. 
+Criando os dados do sistema. 
+Não desligue o sistema PlayStation®4.
+Não desligue o sistema PlayStation®Vita.

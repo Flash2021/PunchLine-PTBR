@@ -1,0 +1,200 @@
+10400	みかたん[211]	「舞台の公演まで、あと少しね。お稽古、頑張らないと」	It's almost time for the first performance. I need to practice hard.
+10401	みかたん[211]	「――お、良い匂いがしてきた、してきた♪」	It's starting to smell really good!
+10402	愛[311]	「ふっ、よかろう！　この｛虎八郎；とらはちろう｝が相手になってやる」	Very well! I, Torahachiro, shall be your opponent!
+10403	愛[311]	「キルレ４．８５の腕前、しかとその目に焼き付けるがいい！」	Behold the power of a 4.85 KDR!
+10404	愛[311]	「うりゃーーー！　死ねぇーーっ！！！！」	Die!
+10405	愛[311]	「……うっ」	Ugh...
+10406	愛[311]	「おなか、すいた……」	I'm so hungry.
+10407	愛[311]	「でも、ごはん用意するの、めんどくさいなあ……」	But I'm too lazy to make anything.
+10408	愛[311]	「生き物って、なんでこんなに、めんどくさい作りしてるんだろう\n　……」	Why does being alive mean putting up with all this annoying crap?
+10409	愛[311]	「――む？　なんじゃオラー！　イモってんじゃねえよ！！！」	Hmm? What? Stop camping!
+10410	ラブラ[511]	「うふふっ！　明日はグリーゼ様とどこに行こうかしら？」	Where should I go with Gliese tomorrow?
+10411	ラブラ[511]	「素敵なクリスマスイブを過ごすためにも、しっかりと予習してお\n　かないとね」	I need to start thinking now, so I can have a wonderful Christmas Eve!
+10412	ラブラ[511]	「やっぱり、表参道でパンケーキかしら？　それとも話題のお店の\n　ポップコーン？」	Maybe pancakes on Main Street? Or what about that one place that sells \npopcorn?
+10413	ラブラ[511]	「どの店も長時間並ぶみたいけど、グリーゼ様とならそういう時間\n　の過ごし方もいいわよね」	They're all gonna have lines out the door, but it might be fun to spend \ntime with Gliese that way.
+10414	ラブラ[511]	「あるいは、定番のラブストーリーの映画からの～、高級レストラ\n　ンでディナーからの～」	Or maybe a movie followed by dinner in a fancy restaurant, like you see \nin romance movies!
+10415	ラブラ[511]	「最後はホテルの一室で夜景を眺めながら、甘い｛性夜；せいや｝を過ごして…\n　…」	Followed by a naughty encounter in a hotel room, overlooking the city at \nnight...
+10416	ラブラ[511]	「やだ～、もうグリーゼ様ったら～、積極的～♪」	Oh, Gliese! You're so aggressive!
+10417	ラブラ[511]	「あれ？　いつの間にかページが破り取られてる？」	Huh? When did the pages get torn out?
+10418	ラブラ[511]	「ど、どうなってるの？」	Wh-What's going on?
+10419	ラブラ[511]	「っていうか、肝心なところが読めなくなったじゃない！」	I can't read the important part!
+10420	ラブラ[511]	「明日はグリーゼ様とのデートだから、予習しておかなきゃならな\n　いのに……」	And I need it for my date with Gliese, too!
+10421	ラブラ[511]	「……ん？　この雑誌、シーズメイの特集が組まれてる」	Hmm? This magazine's got a special on She's May.
+10422	ラブラ[511]	「ってことは、みかたんもこの雑誌持ってるんじゃない？」	Which means maybe Mikatan's got a copy, too?
+10423	ラブラ[511]	「私ってば天才～！」	I'm so smart!
+10424	ラブラ[511]	「みかたんの部屋に行ーこうっと」	Time to go to Mikatan's room.
+10425	みかたん[211]	「……？　何か変だな？」	Something's strange.
+10426	みかたん[211]	「ま、いっか」	Well, whatever.
+10427	ラブラ[511]	「みかたーん！　ちょっとお願いがあるんだけどぉー！」	Mikatan! Can you help me with something?
+10428	みかたん[211]	「ひゃいっ！」	Aaah!
+10429	みかたん[216]	「ああっ！！　持ってたお味噌が全部鍋にー！？」	All the miso I was holdin' went into th’ dang pot!
+10430	ラブラ[511]	「あら？　お料理中だったのね。驚かせて、ごめんなさい」	Oh, you were cooking. Sorry to scare you.
+10431	みかたん[216]	「お味噌全投入しちゃったはんで、味がものすごいことに……」	All th’ miso's gonna make it one heckuva dish.
+10432	ラブラ[511]	「あの、みかたん……何て？」	Um, Mikatan, what did you just say?
+10433	みかたん[211]	「はっ！　あ……な、なんでもないですよ、なんでもない」	Oops! N-Nothing! Nothing at all.
+10434	みかたん[211]	「でも、ちょっとお味噌が入り過ぎちゃったから、量を増やして味\n　を調整しないとなあ……」	But I need to make a bunch more now that it's got all this miso in it.
+10435	みかたん[211]	「食べきれないから、ラブラさんもいかがですか？」	I can't eat it all, so you want some, Rabura?
+10436	ラブラ[511]	「ありがと。他の人にもお裾分けしたらいいんじゃない？」	Thanks. You want to share it with the others, too?
+10437	みかたん[211]	「そうですね、あとで｛愛；いと｝ちゃんの部屋にも持っていこうっと」	That's right. I'll take some to Ito's room, too.
+10438	みかたん[211]	「それはそうと、ラブラさん、何かご用ですか？」	Anyway, Rabura, did you need something?
+10439	ラブラ[511]	「ああ、そうそう。みかたんに聞きたいことがあって……」	Oh, right. I wanted to ask you...
+10440	ラブラ[511]	「今週発売の『東京散歩』って雑誌のことなんだけど」	It's about this week's issue of Tokyo Walk magazine.
+10441	みかたん[211]	「ああ、今週号はシーズメイの特集で私たちも載ってるんですよー」	Oh, this week's issue has a special about us!
+10442	ラブラ[511]	「それ読みたいんだけど、みかたん、今週号持ってない？」	I want to read it. Do you have a copy, Mikatan?
+10443	ムヒ[911]	「ふぎゃ？」	Hgyah?
+10444	愛[311]	「あれ？　ムヒがいない」	Huh? Muhi's not here.
+10445	愛[311]	「ムヒー？　どこにいったのー？」	Muhi? Where'd you go?
+10446	愛[311]	「あ、こんなとこにいたのか」	Oh, there you are.
+10447	愛[311]	「って、あー！　ムヒのエサが……。まさか、ムヒの仕業？」	Wait, your food! Did you do this?
+10448	愛[311]	「こら、ムヒー！？」	Muhi!
+10449	愛[311]	「ん？　さっきから何やってるの？」	Huh? What are you doing?
+10450	ムヒ[911]	「ふぎゃー！　ふぎゃー！」	Hgyah! Hgyah!
+10451	愛[311]	「ドア？　ドアに何かあるの？」	The door? There's something on the door?
+10452	愛[311]	「あれ？　何か大事なことを忘れているような……」	Huh? I think I'm forgetting something important.
+10453	ムヒ[911]	「ふぎゃー！」	Hgyah!
+10454	愛[311]	「え？　なに？　まさか、またお腹すいたの？」	Huh? What is it? Don't tell me you're hungry again.
+10455	ムヒ[911]	「ふぎゃっ」	Hgyah.
+10456	愛[311]	「さっき鮭あげたばっかりでしょ？」	I just gave you a salmon.
+10457	愛[311]	「私だってお腹すいてるけど、我慢してるんだからね」	I'm hungry too, but I'm just putting up with it.
+10458	愛[311]	「わ、わかった、わかったから騒がないで」	F-Fine. I'll give you some food, so keep quiet.
+10459	愛[311]	「いま準備してあげから」	I'll get it ready right now.
+10460	愛[310]	「友田のやつ、確か貸してた本をドアノブのところにかけといたっ\n　て……」	Tomoda said he left the book I lent him on the doorknob.
+10461	遊太[111]	「どうやれば、愛を玄関ドアに導けたんだ……？」	How could I have lead Ito to the door?
+10462	愛[311]	「ふざけんなよ、くそっ！」	Damn it, damn it!
+10463	愛[311]	「あー！　もうー！　せっかく良いところまでいってたのにーーー\n　っ！！！！」	I was so close!
+10464	愛[311]	「ぐやじー！！　ぐやじー！！！　うがーっ！！！！」	This is so frustrating! Argh!
+10465	チラ之助[811]	「今回のイタゴラは、ラブラがみかたんの部屋に行ったところで中\n　断したよね？」	The Trick Chain failed this time when Rabura went to Mikatan's room, \nright?
+10466	チラ之助[811]	「だったらさ。ラブラがドアを開けた時に何かが起きるようにする\n　と、結果が変わるんじゃない？」	So what if you made it so that something happened when Rabura opened \nthe door?
+10467	チラ之助[811]	「そういえば、みかたんが作ってた料理の匂いは換気扇に吸い込ま\n　れてたね」	Come to think of it, the smell of what Mikatan was making was getting \nsucked up by the fan, wasn't it?
+10468	チラ之助[811]	「今回のイタゴラは、ムヒが｛愛；いと｝にエサをねだったところで中断した\n　よね？」	The Trick Chain failed when Muhi begged Ito for food, didn't it?
+10469	チラ之助[811]	「だったらさ。空腹のムヒをうまく利用できたら、結果が変わるん\n　じゃない？」	Then wouldn't things change if you could make Muhi's hunger work for \nyou?
+10470	チラ之助[811]	「ムヒのエサってどこに置いてあったっけね？」	Muhi's food was around there somewhere, right?
+10471	遊太[111]	「今回は明香の部屋か」	It's Meika's room this time, huh?
+10472	チラ之助[812]	「イタズラできる残り回数と、おパンツ様に気をつけて頑\n　張るのら」	Keep an eye on the number of times you can play tricks, and watch out for \npanties!
+10473	明香[411]	「はぁ……それにしても成木野のやつ、この透メイカーの何が気に\n　くわんのやろ？」	Man, what's Narugino's problem with the Invisi-Maker?
+10474	明香[411]	「気持ち悪い言うてたけど、イカにしたのがマズかったんかなあ」	She said it was creepy. Maybe she didn't like the squid?
+10475	明香[411]	「イカやのうて、タコにすればよかったんやろか？」	Would an octopus be better than a squid?
+10476	明香[411]	「タコもイカと同じで光学迷彩の天才やしな」	Both squids and octopuses are geniuses at optic camouflage, after all.
+10477	明香[411]	「うーん……そういうわけでもない気がしてきたなあ」	Hmm... I'm starting to think that's not the problem.
+10478	明香[411]	「うわぁ！　びっくりした！！」	That scared me!
+10479	明香[411]	「驚かせるのは無しやで……」	Don't scare me like that.
+10480	明香[411]	「なっ！？　いきなり動き出したで！？」	Huh? It just turned on!
+10481	明香[411]	「こ、壊れたんかな……？」	I-Is it broken?
+10482	明香[411]	「な、なんや！？　明かりが消えたで？」	Wh-What the heck? The lights turned off!
+10483	明香[411]	「へんやな？　故障したんかいな？」	That's weird.  Is something broken?
+10484	遊太[111]	「くそっ、明香のやつ、気づいてくれないみたいだ」	Damn it! Looks like Meika didn't notice.
+10485	遊太[112]	「くそっ、壊れてるみたいだ……」	Damn it. Looks like it's broken.
+10486	明香[411]	「な、なんやこれ！？　誰の仕業や！？」	Wh-What? Who did this?
+10487	明香[411]	「冷静に考えてみれば、ウチが書いたんやろな」	When I think about it, I guess it must have been me.
+10488	明香[411]	「ここに入りこむことはセキュリティ的に不可能やし」	The security's too good for anybody to get in here.
+10489	明香[411]	「はぁ……びっくりしたで」	That scared me.
+10490	明香[411]	「でも、いつの間に、あんなん書いたんやろ？」	But when did I write this?
+10491	明香[411]	「調子、悪いんかな……？」	Is something wrong with me?
+10492	チラ之助[811]	「それと、今のキサマの霊力レベルなら、物を遠くまで移動した\n　り、投げたりできると思う」	Oh, and with your current spirit power level, you can move things a long \ndistance, and also throw them.
+10493	遊太[111]	「できるイタズラの幅が広がってきたってことか」	So I can do more tricks, huh?
+10494	チラ之助[811]	「悪いやつがいたら、物をぶつけて撃退することもできるはずら」	If you see a bad guy, you can also attack them by throwing things.
+10495	遊太[111]	「悪いやつって誰だよ……」	Where would I find a bad guy?
+10496	みかたん[211]	「ラブラさん、遅いなあ……」	Rabura's so late.
+10497	みかたん[211]	「このままじゃ、クリスマスイブ終わっちゃうよ……」	At this rate, Christmas Eve will end.
+10498	愛[311]	「ストレンジジュースが出てくるニュースの映像、なかなか見つか\n　らないなあ」	It's hard to find news videos with Strange Juice in them.
+10499	愛[311]	「私の推理が確かならば、ストレンジジュースの正体は…………」	If my guess is right, Strange Juice is actually...
+10500	愛[311]	「ああっ！　それにしてもこのパソコン、調子悪いんですけどっ\n　！！」	Aah! Man, this computer's not working right!
+10501	明香[411]	「それにしても、なんで成木野のやつ、突っ込んでくれへんかった\n　んやろか？」	What's Narugino's problem with squid, anyway?
+10502	明香[411]	「透メイカーって、透明になるイカやから、透明イカーってそのま\n　んまやんか、べしー！　って」	She was all like, “I don't like squid! They're creepy!” 
+10503	明香[411]	「まんますぎて、気づいてもらえんかったんかな……」	Maybe it's something I don't know about.
+10504	ムヒ[911]	「ふぃー！！！　ふぃー！！！　ふぃー！！！」	Hweeh! Hweeh! Hweeh!
+10505	愛[311]	「え？　ど、どうしたの、ムヒ！？」	Huh? Wh-What's wrong, Muhi?
+10506	愛[311]	「わ、ちょ、ちょっと！　暴れないでよ！？　ムヒってば！！」	H-Hey! Don't do that! Muhi!
+10507	みかたん[211]	「ん？　｛愛；いと｝ちゃん？　どうしたんだろう？」	Huh? Ito? What's wrong?
+10508	みかたん[211]	「心配だから、様子を見てこようかな」	Maybe I should go take a look.
+10509	みかたん[211]	「……？　何か違和感があるような……」	Something seems weird.
+10510	明香[412]	「おや？　瓶が倒れとるな」	Huh? The bottle fell over.
+10511	愛[311]	「ムヒ、お願いだから落ち着いて！！」	Muhi, please, calm down!
+10512	愛[311]	「あっ、ムヒ！？」	Muhi?!
+10513	みかたん[211]	「｛愛；いと｝ちゃん？」	Ito?
+10514	愛[311]	「あ、みかたん……」	Mikatan...
+10515	みかたん[211]	「どうしたの？　すごい音してたけど」	What's wrong? I heard a really loud noise.
+10516	愛[311]	「わからないんだけど、ムヒが突然暴れ出しちゃって……」	I don't know, but Muhi suddenly went crazy.
+10517	みかたん[211]	「そうなんだ……」	I see.
+10518	みかたん[211]	「ん？　あの薄い本は何？」	Huh? What's that dojinshi?
+10519	愛[311]	「あ、あれは……」	Th-That's...
+10520	みかたん[211]	「えーと、なになに……『ＢＬ童話・｛兎×亀；うさぎとかめ｝』」	Let's see... “BL Fairy Tales:  Hare x Turtle.”
+10521	みかたん[211]	「か、亀ーーっ！？」	T-Turtle?!
+10522	みかたん[211]	「きゃっ！！！」	Kyah!
+10523	みかたん[211]	「うーん……」	Uuhnn...
+10524	愛[311]	「ごほっごほっごほっ………！　何これ？　シナモンの粉……？」	What? Ground cinnamon?
+10525	愛[311]	「それにしても……」	You know...
+10526	愛[311]	「さっきのみかたん、亀の出てくる同人誌を見て驚いてた」	Mikatan was really freaked out when she saw that turtle dojinshi.
+10527	愛[311]	「怪しい……」	That's suspicious.
+10528	愛[311]	「どうかしたの？」	What's wrong?
+10529	みかたん[216]	「な、なんでもない。なんでもない！」	N-Nothing! Nothing!
+10530	みかたん[216]	「よ、世の中にはトンデモナイ童話があるはんで驚いただけだよ」	I was just surprised to learn that there's weird fairy tales like this out \nthere!
+10531	愛[311]	「ふーん……」	Hmm...
+10532	遊太[111]	「どうやれば、｛愛；いと｝の部屋にシナモンの粉を撒けたんだ……？」	How could I get cinnamon into Ito's room?
+10533	遊太[111]	「明香の発明品を使うとか……？」	Use one of Meika's inventions?
+10534	遊太[111]	「いや違う！　あー、わからん！！」	No, that wouldn't work! Argh, I don't know!
+10535	明香[411]	「うわっ、なんや？　いま、ゴキさんおらんかったか？」	Huh? What's this? Was that a cockroach?
+10536	遊太[111]	「ん？」	Hmm?
+10537	明香[411]	「黒いのがカサカサカサーって動き回って、今ウチのスカートの下\n　に入ってった気する」	Something black was running along the floor, and it just went under my \nskirt.
+10538	明香[411]	「気持ち悪いわー、どこ行ってん」	That's creepy. Where'd it go?
+10539	明香[411]	「まさか、ウチのスカートの中に入ったとか？」	Don't tell me it went up my skirt!
+10540	明香[411]	「やめてーな！」	Please tell me it didn't!
+10541	明香[411]	「どこ行ってん？　気のせいなんか？」	Where'd it go? Did I imagine it?
+10542	チラ之助[811]	「今回のイタゴラは、みかたんが｛愛；いと｝の部屋に移動したものの、特に\n　何も発展せずに中断したよね？」	This Trick Chain failed when Mikatan went to Ito's room, but nothing really \nhappened, right?
+10543	チラ之助[811]	「だったらさ。みかたんが｛愛；いと｝の部屋で騒動を起こしたら、結果が変\n　わるんじゃない？」	So wouldn't something different happen if Mikatan made a fuss when she \nwas in Ito's room?
+10544	チラ之助[811]	「たとえば、｛愛；いと｝の部屋でみかたんが転ぶように何かを仕掛けると\n　か？」	For example, if she were to trip?
+10545	チラ之助[811]	「今回のイタゴラは、みかたんが｛愛；いと｝の部屋で転んだところで中断し\n　たよね？」	This Trick Chain failed when Mikatan tripped in Ito's room, right?
+10546	チラ之助[811]	「だったらさ。その転倒を上手に利用できれば、結果が変わるんじ\n　ゃない？」	Wouldn't things change if her tripping accomplished something?
+10547	チラ之助[811]	「たとえば、どうにかしてシナモンの瓶をみかたんに持たせるとか\n　……」	For example, if you could get her to carry a bottle of cinnamon.
+10548	遊太[111]	「今回はラブラの部屋だな」	It's Rabura's room this time, huh?
+10549	チラ之助[811]	「それでは、いつものように頑張るのら」	Go do your thing!
+10550	ラブラ[511]	「ああ、どうしよどうしよー！」	Oh, what do I do? What do I do?
+10551	ラブラ[511]	「落ち着くのよラブラ、もう一度冷静になって状況を確認するの」	Calm down, Rabura. Calm down and think.
+10552	ラブラ[511]	「明日、この部屋に、愛しのグリーゼ様がやってくる」	Gliese is going to be here, in this room, tomorrow.
+10553	ラブラ[511]	「やべぇー！　やっぱし、ありえねぇー！」	Oh no! Oh, what do I do? What do I do?
+10554	ラブラ[511]	「これは夢ね？　夢でしょ？　夢なんでしょ！？」	This is a dream, right? It has to be a dream! I'm dreaming, right?
+10555	ラブラ[511]	「もう死んでもいい――っ！！」	My life is complete now!
+10556	ラブラ[512]	「ご、ゴン様がなんでここに！？」	Wh-What's Gon doing here?
+10557	ラブラ[512]	「もう、ゴン様ったらグリーゼ様に嫉妬しちゃったのかしら」	Did he get jealous of Gliese, perhaps?
+10558	ラブラ[511]	「あっ、亀西くんが脱走してる！？」	Kamenishi's out of his aquarium?!
+10559	ラブラ[511]	「ふぅ……危ないところだった」	That was a close one.
+10560	遊太[112]	「しまった……スイッチを入れただけじゃ動かない」	Oops... Just flipping the switch won't do anything.
+10561	遊太[112]	「今の霊力レベルでは、これ以上のことはできないな」	At your current spirit power level, you can't do any more than what you \njust did.
+10562	ラブラ[511]	「な、な、ななななな、何よ、これ！？」	Wh-Wh-Wh-What the hell?!
+10563	ラブラ[511]	「ままま……まさかストーカーじゃないわよね」	I-I don't have a stalker or anything, do I?
+10564	ラブラ[511]	「私、ちょっと疲れすぎて夢遊病になってるんだわ……うん、絶対」	I'm just a little tired and sleepwalking. That's all.
+10565	チラ之助[810]	「なんと『霊力レベル』が一気に２つもアップして『６』になった\n　のら！」	Your spirit power level went up twice!
+10566	遊太[111]	「で、番号を突きとめるのには、イタゴラが必要なんだな？」	So I need a Trick Chain to find the number, right?
+10567	チラ之助[811]	「そういうことら」	That's right.
+10568	チラ之助[811]	「キサマの霊力レベルなら、すでに文字が書ける」	With your current spirit power level, you're already capable of writing \nthings.
+10569	チラ之助[811]	「イタゴラを組んでＦＡＸ番号さえ突き止めれば、メッセージを書\n　いて送るなんて余裕ら」	If you can set up a Trick Chain to find the fax number, it'll be easy to write \na message and send it.
+10570	遊太[111]	「よーし、いっちょやってみるか……」	Okay, I'll give it a try.
+10571	チラ之助[811]	「今は４人全員部屋にいる。つまり、イタゴラに使う部屋が４部屋\n　に増えるってことら」	All four of them are in their rooms right now. That means you'll have four \nrooms to do the Trick Chain in.
+10572	チラ之助[811]	「ぐっと難易度が上がるから、心して取り組むのら」	That means the difficulty goes way up, so stay sharp.
+10573	お天気おねえさん[6611]	「――このように冬晴れのお天気が続いていますが……」	So as you can see, the skies are still clear,
+10574	お天気おねえさん[6611]	「来週３０日の夜半頃からは、都心でも雪が降り始めることでしょ\n　う」	but on the night of the 30th, it's going to start to snow even in the heart \nof Tokyo.
+10575	みかたん[211]	「あー、ヒマだなあ……」	Man, I'm so bored.
+10576	みかたん[211]	「今日はもう寝ようかな……」	Maybe I'll just go to sleep.
+10577	みかたん[211]	「明香にはああ言ったけど、たぶん、霊像交への返事なんて来ない\n　気がする」	I know what I told Meika, but I don't think there'll be an answer to \nthe Underworld Graphic Communicator.
+10578	みかたん[211]	「天華博士は、確かにすごい天才発明家だったらしいけど……」	Dr. Tenga was an amazing inventor, sure, but...
+10579	みかたん[211]	「だからって、生み出した物が、何から何まで偉大な発明品ってわ\n　けでもないと思うし」	But that doesn't mean everything he invented was brilliant.
+10580	みかたん[211]	「エジソンだって、失敗を重ねたから、すごい発明ができたわけだ\n　し」	Even Edison only made his great inventions after a series of failures.
+10581	みかたん[211]	「天華博士にとってあの霊像交は、きっと思い出深い失敗作か何か\n　だったんじゃないかなあ」	Maybe that thing is just one of Dr. Tenga’s failures, one that’s very \nimportant to him.
+10582	愛[311]	「考えれば考えるほど、わからなくなってくる」	The more I think about it, the more confused I get.
+10583	愛[311]	「特に、あの動画のこと……」	Especially that video...
+10584	愛[311]	「ムヒ、あのね？　誰にも言っちゃだめだよ？」	Muhi, listen. Don't tell anybody about this, okay?
+10585	愛[311]	「あの動画……『今年の犠牲者』の動画はね……」	That “This Year's Victims” video...
+10586	愛[311]	「実は………………」	It was actually...
+10587	愛[311]	「やっぱりやめた。内緒」	No, never mind! It's a secret.
+10588	明香[411]	「返事……なかなかけえへんな……」	No answer yet, huh?
+10589	明香[411]	「成木野にはああ言ったが、実はウチも霊像交のことは半信半疑な\n　んや」	I know what I told Narugino, but I'm not sure I believe in the Underworld \nGraphic Communicator, either.
+10590	明香[411]	「でも、あのおじいがごっつ大事にしてた発明品や。ただのＦＡＸ\n　なわけない」	But it was one of Grandpa's treasures. It can't just be a fax machine.
+10591	明香[411]	「それにウチは信じたいんや。おじいのこと、それと……」	And I want to believe... in Grandpa, and...
+10592	明香[411]	「霊界の存在を」	...in the spirit world.
+10593	ラブラ[511]	「ああ、どうしよどうしよどうしよどうしよー！」	Oh, what do I do? What do I do?
+10594	ラブラ[511]	「グリーゼ様に身体を迫られたらどうしよう！」	What if Gliese wants my body?
+10595	ラブラ[511]	「私もついに……なのね」	It's finally time for me, isn't it?
+10596	ラブラ[511]	「きゃぁぁぁ――――っ！」	Kyaaaaah!
+10597	ラブラ[511]	「あら？　テレビなんて点けてたっけ？」	Huh? Did I turn on the TV?
+10598	ラブラ[511]	「あ、ゴン様の出てるドラマの再放送やってるわ」	Oh, they're doing a rerun of Gon's TV show.
+10599	ラブラ[511]	「ああ～、ゴン様～！　本物はもっと素敵だわ～♪」	Oh, Gon! The real you is even more wonderful!

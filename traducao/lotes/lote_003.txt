@@ -1,0 +1,200 @@
+600	みかたん[210]	「ラジオで武田信玄が好きだって言ったら、新潟のファンから大量\n　の塩が送られてきたりとか……」	She said on the radio that she liked Takeda Shingen, so her fans in Niigata \nsent her a ton of salt. 
+601	みかたん[210]	「早く結婚したいなぁって言ったら、リボンをつけた生きた豚が送\n　られてきたりとか……」	And when she said she wanted to get married, someone sent her a live pig \nwrapped up with a ribbon.
+602	みかたん[210]	「一体どこの国のプロポーズだよっていう……」	Where do they do marriage proposals like that, anyway?
+603	みかたん[210]	「他にも、７つ｛揃；そろ｝うと夢が叶う球が４つ送られてきたこともあった\n　みたい」	Also, she was sent these four balls one time. Supposedly, if you get all \nseven of the balls, your dreams come true.
+604	みかたん[210]	「どうせだったら全部揃えてから送ってほしかったよね、みたいな\n　……」	Honestly, it would've been better if they waited until they had all seven, \nyou know?
+605	ラブラ[510]	「はぁ……アイドルって大変ね」	Sigh... It's hard being an idol, huh?
+606	ラブラ[510]	「恋だって、ご法度なんでしょう？」	You're not allowed to fall in love and stuff, right?
+607	みかたん[210]	「こ、こ、ここここここここ恋なんて、滅相もない！」	L-L-L-Love?! Never!
+608	ラブラ[510]	「ふふっ」	Heheh...
+609	ラブラ[510]	「みかたんって１７歳だっけ？」	Mikatan, you're seventeen, right?
+610	ラブラ[510]	「高２よね？」	You're in your second year of college right?
+611	みかたん[210]	「そうです」	That's right.
+612	ラブラ[510]	「いわゆるシシュンキってやつだ」	And you're going through puberty this late?!
+613	みかたん[210]	「たぶん……」	I think so, yeah...
+614	ラブラ[510]	「ううん、そうじゃなくて、旬の始まる時期と書いて『｛始旬期；ししゅんき｝』」	You know, that's when love really begins.
+615	ラブラ[510]	「１７歳は、最初の恋の｛旬；しゅん｝なのよ」	This is around the time when you experience your first period of true love.
+616	みかたん[210]	「恋に……旬なんてあるんですか？」	There are... periods in your life for love?
+617	ラブラ[510]	「あるわよ、人生に２度……」	There are. They happen twice in your life.
+618	ラブラ[510]	「カツオみたいなもんね」	It's like skipjack tuna.
+619	ラブラ[510]	「身の引き締まった春の初ガツオと、こってりと｛脂；あぶら｝ののった秋の戻\n　りガツオ」	You can catch skipjack in the spring, when it's sleek and trim, or in the fall, \nwhen it's nice and fatty.
+620	ラブラ[510]	「どちらもそれぞれ独特の風味があって味わい深いものだわ」	Each has its own unique taste.
+621	みかたん[210]	「ふふっ」	Heheh...
+622	ラブラ[510]	「おかしい？」	Is that funny?
+623	みかたん[210]	「だって、恋をカツオにたとえるなんて、そんなの初めて聞いたか\n　ら」	I've never heard anybody compare love to tuna fish before.
+624	ラブラ[510]	「でも我ながら、言い得て妙だと思うけど……」	I think it's a good analogy, though.
+625	ラブラ[510]	「ほら、カツオって回遊魚じゃない？」	Skipjack tuna are migratory right, right?
+626	ラブラ[510]	「恋もめぐりめぐっていくものだから、そんなところも似てるわ」	Love is something that travels round and round, so it's similar in that way, \ntoo.
+627	みかたん[210]	「あとは、いいダシも取れるし？」	Also, they both make good broth?
+628	ラブラ[510]	「そう、恋は人生のダシ――うまみ成分」	Yup. Love is the broth of life. It's what gives it flavor.
+629	ラブラ[510]	「恋のない人生なんて、味噌を溶いただけの味噌汁と同じよ」	A life without love is like miso soup that's just miso in water. 
+630	ラブラ[510]	「なのに、恋ができないなんてかわいそう」	So it's sad that you can't fall in love.
+631	ラブラ[510]	「初ガツオは春にしか食べられないのよ？」	You only get one chance a year to eat springtime skipjack tuna, you know?
+632	みかたん[210]	「ファンのためです！」	It's for the sake of my fans.
+633	ラブラ[510]	「それは建て前」	That's just what you tell people.
+634	ラブラ[510]	「本当はしたいんでしょう？　恋」	You want to fall in love, don't you?
+635	ラブラ[510]	「それとも、もうしてるとか……」	Or maybe you already have?
+636	みかたん[210]	「してないですよ！」	I have not!
+637	ラブラ[510]	「見つけようともしないの？」	You're not even looking?
+638	みかたん[210]	「そういうこと、事務所がうるさいから……」	The agency is really annoying about that stuff.
+639	ラブラ[510]	「そのわりには、ひとり暮らしは許可されてるのね？」	But they let you live alone?
+640	みかたん[210]	「それは、大家が社長の知り合いだからで……」	That's because the landlady here knows the company president.
+641	ラブラ[510]	「明香が？」	Meika does?
+642	ラブラ[510]	「へえ～、そういう外交的なスキルもあるんだ、あの子」	Huh... I didn't know she was the social type.
+643	ラブラ[510]	「幼なじみなんだっけ？」	She's your childhood friend, right?
+644	みかたん[210]	「うーん……幼なじみっていうか……」	Hmm... Well, maybe not really...
+645	みかたん[210]	「まあ、そういうことになるのかな？」	But I guess you could say that?
+646	みかたん[210]	「小さい頃から、よく知ってるし……」	We've known each other since we were little.
+647	みかたん[210]	「あ、ところでラブラさん、なにしに来たんでしたっけ？」	Oh, by the way, Rabura, what did you come here for?
+648	ラブラ[510]	「お塩を借りに来たの」	I came to borrow some salt.
+649	みかたん[210]	「ああ、そうだった」	Oh, that's right.
+650	みかたん[210]	「ちょっと待ってくださいね」	Hang on a second.
+651	みかたん[210]	「なに作るんですか？」	What are you using it to make?
+652	ラブラ[510]	「難しい質問ね」	That's a tough question.
+653	ラブラ[510]	「強いて言うなら『安らぎ』かな？」	I guess you could say... “peace”?
+654	みかたん[210]	「焼きネギ？」	Peas?
+655	ラブラ[510]	「安らぎよ、安らぎ！」	I said “peace”! Peace!
+656	ラブラ[510]	「人の心に安らぎを作るの」	I'm making peace in people's hearts.
+657	ラブラ[510]	「除霊に使うのよ」	Because I'm using it for exorcisms.
+658	ラブラ[510]	「お清めのお塩が切れちゃって……」	I just ran out of purifying salt.
+659	みかたん[210]	「ああ……」	Oh...
+660	みかたん[210]	「っていうか、それって普通のお塩で大丈夫なんですか？」	Wait, is it okay to use regular salt for that?
+661	ラブラ[510]	「塩化ナトリウムであればなんでも」	Anything works, as long as it's sodium chloride. 
+662	ラブラ[510]	「要は気持ちの問題よ」	It's all basically the same.
+663	みかたん[210]	「これで足りるかなぁ？」	Is this enough?
+664	ラブラ[510]	「足りすぎよ！」	It's too much!
+665	ラブラ[510]	「私に関東一円の｛邪；よこしま｝な霊をまとめて始末させるつもり！？」	Do you want me to take out every evil spirit in Japan?!
+666	みかたん[210]	「クミちゃんからもらったんです」	Kumi gave it to me.
+667	ラブラ[510]	「例の新潟のファンから送られてきたってやつね？」	Oh, is this the stuff her fans in Niigata sent her?
+668	みかたん[210]	「というわけで、どうぞ」	So yeah, take it.
+669	ラブラ[510]	「それじゃあ、ありがたく……」	Thanks, this is a big help.
+670	報道アナ[4210]	「バスジャック事件に関する新たな情報です」	And now an update on the bus hijacking.
+671	報道アナ[4210]	「バスを乗っ取った武装集団のメンバーについてですが」	Members of the armed group that hijacked the bus...
+672	報道アナ[4210]	「逮捕された容疑者たちはいずれも、宗教法人『｛Ｑ－ｍａｙ会；きゅうめいかい｝』の\n　会員であることがわかりました」	...have been confirmed as belonging to the religious organization known as \nthe “Qmay Group.”
+673	報道アナ[4210]	「Ｑ－ｍａｙ会は独自の終末思想を教義とする宗教団体として知ら\n　れており」	The Qmay Group is known for its unique apocalyptic teachings,
+674	報道アナ[4210]	「警察は、組織全体が今回の事件に関与していた可能性もあるとみ\n　て、捜査を進めています」	and the police are assuming that the group itself is somehow involved in \nthis incident.
+675	ラブラ[510]	「Ｑ－ｍａｙ会……」	The Qmay Group...
+676	みかたん[210]	「知ってるんですか？」	You’ve heard of them?
+677	ラブラ[510]	「え、ああ、うん……」	Huh? Oh, yeah.
+678	ラブラ[510]	「ちょっと、弟の｛蘭堂；らんど｝が……」	My little brother Rando is...
+679	みかたん[210]	「弟……？」	Your little brother?
+680	ラブラ[510]	「ごめん、気にしないで」	Sorry, never mind.
+681	ラブラ[510]	「今回の件とは、なんの関係もないし……」	It's got nothing to do with what happened.
+682	みかたん[210]	「ああ、そう言えば、大丈夫でした？　ラブラさん」	Oh, right. Were you okay, Rabura?
+683	ラブラ[510]	「ん？」	Hmm?
+684	みかたん[210]	「あのバス、乗ってたんでしょう？　遊太くんと一緒に」	You were on that bus, right? With Yuta.
+685	ラブラ[510]	「え、ええ、まあ……」	Y-Yeah, I guess.
+686	みかたん[210]	「ケガは……？」	Were you hurt?
+687	ラブラ[510]	「大丈夫よ、ご覧のとおりピンピンしてる」	I'm fine, as you can see.
+688	ラブラ[510]	「本気で死ぬかと思ったけど……」	I wasn't sure I'd make it out alive, but...
+689	みかたん[210]	「どうしてあのバスに……？」	Why were you on that bus?
+690	ラブラ[510]	「あれ？　話してなかったっけ？」	Huh? Didn't I tell you?
+691	ラブラ[510]	「秋奈がね、ビザの関係で一時帰国してたのよ」	Akina had to come back home for visa stuff.
+692	ラブラ[510]	「でも、今日のフライトでまた戻るって言うから、それで遊太と一\n　緒に空港まで見送りに行ったの」	But she left for America on a flight today, and Yuta and I went to the airport \nto see her off.
+693	ラブラ[510]	「その帰りのバスで、事件に巻き込まれたってわけ」	On the way back, the bus hijacking happened.
+694	みかたん[210]	「なんだ、秋奈さん、帰って来てたんだ……」	Oh, I didn't realize Akina was back.
+695	みかたん[210]	「だったらひと声かけてくれればよかったのに……」	She should've said something.
+696	みかたん[210]	「ずっとひとつ屋根の下で暮らしてきたのに、水くさいなぁ……」	Especially since we've lived under the same roof together for so long.
+697	ラブラ[510]	「ねえ、ところでひとつ聞いてもいい？」	Hey, can I ask you something, by the way?
+698	みかたん[210]	「なんですか？」	What is it?
+699	ラブラ[510]	「あなた……どうして知ってるの？　私と遊太があのバスに乗って\n　たって」	How did you know that Yuta and I were on that bus?
+700	みかたん[210]	「え、えーと……それは……その……」	Um, well... Uh...
+701	みかたん[210]	「ネットで……見たから、かな……？」	I saw it... online?
+702	ラブラ[510]	「ニコ生のこと？」	You mean on a livestream?
+703	みかたん[210]	「はい……」	Yes...
+704	ラブラ[510]	「変ねえ……」	That's weird.
+705	ラブラ[510]	「確かに私はスマホを使って、事件中の車内の様子を配信してたわ」	I mean, sure, I used my smartphone to stream what was going on during \nthe hijacking.
+706	ラブラ[510]	「だけど、私の姿は一度も映ってないはずなのよね、スマホのカメ\n　ラに……」	But I'm pretty sure I didn't show up on my phone's camera once.
+707	みかたん[210]	「あ、あれ……？　おかしいなぁ……」	H-Huh? That's odd...
+708	みかたん[210]	「ああ、そっか、思い出した思い出した」	Oh, that's right. I remember!
+709	みかたん[210]	「確か、生主の名前を見て――」	I saw the streamer's handle.
+710	ラブラ[510]	「配信に使ったのは、いつもとは違う別のアカウント」	I used a different account than usual for that stream.
+711	ラブラ[510]	「誰も知らないはずなんだけどなぁ……」	Nobody should've known I was there.
+712	みかたん[210]	「ふぅ……助かった」	Whew... I'm saved.
+713	みかたん[210]	「ところで……『亀西くん』って誰？」	By the way, who's Kamenishi?
+714	明香[410]	「あれ？　知らんかったん？」	Huh? You didn't know?
+715	明香[410]	「ラブラ、最近、亀飼い始めたんやで？」	Rabura started keeping a pet recently.
+716	明香[410]	「そいつにつけた名前が……」	And she named it...
+717	みかたん[210]	「亀西くん？」	She named it Kamenishi?
+718	明香[410]	「そういうこと」	That's right.
+719	明香[410]	「ああ、せやったな」	Oh, yeah.
+720	明香[410]	「成木野、亀苦手やったもんな……」	Narugino, you don't like turtles, do you?
+721	明香[410]	「って、そんなこと言うてる場合ちゃう！」	Wait, now's not the time for that!
+722	明香[410]	「今のカラオケは緊急事態発生の合図！」	That karaoke was the emergency signal!
+723	明香[410]	「ストレンジジュース、出動や！」	Strange Juice, roll out!
+724	みかたん[210]	「了解！」	Roger!
+725	ストレンジジュース[220]	「ストレンジジュースに、変身したよっ！」	I transformed into Strange Juice!
+726	明香[410]	「それにしてもぴっちぴちやな」	Man, that suit is skintight.
+727	明香[410]	「ちょっと太ったんちゃう？」	Have you put on some weight?
+728	ストレンジジュース[220]	「う、うるさい！　黙れ！」	Sh-Shut up! Quiet!
+729	明香[410]	「コスチューム、新調したろか？」	Should I get you a new costume?
+730	ストレンジジュース[220]	「大丈夫だ、｛痩；や｝せるから」	It's fine! I'll go on a diet soon!
+731	明香[410]	「ほんまかいな……」	Are you sure?
+732	ストレンジジュース[220]	「それよりも早く――！」	Anyway, we need to hurry!
+733	明香[410]	「わかってる」	I know.
+734	明香[410]	「えいっ！」	“Eei!”
+735	明香[410]	「ほな、気ぃつけてな」	Okay, be careful.
+736	ストレンジジュース[220]	「ああ」	Yeah.
+737	明香[410]	「いつものとおり、ブリーフィングは移動中に行なうさかい」	As always, I'll give you the briefing on the way.
+738	ストレンジジュース[220]	「了解だ」	Roger.
+739	明香[410]	「ほんま、無理せんといてや、成木野……」	And seriously, don't push yourself too hard, Narugino.
+740	明香[410]	「パンプキンチェアよりストレンジジュース、聞こえるか？」	Pumpkin Chair to Strange Juice. Do you read?
+741	ストレンジジュース[220]	「こちらストレンジジュース、感度良好」	This is Strange Juice, reading you loud and clear.
+742	ストレンジジュース[220]	「場所は？」	What's the location?
+743	明香[410]	「ＮＬ：３５６９０１１」	NL: 3569011.
+744	明香[410]	「ＥＬ：１３９７０５９」	EL: 1397059.
+745	ストレンジジュース[220]	「新宿か？」	Shinjuku?
+746	明香[410]	「せや、ビルの１３階――現場は映画館の中や」	Yup. The thirteenth floor of the building. It's inside the movie theater.
+747	ストレンジジュース[220]	「なにがあった？」	What happened?
+748	明香[410]	「それが……」	Well...
+749	明香[410]	「同じやねん、今日のバスジャック事件と……」	It's the same as the bus hijacking today.
+750	報道アナ[4210]	「Ｑ－ｍａｙ会を名乗る武装集団は、現在も観客を人質に取ったま\n　ま、映画館に｛籠城；ろうじょう｝を続けています」	An armed gang claiming to be part of the Qmay Group has taken \nthe audience hostage and holed up in the theater.
+751	報道アナ[4210]	「犯人たちはインターネット上の動画共有サイトで声明を発表をし\n　ており……」	They have uploaded their statement to an internet video site.
+752	テロ犯Ｆ[2310]	「これより我々は真実を公開する」	We will now make the truth public.
+753	テロ犯Ｆ[2310]	「どうか落ち着いて聞いてもらいたい」	Please, calm down and listen to us.
+754	テロ犯Ｆ[2310]	「今、小惑星『｛ＶＲ１；ヴイアールワン｝』が地球に向かって接近しているのを、諸君\n　らは知っているだろうか？」	Are you aware of the asteroid VR-1, which is heading toward Earth?
+755	テロ犯Ｆ[2310]	「この小惑星の大きさは、直径約２ｋｍ――」	This asteroid is approximately two kilometers in diameter.
+756	テロ犯Ｆ[2310]	「恐竜を絶滅に導いたと言われている隕石の大きさは、直径約１０\n　ｋｍであったと推定されていることから」	The asteroid which caused the extinction of the dinosaurs is estimated \nto have been approximately ten kilometers in diameter,
+757	テロ犯Ｆ[2310]	「もしもこのＶＲ１が地球に衝突した場合、どれほど甚大な被害が\n　発生するかは想像に｛難；かた｝くないだろう」	so it should be easy to imagine the damage if VR-1 was to impact Earth.
+758	テロ犯Ｆ[2310]	「この件について、パンスターズや、ネオシールド、リニア、ニー\n　ト、スカイサーベイといった」	Almost all organizations involved in asteroid search projects, such as \nPan-STARRS, NeoShield, Linear, NEET, and Sky Survey...
+759	テロ犯Ｆ[2310]	「小惑星の捜索プロジェクトに関わるほぼすべての組織は、いずれ\n　も衝突の可能性は極めて低いと報告している」	...have stated that the odds of this asteroid impacting Earth are extremely \nslim.
+760	テロ犯Ｆ[2310]	「ＮＡＳＡの発表によると、その確率はわずか０．０５７％――」	NASA's announcement says that the odds are only 0.057%.
+761	テロ犯Ｆ[2310]	「だが……これは嘘だ」	But... this is a lie.
+762	テロ犯Ｆ[2310]	「小惑星ＶＲ１は、確実に地球へと衝突するコースを進行している」	Asteroid VR-1 is on a direct collision course with Earth.
+763	テロ犯Ｆ[2310]	「ぶつかるのは来年１月１日の午前０時頃――」	It will strike at midnight on January 1st.
+764	テロ犯Ｆ[2310]	「この事実を公表すれば、世界中が恐慌状態に｛陥；おちい｝るのは明らかだ」	It's obvious that if this information were to get out, the whole world would \npanic.
+765	テロ犯Ｆ[2310]	「そこで米国主導のもと、主要各国の政府は結託し、この事実を隠\n　蔽することにしたのだ」	And so the United States has lead an initiative, along with the other major \nworld governments, to keep this fact hidden.
+766	テロ犯Ｆ[2310]	「しかし事実を隠している理由はそれだけではない。あと２つある」	But that's not the only reason they're hiding this fact. There are two more.
+767	テロ犯Ｆ[2310]	「米国は極秘裏に、核ミサイル数十発を搭載した軍事衛星を宇宙空\n　間に配備している」	The United States government has secretly launched a military satellite \nloaded with several dozen nuclear missiles into space.
+768	テロ犯Ｆ[2310]	「これはれっきとした宇宙条約違反であるが、今はこのことについ\n　ては追及しない」	This is a clear violation of international space law, but we are not here \nto discuss that.
+769	テロ犯Ｆ[2310]	「いずれにせよ、米国はこの兵器を用いることで、接近中のＶＲ１\n　を破壊するつもりでいるらしい」	It appears that the US is planning to use these missiles to destroy VR-1 as \nit approaches.
+770	テロ犯Ｆ[2310]	「作戦のコードネームは『インターセプト』――」	The operation's code name is “Intercept.”
+771	テロ犯Ｆ[2310]	「米国政府はこの作戦について、絶対の自信を持っているようだ」	The US government seems to have absolute confidence in this plan.
+772	テロ犯Ｆ[2310]	「これが、事実を秘匿している理由のうちのひとつとなる」	This is one reason that they're keeping VR-1 a secret.
+773	テロ犯Ｆ[2310]	「どのみち小惑星は核ミサイルによって破壊される」	They believe that the asteroid is sure to be destroyed by the nuclear \nmissiles,
+774	テロ犯Ｆ[2310]	「ならば、真実を告げるのは得策ではないと彼らは考えた」	so it's a bad idea to tell anyone about it.
+775	テロ犯Ｆ[2310]	「むやみに不安をあおれば、地球全土でパニックが起こり、株価は\n　暴落し、あらゆる国の経済は破綻する」	Revealing the truth could foster a worldwide panic that would cause a stock \nmarket crash and destroy the world economy.
+776	テロ犯Ｆ[2310]	「それを避けるべく、米国政府は内々で事を処理することにし、主\n　要各国の政府もそれに追従することにしたのだ」	To avoid this outcome, the US government decided to deal with the matter \nsecretly, and most major governments have agreed to follow this plan.
+777	テロ犯Ｆ[2310]	「では、残るもうひとつの理由とはなにか？」	So what's the other reason?
+778	テロ犯Ｆ[2310]	「米国にはシャイアン・マウンテンを始めとした避難用のシェルタ\n　ーが、国内の各地に設けられている」	The United States has many evacuation shelters, such as Cheyenne \nMountain, located all around its territory.
+779	テロ犯Ｆ[2310]	「いずれも核攻撃に備えて作られたもので、堅牢な施設の中には、\n　生活に必要な物資が大量に備蓄されている」	All of them were built to withstand a nuclear assault, and these \nheavily-fortified facilities are stocked with all the supplies needed to survive.
+780	テロ犯Ｆ[2310]	「とはいえ……もちろんキャパシティはある。内部に収容できる人\n　数は限られているのだ」	But of course, these shelters have a maximum capacity. There is a limit to \nhow many people can fit inside.
+781	テロ犯Ｆ[2310]	「このシェルターに、今、米国政府は選ばれた人間のみを避難させ\n　ようと画策している」	The US government plans to only allow the chosen into these shelters.
+782	テロ犯Ｆ[2310]	「万が一、インターセプト作戦が失敗した場合に備えて……」	If, for some reason, Operation Intercept fails,
+783	テロ犯Ｆ[2310]	「中に入ることが許されているのは、極一部の限られた者たちだけ\n　だ」	only a tiny few will be allowed into the shelters.
+784	テロ犯Ｆ[2310]	「政府や軍の高官、議員、資産家、その他、地位や名声のあるエリ\n　ートたちと、その家族……」	High-ranking government and military bureaucrats. Legislators. Wealthy \nindustrialists. Other famous and important people, and their families.
+785	テロ犯Ｆ[2310]	「また、小惑星の捜索プロジェクトに関わっている者たちと、主要\n　各国の首脳陣、及び要人たちに対しても」	The US government has also offered space in the shelters to the leaders of \nother nations,
+786	テロ犯Ｆ[2310]	「米国政府は優先的にシェルターへと受け入れることを約束してい\n　る」	 as well as the people who work on the asteroid search projects.
+787	テロ犯Ｆ[2310]	「その代わり、ＶＲ１の進路については虚偽の情報を流すようにと\n　圧力をかけたのだ」	In exchange, it's put pressure on them to spread lies about VR-1's course.
+788	テロ犯Ｆ[2310]	「むろん真相を暴露すれば、約束は｛反故；ほご｝となる」	Of course, if they reveal the truth, the deal is off.
+789	テロ犯Ｆ[2310]	「このことを恐れるがために、多くの関係者たちはくちを｛噤；つぐ｝んでい\n　るのだ」	This is the reason why so many people who know the truth remain silent.
+790	テロ犯Ｆ[2310]	「さて、ここでもしＶＲ１に関する事実が一般に公開されたら、ど\n　うなるだろうか？」	But what happens if the facts about VR-1 are revealed?
+791	テロ犯Ｆ[2310]	「パニックを起こした市民たちは、間違いなくシェルターへと殺到\n　するはずだ」	The citizens will panic and flood the shelters.
+792	テロ犯Ｆ[2310]	「しかしシェルターには、彼らを収容するだけの余裕は残されては\n　いない」	But the shelters don't have enough room to hold them all.
+793	テロ犯Ｆ[2310]	「すると必然的に暴動が発生し、これを鎮圧するために多くの血が\n　流されることになるだろう」	This will mean riots, and much blood will be shed to quell them.
+794	テロ犯Ｆ[2310]	「その後、米国政府の目算が正しければ、インターセプト作戦は成\n　功し、ＶＲ１は破壊されることになる」	Afterward, if the US government's plan works, Operation Intercept will \nsucceed, and VR-1 will be destroyed.
+795	テロ犯Ｆ[2310]	「この結果、米国は世界の救世主として人々から称賛されることに\n　なるだろうが、しかしその一方で――」	As a result, they'll be hailed as heroes, but at the same time—
+796	テロ犯Ｆ[2310]	「最悪の場合は自分たちだけでも生き延びようとした、その卑劣な\n　行為については世界中から非難されるに違いない」	They'll receive worldwide condemnation for their cowardly attempt to be \nthe only ones who survive.
+797	テロ犯Ｆ[2310]	「米国政府はこのことを危惧しているのだ」	This is what the US government is afraid of.
+798	テロ犯Ｆ[2310]	「だから彼らは真実を伏せている」	That is why they're concealing the truth.
+799	テロ犯Ｆ[2310]	「世界中の人々を｛欺；あざむ｝き、｛騙；だま｝し、｛謀；たばか｝っている」	They're lying to, and deceiving, the entire world.

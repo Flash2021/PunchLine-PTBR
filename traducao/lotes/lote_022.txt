@@ -1,0 +1,200 @@
+4400	グリーゼ[710]	「しかし、大丈夫」	But don't worry.
+4401	グリーゼ[710]	「これから、挽回しますので……」	I'm about to turn things around.
+4402	ラブラ[510]	「期待しておりますわ」	I can't wait.
+4403	グリーゼ[710]	「よし、準備完了」	Okay, all set.
+4404	ラブラ[510]	「ところで、映画のタイトルは……？」	So what's the title of the movie?
+4405	グリーゼ[710]	「ナイショです」	It's a secret.
+4406	グリーゼ[710]	「さあ、始まりますよ」	Okay, here it goes.
+4407	ゾンビ長[5110]	「ったく、使えない奴だなぁ、おまえは！」	Sheesh, you're useless!
+4408	ゾンビ長[5110]	「これまでに何人仲間にしてきたんだ！？」	How many of us have you made?
+4409	ゾンビ長[5110]	「俺はなぁ、５００人だぞ、５００人！」	I've made five hundred people into zombies! Five hundred!
+4410	ゾンビ長[5110]	「コツを教えてやろうか？」	Want me to tell you the secret?
+4411	ゾンビ長[5110]	「ちょっと耳貸せ」	Lend me your ear.
+4412	ゾンビ長[5110]	「そういう意味じゃねえよ！」	That's not what I mean!
+4413	ゾンビ長[5110]	「脳みそあんのか、おまえは！」	You got any brains in there?
+4414	ゾンビ長[5110]	「あ？　なに腐ってんだよ……」	Huh? What's with your rotten attitude?
+4415	ゾンビ長[5110]	「よーし、わかった」	Fine, I get it.
+4416	ゾンビ長[5110]	「それじゃあこの際だから、腹割って話そうじゃねえか」	Let's have a heart-to-heart talk.
+4417	ゾンビ長[5110]	「な、おまえ、なにやってんだよ！」	Wh-What are you doing?
+4418	ゾンビ長[5110]	「内臓を出すな、内臓を！　しまえしまえ！」	Don't take your internal organs out! Put those back!
+4419	ゾンビ長[5110]	「ったく、汚ねえなぁ、もう……」	Man, that's disgusting.
+4420	ラブラ[510]	「もう限界です！」	I can't take it anymore!
+4421	ラブラ[510]	「グリーゼ様……私のこと、からかってるんですか？」	Gliese, are you making fun of me?
+4422	グリーゼ[710]	「いえ、そんなつもりは……」	No, I didn't mean...
+4423	ラブラ[510]	「じゃあ、どういうつもりだって言うんですか！」	Then what are you trying to do here?
+4424	グリーゼ[710]	「私はただ、ラブラさんに、喜んでいただこうと……」	I just wanted to make you happy.
+4425	ラブラ[510]	「今の映画が！？」	With that movie?!
+4426	ラブラ[510]	「今の映画を観て、私が喜ぶとでも思ったんですか！？」	That movie's supposed to make me happy?!
+4427	グリーゼ[710]	「バルス……」	Balse...
+4428	グリーゼ[710]	「バルス、バルス、バルス……」	Balse, Balse, Balse...
+4429	グリーゼ[710]	「バルスバルスバルスバルスバルス……」	Balse, Balse, Balse, Balse, Balse...
+4430	ラブラ[510]	「な、何なんですか、それ……？」	Wh-What are you doing?
+4431	グリーゼ[710]	「さあ～、何なのでしょう……？」	Who can say, really?
+4432	グリーゼ[710]	「私にも、よくわからないのです」	I'm afraid I don't really know myself.
+4433	ラブラ[510]	「はぁ……わかりました」	Sigh... I see.
+4434	ラブラ[510]	「やっぱり私のこと、からかってるんですね」	You really are making fun of me, aren't you?
+4435	グリーゼ[710]	「いえ、決してそんなことは……！」	No, I'm not!
+4436	ラブラ[510]	「もういいです！　お引き取りください！」	Forget it. Please leave!
+4437	グリーゼ[710]	「バルス！」	Balse!
+4438	ラブラ[510]	「もう！　だからなんなのよ、それは――っ！！！」	What the heck is that supposed to mean, anyway?!
+4439	グリーゼ[710]	「ヤングエグゼクティブ……」	Young executive.
+4440	グリーゼ[710]	「ヤングエグゼクティブ、ヤングエグゼクティブ、ヤングエグゼク\n　ティブ……」	Young executive, young executive, young executive, young executive, \nyoung executive, young executive...
+4441	グリーゼ[710]	「ヤングエグゼクティブヤングエグゼクティブヤングエグゼクティ\n　ブヤングエグゼクティブヤングエグゼクティブ……」	Young executive, young executive, young executive, young executive, \nyoung executive, young executive, young executive, young executive...
+4442	グリーゼ[710]	「ヤングエグゼクティブ！」	Young executive!
+4443	グリーゼ[710]	「ペロペロ……」	Lickety-lick...
+4444	グリーゼ[710]	「ペロペロ、ペロペロ、ペロペロ……」	Lickety-lick, lickety-lick, lickety-lick, lickety-lick, lickety-lick, lickety-lick...
+4445	グリーゼ[710]	「ペロペロペロペロペロペロペロペロペロペロ……」	Lickety-lick, lickety-lick, lickety-lick, lickety-lick, lickety-lick, lickety-lick, \nlickety-lick, lickety-lick, lickety-lick, lickety-lick...
+4446	グリーゼ[710]	「ペロペロ！」	Lickety-lick!
+4447	報道アナ[4210]	「今日未明、東京都新宿区の公園で、若い女性が首を吊っているの\n　が発見され、まもなく死亡が確認されました」	Early this morning, a young woman was found hanged in a Shinjuku park, \nand was pronounced dead shortly thereafter.
+4448	報道アナ[4210]	「亡くなったのは、都内の女子校に通う｛来枝萌南；くるえだ・もえな｝さんで」	The deceased was Moena Kurueda, a student at a girl's high school in \nthe city.
+4449	報道アナ[4210]	「持っていた携帯電話に遺書らしきメモが残されていたことから、\n　警察では来枝さんが自殺を図ったものとみて調べています」	What appeared to be a suicide note was found on her cell phone, so \nthe police are investigating it as a suicide.
+4450	報道アナ[4210]	「来枝さんは、昨日亡くなった｛井路芽子；しょうろ・めいこ｝さんと同級生で」	Kurueda was a classmate of Meiko Shoro, who died yesterday,
+4451	報道アナ[4210]	「井路さんもまた、自殺した可能性が高いとみられていることから」	and it's believed that Shoro may have committed suicide as well.
+4452	報道アナ[4210]	「警察では両者の関係者に詳しく事情を聞くなどして、慎重に捜査\n　を進めています」	The police are carefully proceeding with the investigation, and conducting \na detailed examination of the links between the two girls.
+4453	愛[310]	「そんな、どうして……」	No... But why?
+4454	愛[310]	「もう、やめてよ……」	Come on, stop it.
+4455	愛[310]	「お願い……許して……」	Please... forgive me.
+4456	【システム】[0]	人類滅亡マデ アト...４日	Time Until Humanity Is Destroyed... 4 Days.
+4457	ラブラ[510]	「なるほど、話はわかりました」	I see. I understand.
+4458	ラブラ[510]	「完全に納得したわけではないですけどね」	I don't fully accept it, though.
+4459	グリーゼ[710]	「信じていただけないのですか？」	You don't believe me?
+4460	ラブラ[510]	「うーん……正直に言うと、半信半疑ってところです」	Hmm... To be honest, I half-believe you.
+4461	ラブラ[510]	「私が無意識のうちに、自分のほしいものや好みについて、みんな\n　に教えたなんて……」	It's hard to believe that I unconsciously talked to everyone about what \nI wanted and what I liked.
+4462	グリーゼ[710]	「しかし――」	But...
+4463	ラブラ[510]	「わかってます、あなたが嘘をついてるわけじゃないってことも……」	I can tell that you're not lying.
+4464	ラブラ[510]	「ひとつだけ、思い当たることがあるんです」	There's one thing that comes to mind.
+4465	ラブラ[510]	「小さい頃、似たような経験をしたことがあって……」	When I was little, I had a similar experience.
+4466	ラブラ[510]	「と言っても、私自身は記憶にないんですけどね」	Though to tell the truth, I don't remember it at all.
+4467	ラブラ[510]	「５歳から６歳にかけてのことですから……」	It was when I was five or six years old.
+4468	ラブラ[510]	「夢遊病って言うのかな……？」	I think you call it sleepwalking?
+4469	ラブラ[510]	「その頃の私、夜中に突然起き出して、変な行動をとってたみたい\n　なんです」	I guess at night I would suddenly wake up and do weird things.
+4470	ラブラ[510]	「Ａ４の紙に、わけのわからない内容を書き殴ったりして……」	I'd write the strangest things on pieces of A4 paper.
+4471	グリーゼ[710]	「わけのわからない内容……？」	The strangest things?
+4472	ラブラ[510]	「数式だったり、図面だったり……」	Formulas, diagrams...
+4473	ラブラ[510]	「あとは、未来に起こる出来事や、あれをしろ、これをしろってい\n　う命令文みたいなものも……」	Things that would happen in the future, or orders telling someone to do \nthis or that...
+4474	ラブラ[510]	「しかもそれだけじゃなくて、私、書いた内容を、どこかの誰かに\n　ＦＡＸで送ってたみたいで……」	But that wasn't all. I guess I was faxing them to someone.
+4475	グリーゼ[710]	「ＦＡＸで……？」	Faxing them?
+4476	ラブラ[510]	「でも、翌朝目覚めたときには、なにも覚えてなくて……」	But when I woke up in the morning, I didn't remember anything.
+4477	ラブラ[510]	「母や祖母に質問されても『私はそんなことしてない』って……」	When my mom and grandma asked me about it, I told them I didn't do \nanything like that.
+4478	ラブラ[510]	「ただ、そんな私のことを、母や祖母が怪訝に思うことはなかった\n　みたいです」	But the two of them never seemed to find it too odd.
+4479	ラブラ[510]	「なにしろうちは、代々続く巫女の家系ですからね」	Our family has been shrine priestesses for generations.
+4480	ラブラ[510]	「むしろ素質があるということで、微笑ましく思っていたと……」	They were actually pleased, because it indicated I had talent.
+4481	ラブラ[510]	「だから、今回も同じようなことが起こったって、考えられないこ\n　ともないんです」	So it's possible that the same thing happened this time.
+4482	グリーゼ[710]	「つまり、夢遊病みたいなものだったと……」	In other words, it was like sleepwalking?
+4483	ラブラ[510]	「なにも覚えてないので、実感はわかないですけどね」	I don't remember at all, so it's hard for me to accept, though.
+4484	ラブラ[510]	「とにかく、さっきのことについては謝ります」	Anyway, I apologize about earlier.
+4485	ラブラ[510]	「すみませんでした」	I'm sorry.
+4486	グリーゼ[710]	「いえ、こちらこそ、誤解を招くようなことをしてしまって……」	No, I'm the one who should apologize for inviting this misunderstanding.
+4487	グリーゼ[710]	「私はただ、ラブラさんに喜んでいただきたい一心で……」	I just wanted you to be happy, Rabura.
+4488	ラブラ[510]	「あの……どうしてなんですか？」	Um... Why?
+4489	グリーゼ[710]	「え……？」	Huh?
+4490	ラブラ[510]	「どうして、そこまでしてくれるんですか？」	Why are you doing all this?
+4491	ラブラ[510]	「まだ出会ったばかりだっていうのに……」	We've only just met.
+4492	グリーゼ[710]	「ラブラさん、私はあなたに対して、少なからず好意を抱いている\n　のです」	Rabura, I harbor a great deal of affection for you.
+4493	グリーゼ[710]	「それだけでは理由になりませんか？」	Is that not reason enough?
+4494	ラブラ[510]	「本当ですか……？」	Is that true?
+4495	ラブラ[510]	「本当に、それだけのために……？」	Is that really the only reason?
+4496	ラブラ[510]	「弟のために作った借金も、グリーゼ様、あなたが全部肩代わりし\n　てくださいました」	Gliese, you paid off all the debts that I had because of my little brother.
+4497	ラブラ[510]	「それも、同じ理由だと……？」	Was that for the same reason?
+4498	グリーゼ[710]	「弟さんはお元気ですか？」	Is your brother doing well?
+4499	ラブラ[510]	「ええ、おかげさまで……」	Yes, thank you.
+4500	ラブラ[510]	「年明けには退院できそうだって……」	He should be able to leave the hospital by the end of the year, he says.
+4501	グリーゼ[710]	「それはよかった」	I'm glad to hear that.
+4502	ラブラ[510]	「事故の後遺症もなさそうです」	There shouldn't be any aftereffects of the accident, either.
+4503	グリーゼ[710]	「なによりですな」	Splendid.
+4504	ラブラ[510]	「肩代わりの件、弟にも伝えておきました」	I told him that you paid the debts, too.
+4505	ラブラ[510]	「とても感謝してましたよ」	He was very grateful.
+4506	グリーゼ[710]	「いえ、感謝なんてそんな……」	No, there's no need to be grateful.
+4507	グリーゼ[710]	「こんなことを申し上げるのもなんですが、私にとっては、さほど\n　困難な額ではありませんでしたので……」	Maybe I shouldn't say this, but to me, it's not that much money.
+4508	ラブラ[510]	「１千万が、ですか……？」	Ten million yen?
+4509	ラブラ[510]	「グリーゼ様、隠さずに教えてください」	Gliese, please don't hide it. Tell me.
+4510	ラブラ[510]	「こんなにも親切にしてくださるのは、なにか別の理由があるから\n　なんじゃないですか？」	You have another reason for being so nice to me, don't you?
+4511	グリーゼ[710]	「では、正直にお伝えすることにしましょう」	I'll tell you the truth, then.
+4512	グリーゼ[710]	「まずは、私の正体についてです」	I'll start with who I really am.
+4513	グリーゼ[710]	「ラブラさん、驚かずに聞いてくださいね」	Rabura, please don't get too surprised.
+4514	グリーゼ[710]	「実は私は……」	I'm actually...
+4515	愛[311]	「悲しみの古来館」	Korai House, Shrouded in Sorrow
+4516	グリーゼ[710]	「グリーゼ８３２ｃ星人ではないのです」	...not an alien from the planet Gliese 832c.
+4517	ラブラ[510]	「知ってます！　知ってましたよ、そんなこと！」	I know that! Of course I know that.
+4518	グリーゼ[710]	「では私が、米国の諜報員であることも？」	Then you know that I'm a spy for the US government?
+4519	グリーゼ[710]	「すべてを知っていただくためには、一から順を追って説明する必\n　要があるでしょう」	It looks like I'll need to explain everything for you to have the whole \npicture.
+4520	グリーゼ[710]	「Ｑ－ｍａｙ会が起こした一連の人質事件……」	The Qmay Group's hostage-takings...
+4521	グリーゼ[710]	「この件については、もちろんご存知ですね？」	You're aware of them, right?
+4522	グリーゼ[710]	「Ｑ－ｍａｙ会は、独自の終末思想を教義とする宗教団体です」	The Qmay Group has a unique set of apocalyptic religious beliefs.
+4523	グリーゼ[710]	「彼らは人類の滅亡を心から望んでいる」	They truly desire the extinction of humanity.
+4524	グリーゼ[710]	「そのために今、彼らはとんでもないことをしでかそうとしていま\n　す」	And to bring it about, they're about to do something horrible.
+4525	グリーゼ[710]	「小惑星ＶＲ１を、地球に落下させようとしているのです」	They're trying to bring the asteroid VR-1 crashing to Earth.
+4526	ラブラ[510]	「そんな、どうやって……」	No... But how?
+4527	グリーゼ[710]	「インターセプト作戦を、阻止することによって……」	By stopping Operation Intercept.
+4528	ラブラ[510]	「え、でも、ちょっと待ってください」	Huh? B-But wait...
+4529	ラブラ[510]	「確かＶＲ１は、地球にはぶつからないコースを進んでいるはずじ\n　ゃ……」	VR-1's not supposed to hit Earth, right?
+4530	グリーゼ[710]	「公的な発表では、そうなっていますね」	That's what the official announcements say.
+4531	グリーゼ[710]	「しかし実際には、Ｑ－ｍａｙ会の言ったことのほうが正しかった\n　のです」	But in fact, the Qmay Group was telling the truth.
+4532	グリーゼ[710]	「このままなにもしなければ、小惑星ＶＲ１は間違いなく地球に衝\n　突します」	If nothing is done, VR-1 will hit the Earth for sure.
+4533	ラブラ[510]	「だけど、だったらどうしてＱ－ｍａｙ会は、そんなことを暴露し\n　たりしたんですか？」	But then why did the Qmay Group publicize that?
+4534	グリーゼ[710]	「その答えについては、こちらをご覧いただくのが早いでしょう」	It's faster to show you this than to explain.
+4535	実況アナ[4310]	「ご覧ください！」	Look at this!
+4536	実況アナ[4310]	「シャイアン・マウンテンにある避難用シェルターの前に、今、大\n　量の人々が集まっています！」	There are huge crowds in front of the Cheyenne Mountain shelter!
+4537	実況アナ[4310]	「すごい数です！」	Look at them all!
+4538	実況アナ[4310]	「発端は、日本のＱ－ｍａｙ会なる組織が流したデマにあるとみら\n　れています！」	All this seems to have started with false news spread by a Japanese \norganization known as the Qmay Group!
+4539	実況アナ[4310]	「それを信じてしまった人々が、このように大挙して押し寄せて来\n　ているのです！」	The people who believed it are swarming the entrance!
+4540	グリーゼ[710]	「この状況では、米国政府によって選ばれた者たちが、シェルター\n　に入ることはできない」	At this rate, the people chosen by the US government won't be able to \nenter the shelter.
+4541	グリーゼ[710]	「それが奴らの、Ｑ－ｍａｙ会の狙いだったのです」	That's what the Qmay Group is after.
+4542	ラブラ[510]	「人類をひとり残らず根絶やしにするために……そういうことです\n　か？」	They're trying to make sure not a single human survives. Is that it?
+4543	グリーゼ[710]	「ええ」	Yes...
+4544	ラブラ[510]	「Ｑ－ｍａｙ会はインターセプト作戦を阻止しようとしている」	The Qmay Group is trying to stop Operation Intercept.
+4545	ラブラ[510]	「さっきグリーゼ様、そうおっしゃってましたよね？」	That's what you just said, right?
+4546	ラブラ[510]	「でも、具体的にはどうやって……」	But how, exactly?
+4547	グリーゼ[710]	「Ａ・Ｆ・Ｓ・ｐ・ａ・Ｃ――『アフスパック』という名前を聞い\n　たことは？」	Have you ever heard the name AFSpaC?
+4548	ラブラ[510]	「いえ……」	No...
+4549	グリーゼ[710]	「Ａｉｒ　Ｆｏｒｃｅ　Ｓｐａｃｅ　Ｃｏｍｍａｎｄ――空軍宇宙\n　軍団」	It stands for Air Force Space Command.
+4550	グリーゼ[710]	「アメリカ戦略軍の指揮下にある軍団で」	It's part of United States Strategic Command,
+4551	グリーゼ[710]	「軍事衛星の打ち上げや運用、大陸間弾道ミサイルの監視など、主\n　に宇宙関連の任務を行なっている組織のことです」	and it's responsible for launching military satellites, observing ICBMs, \nand other space-related missions.
+4552	グリーゼ[710]	「インターセプト作戦において使用される軍事衛星も、ここの管轄\n　下にあります」	The military satellite used for Operation Intercept is under their control.
+4553	グリーゼ[710]	「ここにあるサーバから命令が送信されることによって、核ミサイ\n　ルが発射される仕組みになっているのです」	The nuclear missiles are to be launched when the order is given from \na certain server.
+4554	グリーゼ[710]	「そのサーバを……」	And that server...
+4555	グリーゼ[710]	「Ｑ－ｍａｙ会は乗っ取ったのです」	...has been taken over by the Qmay Group.
+4556	ラブラ[510]	「乗っ取った……？」	Taken over?
+4557	グリーゼ[710]	「ハッキングを仕掛けてウイルスを送り込み、システム全体を支配\n　したということです」	They hacked and infected it with a virus. Now, they are in control of \nthe system.
+4558	グリーゼ[710]	「このままでは核ミサイルを発射することは不可能――」	At this rate, we won't be able to launch the nuclear missiles.
+4559	グリーゼ[710]	「したがって、小惑星ＶＲ１は……」	And so VR-1...
+4560	ラブラ[510]	「地球に……落ちて来ることになる……」	...will strike earth.
+4561	グリーゼ[710]	「そういうことです」	That's right.
+4562	ラブラ[510]	「なんとかならないんですか！？」	Is there anything that can be done?!
+4563	グリーゼ[710]	「残念ながら、今のところは……」	Unfortunately, not right now.
+4564	グリーゼ[710]	「ウイルスは非常に巧妙にできていて」	The virus is extremely well-made.
+4565	グリーゼ[710]	「システムのコード内へと自身のコピーを潜り込ませる形で、あっ\n　という間に増殖していきました」	It inserts copies of itself inside the system code, and replicates at \nan incredible rate.
+4566	グリーゼ[710]	「さながら本物のウイルスのように……」	It's almost like a real virus.
+4567	グリーゼ[710]	「それらはフラクタル的な構造を持って断片化しており、複雑にリ\n　ンクし合っています」	And it's fragmented in a fractal manner, with the parts linked to one \nanother in complicated ways.
+4568	グリーゼ[710]	「ひとつを駆除すれば、サーバ全体がクラッシュする……そういう\n　仕組みです」	If one of those parts is erased, the whole server will crash.
+4569	グリーゼ[710]	「むろんバックアップのサーバは複数台存在します」	Of course, there are multiple backups.
+4570	グリーゼ[710]	「しかし、それらの中にもウイルスはすでに侵入しており、初期化\n　さえできない状況なのです」	But the virus has infiltrated them as well, and they cannot even be \nreformatted.
+4571	ラブラ[510]	「それじゃあ、もうどうすることも……」	Then there's nothing that can be done.
+4572	グリーゼ[710]	「いえ、ひとつだけ、方法があります」	No, there's one way.
+4573	グリーゼ[710]	「そのために私は、ここへとやって来たのです」	And that's why I'm here.
+4574	ラブラ[510]	「どういう、ことですか……？」	What do you mean?
+4575	グリーゼ[710]	「ラブラさん、あなたはとてもまじめで清らかな人だ」	Rabura, you're a very honest and pure-hearted person.
+4576	グリーゼ[710]	「だから私も、誠意を持って｛真摯；しんし｝にお答えすることにしましょう」	So I will answer your question truthfully.
+4577	グリーゼ[710]	「私があなたに近づいた本当の目的――」	The real reason I approached you...
+4578	グリーゼ[710]	「それは……台初明香さんと接触することにあったのです」	It was to make contact with Meika Daihatsu.
+4579	ラブラ[510]	「明香と……」	With Meika...
+4580	グリーゼ[710]	「明香さんは天才的なハッキングスキルの持ち主……」	Meika possesses a genius’s hacking skills.
+4581	グリーゼ[710]	「彼女以外にウイルスを駆逐できる人間は存在しません」	Nobody but her can get rid of the virus.
+4582	グリーゼ[710]	「いや、彼女のスキルをもってしても、もしかしたら難しいかもし\n　れない」	No, even with her skills, it may be difficult.
+4583	グリーゼ[710]	「けれど今は、彼女にかけるしかないのです」	But right now, she's our only hope.
+4584	グリーゼ[710]	「我々はこれまでに何度も、彼女への接触を試みてきました」	We've tried to make contact with her many times.
+4585	グリーゼ[710]	「しかし、いずれの場合も梨の｛礫；つぶて｝で、彼女が相手にしてくれること\n　はなかった」	But each time, she's completely ignored us.
+4586	グリーゼ[710]	「そこで、失礼ながらラブラさん……」	And so unfortunately, Rabura...
+4587	グリーゼ[710]	「我々はあなたを……利用させていただくことにしたのです」	We decided to use you.
+4588	グリーゼ[710]	「あなたとお近づきになることができれば、おのずと明香さんとの\n　距離も縮まる、そう考えて……」	If we could get close to you, we thought that we could get close to Meika.
+4589	ラブラ[510]	「それじゃあ、クリスマスイブのことは、なんだったんですか…\n　…？」	Then what was that on Christmas Eve?
+4590	ラブラ[510]	「あのとき言ってくれたことは、全部デタラメだったって言うんで\n　すか……？」	Everything you said then was a lie?
+4591	グリーゼ[710]	「いえ、それは違います」	No, that's not true.
+4592	グリーゼ[710]	「私は本心からあなたのことを――」	I really do love you.
+4593	ラブラ[510]	「嘘つかないで！」	Don't lie to me!
+4594	ラブラ[510]	「もういいです、わかりました……」	That's enough. I understand.
+4595	グリーゼ[710]	「ラブラさん……」	Rabura...
+4596	ラブラ[510]	「少し、ひとりにしてもらえないですか……？」	Can you leave me alone for a while?
+4597	グリーゼ[710]	「わかりました……」	I understand.
+4598	グリーゼ[710]	「それでは、失礼します」	Goodbye.
+4599	宮沢賢治[120]	「よう、グリーゼ、久しぶりだな」	Hey, Gliese. It's been a while.

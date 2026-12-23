@@ -1,0 +1,200 @@
+8200	遊太[110]	●「これにて、爆弾の件についてはひと安心というわけだ」	●And now I don't have to worry about the bomb at all.
+8201	遊太[110]	「なあ、ところで｛愛；いと｝、ひとつ聞きたいことがあるんだけど……」	Hey, Ito, I had a question.
+8202	遊太[110]	「ラブラの弟――｛蘭堂；らんど｝って言ったっけ？」	Rabura's little brother... Rando, was it?
+8203	遊太[110]	「そいつの連絡先を教えてもらいたいんだ」	I want you to tell me how to contact him.
+8204	愛[310]	「蘭堂兄ちゃんのこと、知ってるの？」	You know about Rando?
+8205	遊太[110]	「ラブラから聞いたんだよ」	Rabura told me.
+8206	愛[310]	「だったら、ラブラに教えてもらえばいいじゃん」	Then get Rabura to tell you his contact information.
+8207	遊太[110]	「それが、その、いろいろと事情があってさ」	Well... um, there's a reason I can't.
+8208	愛[310]	「でも……」	But...
+8209	遊太[110]	「う～ん、かわいい子熊だねぇ～」	Man, this baby bear's so cute!
+8210	遊太[110]	「ほんと、かわいいなぁ～、あの子熊ぁ～」	Really, he's the cutest little thing!
+8211	愛[310]	「もう、わかったよ！」	Fine! I get it!
+8212	?[1811]	「Panty Party！」	Panty Party!
+8213	蘭堂[1510]	「ユーバラボは某国から資金提供を受けてたんだ」	Uber Labs was getting its funding from a certain country’s government.
+8214	遊太[110]	「某国……？」	A certain country?
+8215	蘭堂[1510]	「ごめん、そこまでは言えないよ」	Sorry. I can't tell you which one.
+8216	蘭堂[1510]	「このぼくが消されちゃうからね」	They'd kill me.
+8217	遊太[110]	●「何度目かのコールで、蘭堂はようやく電話に出た」	●After several calls, Rando finally picked up.
+8218	遊太[110]	●「俺がムヒについて知っていることをすべて伝えると、蘭堂は観念\n　したかのように語り始めた」	●When I told him everything I knew about Muhi, he seemed to give in and \nstarted to talk.
+8219	蘭堂[1510]	「その資金提供の見返りに、某国はユーバラボから研究の成果を開\n　示してもらう約束になってたみたい」	In return for the funding, Uber Labs promised to reveal to that government \nthe results of their research.
+8220	蘭堂[1510]	「でも、ラボはその約束を守らなかった」	But the lab didn't uphold its end of the deal.
+8221	蘭堂[1510]	「偽のデータを捏造して、某国に報告してたんだ」	It generated fake data and sent that instead.
+8222	蘭堂[1510]	「それが発覚したのはつい最近、ほんのひと月ほど前のこと」	That was only discovered very recently, maybe a month ago.
+8223	蘭堂[1510]	「怒った某国は特殊部隊を派遣して、ラボから研究データの一切合\n　切を根こそぎ奪い去っていったんだ」	The government got angry and sent a special forces team, and stole every \nbit of research data the lab had.
+8224	蘭堂[1510]	「その中にはもちろん、あの子熊に関する研究データも含まれてた」	Of course, that included the data on that bear.
+8225	蘭堂[1510]	「あいつの驚異的な再生能力に関する、ありとあらゆるデータがね」	All the data on its terrifying regenerative capabilities.
+8226	遊太[110]	「だけど、子熊自体は無事だったんでしょう？」	But the bear was okay, right?
+8227	蘭堂[1510]	「うん」	Yeah.
+8228	蘭堂[1510]	「笑うかもしれないけど、ぼくが散歩に連れてってたからだよ」	You might laugh, but because I was taking it for a walk.
+8229	蘭堂[1510]	「子熊を抱えてラボに戻って来ると、目の前には荒れ果てた光景が\n　広がってた」	I came back to the lab with the bear, and the place was a wreck.
+8230	蘭堂[1510]	「壺内から電話がかかってきたのは、それから間もなくのことだっ\n　た」	I got a call from Tsubouchi not long after that.
+8231	壺内Ｑ冥[1710]	「｛蘭堂；らんど｝、あの子熊は無事か？」	Rando, is the bear okay?
+8232	蘭堂[1510]	「あ、はい……」	Oh, yes.
+8233	壺内Ｑ冥[1710]	「そうか、それは良かった」	I see. Good.
+8234	壺内Ｑ冥[1710]	「ならば今すぐそいつを連れて、東京の本部へ戻って来い」	Then take him back to the Tokyo HQ immediately.
+8235	蘭堂[1510]	「計画を……実行されるのですか？」	You're putting the plan... into effect?
+8236	壺内Ｑ冥[1710]	「そうだ」	That's right.
+8237	壺内Ｑ冥[1710]	「実験はまだ一度も成功してはいないがな」	The experiments haven't succeeded once,
+8238	壺内Ｑ冥[1710]	「この際、四の五の言ってはいられん」	but at this point, we don't have a choice.
+8239	壺内Ｑ冥[1710]	「我が身を賭してでも、｛Ｗ；ダブリュー｝は必ず完成させてみせる」	I'll make the Ws a reality even at the cost of my own life.
+8240	壺内Ｑ冥[1710]	「そのために必要なのが、その子熊だ」	And to make that happen, I need that bear.
+8241	壺内Ｑ冥[1710]	「そいつさえいれば、すべて……」	As long as I have it, everything...
+8242	蘭堂[1510]	「だけどぼくは、東京の本部へは戻らなかった」	But I didn't go back to the Tokyo HQ.
+8243	遊太[110]	「ここに来たんですね？　｛愛；いと｝のところへ……」	You came here instead, right? To where Ito is.
+8244	遊太[110]	「そして子熊を｛愛；いと｝の手に託した」	And you gave him to Ito.
+8245	遊太[110]	「どうして壺内の指示に従わなかったんですか？」	Why didn't you do what Tsubouchi told you?
+8246	蘭堂[1510]	「ぼくは計画の概要を知ってたんだ」	I knew about the plan.
+8247	蘭堂[1510]	「Ｗのことも、Ｗ以外の全人類を滅ぼそうとしてるってことも……」	I knew about the Ws, and how he was trying to destroy anyone who wasn't \na W.
+8248	遊太[110]	「つまり、それを阻止するために……？」	In other words, you wanted to stop it?
+8249	蘭堂[1510]	「そういうこと」	That's right.
+8250	蘭堂[1510]	「子熊がいなければＷは作れないみたいだったし、Ｗがいなければ\n　計画が実行されることもないだろうって思ったんだ」	It seemed like without the bear they couldn't create the Ws, and without \nthe Ws, I figured the plan became impossible.
+8251	遊太[110]	「だけどあなたはＱ－ｍａｙ会の熱心な信者だったんじゃ……」	But I thought you were a fanatical believer in the Qmay Group.
+8252	蘭堂[1510]	「遠足ってさ、遠足に行く前の日が一番楽しいって言うでしょ？」	The most fun part of a field trip is the night before you go, right?
+8253	遊太[110]	「は……？」	Huh?
+8254	蘭堂[1510]	「Ｑ－ｍａｙ会の教義は、非現実的だからこそ陶酔できたんだよ」	The teachings of the Qmay Group were only intoxicating to me because \nthey were so unrealistic.
+8255	蘭堂[1510]	「それが現実のものになっちゃったら……興醒めじゃん」	If they actually happened... Well, that wouldn't be any fun at all.
+8256	遊太[110]	「それで、子熊を｛愛；いと｝にあずけたあとは？」	So what did you do after you gave Ito the bear?
+8257	蘭堂[1510]	「車で山に引き返して、ガードレールに突っ込んだ」	I went back into the mountains and slammed my car into a guard rail.
+8258	蘭堂[1510]	「事故の偽装をしたんだ」	I wanted to make it look like an accident.
+8259	遊太[110]	「その事故のせいで、子熊に逃げられたってことにしたわけですね」	So you told them the bear got away.
+8260	遊太[110]	「で、いまだに病院暮らしと……」	And now you're in the hospital.
+8261	蘭堂[1510]	「うん、そうだけど、ちょっと違うかな……？」	Yeah, but that's not quite the whole story, maybe.
+8262	遊太[110]	「え？」	Huh?
+8263	蘭堂[1510]	「ここに入院してるのは、事故のせいじゃないんだよ」	It's not the accident that sent me to the hospital.
+8264	蘭堂[1510]	「姉ちゃんにも、医者にも、そう言ってるけどね」	That's what I told my sister and the doctors, though.
+8265	蘭堂[1510]	「本当は、Ｑ－ｍａｙ会の連中に暴行されたからなんだ」	It was actually members of the Qmay Group who roughed me up.
+8266	蘭堂[1510]	「いわゆる殴る蹴るの暴行ってやつを……」	They beat the living crap out of me.
+8267	遊太[110]	「ムヒを……子熊を逃しちゃったから、ですか？」	Because you let Muhi... er, the baby bear escape?
+8268	蘭堂[1510]	「うん……」	Yeah...
+8269	蘭堂[1510]	「それがキッカケで、脱会することに決めたんだ」	That's what made me decide to leave the Qmay Group.
+8270	蘭堂[1510]	「だけど、そのためには１千万円必要だって脅されて……」	But to leave, they told me I needed to give them ten million yen.
+8271	遊太[110]	●「そうか、そういうことだったのか……」	●I see... So that's what happened.
+8272	蘭堂[1510]	「お金は、姉ちゃんが払ってくれたんだ」	My sister paid the money.
+8273	蘭堂[1510]	「ほんと、姉ちゃんには心から感謝してる」	I'm really, really grateful to her.
+8274	蘭堂[1510]	「それまでは、絶縁状態だったんだけどね……」	Until then, we weren't even speaking to each other.
+8275	遊太[110]	「絶縁状態……？」	You weren't speaking to each other?
+8276	蘭堂[1510]	「ケンカしてたってこと」	We'd gotten into a fight.
+8277	蘭堂[1510]	「姉ちゃんはずっと、ぼくのことをＱ―ｍａｙ会から脱会させよう\n　としてて……」	She always wanted me to leave the Qmay Group.
+8278	蘭堂[1510]	「だけどぼくは、その言葉に全然耳を貸さなくて……」	But I wouldn't listen to her at all.
+8279	蘭堂[1510]	「あの子熊を｛愛；いと｝のところにあずけたのは、だからなんだ」	That's why I gave that bear to Ito.
+8280	蘭堂[1510]	「あのときはまだ、姉ちゃんとはくちもきいてなかったから……」	I still wasn't on speaking terms with Sis at that point.
+8281	遊太[110]	「あの、最後にひとつだけ聞かせてください」	Um, please tell me one last thing.
+8282	遊太[110]	「小惑星ＶＲ１は、どうして地球に……？」	Why is VR-1 going to hit Earth?
+8283	蘭堂[1510]	「えーと、よくわかんないんだけど、どういうこと……？」	Um, I don't understand. What are you talking about?
+8284	遊太[110]	「計画の概要、知ってるんじゃ……」	I thought you knew about the plan.
+8285	蘭堂[1510]	「概要っていうのは、大雑把にって意味だよ」	Only the broad outlines, though.
+8286	蘭堂[1510]	「具体的なことについてはなにも……」	They didn't tell me anything specific.
+8287	遊太[110]	「本当ですか……？」	Really?
+8288	蘭堂[1510]	「嘘なんかついてどうするんだよ……」	Why would I lie?
+8289	蘭堂[1510]	「ぼくはＱ－ｍａｙ会を裏切った人間なんだよ？」	I already betrayed the Qmay Group, you know?
+8290	蘭堂[1510]	「知ってることがあったら、全部教えてるって……」	I'm telling you everything I know.
+8291	遊太[110]	●「『宴もたけなわ』の『たけなわ』とは、どれぐらいの時間を言う\n　のだろう」	●How long do parties usually last?
+8292	遊太[110]	●「すでに『たけなわ』的なものは４時間ほど続いていた」	●This one's been going on for four hours.
+8293	明香[410]	「♪あ～あ～、下北～、弘前～、八戸～、三味線～」	Oh, Shimokita! Hirosaki! Hachinohe! Shamisen!
+8294	明香[410]	「♪魅惑の～、Blue Forest～」	The enchanting blue forest!
+8295	みかたん[210]	「明香、調子よさそうだね？」	Meika, you're looking better, right?
+8296	ラブラ[510]	「体のほうは、もう大丈夫なの？」	Are you feeling okay now?
+8297	明香[410]	「体……？」	Feeling okay?
+8298	ラブラ[510]	「ほら、昨日の夜、亀男に……」	You know, you got hit by Turtle Man last night.
+8299	明香[410]	「ああ、それやったらもう大丈夫や」	Oh, I'm fine. 
+8300	明香[410]	「ゆうべのうちにバッチリ修理を――」	I repaired last night.
+8301	愛[310]	「修理……？」	Repaired?
+8302	みかたん[210]	「あ、ああ、えーと、キュウリを、食べたんだよね……？」	Um... she means... rePEARED.  She ate two pears! So she re-peared, get \nit?
+8303	明香[410]	「せや！　ウチ、キュウリが大好物でなぁー」	That's right! I love pears!
+8304	明香[410]	「キュウリ食べると、体の調子がよくなんねん」	When I eat pears, they instantly heal my injuries.
+8305	ラブラ[510]	「カッパかよ！」	What the hell?
+8306	明香[410]	「そう、カッパ！」	It's true!
+8307	明香[410]	「しりこだま、抜いたるでぇ～、わっはっはっはっ……！」	They're the perfect medicine! Hahaha!
+8308	愛[310]	「もう、明香、おっさんみたい」	Jeez, Meika, you're so silly.
+8309	ラブラ[510]	「おっさんって言うよりは、大阪のおばはんね」	You sound like some crazy old lady.
+8310	明香[410]	「おばはん言うな！」	Don't call me an old lady!
+8311	遊太[110]	●「クリスマスパーティ――」	●The Christmas party...
+8312	遊太[110]	●「ラブラに誘われて参加してみたはいいものの」	●Rabura invited me, so I came, but...
+8313	遊太[110]	●「女性４人によって｛醸成；じょうせい｝された独特の空気の中へは、そうたやすく\n　入り込めるものではなかった」	●It wasn't easy to join a group of four laughing girls.
+8314	遊太[110]	●「その周囲に張りめぐらされた規制線は、まさに『竹』で編んだ\n　『縄』のごとき強靭さでもって、俺の侵入をはばんでいた」	●There was an invisible barrier keeping me out.
+8315	明香[410]	「まあ、せやけど、おばはんちゅうのも言い得て妙かもわからんな」	Well, anyway, maybe “old lady” is right.
+8316	明香[410]	「ウチはストレンジジュースの女房役みたいなもんやさかい」	I'm basically Strange Juice's wife.
+8317	愛[310]	「女房役……？」	Wife?
+8318	みかたん[210]	「私の補佐をしてくれてるの」	She helps me out.
+8319	みかたん[210]	「コードネームは『パンプキンチェア』――」	Her codename is Pumpkin Chair.
+8320	みかたん[210]	「要はメカニック、エンジニア担当ってこと」	She's basically my mechanic and engineer.
+8321	愛[310]	「へぇ～」	Huh...
+8322	ラブラ[510]	「それじゃあさ、明香にひとつ聞きたいことがあるんだけど……」	Then I have a question for you, Meika.
+8323	ラブラ[510]	「この古来館のセキュリティって、どうなってるの？」	How's security at Korai House?
+8324	明香[410]	「ふむ、いちおう厳重な警備システムはあんねんけどな……」	Hmm, it's got a pretty strong system.
+8325	ラブラ[510]	「でも、ゆうべはあっさりとあの男の侵入を許しちゃったじゃない」	But that guy sure got in easy last night, didn't he?
+8326	明香[410]	「あれは、そのシステムが機能してなかったからなんや」	That was because the system was offline.
+8327	明香[410]	「ほら、前にここが停電になったこと、あったやろ？」	You remember there was a power outage, right?
+8328	明香[410]	「あんときにシステムがリセットされたまま、再起動かけんの忘れ\n　てもうて……」	The security system was reset, and I forgot to boot it up again.
+8329	みかたん[210]	「もう、うっかり屋さんだなぁ～、明香は」	Aw, you're so careless, Meika.
+8330	明香[410]	「テヘペロ♪」	Heheheh. Oops.
+8331	ラブラ[510]	「（テヘペロとかで済まされちゃうんだ……）」	(I guess, “Heheheh. Oops,” is all you have to say.)
+8332	愛[310]	「はい！　それじゃあ私も質問！」	Okay! I have a question, too.
+8333	愛[310]	「ヒーローってさ、普通、司令部みたいなものがあったりするじゃ\n　ん？」	Heroes usually have a command center, right?
+8334	愛[310]	「ストレンジジュースとパンプキンチェアも、その司令部の指示を\n　受けて動いてるの？」	Do Strange Juice and Pumpkin Chair get their orders from a command \ncenter like that?
+8335	みかたん[210]	「ううん、違うよ」	Nope.
+8336	みかたん[210]	「今のところチームは、私とパンチェアのふたりだけ」	Right now, it's just me and PC.
+8337	愛[310]	「じゃあ、緊急出動の要請は……」	Then that emergency roll-out message...
+8338	明香[410]	「あれはな、自動的に発せられるものやねん」	That goes off automatically.
+8339	愛[310]	「自動的に……？」	Automatically?
+8340	明香[410]	「ウチんとこのコンピュータには、特殊なアルゴリズムが構築され\n　とる」	My computer uses special algorithms.
+8341	明香[410]	「警察のネットや無線を傍受したり、ソーシャルネットワークの書\n　き込みをクローリングによって採取したりしながら」	It monitors police internet and radio traffic, and crawls social network \ncomments.
+8342	明香[410]	「東京近郊で発生したありとあらゆる事件の情報を２４時間体制で\n　収集しとるんや」	It monitors every crime that happens around Tokyo, twenty-four hours \na day.
+8343	明香[410]	「で、その中から、急を要する優先度の高い事件のみを抽出し、ウ\n　チらに教えてくれるってわけ」	Then, it selects the only highest priority ones and tells me about them.
+8344	愛[310]	「その仕組みを、明香が作ったの……？」	And you made that system?
+8345	愛[310]	「すごい……」	Wow...
+8346	ラブラ[510]	「ただの大阪のおばはんとは思えないわね」	Hard to believe you're just an old lady, huh?
+8347	明香[410]	「せやから、おばはんちゃうって言うとるやろが！」	I told you, I'm not an old lady!
+8348	遊太[110]	●「俺はひとり、食べ終わったチキンの骨を使って、ニワトリの骨格\n　標本を組み上げる作業に｛勤；いそ｝しんでいた」	●I sat by myself, using the bones of the chicken I'd just eaten to model \na chicken skeletal system.
+8349	遊太[110]	「（ふっ、結局同じだったな……）」	Hmph... It turned out the same, huh?
+8350	遊太[110]	「（幽体として参加しても、肉体を持って参加しても……）」	Whether I participated in an astral body or a physical one...
+8351	みかたん[210]	「えーと、それじゃあ次は誰が歌う？」	Um, so who sings next?
+8352	みかたん[210]	「この『おまえの歌ウメイカー』、せっかく明香が持って来てくれ\n　たんだから、誰か歌わないと……」	Meika brought this “Your Song Is Amaze-Maker,” so somebody has to sing.
+8353	ラブラ[510]	「『おまえの歌ウメイカー』？」	“Your Song Is Amaze-Maker”?
+8354	みかたん[210]	「あれ？　知らなかったんですか？」	Huh? You didn't know about it?
+8355	みかたん[210]	「これも明香の発明品なんですよ？」	This is another one of Meika's inventions.
+8356	明香[410]	「カラオケ機能のついた、ただのマイクやけどな」	It's just a microphone with a karaoke function, though.
+8357	みかたん[210]	「というわけで、２番手は……」	So up next is...
+8358	明香[410]	「♪太宰も～、志功も～、寺山～修司も～」	The forest where Dazai, Shiko, and Shuji Terayama...
+8359	明香[410]	「♪生まれた～、Forest～」	...were all born!
+8360	愛[310]	「♪性転換だよ｛八追；やおい｝くん～　クマノミみたいなきみの｛性；さが｝～」　　　　	It's sex change time, Yaoi!  You're like a yellowtail clownfish!
+8361	愛[310]	「♪性転換だよ｛弥生；やよい｝ちゃん～　東南アジアで――オペレーション！」　　　　　　　　	It's sex change time, Yayoi! Get an operation in southeast Asia!
+8362	愛[310]	「♪チャチャチャラーチャラチャラー　チャチャチャチャチャチャ\n　チャチャー　チャチャチャチャチャチャチャチャー　……」	Chachachalachalachala! Chachachchacha Chachaa Chachachachachacha!
+8363	ラブラ[510]	「で、今の曲って、なに……？」	So, um, what was that song?
+8364	愛[310]	「『メルヘン・メタル・メンヘラー』っていうデスメタルのバンド\n　の曲」	It's a song by a death metal band named Marchin' Metal Märchen.
+8365	愛[310]	「そのバンドが『性転換だよ、弥生ちゃん』にインスパイアされて\n　作ったの」	They were inspired by It's Sex Change Time, Yayoi.
+8366	愛[310]	「メルメタにしては珍しく、ポップ調の曲になってるんだよ」	It's a pop-tempo song, which is rare for MMM.
+8367	ラブラ[510]	「なんなのよ、その『性転換だよ、弥生ちゃん』って……」	What the heck is “It's Sex Change Time, Yayoi”?
+8368	遊太[110]	●「今だ！　今しかない！　チャンスだ！」	●Now! Now's my only chance!
+8369	遊太[110]	「せ、説明しよう！」	A-Allow me to explain!
+8370	遊太[110]	「『性転換だよ、弥生ちゃん』とは、ＢＬ界の巨匠『｛醐醍院獰；ごだいいん・どう｝』\n　が、まだ同人作家だった頃の作品で……」	“It's Sex Change Time, Yayoi” is a work by Indyan Hollytex, one of \nthe most famous BL artists...
+8371	愛[310]	「すごい、知ってるんだ？」	Wow, you know about them?
+8372	みかたん[210]	「遊太くん、物知りだねー」	Yuta, you're really smart.
+8373	明香[410]	「物知りっちゅうか、ただそういう趣味があるだけやろ」	I think he's just into that stuff.
+8374	遊太[110]	「違う！　断じて違う！」	No! I am not!
+8375	明香[410]	「ほな、なんで知っとんねん？」	So why do you know about it?
+8376	遊太[110]	「それは、その、いろいろと……」	Well, um... for good reasons.
+8377	ラブラ[510]	「とにかく、なんか面白そうな本ね」	Anyway, that sounds pretty interesting.
+8378	ラブラ[510]	「読んでみたいわ～」	I'd like to read it.
+8379	愛[310]	「あ、だったら貸してあげるよ」	Oh, then I'll lend it to you.
+8380	ラブラ[510]	「え？　持ってるの？」	Huh? You've got it?
+8381	愛[310]	「一度学校に持ってったときに没収されちゃったんだけど、つい最\n　近戻ってきて……」	It was confiscated at school once, but it finally came back to me.
+8382	愛[310]	「ああ、でも今は押し入れの中だ……」	It's in my closet now, though.
+8383	愛[310]	「あとでいい？」	Can I get it later?
+8384	みかたん[210]	「ところで、私、前から気になってたことがあるんだけど、聞いて\n　もいい？」	By the way, can I ask you something I've been wondering about?
+8385	愛[310]	「なぁに？」	What?
+8386	みかたん[210]	「なんていうか、ちょっと、言いにくいんだけどさ……」	This is... kind of hard to ask, but...
+8387	みかたん[210]	「男性が好きな男の人って、いるでしょ……？」	There are guys who like other guys, right?
+8388	みかたん[210]	「そういう人たちって、男性の、その、裸とか見て、興奮したりす\n　るのかな……？」	Do they, um... get excited when they see men naked?
+8389	ラブラ[510]	「キタ――ッ！　夜中２時過ぎの話題！」	Here it is! The kind of question you ask after 2:00 AM!
+8390	ラブラ[510]	「ちょっと早すぎるんじゃないの～？」	It's a little early for that, isn't it?
+8391	みかたん[210]	「だって、気になるんだもん……」	But I want to know!
+8392	明香[410]	「そりゃあおまえ、そういう人たち専門のビデオかてあるぐらいや\n　し……」	I mean, there's, like, videos just for those guys, right?
+8393	みかたん[210]	「でもさ、見たいんだったら、いつでも見れるわけじゃない？」	But if they wanted to see those things, couldn't they do it whenever?
+8394	みかたん[210]	「自分のところに、ついてるんだから……」	They've got those parts themselves.
+8395	愛[310]	「他人のそれと自分のそれとは違うんだよ」	I think it's different, looking at your own and someone else's.
+8396	愛[310]	「お尻や耳が、そういう対象になったりするのと同じこと」	It's like how some people are into ears and butts.
+8397	愛[310]	「お尻も耳も、自分についてるでしょ？」	You've got your own ears and butts, right?
+8398	みかたん[210]	「確かに、それもそうだね……」	That's true, but...
+8399	みかたん[210]	「だとしたら、体は女性で、心は男性っていう人も、やっぱり同じ\n　なのかな……？」	Then what about someone whose body is a girl, but whose mind is a boy?

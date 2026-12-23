@@ -1,0 +1,200 @@
+5400	チラ之助[810]	「それで、紙かなにかにメッセージを書いて、３人に伝えるのら」	Write a message on paper and share it with the three girls.
+5401	遊太[110]	「｛愛；いと｝の身に危険が迫ってるってことを……？」	And tell them that Ito's in danger?
+5402	チラ之助[810]	「そうら」	That's right.
+5403	チラ之助[810]	「亀男が指定した時刻は午後１１時――」	Turtle Man told her to be there at 11:00 PM.
+5404	チラ之助[810]	「そろそろ指定時刻だから、それまでの時間が勝負ら」	It's getting close, so you're running out of time.
+5405	遊太[110]	「午後１１時まで――｛愛；いと｝を外に出さなければいいんだな？」	I just need to keep Ito from leaving until 11:00 PM, right?
+5406	遊太[110]	「そうすれば、歴史は変わると……」	That's how I change history.
+5407	チラ之助[810]	「午後１１時まで、絶対に｛愛；いと｝が神社に行かないよう、この古来館に\n　引き止め続けるのら！」	Keep Ito inside Korai House, and away from the shrine, until 11:00 PM!
+5408	チラ之助[810]	「うむ、なんとか貯まったみたいらね、ぶっ魂！」	Looks like you've stored up enough Soul Fragments.
+5409	チラ之助[810]	「『霊力レベル』はひとつアップして、ついにふた桁の『１０』に――」	Your spirit power level went up! It is now 10.
+5410	チラ之助[810]	「称号のランクも１段階上がって『｛霊安室；れい・あむろ｝』になったのら！」	Your title went up a rank, too! It is now “Ghost in the Shell.”
+5411	遊太[110]	「読み方あってんのかよ、それ……」	It's whispering to me...
+5412	みかたん[210]	「いつまでも悩んでたってしょうがないよね」	No sense in feeling down about it forever.
+5413	みかたん[210]	「ちょっと気分転換にコンビニでも行ってこよう」	I'll go to the convenience store to get my mind off things.
+5414	みかたん[210]	「｛愛；いと｝ちゃん！　大丈夫！？」	Ito! Are you okay?!
+5415	愛[310]	「もう、うるさいなぁ！　ほっといてよ！」	Shut up! Just leave me alone!
+5416	明香[410]	「ダ、ダメや、愛！　行ったらあかん！」	N-No, Ito! Don't go!
+5417	みかたん[210]	「どうしたの！？　まさかまた亀男が……？」	What's wrong? Is Turtle Man back?
+5418	明香[410]	「成木野、愛を捕まえてくれ！」	Narugino, grab onto Ito!
+5419	みかたん[210]	「え……？」	Huh?
+5420	みかたん[210]	「どういうこと……？」	What's going on?
+5421	愛[310]	「なにも……聞かないんだね……？」	You're not going to ask anything, huh?
+5422	みかたん[210]	「うん……」	Nope.
+5423	愛[310]	「どうして……？」	Why?
+5424	みかたん[210]	「だって、十分だから……」	Because I've got all I need.
+5425	みかたん[210]	「｛愛；いと｝ちゃんは、ここにいる」	You're here.
+5426	みかたん[210]	「それだけで、いいの……」	That's all that's important to me.
+5427	愛[310]	「明香、ひとりで大丈夫かな……？」	Will Meika be okay on her own?
+5428	愛[310]	「古来館の見まわり、行ったんでしょ？」	She went to look around Korai House, right?
+5429	みかたん[210]	「ああ、大丈夫だよ」	Yeah, she'll be fine.
+5430	みかたん[210]	「だって明香、ロボットだもん」	She's a robot, after all.
+5431	愛[310]	「運動音痴のロボット、だけど……」	A robot who's terrible at anything athletic, though.
+5432	みかたん[210]	「ふふっ、そうだね」	Heheh. You're right.
+5433	みかたん[210]	「でも、なにかあったら連絡してくると思うし……」	But I think if anything happened, she'd call me.
+5434	みかたん[210]	「それよりも｛愛；いと｝ちゃん、髪の毛、ボサボサになってるよ？」	Anyway, Ito, your hair's a mess.
+5435	愛[310]	「さっきタオルで拭いたから……」	I just dried it with a towel.
+5436	みかたん[210]	「とかしてあげよっか？」	Want me to fix it?
+5437	愛[310]	「いいよ……」	I'm fine.
+5438	みかたん[210]	「よくないよ」	You're not fine.
+5439	みかたん[210]	「えーと、ブラシ、ブラシはと……」	Now, where's that brush...
+5440	みかたん[210]	「あれ？　なんか前にも、同じようなことあったよね？」	Huh? Didn't this happen before?
+5441	みかたん[210]	「あのときは結局、髪、とかせなかったけど……」	In the end, I never did get to fix your hair.
+5442	みかたん[210]	「よし、リベンジだ！」	Oh, now's my chance to do it right!
+5443	愛[310]	「大げさだよ、髪とかすぐらいで……」	You're exaggerating. It's just hair.
+5444	愛[310]	「なに、その歌……？」	What's that song?
+5445	みかたん[210]	「想い出の歌なの」	It's a song that I learned when I was a kid.
+5446	みかたん[210]	「私が大好きな歌」	I really love it.
+5447	みかたん[210]	「｛愛；いと｝ちゃん、知ってた？」	Ito, did you know?
+5448	みかたん[210]	「１７歳ってね、シシュンキって言うんだって」	When you're seventeen years old, you're going through what’s called \npuberty.
+5449	愛[310]	「それ、知らない人いる……？」	Is there anybody who doesn't know that?
+5450	みかたん[210]	「ああ、えーと、そうじゃなくて、旬の始まる時期と書いて\n　『｛始旬期；ししゅんき｝』」	Oh, um, wait. That's not right. 
+5451	みかたん[210]	「１７歳は、最初の恋の旬なんだ」	At seventeen is the first time in your life you really fall in love.
+5452	愛[310]	「ふーん……」	Hmm...
+5453	みかたん[210]	「｛愛；いと｝ちゃんは、好きな人とか、いるの？」	Ito, do you have someone you like?
+5454	愛[310]	「いるわけないでしょ」	Of course not.
+5455	愛[310]	「みかたんは？」	What about you, Mikatan?
+5456	みかたん[210]	「私は……」	I...
+5457	みかたん[210]	「私は……いるかな？」	I guess I do?
+5458	愛[310]	「誰？」	Who?
+5459	みかたん[210]	「それは……」	Well...
+5460	みかたん[210]	「まあ、でも、恋愛の好きとは違うかな」	Well, I mean, it's a little different than romantic love, though.
+5461	みかたん[210]	「カツオみたいに、ぐるぐるとまわってるわけじゃないし……」	It doesn't travel round and round, like skipjack tuna.
+5462	愛[310]	「……は？」	Huh?
+5463	みかたん[210]	「ラブラさんが言ってたの」	That's what Rabura said.
+5464	みかたん[210]	「恋はめぐりめぐっていくものだから、カツオに似てるって」	She said love goes round and round, so it's like skipjack tuna.
+5465	愛[310]	「ふふっ、ラブラらしいね」	Heheh. That sounds just like her.
+5466	愛[310]	「私は、違うと思うけどな」	I don't think that's right, though.
+5467	愛[310]	「恋ってもっと｛一途；いちず｝なものだと思う」	I think love is something that's more straightforward.
+5468	みかたん[210]	「一途……」	Straightforward...
+5469	愛[310]	「あ、なんか寒いね」	Wow, that's kinda dumb, huh?
+5470	愛[310]	「自分で言ってて、鳥肌立ってきちゃった」	I feel pretty goofy for saying that.
+5471	みかたん[210]	「私も、そう思うし……」	I feel the same way.
+5472	愛[310]	「私ね、ほんとは、ちょっと気になる人がいたの」	Actually, there was someone I kind of had a crush on.
+5473	みかたん[210]	「学校の人？」	At school?
+5474	愛[310]	「うん」	Yeah.
+5475	みかたん[210]	「あれ？　でも｛愛；いと｝ちゃんの学校って、女子校じゃなかったっけ？」	Huh? But didn't you go to a girls’ school?
+5476	愛[310]	「そうだよ」	That's right.
+5477	みかたん[210]	「ってことは、もしかして……」	Does that mean...
+5478	愛[310]	「違う違う、そっち系じゃなくて……」	No, no. It wasn't anything like that.
+5479	愛[310]	「先生だったの、クラスの担任の……」	He was my homeroom teacher.
+5480	愛[310]	「っていうか、今でもいちおう担任だけど……」	I mean, I guess he still is.
+5481	みかたん[210]	「付き合ってたの……？」	Were you dating?
+5482	愛[310]	「今思うと、恋だったのかどうかもわからない」	Looking back, I'm not even sure it was love.
+5483	愛[310]	「ただ……すごく優しくて……」	Just... He was really nice.
+5484	愛[310]	「一緒にいると、和むっていうか……」	I felt so at peace when I was around him.
+5485	愛[310]	「一度ね、その先生の車に乗せてもらったことがあるんだ」	He gave me a ride in his car once.
+5486	愛[310]	「先生の担当は化学だったんだけど、私、化学の成績がめちゃめち\n　ゃ悪くて……」	He teaches chemistry, and my chem grades were really terrible.
+5487	愛[310]	「それで、あるとき居残りして、夜遅くまで勉強を……」	So one day, I stayed after school really late while he tutored me.
+5488	愛[310]	「そしたら、もう遅いし、危ないから、車で送ってってやるって…\n　…」	And since it was late, he said he'd take me home in his car.
+5489	愛[310]	「それが、すべての始まりだったんだ」	That was where it all started.
+5490	みかたん[210]	「恋の……？」	Your love?
+5491	愛[310]	「だから恋じゃないって」	I told you, it wasn't love.
+5492	みかたん[210]	「じゃあ、なんの……？」	Then what was it?
+5493	愛[310]	「地獄、かな……？」	Hell, maybe?
+5494	愛[310]	「見られちゃったんだよ」	Somebody saw me.
+5495	愛[310]	「一緒に車乗ってるとこ、塾帰りのクラスの子に……」	One of the girls coming home from cram school saw us riding in the car \ntogether.
+5496	愛[310]	「次の日学校行ったら、誰も話してくれなくなってた」	When I got to school the next day, nobody would talk to me.
+5497	愛[310]	「仲のいい子に話しかけても、素っ気ない感じで……」	Even my friends just ignored me.
+5498	みかたん[210]	「どうして……」	Why?
+5499	愛[310]	「その先生のこと、好きな子がいたんだよ」	There was a girl who liked that teacher.
+5500	愛[310]	「学年で一番影響力を持ってる子……」	She was the girl with the most influence in our grade.
+5501	愛[310]	「部活もやってないし、なんの委員でもないんだけど、全員が｛一目；いちもく｝\n　置いてるような、そういう子……」	She was the kind of girl who wasn't in a club, or any kind of class \nrepresentative, but who everybody listened to.
+5502	愛[310]	「私、そんなこと、全然知らなくて……」	I had no idea.
+5503	愛[310]	「まさかその子が先生に気があるなんて、思ってなくて……」	I didn't think for a moment that she had a crush on him.
+5504	愛[310]	「とにかくその日から、始まったんだ」	But anyway, that's when it all started.
+5505	愛[310]	「最悪の日々が……」	That's when my life went straight into the gutter.
+5506	愛[310]	「上履きは何足買い換えたかわからない」	I don't know how many new pairs of slippers I had to buy, because they \nkept getting stolen.
+5507	愛[310]	「教科書も、ノートも、ほっとくとすぐに読めなくなるから何度も\n　捨てた」	Any time I put a textbook or a notebook down for a minute, it would get \nscribbled on so much that I'd just have to throw it away and get a new one.
+5508	愛[310]	「机の中にカビだらけのパンが突っ込まれてたことなんてしょっち\n　ゅうだったし」	Every other day, people would stuff my desk full of moldy bread.
+5509	愛[310]	「下駄箱の中にネズミの死骸が入れられてたこともあった」	One time, somebody even put a dead rat in my shoebox.
+5510	愛[310]	「体育の授業がある日は、放課後までジャージで過ごした」	On days when I had phys ed, I'd just spend the whole day in a sweatsuit.
+5511	愛[310]	「スカートが盗まれるから……」	If I wore a skirt, it would get stolen.
+5512	愛[310]	「プールのときには下着がなくなってたこともあった」	And then there was the time we were using the pool, and my underwear got \nstolen.
+5513	愛[310]	「上も下も……」	Both my bra and my panties.
+5514	愛[310]	「でも安心して？　そのときはすぐに見つかったの」	But don't worry. That time, I found them quick.
+5515	愛[310]	「通学路の電柱に引っかかってたんだ」	They were hanging on a utility pole on the path everybody used to walk \nto school.
+5516	愛[310]	「近くの男子校の生徒が写真撮ってはしゃいでた」	The boys from the nearby boys’ school were excitedly snapping pictures.
+5517	愛[310]	「たぶん、今でもネットのどこかに転がってるんじゃない？」	I'm sure those pictures are probably up on the internet somewhere,
+5518	愛[310]	「おもしろ画像的な扱いで、アップされてたから……」	on some funny picture site.
+5519	愛[310]	「それだけならまだよかったんだけど、今年に入ってからは……」	That was bad enough on its own, but starting this year...
+5520	萌南[1550]	「ああ、ごめんごめん、髪にガムついちゃったね～」	Oops, sorry! I got gum in your hair.
+5521	真翔[1570]	「うわ～、どうすんの、これ？　取れないっぽいよ」	Wow, what are you gonna do about this? I don't think it's gonna come out.
+5522	芽子[1530]	「切るしかないんじゃね？」	We'll just have to cut it, right?
+5523	留美[1540]	「ちょっと、｛芽子；めいこ｝～」	Hey, Meiko.
+5524	萌南[1550]	「それ、いい考えだ！」	That's a great idea!
+5525	留美[1540]	「｛萌南；もえな｝もー」	Moena, you too?
+5526	萌南[1550]	「｛真翔；ましよ｝、ハサミ持ってない？」	Mashiyo, do you have a pair of scissors?
+5527	真翔[1570]	「持ってるよ～ん」	Sure do!
+5528	芽子[1530]	「よし、それじゃあ断髪式だー」	All right, time for a little trim!
+5529	真翔[1570]	「おいおい、動くな動くな～、失敗しちゃうよ～」	Hey, don't move! You'll mess me up.
+5530	萌南[1550]	「あ、ごっめ～ん！」	Oops! Sorry!
+5531	ＭＩＸ[1810]	「きゃははははははは！」	Kyahahahaha!
+5532	莉菜[1520]	「ねえ｛愛；いと｝、悪いんだけどさー、お金、貸してくれない？」	Hey, Ito, can you lend me some money?
+5533	留美[1540]	「めちゃめちゃおいしいバイトがあんだよね」	I found this really great part-time job.
+5534	瑠珈[1560]	「友だち１人紹介するごとに１万入ってくるってバイト」	Every time you introduce a friend, you get 10,000 yen.
+5535	莉菜[1520]	「ただ、最初に出資金？　っていうの？」	But you need, like, start-up money or something?
+5536	莉菜[1520]	「なんか登録料的なやつが必要みたいでさー」	Some kind of entrance fee.
+5537	留美[1540]	「絶対返すから！　倍にして返すし！」	I promise I'll pay you back! I'll pay you back, like, double!
+5538	瑠珈[1560]	「確か、｛愛；いと｝のパパって都議会議員だったよね？」	Your dad's on the city council or something, right?
+5539	莉菜[1520]	「じゃあ、持ってるよね？」	So you've got the money, right?
+5540	留美[1540]	「持ってるに決まってんじゃーん、お嬢様なんだから～」	Of course she does! Her family's loaded!
+5541	愛[310]	「最初はね、お金払えば、許してくれるんだって、思ったの」	At first, I thought if I gave them the money, they'd stop.
+5542	愛[310]	「今までみたいなことも、全部なくなるんだって……」	I thought that everything would just be over.
+5543	愛[310]	「だったら、安いものだって、そう思って……」	So I figured it was a small price to pay.
+5544	愛[310]	「だから私……」	And I...
+5545	愛[310]	「私は……」	I...
+5546	愛[310]	「ママのお財布から……カードを抜き取って……」	I took my mom's credit card out of her wallet.
+5547	みかたん[210]	「｛愛；いと｝ちゃん……」	Ito...
+5548	愛[310]	「学校に行かなくなったのは、だからなの」	That's why I stopped going to school.
+5549	愛[310]	「それでも先生だけは、優しくしてくれたんだ」	But that teacher was still the one person who was nice to me.
+5550	愛[310]	「ずっと気づかってくれて、心配してくれて……」	He was always really worried about me.
+5551	愛[310]	「家にも何度も来てくれた」	He came to my house again and again.
+5552	愛[310]	「そのたびに近くの公園に行って、学校とは関係のない話をいろい\n　ろとして……」	Each time we'd go to a park near where I lived and talk about stuff besides \nschool.
+5553	愛[310]	「私、それがすごく嬉しくて……」	That made me so happy.
+5554	愛[310]	「先生と一緒にいると、嫌なことも、全部忘れることができて……」	When I was with him, I could forget all the bad things.
+5555	みかたん[210]	「その先生は、なにもしてくれなかったの？」	Didn't he do anything to help you?
+5556	愛[310]	「だって、言ってないもん、私がされたことは……」	I didn't tell him about what happened.
+5557	愛[310]	「なんていうか、かっこ悪いって、思ったから……」	Because... you know, I thought I'd look stupid.
+5558	みかたん[210]	「かっこ悪いって……」	Stupid?
+5559	みかたん[210]	「悪いのは｛愛；いと｝ちゃんじゃないじゃん！」	It wasn't your fault!
+5560	愛[310]	「だけど、言えなかったんだ、どうしても……」	But I still couldn't tell him, though!
+5561	愛[310]	「それに、話すとしたら、原因についても言わなきゃいけなくなる\n　し……」	If I did, you know, I'd have to tell him why this was happening, too.
+5562	愛[310]	「先生に、迷惑かけたくなかったんだよ……」	I didn't want to cause trouble for him.
+5563	みかたん[210]	「おうちの人には……？」	What about your family?
+5564	愛[310]	「言えるわけないでしょ？」	How could I tell them?
+5565	愛[310]	「パパもママも、お兄ちゃんの受験のことでピリピリしてたし……」	Both Mom and Dad were on edge because my brother was taking his \nentrance exams.
+5566	愛[310]	「そうじゃなくても、あのふたりは最初から、お兄ちゃんのことだ\n　けしか見てないんだから……」	And even if that wasn't the case, my brother was the only one they ever \ncared about.
+5567	愛[310]	「私はずっと、ひとりぼっちだったの……」	I was always alone.
+5568	愛[310]	「誰にも相談できなくて……」	There was nobody I could talk to.
+5569	愛[310]	「それで……」	So...
+5570	愛[310]	「それで私……いけないことを……」	So I did something really bad.
+5571	愛[310]	「動画を作ったの」	I made a video.
+5572	愛[310]	「『今年の犠牲者』っていう動画……」	That video about “this year's victims.”
+5573	愛[310]	「そこに、私を｛虐；いじ｝めた連中の名前を載せて、ネットにばら撒いたん\n　だ」	I put the names of the girls who bullied me in the video and spread it \nover the net.
+5574	愛[310]	「腹いせに、ちょっと怖がらせてやろうと思って……」	I just wanted to scare them a little.
+5575	愛[310]	「幼稚な復讐だけど、それぐらいしか思いつかなくて……」	It was a really dumb way of getting revenge, but it was the only thing \nI could think of.
+5576	みかたん[210]	「じゃあ、やっぱり……」	Then it really was...
+5577	愛[310]	「でもね、私が作った動画には、私の名前は載ってなかったの」	But the video didn't have my name in it.
+5578	愛[310]	「当然だよね？」	I mean, why would it?
+5579	愛[310]	「だって、そんなことしたって、意味ないし……」	There'd be no point.
+5580	みかたん[210]	「ってことは、あとから誰かが手を加えたってこと？」	Which means that someone else changed the video later?
+5581	愛[310]	「だと思う」	I think so.
+5582	愛[310]	「たぶんクラスの３人を殺した、犯人が……」	It was probably the person who killed the three girls from my class.
+5583	みかたん[210]	「なんでもっと早く言ってくれなかったの？」	Why didn't you tell us sooner?
+5584	愛[310]	「オリジナルの動画を作ったのは、私だからだよ」	Because I was the one who made the original video.
+5585	愛[310]	「そんなことするのって、最低でしょ……？」	That was an awful thing to do, wasn't it?
+5586	愛[310]	「最低で、卑劣で、みっともなくて……」	It was pathetic, cowardly, and stupid.
+5587	愛[310]	「そういう自分を、古来館のみんなに知られたくなかったの……」	I didn't want the rest of Korai House knowing I was like that.
+5588	愛[310]	「もっと最低なこと言うと、犯罪だからっていうのもあった」	And what's even worse is that part of the reason was that it was a crime.
+5589	愛[310]	「だから、警察にも相談できなくて……」	So I couldn't go to the police, either.
+5590	愛[310]	「それから、学校で｛虐；いじ｝められてたってことも、言いたくなかったん\n　だ」	And I didn't want to tell you guys that I was being bullied at school, either.
+5591	愛[310]	「ダサいから、かっこ悪いから」	I'd feel really stupid and pathetic.
+5592	愛[310]	「私は誰とでも仲良くできる、社交性に富んだ、明るくて活発な人\n　気者でいたかったの」	I wanted you to think of me as a girl who was really bright and cheerful, \nand who could be friends with anyone.
+5593	愛[310]	「今はたまたまネットにハマっちゃって、学校に行ってないだけな\n　んだって、そう思われたかった」	I wanted you to think that right now, I was just addicted to the internet \nand skipping school because of that.
+5594	愛[310]	「本気を出せば、すぐに新しい友だちなんてできるし、先輩からも\n　後輩からも慕われるタイプだし」	That if I really wanted to, I could make new friends easily and make \neverybody like me.
+5595	愛[310]	「今はただ、その本気を出してないだけ、やる気になってないだけ」	That right now I'm just slacking off.
+5596	愛[310]	「気まぐれでマイペースだから、そういう時期もあるんだよ」	That I'm the type of girl who just does what she feels like, and sometimes \nI get that way.
+5597	愛[310]	「本人は全然気にしてなんかいないし、ボッチなんかじゃないし」	That it doesn't bother me at all, and I'm not lonely at all!
+5598	愛[310]	「ましてや虐められてなんているはずがないの」	And I definitely wasn't being bullied!
+5599	愛[310]	「だって私は、誰とでも仲良くできる、社交性に富んだ、明るくて\n　活発な人気者のはずだから！」	Because I'm a girl who's really bright and cheerful, who can be friends \nwith anyone!

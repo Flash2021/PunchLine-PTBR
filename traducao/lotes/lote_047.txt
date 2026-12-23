@@ -1,0 +1,200 @@
+9400	明香[410]	「ところで、前に頼まれてたことやけど……」	By the way, the other thing you asked me.
+9401	明香[410]	「成木野のことや……」	About Narugino...
+9402	明香[410]	「あいつの体、もう一度調べてほしいって言うてたやろ……？」	You wanted me to look at her again, right?
+9403	明香[410]	「その結果が、出たんや……」	I got the results.
+9404	明香[410]	「落ち着いて、聞いてほしいねんけど……」	Stay calm when you hear this, okay?
+9405	明香[410]	「あいつ、やっぱり限界やった……」	She's at her limit, like you thought.
+9406	明香[410]	「あと１回で、たぶん終わりや……」	One more time will probably be her last.
+9407	明香[410]	「あと１回、ユーバ化して戦ったら、あいつの体は……」	If she Uberfies again, her body will...
+9408	明香[410]	「ほんま、頼むで、伊里達……」	Really, I'm counting on you, Iridatsu.
+9409	明香[410]	「いや、宮沢賢治……」	No, Kenji Miyazawa.
+9410	明香[410]	「おまえの｛双肩；そうけん｝に、人類の未来はかかっとんねんからな……」	The fate of humanity rests upon your shoulders.
+9411	遊太[110]	「だから大丈夫だって言ってるだろ？」	I said it was fine, right?
+9412	遊太[110]	「だけどその代わり、ひとつ頼みがある」	But in exchange, I want your help with something.
+9413	明香[410]	「頼み……？」	My help?
+9414	遊太[110]	「戦闘の前に、俺はユーバ化しておく必要があるわけで……」	I need to Uberfy before the fight.
+9415	遊太[110]	「そのときに、おまえの、その、おパンツ様を……」	So let me see your panties then.
+9416	遊太[110]	「｛痛；い｝って……なんでだよ……！」	Ow! Why?
+9417	遊太[110]	「この前は『女同士なんだからかまわない』みたいなこと、言って\n　たじゃねえか！」	You said before that it didn't matter because we were both girls!
+9418	明香[410]	「ゆうべの話を聞いて、見方が変わったんや」	My opinion changed after last night!
+9419	遊太[110]	（チッ……言うんじゃなかったぜ……）	(Tch... I should've kept my mouth shut.)
+9420	遊太[110]	「なんでもない」	Nothing.
+9421	明香[410]	「とにかく、これで作戦の復習は終わりや」	Anyway, that's all we have to go over.
+9422	明香[410]	「あとは、作戦の開始時刻である明日の２２時を待つのみ……」	Now, we just wait till tomorrow at 10:00 PM for the operation to begin.
+9423	遊太[110]	「ふむ……」	Yeah.
+9424	明香[410]	「ああ、そうそう、それから最後にひとつだけ……」	Oh, right. There was one last thing.
+9425	明香[410]	「実はウチも、おまえにちょっとお願いしたいことがあるんや」	I wanted your help with something, too.
+9426	遊太[110]	「なんだよ……？」	What is it?
+9427	明香[410]	「えーと、あのな……」	Um, well...
+9428	明香[410]	「ゆうべ話しとった『大晦日だよ、明香えもんの会』あるやろ？」	Remember the “It's New Year's Eve, Meikaemon” party you told me about \nlast night?
+9429	明香[410]	「あれ、１日前倒しして、今夜やろうかと思うとんねん」	I'd like to move it up a day and do it tonight.
+9430	遊太[110]	「今夜……？」	Tonight?
+9431	明香[410]	「せや、明日はでけへんやろ？」	Yeah. We can't do it tomorrow, right?
+9432	明香[410]	「作戦を実行せなあかんからな」	We have the mission.
+9433	明香[410]	「そのあいだ、他のみんなはここにはおらへん」	The rest of the gang won't be here then.
+9434	明香[410]	「あいつらがおったら邪魔やさかい、なにか適当な理由をでっち上\n　げて、この古来館から追い出すんや」	They'd just get in the way, so I'm going to come up with some reason to \nget them out of here.
+9435	明香[410]	「ってことは、もしかしたら今日が、みんなで過ごせる最後の夜に\n　なるかもわからん……」	Which means that this might be my last night with all of them.
+9436	遊太[110]	「おいおい、縁起でもないこと言うなよ……」	Hey, don't say that.
+9437	明香[410]	「わかってる、もちろん作戦は絶対に成功させるつもりや」	I know. Of course, I'm going to make the mission a success.
+9438	明香[410]	「せやけど、万が一ってこともあるやろ……？」	But it's still possible something will go wrong, right?
+9439	明香[410]	「そんときのために、作っておきたいんや……」	And so I want to make...
+9440	明香[410]	「みんなとの、想い出を……」	I want to make memories with everyone.
+9441	明香[410]	「というわけで、伊里達、ぜひおまえにも参加してほしいねんけど\n　……」	And Iridatsu, I want you there, too.
+9442	遊太[110]	「『大晦日だよ、明香えもんの会』に、か……？」	At the “It's New Year's Eve, Meikaemon” party?
+9443	明香[410]	「ちゃう、『｛小晦日；こつごもり｝だよ、明香えもんの会』や」	No. “New Year's Eve Eve, Meikaemon.”
+9444	遊太[110]	●「前の歴史では、今夜、壺内に憑依された友田が｛愛；いと｝を神社に呼び出\n●　すという出来事があった」	●Last time, Tomoda was possessed by Tsubouchi and summoned Ito out to \nthe shrine tonight.
+9445	遊太[110]	●「しかし今回の歴史ではそれはない」	●But that won't happen this time.
+9446	遊太[110]	●「友田は両手両足を骨折して入院しているからだ」	●Tomoda's in the hospital with broken bones.
+9447	遊太[110]	●「ということは、今夜はなにも起こらない安全な日ということに\n●　なる」	●Which means today's a safe day, when nothing will happen.
+9448	遊太[110]	●「乗ってみるのも、悪くないかもしれない」	●Maybe it's not a bad idea.
+9449	遊太[110]	「わかった、参加しよう」	Okay, I'm in.
+9450	遊太[110]	「ああ、でもひとつ問題がある」	Yeah, but there's a problem.
+9451	遊太[110]	「家出中のラブラについてだ」	Rabura's not here.
+9452	遊太[110]	「みんなで会をするんだったら、どうにかしてあいつを連れ戻さな\n　いといけないわけで……」	If we want to have a party, we need to get her back.
+9453	明香[410]	「うーむ……」	Hmm...
+9454	ラブラ[510]	「やっぱり我が家が一番ねぇ～」	Man, your own home is the place to be, you know?
+9455	遊太[110]	「まさか、この声は……」	Wait, this voice...
+9456	明香[410]	「ラブラが、帰って来たんや……」	Rabura's back!
+9457	みかたん[210]	「♪きみのパン積みたいよ～　きみのパン積みたいよ～」	I wanna stack your buns! I wanna stack your buns!
+9458	愛[310]	「♪ピクルス置くとこないから～　きみのパン積みたい～」	I ain't got nowhere to put the pickles, so I wanna stack your buns!
+9459	明香[410]	「♪きみのパン積み上げて～　きみのパン積み上げて～」	Stack your buns! Stack your buns!
+9460	ラブラ[510]	「♪ハシゴをかけ登り～、フラグ立てるのさ～」	Run all the way to the top, and plant my flag in 'em!
+9461	遊太[110]	「♪あ～あ～　きみのパン積みたい～」	Oh, I wanna stack your buns!
+9462	ＭＩＸ[1810]	「積みたい～」	I wanna stack 'em!
+9463	遊太[110]	「♪白くて～　やわらかで～　もちもちしている～」	So white, soft, and springy!
+9464	ＭＩＸ[1810]	「もちもちしている～」	Springy!
+9465	ムヒ[910]	「♪ふ～ぎゃ～　ふぎゃぎゃぎゃぎゃぎゃぎゃぎゃぎゃぎゃ～」	Hugyah Hugyahugyahugyahugyahugyahugyah!
+9466	ＭＩＸ[1810]	「ふぎゃぎゃぎゃぎゃ～」	Hugyahugyahugyah!
+9467	遊太[110]	「♪ブルジュ～　ハリファーを～　超えるのさ～」	Higher than the Burj Khalifa!
+9468	ＭＩＸ[1810]	「♪超えるのさ～」	Higher and higher!
+9469	ＭＩＸ[1810]	「♪ブルジュ～　ハリファーを～　超えるのさ～」	Higher than the Burj Khalifa!
+9470	ラブラ[510]	「うぅぅっ、｛寒；さ｝むっ……」	Ugh... It's so cold.
+9471	ラブラ[510]	「そろそろ中に戻らない……？」	You guys wanna go inside?
+9472	ラブラ[510]	「花火も、終わっちゃったみたいだし……」	It looks like the fireworks are over.
+9473	明香[410]	「まだや、まだとっておきのが残っとる」	Not yet. I've got one last thing saved.
+9474	愛[310]	「とっておきの……？」	One last thing?
+9475	ラブラ[510]	「そんなの、どこにもないじゃない」	I don't see it.
+9476	明香[410]	「公園のほうに用意してあんねん」	It's in the park.
+9477	愛[310]	「公園って、下の……？」	The park? Down there?
+9478	明香[410]	「というわけで――」	And so...
+9479	遊太[110]	「ああ、ちょっと待ってくれ！」	Hey, wait!
+9480	遊太[110]	「その前に、成木野……」	First, Narugino...
+9481	みかたん[210]	「……ん？」	Hmm?
+9482	遊太[110]	「おまえ、その、大丈夫か……？」	Are you, um, okay?
+9483	遊太[110]	「具合が、悪くなったりとか……」	You're not feeling sick or anything?
+9484	みかたん[210]	「別に？　なんともないけど？」	No, I'm fine. Why?
+9485	遊太[110]	「だったら、いいんだ」	Okay, then.
+9486	みかたん[210]	「……？」	...?
+9487	明香[410]	「ほな、みんな行くで！　下の公園に集合や！」	Okay, let's go everyone! Gather at the park down below!
+9488	明香[410]	「とにかく成木野、乗ってみぃ」	Anyway, Narugino, get in.
+9489	みかたん[210]	「え……？　私が、乗るの……？」	Huh? Me?
+9490	明香[410]	「そりゃそうや」	That's right.
+9491	明香[410]	「このロボット、ストレンジジュースのために作ってんから」	This robot was made for Strange Juice.
+9492	みかたん[210]	「でも私、こういうの、苦手なんだけど……」	But I'm not good with this stuff.
+9493	みかたん[210]	「えーと、とりあえず、乗ってみましたが……」	Um, I got in, but...
+9494	明香[410]	「ほんなら、花火を打ち上げる前に小手調べや」	Okay, let's do some tests before we launch the firework.
+9495	明香[410]	「ちょっと動かしてみ？」	Move it a little.
+9496	みかたん[210]	「動かせって言われても……」	I don't know how.
+9497	みかたん[210]	「うーん……これかな？」	Hmm, like this?
+9498	みかたん[210]	「えいっ！」	Go!
+9499	明香[410]	「あちゃー……」	Oops...
+9500	愛[310]	「ねえ、私に乗らせてよ」	Let me drive it.
+9501	明香[410]	「は……？」	Huh?
+9502	愛[310]	「私だったら、上手く操縦できるかも……」	I think I can do a good job.
+9503	明香[410]	「あかんあかん、オモチャやないねんで？」	No, no! It's not a toy!
+9504	愛[310]	「わかってるってば」	I know that.
+9505	愛[310]	「ちょっと触るだけだから……ね？」	I just want to touch it a little, okay?
+9506	愛[310]	「え、なにこれ……？」	Huh? What is this?
+9507	愛[310]	「この操縦席、私が知ってるゲームのやつと同じじゃん」	These controls are the same as a game I play.
+9508	明香[410]	「それって『ニュークランド』のことか？」	You mean Nuke Land?
+9509	愛[310]	「そうそう」	Yup.
+9510	明香[410]	「ほんなら、同じなのは当然や」	Then of course it's the same.
+9511	明香[410]	「このロボットのＵＩは、そのゲームを参考にして作ったんやから」	I modeled this robot's UI off that game.
+9512	愛[310]	「だったらたぶん楽勝だよ」	Then this'll be easy.
+9513	明香[410]	「動かせるっちゅうんか？」	You can pilot it?
+9514	愛[310]	「うん、やってみていい？」	Yeah. Can I try?
+9515	明香[410]	「軽くやで？」	Not too hard, okay?
+9516	ＭＩＸ[1810]	「………………………………」	...
+9517	愛[310]	「それじゃあ花火、打ち上げるよー！」	Okay, time to shoot off the rocket!
+9518	愛[310]	「準備はいい？」	You guys ready?
+9519	明香[410]	「ああ、いつでもＯＫや！」	Yeah, I'm ready to go whenever!
+9520	愛[310]	「３……！　２……！」	Three! Two!
+9521	みかたん[210]	「明日の成功を祈って……」	Let's pray for success tomorrow.
+9522	愛[310]	「１……！」	One!
+9523	遊太[110]	「ちょっと待ったぁぁぁ―――っ！！！」	Hold it!
+9524	遊太[110]	「成木野、今おまえ、なんて言った……？」	Narugino, what did you just say?
+9525	明香[410]	「明日ってなんや……？」	What do you mean tomorrow?
+9526	遊太[110]	「なにがあるって言うんだ……？」	What's happening then?
+9527	みかたん[210]	「戦い、かな……？」	A fight, I guess?
+9528	明香[410]	「戦い……？」	A fight?
+9529	遊太[110]	「なにと戦うつもりだ……？」	What are you going to fight?
+9530	みかたん[210]	「いろいろだよ」	A bunch of stuff.
+9531	みかたん[210]	「警察とか……」	The police...
+9532	ラブラ[510]	「ＶＲ１とか……」	VR-1...
+9533	愛[310]	「運命とか……」	Fate...
+9534	明香[410]	「伊里達、おまえが言うたんか！」	Iridatsu, did you tell her?
+9535	遊太[110]	「言うわけないだろ！」	Of course not!
+9536	明香[410]	「ほんなら、なんでこいつらが知っとんねん！」	Then how does she know?
+9537	遊太[110]	「知らねえよ！」	I don't know!
+9538	みかたん[210]	「ゆうべね、｛愛；いと｝ちゃんの部屋でパインと話してたとき、｛愛；いと｝ちゃん、\n　本当は寝てなかったんだって」	Last night, when you were talking with Pine in Ito's room, Ito wasn't actually \nasleep.
+9539	みかたん[210]	「そのときにはもう起きてたの」	She was awake.
+9540	愛[310]	「それで、遊太が部屋を出て行ったあと、みかたんから詳しく話を\n　聞かせてもらって……」	So after Yuta left, Mikatan told me the details.
+9541	愛[310]	「ユーバラボのこととか、ぐり子って人のこととか……」	About Uber Labs, and this Guriko girl...
+9542	みかたん[210]	「その代わりってわけじゃないけど、私も｛愛；いと｝ちゃんから、いろいろ\n　と教えてもらって……」	And Ito told me a bunch, too.
+9543	みかたん[210]	「学校のこととか、不登校になった理由とか……」	About her school, and why she stopped going.
+9544	愛[310]	「そしたら、声が聞こえてきたんだよ」	And then I heard voices.
+9545	愛[310]	「隣の１０３号室――遊太の部屋から……」	From Room 103, Yuta's room.
+9546	みかたん[210]	「要するに、ゆうべパインと明香が話してたことは、全部筒抜けだ\n　ったってこと」	Basically, we heard everything that you two were saying last night.
+9547	愛[310]	「だから私たちは、なにもかも知ってるの」	So we know everything.
+9548	みかたん[210]	「幽体離脱のことも、前の１１日間になにがあったのかも……」	About your out-of-body experience, and the eleven days from before.
+9549	ラブラ[510]	「もちろん『ピースメイカー作戦』のこともね」	And of course, Operation Peace-Maker, too.
+9550	遊太[110]	「お、おい、ちょっと待てよ……」	Hey, wait.
+9551	遊太[110]	「なんでラブラまで……」	How do you know too, Rabura?
+9552	ラブラ[510]	「今朝ね、｛愛；いと｝から電話がかかってきたの」	I got a call from Ito this morning.
+9553	ラブラ[510]	「そのときに全部聞いたわ」	She told me everything.
+9554	ラブラ[510]	「だから戻って来たのよ、この古来館に……」	That's why I came back to Korai House.
+9555	明香[410]	「なんのためにや……？」	Why?
+9556	ラブラ[510]	「そんなの決まってるじゃない」	You know why!
+9557	ラブラ[510]	「作戦に、協力するためよ」	To help with the operation!
+9558	ラブラ[510]	「みかたんや｛愛；いと｝と一緒に……」	Along with Mikatan and Ito...
+9559	明香[410]	「あかん！　おまえらみたいなド素人がおったって邪魔なだけや！」	No! You're amateurs, you'll just get in the way!
+9560	みかたん[210]	「私は、素人じゃないけど……」	I'm not an amateur, though.
+9561	明香[410]	「素人やなくてもあかんねん！」	Even if you aren't, no!
+9562	明香[410]	「おまえを作戦のメンバーに加えるわけにはいかんのや！」	I can't let you be part of the operation!
+9563	明香[410]	「どうしてもや！」	Because!
+9564	みかたん[210]	「答えになってないよ……」	That's not an answer!
+9565	明香[410]	「とにかくダメなもんはダメなんや！」	Anyway, I said no!
+9566	遊太[110]	「成木野――いや、ちよ子、よく聞いてくれ……」	Narugino, no, Chiyoko, listen to me.
+9567	遊太[110]	「おまえはもう、ユーバ化できない体なんだよ……」	Your body can't handle Uberfication anymore.
+9568	遊太[110]	「あと１回、ユーバ化したら……」	If you Uberfy one more time...
+9569	遊太[110]	「そしたら、おまえは……」	You'll...
+9570	みかたん[210]	「でも、だったらさ、ユーバ化しなければいいわけでしょ？」	But that means I'll be okay as long as I don't Uberfy, right?
+9571	みかたん[210]	「ユーバ化なんかしなくても、私は十分戦える」	I can still fight without Uberfying.
+9572	みかたん[210]	「これまでさんざん明香にしごかれてきたんだもん」	Meika's trained me a whole bunch.
+9573	みかたん[210]	「警官の１０人や２０人ぐらい――」	I can take out ten or twenty cops.
+9574	明香[410]	「ダメや！」	No!
+9575	明香[410]	「そない言うても、おまえのことや！」	You say that, but I know you!
+9576	明香[410]	「戦闘中についカッとなって、ユーバ化するに決まっとる！」	You'll snap during combat and Uberfy!
+9577	みかたん[210]	「大丈夫だってば」	It'll be fine!
+9578	明香[410]	「大丈夫やない！」	It's not fine!
+9579	明香[410]	「おまえと何年付き合うてきたと思うとんねん！」	How many years do you think I've known you?
+9580	みかたん[210]	「それじゃあ、これまでの８年間は、一体なんだったの……？」	Then what were these last eight years for?
+9581	みかたん[210]	「天華博士が言ってた『人類を救うとき』って、今なんじゃないの\n　……？」	Isn't this what Dr. Tenga was talking about when he talked about saving \nhumanity?
+9582	みかたん[210]	「そのために私たちは出会い、一緒に過ごしてきた……そうでしょ\n　う？」	That's why you found me and stayed with me, right?
+9583	みかたん[210]	「それが私の背負った宿命……」	That's my job.
+9584	明香[410]	「成木野……」	Narugino...
+9585	明香[410]	「ただし条件がある」	But I have a condition.
+9586	明香[410]	「もしもおまえが少しでもユーバ化のきざしを見せたら、そのとき\n　は――即座に作戦を中止する」	If I see even the slightest sign that you're going to Uberfy, I'm calling off \nthe mission immediately.
+9587	明香[410]	「これがなにを意味するか、わかるな……？」	You understand what that means, right?
+9588	明香[410]	「よし、ほんなら今この瞬間から、成木野をメンバーのひとりとし\n　て認めたる」	Then from now on, Narugino, you're part of the mission group.
+9589	みかたん[210]	「ありがとう、明香……」	Thanks, Meika.
+9590	明香[410]	「問題は、残りのふたりについて、なんやけど……」	The problem is the other two.
+9591	遊太[110]	「｛愛；いと｝は、やる気満々みたいだぞ……？」	Ito seems raring to fight.
+9592	明香[410]	「せやな……」	Yup.
+9593	愛[310]	「任せといて！」	Leave it to me!
+9594	愛[310]	「キルレ４．８５の私の腕前、見せてあげるから！」	I've got a KDR of 4.85! I'll show you what I can do!
+9595	遊太[110]	●「その４．８５がどれぐらいすごい数字なのかはさっぱりわからな\n●　かったが、とにかく――」	●I have no idea how good a KDR of 4.85 is, but...
+9596	遊太[110]	「こんなのが警察の前に出て行ったら逆効果じゃないか？」	If we let the cops see this, won't it just bring more of them?
+9597	遊太[110]	「最悪の場合は、自衛隊までやって来ることになるぞ？」	They might bring out the self-defense forces!
+9598	明香[410]	「確かに……」	That's true.
+9599	明香[410]	「なあ｛愛；いと｝、おまえの心意気はよーくわかった」	Hey, Ito. I understand how you feel.

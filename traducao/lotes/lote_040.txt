@@ -1,0 +1,200 @@
+8000	宮沢賢治[120]	「そんなことをしたって、すぐに釈放されるに決まってる！」	You know they'd just let him go!
+8001	宮沢賢治[120]	「この歴史の友田は、まだたいした罪は犯してないんだからな！」	At this point in history, he's barely committed any crimes!
+8002	チラ之助[810]	「だからって、両手両足の骨を折るなんて……！」	That doesn't mean you needed to break both his arms and legs.
+8003	宮沢賢治[120]	「仕方がなかったんだよ！」	I didn't have a choice!
+8004	宮沢賢治[120]	「あいつを野放しにすれば、３人の犠牲者が出ることになる！」	If I let him go, three people were going to die!
+8005	宮沢賢治[120]	「しばらくのあいだ、奴の身動きを封じておく必要があったんだ！」	I needed to make sure he couldn't move for a while!
+8006	遊太[110]	●「あのあと友田は激痛のために意識を失い、叩いても揺すっても目\n　を覚ますことはなかった」	●Afterward, Tomoda passed out from the pain, and wouldn't wake up even \nif I slapped him or shook him.
+8007	遊太[110]	●「やむをえず俺は、公園の中にあった公衆電話で１１９番通報……」	●I had no choice but to call 119 from the public phone in the park.
+8008	遊太[110]	●「そうして古来館へと引き返す途中で、チラ之助と出会ったのだっ\n　た」	●And on my way back to Korai House, I ran into Chiranosuke.
+8009	チラ之助[810]	「はぁ……たかだか３人のために……」	Sigh... For just three people...
+8010	チラ之助[810]	「しかもその３人は、｛愛；いと｝に｛酷；ひど｝い仕打ちをしたゴミクズみたいな連中\n　だっていうのに……」	And those three people were pure scum, who did the most horrible things \nto Ito.
+8011	宮沢賢治[120]	「だからあの３人は殺されてもよかったって言うのか！？」	Then you're telling me they should've just died?!
+8012	チラ之助[810]	「ああ、そうらよ！」	Yeah, that's right!
+8013	チラ之助[810]	「７０億の命を救うには、少々の犠牲はやむをえないのら！」	If you want to save seven billion people, you need to make a few sacrifices!
+8014	宮沢賢治[120]	「チラ之助、おまえ……」	Chiranosuke, you...
+8015	チラ之助[810]	「遊たん、これから一体どうするつもりなのら？」	Yutan, what are you going to do now?
+8016	チラ之助[810]	「友田が動けなくなってしまった以上、３０日に起こる予定だった\n　出来事は全部キャンセルってことになる」	With Tomoda out of the picture, everything that was supposed to happen \non the 30th has been canceled.
+8017	チラ之助[810]	「そうなったら、｛愛；いと｝がみかたんに対して過去を告白することもなく\n　なるし」	That means that Ito won't be telling Mikatan about her past.
+8018	チラ之助[810]	「必然的に、ふたりのあいだに絆が芽生えることも……」	Which means that there won't be any bond built between them.
+8019	チラ之助[810]	「とにかく、おいらはできるだけ、歴史がもとの流れに近づくよう\n　がんばってみるのら」	Anyway, I'll do my best to get history back to where it should be.
+8020	チラ之助[810]	「だから遊たんも……頼んだよ」	So you do your job too, Yutan. I'm counting on you.
+8021	宮沢賢治[120]	「はぁはぁ……」	Pant... Pant...
+8022	ストレンジジュース[220]	「おまえは、さっきの……」	You're the guy from before.
+8023	ラブラ[510]	「もう、おどかさないでよね」	Don't scare me like that.
+8024	ラブラ[510]	「亀男が戻って来たのかと思ったじゃない」	I thought Turtle Man had come back.
+8025	明香[410]	「ああ、亀男っちゅうのは、さっきの男のことな」	Oh, Turtle Man's that guy from before, then.
+8026	愛[310]	「で、あいつは……？」	So who's he?
+8027	遊太[110]	●「俺は話せることだけを適当にかいつまんで事情を説明した」	●I gave them a brief explanation, telling them what I could.
+8028	明香[410]	「ふぅーっ、そうか……」	Hmm... I see.
+8029	明香[410]	「ほな、あの男が戻って来ることはもうないんやな」	Then he's not coming back, huh?
+8030	宮沢賢治[120]	「ああ、這ってでも来ない限りはな」	Yeah, unless he crawls.
+8031	ラブラ[510]	「ところであなた……何者なの？」	By the way, who are you?
+8032	遊太[110]	●「その後の展開は、前の歴史のとおりだった」	●After that, things played out like last time.
+8033	遊太[110]	●「警察に通報するかしないかの話でひとしきりもめたあと、話題は\n　ムヒのほうへと移り……」	●After a quick discussion about whether to call the police, the talk turned \nto Muhi.
+8034	明香[410]	「ほんならやっぱり、ムヒはここには置いてはおけん！」	That means he definitely can't stay here!
+8035	明香[410]	「おおきに、｛萩原朔太郎；はぎわら・さくたろう｝……」	Thanks, Sakutaro Hagiwara.
+8036	宮沢賢治[120]	「お姫様抱っこ……とかいうやつらしい」	I'm carrying you in my arms.
+8037	明香[410]	「こ、こ、こ、こんなことまでしてくれんでもええて！」	Y-You don't have to do that!
+8038	宮沢賢治[120]	「（別にしたくてしてるわけじゃ……）」	(I-I'm not doing it because I want to.)
+8039	宮沢賢治[120]	「いや、その……こう見えて、私は紳士なのでね」	I mean, um... I'm actually a gentleman.
+8040	宮沢賢治[120]	「体が勝手に動いてしまうのだよ、はっはっはっ」	My body moves on its own. Hahaha...
+8041	ラブラ[510]	「うわぁ～、さぶいぼ立つわぁ～、そのセリフ……」	Wow, that's the corniest thing I've ever heard.
+8042	宮沢賢治[120]	「おまえに言われたくはない！」	I don't want to hear that from you!
+8043	ラブラ[510]	「なんでよ……？」	How come?
+8044	宮沢賢治[120]	「とにかく……気にするな、明香」	Anyway... just don't worry about it, Meika.
+8045	宮沢賢治[120]	「こういう運命だったんだよ」	This was fate.
+8046	明香[410]	「運命……？」	Fate?
+8047	明香[410]	「ほんま、助かったわ、ありがとうな」	Really, I owe you one.
+8048	宮沢賢治[120]	「西ニツカレタ母アレバ、行ッテソノ稲ノ束ヲ負ヒ」	If there is a tired mother to the west,going and shouldering her sheaf of \nrice...
+8049	宮沢賢治[120]	「当然のことをしたまでだ、礼には及ばん」	I just did what anyone would do.
+8050	宮沢賢治[120]	「それで『サブスティテュートのＧＥエレメント』ってえのは、ど\n　こにあるんだ？」	So where's this “substitute GE element”?
+8051	宮沢賢治[120]	「『フュージョン・リアクターのガンマレイ・ジェネレイター』っ\n　てやつが『コンク・アウト』したんだろ？」	Your “fusion reactor's gamma ray generator conked out,” right?
+8052	宮沢賢治[120]	「だからさっきのやつを『コンバージョン・モジュールにリプレイ\n　ス』する必要がある……違うか？」	So you need to “replace that thing in the conversion module”... am I wrong?
+8053	明香[410]	「ちょ、ちょっと待ってぇな……」	W-Wait a second.
+8054	明香[410]	「なんで知っとんねん、そんなこと……」	How did you know about that?
+8055	宮沢賢治[120]	「手伝ってやる、指示してくれ」	I'll help. Tell me what to do.
+8056	宮沢賢治[120]	「話はそれからだ」	We can talk after that.
+8057	宮沢賢治[120]	「さっきと同じだよ、これも運命みたいなもんだ」	It's the same as before. This is fate, really.
+8058	明香[410]	「運命ってなんやねん？」	What's “fate”?
+8059	宮沢賢治[120]	「夜中の２時に食べる豚骨ラーメンのこと」	It's what you become when you got to the gym a lot.
+8060	明香[410]	「それは『うんめぇ～』やろ？　ますます寒いわ……」	That's “fit”! God, you're terrible.
+8061	宮沢賢治[120]	「実は――」	You see...
+8062	宮沢賢治[120]	「いや、なんでもないんだ、忘れてくれ……」	No, nothing.  Never mind.
+8063	明香[410]	「なんやねんな、それ……」	What?
+8064	明香[410]	「せやけど、まあ、しつこく聞いたりはせえへん」	I guess I won't push, though.
+8065	宮沢賢治[120]	「なんでだよ……？」	Why?
+8066	明香[410]	「信用しとるからや」	Because I trust you.
+8067	宮沢賢治[120]	「信用……？」	Trust me?
+8068	明香[410]	「さっき言うてたこと、やっとわかったわ」	I finally understand what you said.
+8069	明香[410]	「運命やねんな、きっと……」	This is definitely fate.
+8070	天華博士[1310]	「明香、そろそろお迎えが来たようや……」	Meika, it looks like it's time for me to go.
+8071	天華博士[1310]	「最期にもう一度だけ、確かめさせてくれ……」	Before I do, I want you to tell me one last time.
+8072	天華博士[1310]	「わしが与えた４つの使命、覚えとるかどうか……」	Do you remember the four tasks I gave you?
+8073	明香[410]	「まず１つめは、この古来館をなにがなんでも守り抜くこと」	The first is to protect Korai House, no matter what.
+8074	明香[410]	「２つめは、ひとりの少女を保護し、一人前のヒーローとなるよう\n　育成し、支援してやること」	The second is to protect, raise, and support a certain girl, so that she \nbecomes a hero.
+8075	明香[410]	「３つめは、その少女とともに『秘密部隊ジャスティスパンチ』を\n　結成すること」	The third is to form with her the secret organization called Justice Punch.
+8076	明香[410]	「そして最後、４つめは……」	And the fourth is...
+8077	明香[410]	「今から６年後、この古来館に『伊里達秋奈』という女の子がやっ\n　て来る」	In six years, a girl named Akina Iridatsu will come here.
+8078	明香[410]	「そうしたら、彼女をここに必ず入居させること」	When that happens, make sure she moves in.
+8079	天華博士[1310]	「そのとおり、安心したわ……」	That's right. I'm glad to hear that.
+8080	天華博士[1310]	「これでもう、思い残すことはなにも……」	Now, I don't have anything to worry about when I go.
+8081	明香[410]	「そないなこと言わんといてぇな！」	Don't say that!
+8082	天華博士[1310]	「ただ、２つめについては少し補足しとかなあかんな……」	But I have to add a little to that second part.
+8083	天華博士[1310]	「おまえがその少女に会うことになるのは……今日や」	You're going to meet that girl... today.
+8084	明香[410]	「今日……！？」	Today?!
+8085	天華博士[1310]	「場所と時刻については、机の上のメモに書いてある……」	The time and place are on the memo on the desk.
+8086	天華博士[1310]	「あとでそれを読め……」	Read it later.
+8087	明香[410]	「せやけどウチ、肝心なこと、教えてもろうてへんで……？」	But you haven't told me the important stuff.
+8088	明香[410]	「その子の顔と名前や……」	What she looks like and what her name is.
+8089	天華博士[1310]	「大丈夫や、行けばわかる……」	It's okay. You'll know when you get there.
+8090	天華博士[1310]	「その子を見れば、すぐにな……」	You'll know as soon as you see her.
+8091	天華博士[1310]	「明香、彼女のこと、よろしく頼むで……」	Meika, take care of her.
+8092	天華博士[1310]	「おまえは彼女を、守ったらなあかん……」	You have to protect her.
+8093	天華博士[1310]	「人類を……救うために……」	To save humanity...
+8094	天華博士[1310]	「もちろん、人類のために戦うのは、彼女だけやない……」	Of course, she won't be the only one who fights to save humanity.
+8095	天華博士[1310]	「おまえも、ジャスティスパンチの、メンバーのひとりや……」	You're a part of Justice Punch, too.
+8096	天華博士[1310]	「せやから……みんなで……協力して……」	So... all of you... have to work together.
+8097	明香[410]	「おじい！　おじい！　しっかりしてぇな、おじい！」	Grandpa! Grandpa! No, don't die, Grandpa!
+8098	明香[410]	「ウチ、おじいがいなくなってもうたら、どうしてええのか……」	I don't know what I'll do without you!
+8099	天華博士[1310]	「心配すな……」	Don't worry.
+8100	天華博士[1310]	「わしはいつでも……おまえのそばにおる……」	I'll always be by your side.
+8101	天華博士[1310]	「明香……今まで……ありがとう……」	Meika, thank you... for everything.
+8102	天華博士[1310]	「わしは……おまえと……おれて……ほんまに……」	I'm so glad... you and I... were...
+8103	明香[410]	「おじい！！！　おじい！！！　おじいぃぃぃ―――っ！！！」	Grandpa! Grandpa! Grandpa!
+8104	宮沢賢治[120]	「そうか……」	I see.
+8105	宮沢賢治[120]	「天華博士が与えた４つの使命、そのことについてはわかった」	I understand the four tasks that Dr. Tenga gave you.
+8106	宮沢賢治[120]	「だが、そのこととさっきのことと、どんな関係が……？」	But what does that have to do with what you said before?
+8107	明香[410]	「おじいはまだ元気やったときに、こないなこと言うてたんや」	When Grandpa was still well, he once told me...
+8108	天華博士[1310]	「いずれ、気色の悪いコスチュームを着たヒーローが、おまえの前\n　に現れる」	Someday, you'll meet someone in a creepy costume.
+8109	天華博士[1310]	「そいつもジャスティスパンチのメンバーや」	They're a member of Justice Punch, too.
+8110	天華博士[1310]	「そいつのことは信用したれ、決して悪い奴やない」	Trust them. They're not a bad person.
+8111	宮沢賢治[120]	「気色の悪いって……」	Creepy...
+8112	宮沢賢治[120]	「いや、そんなことはどうでもいいな……」	No, I guess that doesn't matter.
+8113	宮沢賢治[120]	「それよりも――この俺が！？」	More importantly, is that me?
+8114	明香[410]	「成木野とウチを入れて、残るは２人」	If you include me and Narugino, there are two left.
+8115	宮沢賢治[120]	「メンバーは、５人なのか？」	There are five members?
+8116	明香[410]	「ああ。ジャスティスパンチのパンチはヒンディー語で数字の５を\n　意味する」	Yeah. The “punch” in Justice Punch comes from “Panch,” the Hindu word \nfor “five.”
+8117	明香[410]	「つまり『正義の５人組』ってことや」	In other words, “The Five-Member Group Of Justice.”
+8118	遊太[110]	●「じゃあ、残りの２人って……」	●Then the other two are...
+8119	宮沢賢治[120]	「なあ、他にも気になったことがあるんだが……」	Hey, there's something else I wondered.
+8120	宮沢賢治[120]	「なんで姉貴を入居させることが、使命のうちのひとつだったん\n　だ？」	Why was letting Sis into Korai House one of the tasks?
+8121	明香[410]	「姉貴……？」	Sis?
+8122	宮沢賢治[120]	「あ、ああ、えーと、遊太の、姉貴ってことだ」	Oh, um... I mean... Yuta's sister.
+8123	明香[410]	「伊里達や秋奈のことまで知っとんのか？」	You know about Akina and Iridatsu, too?
+8124	宮沢賢治[120]	「まあな……」	Yeah, I guess.
+8125	明香[410]	「正確な理由はわからん」	I don't know the exact reason.
+8126	明香[410]	「せやけど推測はできる」	But I can make a few guesses.
+8127	宮沢賢治[120]	「推測でかまわん、聞かせてくれ」	Guesses are fine. Tell me.
+8128	明香[410]	「秋奈はこの古来館にとっての磁石みたいな存在やってん」	Akina was like a magnet for Korai House.
+8129	宮沢賢治[120]	「磁石……？」	A magnet?
+8130	明香[410]	「秋奈がここに来たからラブラが来て、ラブラがここに来たから｛愛；いと｝\n　が来ることになった」	Rabura came after Akina did, and then after Rabura came, Ito came.
+8131	明香[410]	「伊里達についてもそうや」	It's the same with Iridatsu.
+8132	明香[410]	「あいつは秋奈と入れ替わりになって、ここに住むことに……」	Iridatsu came here after Akina left.
+8133	明香[410]	「みんな、秋奈に吸い寄せられるようにして、この古来館へと集ま\n　って来てん」	Akina's the one that brought them all here.
+8134	宮沢賢治[120]	「確かに、磁石みたいだな……」	Yeah, that does sound like a magnet.
+8135	明香[410]	「おじいはたぶん、今の古来館の状況を見通してたんやと思う」	I think Grandpa knew what was going to happen at Korai House.
+8136	明香[410]	「せやから、その未来を構築するために、秋奈という磁石を置くよ\n　う指示したんちゃうかな？」	So he told me to bring Akina here as a magnet, to make sure the future \nturned out the way he wanted.
+8137	宮沢賢治[120]	「だが、どうして天華博士は未来のことを……？」	But how did Dr. Tenga know about the future?
+8138	明香[410]	「これも推測になるけど、おそらく霊界画像交信機――霊像交が関\n　係しとったんやと思う」	This is just a guess too, but I think the Underworld Graphic Communicator \nhas something to do with it.
+8139	明香[410]	「ほら、さっきキッチンを通ったとき、見たやろ？」	You saw it when you passed through the kitchen, right?
+8140	遊太[110]	●「霊像交が……？」	●The Underworld Graphic Communicator?
+8141	遊太[110]	●「いや、だがあれは、ただの普通のＦＡＸのはずで……」	●But that's just a fax machine, right?
+8142	明香[410]	「おじいはあの機械を終生大事にしとった」	Grandpa treasured that thing throughout his entire life.
+8143	明香[410]	「だからたぶん……」	So probably...
+8144	宮沢賢治[120]	「本当に、霊界と交信が……？」	You really think it communicated with the spirit world?
+8145	宮沢賢治[120]	「それで未来のことを知ったっていうのか……？」	And that's how he knew the future?
+8146	明香[410]	「わからん、ウチも半信半疑やねん……」	I don't know. I don't exactly believe it myself.
+8147	明香[410]	「今は信じたい気持ちのほうが、若干強いけどな」	But right now, the part of me that wants to believe is winning out.
+8148	明香[410]	「よし、修理完了っと！」	Okay, repairs are all done!
+8149	みかたん[210]	「私がストレンジジュースだってこと、バレちゃったよぉ――――\n　っ！」	My secret identity's been found out!
+8150	愛[310]	「きゃっ！」	Kyah!
+8151	愛[310]	「｛痛；い｝ったぁ……」	Ow...
+8152	愛[310]	「どいつもこいつも……？」	Every single person?
+8153	遊太[110]	「わざとだろ！？　わざとぶつかって来たんだ！」	You did that deliberately, right? You hit me deliberately!
+8154	愛[310]	「そっちがぶつかって来たんじゃん！」	You slammed into me!
+8155	遊太[110]	「俺がそんなことするわけないだろ！」	Of course I didn't! Why would I do that?
+8156	愛[310]	「ふんっ、｛白々；しらじら｝しい……」	Hmph. It's right out there in the open.
+8157	遊太[110]	「｛白々；しらじら｝しいのは、おまえのおパンツ様だ！」	What’s right out there in the open is your panties!
+8158	遊太[110]	「いいから、それをしまえ！」	Do something about that!
+8159	愛[310]	「っ……この変態！」	You pervert!
+8160	遊太[110]	「この俺が？　変態？」	Me? A pervert?
+8161	愛[310]	「ったく、姉も姉なら、弟も弟だよね」	Sheesh, you're just like your sister.
+8162	遊太[110]	●「姉貴、一体｛愛；いと｝になにを……」	●What did my sister do to Ito?
+8163	愛[310]	「ところで今、私の部屋から出て来たよね……？」	By the way, you were coming from my room, right?
+8164	愛[310]	「なんで……？」	Why?
+8165	遊太[110]	「いや、それは、その……」	Oh, um... well...
+8166	遊太[110]	「鍵が……壊れてたから……」	The lock was busted.
+8167	遊太[110]	●「ゆうべ友田が侵入したときに破壊されたのだ」	●It got destroyed when Tomoda broke in yesterday.
+8168	愛[310]	「そっかそっかぁ、鍵が壊れてたんだったらしょーがな――くない\n　よ！」	I see. If the lock was busted, you couldn't help it, huh? Yeah, right!
+8169	愛[310]	「一体どういうつもり！？」	What are you thinking?
+8170	愛[310]	「私がコンビニに行ってるあいだに勝手に入り込むなんて！」	Going inside my room when I’m going to the convenience store...
+8171	愛[310]	「やっぱ変態なんじゃん！」	You are a pervert!
+8172	遊太[110]	「違う、変態なんかじゃない！」	I am not a pervert!
+8173	遊太[110]	「しいて言うなら――｛変熊；へんくま｝だ！　変熊のせいだ！」	If anybody's a pervert, it's that bear!
+8174	愛[310]	「へんくま……？」	The bear?
+8175	遊太[110]	「子熊の様子が変だったんだよ」	The baby bear was acting weird.
+8176	遊太[110]	「ギャーギャーと鳴きわめいててさ」	It was crying and stuff.
+8177	遊太[110]	「それで、どうしたのかと思って……」	So I went to take a look.
+8178	遊太[110]	●「もちろん嘘だった」	●Of course, that was a lie.
+8179	遊太[110]	●「俺が｛愛；いと｝の部屋に侵入したのは、別の目的があったからで……」	●I'd snuck into Ito's room for another reason.
+8180	愛[310]	「ねえ、ちょっと待って……」	Hey, wait a second.
+8181	愛[310]	「ムヒのこと、知ってるの……？」	You know about Muhi?
+8182	遊太[110]	「俺の部屋はすぐ隣だ」	My room's right next to yours.
+8183	遊太[110]	「気づかないわけないだろ？」	Did you really think I wouldn't notice?
+8184	愛[310]	「んぅぅ……もう！」	Grr... dang it!
+8185	愛[310]	「え……寝てるけど？」	Huh? He's asleep.
+8186	遊太[110]	「今、眠ったところだ」	He just went to sleep.
+8187	愛[310]	「そう、どうしたんだろう……？」	I see... I wonder what was wrong.
+8188	遊太[110]	「おまえがいなくなって、寂しかったんじゃないか？」	He was probably lonely without you, right?
+8189	愛[310]	「そっか、そうかもね……」	I see... Maybe that's it.
+8190	遊太[110]	●「ふぅーっ……どうにか切り抜けられたみたいだな」	●Whew... Looks like I made it through that.
+8191	遊太[110]	●「俺が｛愛；いと｝の部屋を訪れたのは、友田が仕掛けた爆弾を解体するため\n　だった」	●I visited Ito's room to disarm the bomb Tomoda had set.
+8192	遊太[110]	●「解除用のパスナンバーはすでにわかっていたから」	●I already knew the passcode.
+8193	遊太[110]	●「まずはそれを入力して起爆装置を停止させ、続けてふたを開いて\n　信管を抜き取った」	●First, I used it to shut off the detonator device, then I opened the lid and \ntook out the fuse.
+8194	遊太[110]	●「その後、起爆用のシステムにリセットをかけ、爆弾はもとの位置\n　へ……」	●Then I reset the detonator and put the bomb back where it was.
+8195	遊太[110]	●「どうしてそんなめんどくさいことをしたのか……？」	●Why did I go through all that trouble?
+8196	遊太[110]	●「理由は簡単だ――歴史を再現するため」	●It's simple: to recreate history.
+8197	遊太[110]	●「あの爆弾解除のイベントが発生しないと、明香とムヒの関係は良\n　好なものにはなりえない」	●Without that bomb-disarming event, Meika and Muhi's relationship won't \nget better.
+8198	遊太[110]	●「そこで、各種センサーやタイマーの機能はそのままに、信管だけ\n　を抜き取って、もとの収納へと戻しておいたのだった」	●So I left all the sensors and the timer, and just pulled out the fuse and \nput the bomb back where it was.
+8199	遊太[110]	●「信管を抜き取りさえすれば、爆弾が爆発することは決してない」	●Without the fuse, the bomb will never blow up.

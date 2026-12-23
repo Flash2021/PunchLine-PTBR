@@ -1,0 +1,200 @@
+1200	愛[310]	「コンセントは……！？」	What about the power plug?!
+1201	愛[310]	「あった！　これだ！」	There it is! 
+1202	愛[310]	「ふぅ……止まった……」	Whew... It stopped.
+1203	遊太[110]	「と、とりあえず止まったみたいだけど、本は……！？」	A-At least it stopped, but how is the book?
+1204	遊太[110]	「あの本は、無事なのか……！？」	Is the book okay?!
+1205	遊太[110]	「まさか……」	Don't tell me...
+1206	みかたん[210]	「ただいまんとひひー」	I'm backety-back!
+1207	みかたん[210]	「はぁ～、｛疲；つか｝レタスっと」	Man, I'm so tired.
+1208	愛[310]	「大丈夫だ、中は焦げてない」	Good, the insides didn't get burnt.
+1209	遊太[110]	「ふぅ……よかった……」	I'm so glad.
+1210	遊太[110]	「ひやひやしたぜ……」	That scared the hell out of me.
+1211	愛[310]	「それにしても、なんでレンジの中に本が……？」	What's a book doing in the microwave, though?
+1212	愛[310]	「しかも『よい子のためのこうれいじゅつ入門』って、タイトルも\n　意味わかんないし……」	And what kind of book is A Good Kid's Introduction to Cheeromancy, \nanyway?
+1213	愛[310]	「うーん……」	Hmm...
+1214	愛[310]	「ちょっと頭のところを読んでみようかな」	Maybe I'll read the introduction.
+1215	愛[310]	「『みなさんは、おちこんだり、なやんだりしている人のことを、\n　どうにかしてはげましたいと思ったことはありませんか？』」	“Dear reader, have you ever wanted to cheer up a person who's \nfeeling down, or worried?”
+1216	愛[310]	「『そんなとき、ただがんばれがんばれと言うだけでは、あまりこ\n　うかはないかもしれません』」	“If so, you might need to do more than just tell them to hang in there.”
+1217	愛[310]	「『それよりずっとききめがあるのは、その人を笑わせることで\n　す』」	“What's far more effective is to make them laugh.”
+1218	愛[310]	「『笑いというものは、人の心のきずをいやしたり、むねのなかの\n　モヤモヤを消し去ってくれたりします』」	“Laughter heals the wounds of the heart, and causes the black cloud in \nyour chest to go away.”
+1219	愛[310]	「『つまり人を笑わせるのも、りっぱなはげましのひとつというこ\n　とです』」	“In other words, making people laugh is a great way to cheer them up.”
+1220	愛[310]	「『この本には、そのやりかたが書いてあります』」	“And this book will tell you how.”
+1221	愛[310]	「『人をしあわせな気ぶんにして、はげますほうほう【｛幸励術；こうれいじゅつ｝】の\n　すべてが……』」	“It will tell you all you need to know about cheeromancy, the perfect way \nto make someone happy and cheer them up.”
+1222	愛[310]	「『さあ、さっそくこの本をよんで、おちこんでいる人を笑わせて\n　あげましょう！』」	“Now, let's use this book to bring laughter to someone who's feeling down!”
+1223	愛[310]	「幸せに｛励；はげ｝ますと書いて『幸励術』か……」	So cheeromancy is the art of cheering someone up, huh?
+1224	遊太[110]	「おいおい、なんだよ、それは……！」	You've gotta be kidding me.
+1225	明香[410]	「あ、｛愛；いと｝……どないしたん？」	Oh, Ito, what's up?
+1226	明香[410]	「って、その手に持ってる本はもしや――！」	Is that book in your hand...
+1227	明香[410]	「やっぱりそうや！」	I knew it!
+1228	明香[410]	「『よい子のためのこうれいじゅつ入門』！」	It's A Good Kid's Introduction to Cheeromancy!
+1229	明香[410]	「ずっと探しててん、これ！」	I've been looking for that!
+1230	明香[410]	「どこにあったん！？」	Where was it?
+1231	愛[310]	「えーと……電子レンジの中に……」	Um... in the microwave.
+1232	明香[410]	「電子レンジって、火の玉メイカーのことか？」	The microwave? You mean the Fireball-Maker?
+1233	愛[310]	「火の玉メイカー？」	The Fireball-Maker?
+1234	明香[410]	「これや、これ」	Yes, this.
+1235	愛[310]	「ああ、うん、そうだけど……いけなかった？」	Um... Yeah. Should I not have done that, then?
+1236	明香[410]	「なにが？」	Done what?
+1237	愛[310]	「コンセントのプラグ、抜いたんだ」	I yanked the plug out of the socket.
+1238	愛[310]	「停電が直ったときに、ものすごい音がして、青白く光ったから…\n　…」	When the power came back on, there was this loud noise, and it started \nto glow.
+1239	明香[410]	「そうか、それでこの本、まわりが黒く焦げとんのか……」	I see. So that's why this book's turned black around the edges.
+1240	明香[410]	「だとしたら、お手柄やで、｛愛；いと｝！」	If that's what happened, then you did great, Ito!
+1241	愛[310]	「え……？」	Huh?
+1242	明香[410]	「おまえがおらんかったら、この本は丸焼けになっとるところやっ\n　た」	If it weren't for you, this book might've gotten burnt to a crisp!
+1243	明香[410]	「ありがとうな、｛愛；いと｝」	Thanks, Ito!
+1244	愛[310]	「お、お礼とか、別にいいんだけど……」	Y-You don't need to thank me.
+1245	愛[310]	「私はただ、この部屋が火事になって、私の部屋まで火がまわって\n　来ちゃったりすると困るから……」	I just didn't want this room catching on fire, and then that fire spreading to \nmy room.
+1246	明香[410]	「理由なんてどうでもええねん」	The reason why doesn’t matter.
+1247	明香[410]	「｛愛；いと｝がこの本を救ったことに違いはないんやさかい」	The fact is, you saved this book.
+1248	明香[410]	「せやけどこの本、なんで火の玉メイカーの中なんかに入っとった\n　んやろか……」	But what was the book doing inside the Fireball-Maker?
+1249	愛[310]	「さあ～？」	No idea.
+1250	明香[410]	「ま、ええわ」	Well, whatever.
+1251	明香[410]	「とにかくこの本があれば、ラブラを励ましてやることができるは\n　ず！」	With this book, I can cheer up Rabura!
+1252	明香[410]	「というわけで――！」	And so...
+1253	明香[410]	「うわっ、くさっ！　なんやねん、この臭い！」	Ugh! It stinks! What is this smell?
+1254	ラブラ[510]	「シナモンよ」	Cinnamon.
+1255	明香[410]	「窓開ければええやん」	Open a window!
+1256	ラブラ[510]	「寒いから嫌なの」	No. It's cold.
+1257	明香[410]	「ジャーン！」	Ta-dah!
+1258	ラブラ[510]	「『よい子のための……こうれいじゅつ入門』？」	A Good Kid's Introduction to Cheeromancy?
+1259	明香[410]	「ラブラ、落ち込んどったやろ？　せやから――」	You were feeling  down, right, Rabura? So...
+1260	ラブラ[510]	「ああ、悪いけど、そういうの、要らないから」	Oh, sorry. I don't need any of that.
+1261	ラブラ[510]	「っていうかそれ、どっからどう見ても、ただの子どもだましよ\n　ね？」	I mean, that's stuff obviously for kids, right?
+1262	明香[410]	「それがそうでもないねん」	Actually, no.
+1263	明香[410]	「ウチも最初は｛侮；あなど｝ってたんやけど、意外と効果があってな」	At first, I thought the same thing, but it's actually really effective.
+1264	ラブラ[510]	「どっちにしろ、不要であることに変わりはないわ」	Either way, I don't need it.
+1265	明香[410]	「別に貸したろう思て来たわけやないで？」	I didn't come here to lend it to you.
+1266	明香[410]	「やんのはウチやし」	I'm the one who's going to do it.
+1267	ラブラ[510]	「やる？　やるってなにを？」	Do it? Do what?
+1268	明香[410]	「決まっとるやん」	You know.
+1269	明香[410]	「この本に書いてあること――幸励術を、や」	I'm going to perform the cheeromantic ritual from the book.
+1270	ラブラ[510]	「無理無理無理無理、そんなのできるはずないでしょう？」	No way, no way, no way! You know that's impossible.
+1271	ラブラ[510]	「だいいち交霊術なんて、ただのまやかしにすぎないんだから」	There's no such thing as magic, anyway.
+1272	明香[410]	「まやかしでもええやん、それで楽になれんのやったら……」	Who cares if it's not real, as long as it makes you feel better?
+1273	明香[410]	「そもそも人の心の働きなんて、みんなまやかしみたいなもんなん\n　やし」	How real is the stuff that goes on in anybody's mind, anyway?
+1274	明香[410]	「理屈で説明でけへんやろ？　人の心って……」	You can't explain how a person's heart works with logic, can you?
+1275	明香[410]	「せやから……」	So...
+1276	明香[410]	「ま、とにかく実践あるのみや」	Well, anyway, here I go.
+1277	明香[410]	「やったるさかい見ててや」	Just watch me and behold my cheeromantic powers.
+1278	ラブラ[510]	「な、なんなのよ、そのマスクは……」	Wh-What the heck is that mask?
+1279	明香[410]	「ええからええから、気にせんといて」	Don't worry about it.
+1280	ラブラ[510]	「気にするなって言われても……」	Of course I'm going to worry about it!
+1281	明香[410]	「ほな、さっそくやけど、いくで」	Okay, here I go!
+1282	明香[410]	「♪ジェネラ～ルリベラル～、デフレ～スパイラル～」	General liberal, deflation spiral!
+1283	明香[410]	「♪ナチュラ～ルミネラル～、さあ～お～い～で～」	Natural mineral, come on!
+1284	ラブラ[510]	「ふざけてるの……？」	Are you just screwing around?
+1285	明香[410]	「せや、ふざけとんねん」	Yes, I'm screwing around.
+1286	明香[410]	「けど、これでも真面目にふざけとんねんで」	But I'm taking it seriously.
+1287	ラブラ[510]	「なるほど、からかってるんだ？」	I see. You're making fun of me?
+1288	明香[410]	「ちゃうて」	I am not.
+1289	ラブラ[510]	「バカにしてるとしか思えないんだけど……」	It sure looks like it.
+1290	明香[410]	「せやからしてへんて言うてるやんか」	I told you, I'm not.
+1291	ラブラ[510]	「だったら今のが交霊術だって言うの？」	So that's supposed to be magic?
+1292	明香[410]	「そうや」	Yup.
+1293	明香[410]	「本に書いてあったんやからしゃーないやん」	That's what the book said to do.
+1294	明香[410]	「このハトのマスクかて、好きで｛被；かぶ｝っとるわけやない」	I'm not wearing this pigeon mask because I want to.
+1295	明香[410]	「幸励の準備として必要やって書いてあったさかい、仕方なく――」	The book said you needed it for the spell, so...
+1296	ラブラ[510]	「へえ～、そうなんだ」	Huh, I see.
+1297	ラブラ[510]	「そのハトのマスクを被って、今みたいなことをすれば交霊ができ\n　るって言うのね？」	So you're telling me that if you wear that pigeon mask and do what you \njust did, it's a magic spell, huh?
+1298	ラブラ[510]	「笑わせないでよ！」	Don't make me laugh!
+1299	明香[410]	「笑ってへんやん」	You're not laughing, though.
+1300	明香[410]	「なに怒っとんねん」	Why are you mad?
+1301	ラブラ[510]	「怒るに決まってるじゃない！」	Of course I'm mad!
+1302	ラブラ[510]	「ひとが真剣に思い悩んでるっていうのに……」	I'm having a serious problem here.
+1303	明香[410]	「せやから来てやったんやろが」	That's why I'm here, right?
+1304	ラブラ[510]	「嘲笑しに？」	To laugh at me?
+1305	明香[410]	「幸励しに！」	To help you!
+1306	ラブラ[510]	「ふんっ、余計なお世話なのよ」	Hmph. I don't need your help.
+1307	ラブラ[510]	「だいたいそんなので交霊なんてできたら世話ないわ」	If magic spells were that easy to do, I'd have no problems.
+1308	明香[410]	「普通は……できるもんなんやけどなぁ」	Normally, it is that easy.
+1309	明香[410]	「ラブラのセンスが足りないだけなんちゃう？」	Maybe you just don't have a sense for it?
+1310	ラブラ[510]	「私のセンスは関係ないでしょう！？」	My sense has nothing to do with it!
+1311	明香[410]	「関係あるわ！　このわからず屋！」	Of course it does! You jerk!
+1312	ラブラ[510]	「わからず屋はあんたのほうよ！」	You're the jerk!
+1313	ラブラ[510]	「ひとの気持ちも知らないで！」	You don't understand how I feel!
+1314	明香[410]	「わかった……ほんなら勝手にしいや」	Fine, then do whatever you want.
+1315	明香[410]	「霊媒師辞めるなりなんなり、好きにしたらええわ」	Quit being a medium. I don't care.
+1316	明香[410]	「ほなな」	Bye.
+1317	ラブラ[510]	「もう、なんなのよ、ったく……」	Jeez... What was that about?
+1318	ラブラ[510]	「メッセージ……？」	A message?
+1319	ラブラ[510]	「あ、グリーゼ様からだわ」	Oh, it's from Gliese.
+1320	グリーゼ[710]	「こんばんは、ラブラさん」	Hello, Rabura.
+1321	グリーゼ[710]	「返信、ありがとうございます」	Thank you for responding to my message.
+1322	グリーゼ[710]	「ご職業が霊媒師というのは本当ですか？」	Is it true that you're a spirit medium?
+1323	グリーゼ[710]	「正直びっくりしました」	To be honest, I was surprised.
+1324	グリーゼ[710]	「いや、霊媒師、とても素敵なお仕事だと思いますよ」	I think being a medium is a wonderful job.
+1325	グリーゼ[710]	「神秘的で、謎めいていて、魅力的だ」	It's mystical, mysterious, and enchanting.
+1326	グリーゼ[710]	「ますますあなたという女性に興味がわいてきました」	I'm finding myself even more drawn to you.
+1327	グリーゼ[710]	「もしよろしければ、一度お会いして、直接お話をうかがわせて頂\n　きたいのですが……」	If possible, I'd like to meet with you in person and hear more about it.
+1328	グリーゼ[710]	「お返事、お待ちしております」	I'll be waiting for your answer.
+1329	ラブラ[510]	「これってもしかして、デートの誘い……？」	Is this... Is he asking me out?
+1330	ラブラ[510]	「ウソウソウソウソ！」	No way! No way! No way!
+1331	ラブラ[510]	「ヤダヤダヤダヤダ！」	Oh no! Oh no! Oh no!
+1332	ラブラ[510]	「どうしよう！」	What do I do?
+1333	ラブラ[510]	「どうしよどうしよどうしよどうしよ！」	What do I do? What do I do? What do I do?
+1334	ラブラ[510]	「ん？　でも待って……」	Hmm? But wait...
+1335	グリーゼ[710]	「霊媒師、とても素敵なお仕事だと思いますよ」	I think being a medium is a wonderful job.
+1336	ラブラ[510]	「弱ったわね……」	Well, that's a problem.
+1337	ラブラ[510]	「『霊媒師、実は辞めたんです』なんて言ったら、グリーゼ様の興\n　味が醒めちゃうかもしれないわ」	If I tell him I quit being a medium, he might get bored with me.
+1338	ラブラ[510]	「一体どうすれば……」	What do I do?
+1339	ラブラ[510]	「辞めるのやめちゃう……？」	Should I quit quitting?
+1340	ラブラ[510]	「でも、これ以上続けていく自信がないのよね……」	But I don't think I can keep it up, honestly.
+1341	ラブラ[510]	「せめてほんの少しだけでも、私に霊能力があったら……」	If only I knew I had the slightest bit of power as a medium.
+1342	ラブラ[510]	「別に信じてるわけじゃないのよ？」	I don't actually believe in this, okay?
+1343	ラブラ[510]	「霊なんて存在しない」	There's no such things as spirits.
+1344	ラブラ[510]	「わかってる」	I know this.
+1345	ラブラ[510]	「わかりすぎるほどわかってる」	I know it all too well, actually.
+1346	ラブラ[510]	「ただ、もしかしたらっていうのもあるじゃない？」	But I mean, maybe I'm wrong?
+1347	ラブラ[510]	「明香だって、あんなにムキになってたし……」	Meika seemed really serious about it, for one thing.
+1348	ラブラ[510]	「だから……」	So...
+1349	ラブラ[510]	「ほんのちょっとだけ……」	I mean, maybe I could...
+1350	ラブラ[510]	「少しだけ……」	You know...
+1351	ラブラ[510]	「試してみるだけよ……」	Just try it out a little?
+1352	ラブラ[510]	「さあ、いくわよ」	Okay, here I go!
+1353	ラブラ[510]	「せーの！」	Ready!
+1354	ラブラ[510]	「♪ジェネラ～ルリベラル～、デフレ～スパイラル～」	General liberal, deflation spiral!
+1355	ラブラ[510]	「♪ナチュラ～ルミネラル～、さあ～お～い～で～」	Natural mineral, come on!
+1356	ラブラ[510]	「幽霊さん、幽霊さん、もしいらっしゃったら応えてください」	Spirits, spirits, if you're there, please answer me.
+1357	遊太[110]	「チラ之助……」	Chiranosuke...
+1358	チラ之助[810]	「かわいそうだから応えてやったら？」	Why not give the poor girl a hand?
+1359	遊太[110]	「応えるって、どうやって……」	But how?
+1360	チラ之助[810]	「なにか適当な物体に念を送って、動かしてやればいいのら」	Focus on some random object and move it.
+1361	遊太[110]	「いや、だけど時間を止めてるあいだだけしか、霊力は使えないん\n　じゃ……」	But wait, can't I only use my power when time's stopped?
+1362	チラ之助[810]	「今なら、きっと大丈夫なのら」	If you try now, you can do it.
+1363	チラ之助[810]	「この部屋にはシナモンの粒子が充満しているかららよ」	This room's filled with little particles of cinnamon.
+1364	チラ之助[810]	「シナモンには霊力を高めてくれる不思議な作用があるのら」	Cinnamon has the strange effect of enhancing your spirit power.
+1365	チラ之助[810]	「だからこの効果によって、今だけは時間を止めずに霊力を使うこ\n　とができるってわけ」	And that means that just this once, you'll be able to use your spirit power \nwithout stopping time!
+1366	チラ之助[810]	「さあ、とにかく早く！　ラブラがあきらめちゃわないうちに！」	Now hurry! Before Rabura gives up!
+1367	ラブラ[510]	「はぁ……やっぱりダメか……」	Sigh... I knew it was no good.
+1368	ラブラ[510]	「そりゃそうよね……」	I mean, obviously it wasn't gonna work.
+1369	ラブラ[510]	「なにやってんだろ、私……」	What am I doing?
+1370	ラブラ[510]	「え……嘘……」	What... No way!
+1371	ラブラ[510]	「いやいやいやいや、ありえないっしょ！」	No, no, no! This is impossible!
+1372	ラブラ[510]	「きっと温度とか？　温度差とか？　よくわからないけど、そんな\n　感じのやつでたまたま動いただけで……」	It's gotta be the temperature, right? Like a temperature change or \nsomething? I mean, I don't know, but something like that must've moved it.
+1373	ラブラ[510]	「ちょ、ちょっと冗談やめてよ……」	Come on, this isn't funny!
+1374	ラブラ[510]	「鳥肌立ってきちゃったじゃない……」	I'm getting goosebumps!
+1375	ラブラ[510]	「わかったわ、わかったわかった」	Okay. Okay, okay.
+1376	ラブラ[510]	「落ち着いて、落ち着くのよ、ラブラ、いい？」	Calm down. Calm down, Rabura. Okay?
+1377	ラブラ[510]	「ちょっと、深呼吸してみましょうか？」	Let's take a deep breath, okay?
+1378	ラブラ[510]	「すぅ――っ……はぁ――っ……」	Suuhh… Hahhh….
+1379	ラブラ[510]	「よし、もうこうなったら聞いてみるしかないわ」	I guess I'll just have to ask, then.
+1380	ラブラ[510]	「これから質問をするので、答えがＹＥＳなら『バナナの皮』を、\n　ＮＯなら『パナマのおっさん』を、今みたいに動かしてください」	I'm about to ask you some questions, so move the banana peel for “yes” \nand the Panama hat guy for “no,” okay?
+1381	ラブラ[510]	「いいですか？　いきますよ？」	Ready? Here we go.
+1382	ラブラ[510]	「まずは……えーと……」	First, um...
+1383	ラブラ[510]	「あなたは……幽霊ですか？」	Are you a ghost?
+1384	ラブラ[510]	「やっぱり……そうなんだ……」	I knew it. You are.
+1385	ラブラ[510]	「え……？　違うの……？」	What? You're not?
+1386	ラブラ[510]	「じゃあなに？　妖精さんとか？」	Then what are you? A fairy or something?
+1387	ラブラ[510]	「すごい！　妖精さんなんだ！」	Wow! A fairy!
+1388	ラブラ[510]	「天使さん……？」	An angel?
+1389	ラブラ[510]	「嘘！　天使さんなんだ！」	No way! You're an angel?!
+1390	ラブラ[510]	「まさか、悪魔じゃないですよね……？」	You're not a devil or something, right?
+1391	ラブラ[510]	「あ、あは、あはははははははは……」	Ahahahahahaha!
+1392	ラブラ[510]	「冗談……でしょ？」	You're kidding... Right?
+1393	ラブラ[510]	「ふぅーっ……よかった」	Whew... That's good.
+1394	ラブラ[510]	「でも、だったらあなたは何者？」	But then what are you?
+1395	ラブラ[510]	「とにかく、なにか霊的な存在であることに間違いはないわよね？」	I mean, it's obvious that you're something like a spirit, right?
+1396	ラブラ[510]	「あー、もう！　それじゃあ一体なんなのよ！」	Oh, jeez! Then what are you?
+1397	ラブラ[510]	「きゃっ！」	Kyah!
+1398	ラブラ[510]	「そ、そんな……」	N-No...
+1399	ラブラ[510]	「なんで私の部屋に……悪魔が……」	Why is there a devil in my room?

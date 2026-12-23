@@ -1,0 +1,200 @@
+7600	遊太[110]	「なのに、どうして魂の緒が……」	So why is my Soul Cord...
+7601	チラ之助[810]	「ふむ、では教えてしんぜよう」	Hmm. I'll tell you, then.
+7602	チラ之助[810]	「ぐり子、ちよ子、パイン……３人の霊的な波長は極めて近かった\n　のらよ」	Guriko, Chiyoko, Pine... all three of you had extremely similar spiritual \nwavelengths.
+7603	チラ之助[810]	「だからキサマは、ずっとちよ子の体に取り憑いていられたのら」	That's why you were able to possess Chiyoko's body for so long.
+7604	チラ之助[810]	「そうして憑依を続けているうちに、しだいに魂の緒は肉体の中へ\n　と定着していった」	And as you continued to possess it, your Soul Cord gradually attached to it.
+7605	チラ之助[810]	「あたかも植えつけられた植物の種が、土の中へと根をのばしてい\n　くように……」	Like how a seed planted in soil will gradually put down roots into it.
+7606	チラ之助[810]	「今やその根は、キサマの体の奥深くにまで食い込んでいる」	Your root is now embedded deep inside your body.
+7607	チラ之助[810]	「言い方は悪いかもしれないけど、完全な乗っ取りに成功したって\n　ことらよ」	This may not be a nice way to put it, but you succeeded in completely taking \nover her body.
+7608	遊太[110]	「別に好き好んで乗っ取ったわけじゃ――」	I didn't do it because I wanted to.
+7609	チラ之助[810]	「わかってる」	I know.
+7610	チラ之助[810]	「これまでさんざん苦労してきたんだもんね」	You've suffered a lot, haven't you?
+7611	チラ之助[810]	「その体の、性別のせいで……」	Because of that body's sex.
+7612	遊太[110]	●「話を終えると、チラ之助はすぐに姿を消した」	●When we were done talking, Chiranosuke disappeared.
+7613	遊太[110]	●「おそらく俺の幽体に会いに行ったのだろう」	●He probably went to meet my astral body.
+7614	遊太[110]	●「現在時刻――２２時４５分」	●It was 10:45 PM.
+7615	遊太[110]	●「俺はひとりベッドに座り、物思いにふけっていた」	●I sat on the bed alone, lost in thought.
+7616	ちよ子[1110]	「なんか犬みたいじゃん」	It sounds kind of like a dog.
+7617	遊太[110]	「ぐり子、今頃どうしてるんだろう……」	Guriko, what are you doing right now?
+7618	遊太[110]	「生きててくれると、いいんだけど……」	I hope you're alive.
+7619	ミネヤマ[5210]	「ところで、おととい発表されたＱ－ｍａｙ会の声明について、先\n　生はいかが思われますか？」	So, professor, what are your thoughts on the Qmay Group's declaration?
+7620	科学者Ａ[3610]	「まったく、バカバカしいとしか言いようがないですよ」	I think it's the stupidest thing I've ever heard.
+7621	科学者Ａ[3610]	「ＶＲ１が地球に落ちて来る？」	VR-1, hitting Earth?
+7622	科学者Ａ[3610]	「冗談じゃない、ありえません」	It's simply impossible.
+7623	科学者Ａ[3610]	「インターセプト作戦なんていうのも、荒唐無稽のでまかせだ」	And this nonsense about a so-called Operation Intercept is just absurd.
+7624	科学者Ａ[3610]	「米軍がそんな馬鹿げた作戦、立てるはずがないでしょう？」	The US military would never create such a ridiculous plan.
+7625	ミネヤマ[5210]	「どうしてですか？」	Why is that?
+7626	科学者Ａ[3610]	「決まってるじゃないですか、不可能だからですよ」	Because it's impossible, of course.
+7627	科学者Ａ[3610]	「直径２ｋｍにも及ぶ小惑星を、たかだか数十発の核ミサイルで破\n　壊することなんてできないんです」	You can't destroy a two-kilometer asteroid with a few dozen nuclear \nmissiles.
+7628	ミネヤマ[5210]	「そうなんですか……？」	Is that right?
+7629	科学者Ａ[3610]	「ええ」	Yes.
+7630	科学者Ａ[3610]	「核兵器というのはね、ものすごく大雑把に言うと、極めて強力な\n　電磁波や粒子線を放つ兵器のことなんです」	An easy way to think of nuclear missiles is as weapons that emit EM waves \nand particle rays.
+7631	科学者Ａ[3610]	「それらがすさまじい爆風や衝撃波を生み出し、周囲の建物なりな\n　んなりを破壊していく」	These two create huge blasts and shock waves that destroy buildings, and \nanything else, near the blast.
+7632	科学者Ａ[3610]	「ただ、それは爆発したところに空気が存在すればのこと……」	But that's only if there's atmosphere where they explode.
+7633	科学者Ａ[3610]	「宇宙空間に空気がありますか？　ないですよねえ」	Is there atmosphere in space? Of course not.
+7634	科学者Ａ[3610]	「空気がなければ核兵器なんて、使っても意味がないんですよ」	And without atmosphere, there's no point in using them.
+7635	科学者Ａ[3610]	「もっとも、数千発の核弾頭を撃ち込むっていうなら、話は別です\n　けどね」	Of course, a few thousand nuclear weapons might be a different matter.
+7636	遊太[111]	「ラブラとグリーゼ」	Rabura and Gliese.
+7637	遊太[110]	●「今日も一日、捜査に明け暮れた」	●I spent another day doing investigations.
+7638	遊太[110]	●「昨日行方をくらました友田の足取りはまったくつかめず、Ｑ－ｍ\n　ａｙ会の関係者とも接触することはできなかった」	●I couldn't find Tomoda or make contact with anybody from the Qmay Group.
+7639	遊太[110]	●「ただ、収穫がなかったというわけではない」	●But that doesn't mean the day was wasted.
+7640	遊太[110]	●「何人かの物理学者や宇宙工学の専門家から話を聞くことができた\n　のだ」	●I managed to talk to a bunch of physicists and space engineering experts.
+7641	遊太[110]	●「彼らはくちを揃えたかのようにこう言った」	●And they all said the same thing.
+7642	科学者Ｂ[3710]	「核ミサイルでＶＲ１を破壊する？　ナンセンスだよ」	Destroy VR-1 with nuclear missiles? Nonsense.
+7643	科学者Ｂ[3710]	「だが安心したまえ」	But don't worry.
+7644	科学者Ｂ[3710]	「ＶＲ１が地球に衝突するなんて、万にひとつもありえないからね」	There's not a chance in a million that VR-1 will hit Earth.
+7645	遊太[110]	●「いずれも、今朝のテレビで言っていたことと同じ」	●They all said the same thing as the TV said this morning.
+7646	遊太[110]	●「つまり――」	●In other words...
+7647	遊太[110]	「グリーゼは、嘘をついてた……？」	Was Gliese lying?
+7648	遊太[110]	●「そもそも、あんな男の言ったことを鵜呑みにするほうが間違って\n　いたのかもしれない」	●Maybe it was a mistake to believe what a guy like him said at all.
+7649	遊太[110]	●「グリーゼがラブラの部屋を訪れたとき、あいつはＩＤカードらし\n　きものを提示していた」	●When he'd gone to Rabura's room, he'd shown her something that looked \nlike an ID card.
+7650	遊太[110]	●「だが、あれが本物だったという保証などどこにもないのだ」	●There was no guarantee it was real, though.
+7651	遊太[110]	●「米国の諜報員だなんていうのは、全部デタラメだったのかもしれ\n　ない」	●Maybe he was never an American spy in the first place.
+7652	遊太[110]	●「だとすると……」	●Which would mean...
+7653	遊太[110]	「やっぱりラブラから、なにがなんでもあいつの連絡先を聞き出さ\n　ないと……」	I need to get his contact information from Rabura, no matter what.
+7654	明香[410]	「うわっ！」	Uwah...
+7655	明香[410]	「｛痛；い｝ったぁ……」	Ow.
+7656	明香[410]	「おんどりゃあ！　どこに目つけて歩い――」	What the hell do you think you're doing?! Pay atten—
+7657	明香[410]	「あ、伊里達かいな……」	Oh, it's Iridatsu.
+7658	明香[410]	「また？」	Again?
+7659	遊太[110]	「その股のことだよ！　早く閉じてくれ！」	That! You're giving me a show I don't want to see!
+7660	明香[410]	「ああ、すまんすまん」	Oh, sorry. Sorry.
+7661	明香[410]	「せやけど、別にええやろ？　女同士なんやし……」	But it doesn't matter, does it? We're both girls.
+7662	明香[410]	「なにほっぺた真っ赤っ赤にしとんねん……」	Why are your cheeks so red?
+7663	遊太[110]	「っ……」	...
+7664	明香[410]	「で、なにしとんねん、こんなところで……」	So what are you doing here?
+7665	遊太[110]	「古来館に帰る途中だ」	I'm on my way back.
+7666	遊太[110]	「ラブラにも用があるし……」	I need to talk to Rabura.
+7667	遊太[110]	「あいつ、部屋にいただろ？」	She's in her room, right?
+7668	明香[410]	「ああ、なんやようわからんけど、浮かれとるみたいやったで？」	Yeah. I don't know why, but she seemed really happy.
+7669	明香[410]	「壁越しに声が聞こえてきたんや」	I could hear her through the wall.
+7670	ラブラ[510]	「うわぁーん、どうしよー、グリーゼ様に返信しちゃったー！」	Oh, what do I do? I sent an answer back to Gliese!
+7671	ラブラ[510]	「『では、明日の１７時はいかがでしょう？』」	“So how about tomorrow at 5:00 PM?”
+7672	ラブラ[510]	「『もしよろしければ、ヴィレヴァンの前で待ち合わせを』って…\n　…」	“If you like, we can meet in front of the Village Vanguard,” I said.
+7673	ラブラ[510]	「いやぁ～ん、ドキドキしちゃうわぁ～♪」	Oh, wow, I'm so excited!
+7674	遊太[110]	●「そうか、そうだった……」	●Yeah, that's right.
+7675	遊太[110]	●「明日は２４日――クリスマスイブ」	●Tomorrow is the 24th. Christmas Eve.
+7676	遊太[110]	●「ラブラはグリーゼとデートに……」	●Rabura's going on a date with Gliese.
+7677	遊太[110]	●「だとしたら、無理に連絡先を聞き出すまでもないのかもしれない」	●Which means that maybe I don't need to try and force his contact \ninformation out of her.
+7678	遊太[110]	●「明日の１７時になれば、グリーゼはヴィレヴァンの前に姿を現わ\n　すのだから……」	●Gliese will be in front of the Village Vanguard tomorrow at 5:00 PM.
+7679	明香[410]	「なんや？　どないしてん？」	Huh? What's up?
+7680	遊太[110]	「それより、明香はどこに……？」	Where are you going, Meika?
+7681	明香[410]	「買いもんや」	Shopping.
+7682	明香[410]	「今作っとるもんの部品が足らなくなってもうてな」	I've run out of parts for the invention I'm working on.
+7683	明香[410]	「それで、これから調達に……」	So I'm off to get some.
+7684	明香[410]	「というわけで、ウチはもう行くで」	So yeah, I'll be going.
+7685	明香[410]	「早よ行かんと、店が閉まってまうさかい」	If I don't hurry, the shop will close.
+7686	遊太[110]	●「突如、宅配便で荷物が届いてから、かれこれ５分近く経つ」	●It's been about five minutes since I suddenly got a package.
+7687	遊太[110]	●「俺はコタツの上にのせたダンボール箱をじっと見つめていた」	●I was staring at the cardboard box on the table.
+7688	遊太[110]	●「伝票の送り主の欄には『Ａｋｉｎａ　Ｉｒｉｄａｔｓｕ』とあっ\n　た」	●The sender's name was Akina Iridatsu.
+7689	遊太[110]	●「姉貴が送ってきたのだ、アメリカから、航空便で……」	●My sister sent it to me. From America. Via air mail.
+7690	遊太[110]	●「なにか嫌な予感がした……」	●I had a bad feeling about this.
+7691	遊太[110]	●「あの変態の姉貴が、まともな品物を送ってきたとはとても思えな\n　い」	●My sister was a pervert, and she wouldn't send me anything normal.
+7692	遊太[110]	●「中にはきっと、イカガワシイものか、グロテスクなものか、デン\n　ジャラスなものが入っているに違いなかった」	●Whatever was inside was either perverted, grotesque, or dangerous.
+7693	遊太[110]	●「俺は箱を開けるべきか否か、しばらくのあいだ迷い続けた」	●I was uncertain for a while if I should open it at all.
+7694	遊太[110]	●「覚悟を決めるまでには、さらに５分の時間を要した」	●It took another five minutes for me to work up the courage.
+7695	遊太[110]	「よし、開けてみよう」	Okay, I'll open it.
+7696	遊太[110]	「おい、冗談だろ……？」	Y-You're kidding me.
+7697	遊太[110]	「これって……もしかして……」	Is this...
+7698	遊太[110]	●「予感は的中した」	●My bad feeling was right.
+7699	遊太[110]	●「それはイカガワシクて、グロテスクで、とらえようによっては極\n　めてデンジャラスなものだった」	●It was perverted, grotesque, and in a sense, extremely dangerous.
+7700	遊太[110]	「宮沢賢治の……コスチュームだ……」	The Kenji Miyazawa costume...
+7701	秋奈[1210]	「遊太へ」	Dear Yuta,
+7702	秋奈[1210]	「空港への見送り、ありんちょす！」	Thanks for taking me to the airport!
+7703	秋奈[1210]	「お礼ってわけでもないんだけど、これ、あげる」	This isn't exactly my way of saying thanks, but here.
+7704	秋奈[1210]	「こっちに戻ってきて、街をぶらぶらしてたら見つけたの」	I found it when I was wandering through town after I got back.
+7705	秋奈[1210]	「どう？　最高にシュールで笑えるでしょう？ｗｗｗ」	Isn't it hilariously surreal? lol
+7706	秋奈[1210]	「思わず衝動買いしちゃった♪」	I bought it on impulse the moment I saw it!
+7707	秋奈[1210]	「よかったら着てみて――秋奈」	Try putting it on if you want.—Akina.
+7708	遊太[110]	●「向こうの人の目には、ひらがなやカタカナや漢字が物珍しく映る\n　のだろうか」	●I guess Japanese letters and kanji seem kind of cool and rare to people \nin America.
+7709	遊太[110]	●「たまに外国人の体に彫られた奇妙な日本語のタトゥをネットで見\n　かけることがある」	●I've seen foreigners with weird tattoos in Japanese on their bodies online.
+7710	遊太[110]	●「『トマト』とか『デブ専』とか『最愛姉』とか……」	●“Tomato,” “For Fat People Only,” “Most Beloved Big Sister”...
+7711	遊太[110]	●「これも似たような趣旨のものなのかもしれない」	●Maybe this is something similar.
+7712	遊太[110]	●「とにかく、そんなことよりも……」	●But more importantly...
+7713	遊太[110]	●「今、このコスチュームがここに存在するってことは……」	●If this costume is here, then that means...
+7714	遊太[110]	「やっぱり、そういうこと、なんだよな……」	It means what I think it means, doesn't it?
+7715	遊太[110]	「この俺が、宮沢、賢治に……」	I've gotta become Kenji Miyazawa.
+7716	遊太[110]	●「さっそく着てみた」	●I put it on.
+7717	遊太[110]	●「すぐに脱ぎ捨てた」	●Then I took it off immediately.
+7718	遊太[110]	「やってられるか！」	Hell no!
+7719	遊太[110]	「こんなダサい格好して戦えるわけねえだろ！」	I can't fight in this ridiculous thing!
+7720	遊太[110]	●「それを叩きつけたときの風圧で、さっきの手紙がひらりと舞った」	●The wind that blew up when I threw it down tossed the letter into the air.
+7721	遊太[110]	●「そのときになって、ようやく気づいた」	●And that was when I realized for the first time...
+7722	遊太[110]	●「便箋は２枚あったのだ」	●...that there were two pieces of paper in the letter.
+7723	遊太[110]	●「もう１枚のほうに目を向けてみる」	●I looked at the other one.
+7724	遊太[110]	●「そこには見覚えのある挿し絵とともに、こんな文章が記されてい\n　た」	●There was a picture I recognized, along with these words.
+7725	秋奈[1210]	「飛行機の中でひまだったから、じっちゃんの絵を描いてみたよー」	I was bored on the plane so I drew a picture of Grandpa.
+7726	秋奈[1210]	「なかなか似てるでしょ？」	Looks just like him, right?
+7727	秋奈[1210]	「もう何度も何度も描いてるから、いつのまにか上達しちゃった」	I've drawn him so many times, I've gotten pretty good.
+7728	秋奈[1210]	「これを描き始めたキッカケは明香にあるの」	I started drawing these because of Meika.
+7729	秋奈[1210]	「あるとき明香から『秋奈のおじいってどんな人やったん？』って\n　聞かれたんだけど、上手く言葉にすることができなくて……」	One day she asked me, “What did your grandpa look like?” and I couldn't \nreally describe him.
+7730	秋奈[1210]	「だったら絵で伝えてみよう！」	So I decided to show her with a picture!
+7731	秋奈[1210]	「そう思って、その日の夜にじっちゃんの絵を描き上げて、明香に\n　ＦＡＸで送ったの」	And late that night, I drew a picture of Grandpa and sent it to her by fax.
+7732	秋奈[1210]	「残念ながら、明香からはなんの反応もなかったけどね……」	Unfortunately, she never responded.
+7733	秋奈[1210]	「ほんと、冷たいよねー、明香ってさ」	Meika can be so rude sometimes.
+7734	秋奈[1210]	「そんなわけで、この絵も遊太にプレゼントしま～す」	So yeah, this picture is for you.
+7735	秋奈[1210]	「大事にしてね」	Take good care of it.
+7736	遊太[110]	●「俺の姉は変態なだけでなく、頭もちょっとイカれている」	●My sister wasn't just a pervert, she was a little nuts.
+7737	遊太[110]	●「この絵をじっちゃんに似ていると言ってはばからない、そのズレ\n　た感性についても異常だったし」	●For one thing, you'd have to be nuts to think this picture looked anything \nlike Grandpa.
+7738	遊太[110]	●「本来であれば『祖父』と漢字で表記すべきところを、あえてカタ\n　カナにしたりするところもエキセントリックだった」	●She hadn't even written down anything that would tell you what it was.
+7739	遊太[110]	●「そのせいで、明香と成木野は『｛＝；イコール｝ソフ』という記述を『ニンフ』\n　と誤読してしまったわけで……」	●That's why Meika and Narugino had thought that it was a nymph...
+7740	遊太[110]	「ねえ秋奈さん、じっちゃんは……？」	Hey, Akina, where's Grandpa?
+7741	秋奈[1210]	「｛遊；ゆう｝たんがここに来てから、かれこれ１年……」	Yutan, you've been here for about a year...
+7742	秋奈[1210]	「そろそろ『お姉ちゃん』って呼んでくれてもいいんじゃない？」	Don't you think it's about time you started calling me sis?
+7743	遊太[110]	「嫌だよ」	No.
+7744	遊太[110]	「秋奈さんみたいな変態の姉、持ちたくないし」	I don't want a perverted sister like you.
+7745	秋奈[1210]	「私のどこが変態だって言うのよ！」	How am I a pervert?
+7746	遊太[110]	「どっからどう見ても変態だろ！」	Everything about you is perverted!
+7747	秋奈[1210]	「チッ……」	Tch...
+7748	遊太[110]	「それで、じっちゃんはどこに……？」	So, where's Grandpa?
+7749	秋奈[1210]	「山へ芝刈りに行ったわ」	He went to the mountain to cut firewood.
+7750	遊太[110]	「昔話かよ……」	Isn't that how fairy tales get started?
+7751	秋奈[1210]	「ばっちゃんは川へ洗濯に……」	Grandma went down to the river to do the washing...
+7752	遊太[110]	「もう何年も前に事故で死んだって言ってたじゃないか」	You said she died years ago in and an accident.
+7753	遊太[110]	「そのときにお父さんやお母さんも――」	Along with your mom and dad...
+7754	遊太[110]	「ごめん……」	I'm sorry.
+7755	秋奈[1210]	「ガキのくせに、気なんか使ったりしなくていいのよ」	You're just a kid. Don't try and worry about how I feel.
+7756	遊太[110]	「ほんとに……？」	Really?
+7757	秋奈[1210]	「うん」	Yeah.
+7758	遊太[110]	「それじゃあ言わせてもらうけど、いい加減、服、着てくれないか\n　な……？」	Okay, then I'll say it. Why not put on some clothes?
+7759	遊太[110]	「裸のままでうろうろするの、やめてほしいんだ」	I wish you'd stop wandering around naked.
+7760	秋奈[1210]	「私はナチュラリストなの！」	I'm a naturalist!
+7761	秋奈[1210]	「虚飾に満ちた暮らしなんて、もううんざりなのよ！」	I'm tired of living a life obsessed with vanity!
+7762	遊太[110]	「とても１５歳とは思えないセリフだね」	That doesn't sound like something a fifteen-year- old would say.
+7763	秋奈[1210]	「東京にはもう、帰れないわ……」	I can't go back to Tokyo.
+7764	遊太[110]	「誰も帰れなんて言ってないけど……」	Nobody told you to, though.
+7765	秋奈[1210]	「だいたい、なんであんたの前で服なんか着なきゃいけないわけ？」	Why would I have to wear clothes in front of you, anyway?
+7766	秋奈[1210]	「女同士なんだから、別にかまわないでしょ？」	We're both girls. Who cares?
+7767	遊太[110]	「俺は――女じゃない！」	I'm... I'm not a girl!
+7768	秋奈[1210]	「でもついてるもんついてないじゃない」	But you don't have the right parts to be a boy.
+7769	遊太[110]	「だからぁ――！」	I told you...
+7770	秋奈[1210]	「『気がついたらいつのまにか、俺の体はちよ子のものになってた\n　んだぁー！』」	“I woke up, and I was in Chiyoko's body!”
+7771	秋奈[1210]	「って、またいつものやつ、言うつもり？」	That again? 
+7772	遊太[110]	「だって本当のことなんだからしょうがないだろ？」	It's true, though! What do you want me to do?
+7773	秋奈[1210]	「まあ、動物の世界ではよくあることだけどね」	Well, it's not that uncommon in the animal kingdom...
+7774	秋奈[1210]	「オスがメスになっちゃう現象」	...for males to turn into females.
+7775	秋奈[1210]	「クマノミとか、ボルバキアに寄生された昆虫とか……」	Yellowtail clownfish, for instance, or bugs infected with a wolbachia \nparasite.
+7776	遊太[110]	「いいから服着ろよ」	Just put some clothes on.
+7777	秋奈[1210]	「着ない」	No.
+7778	遊太[110]	「着ろ」	Do it.
+7779	秋奈[1210]	「だったら私のこと『お姉ちゃん』って呼んでくれる？」	Then will you call me “Sis”?
+7780	遊太[110]	「嫌だ」	No.
+7781	秋奈[1210]	「じゃあ、このままね、残念だけど……」	Then I guess I'll just have to stay like this.
+7782	秋奈[1210]	「さぁてと、なわ跳びの練習でもしよっかなぁ～」	Maybe I'll practice jump-rope!
+7783	遊太[110]	「お、お姉ちゃん！」	S-Sis!
+7784	秋奈[1210]	「わぁ！　遊たん！」	Yay! Yutan!
+7785	遊太[110]	●「俺の本当の名前は『｛伊里達遊；いりだつ・ゆう｝』という」	●My legal name is Yu Iridatsu, a girl's name.
+7786	遊太[110]	●「事件のほとぼりが冷めた頃、じっちゃんが役場に掛け合って、そ\n　の名前で戸籍を登録したのだ」	●When things calmed down, Grandpa went to city hall and got me registered \nunder that name.
+7787	遊太[110]	●「田舎の役場なんていい加減なものだ」	●City halls in the countryside are pretty lax places.
+7788	遊太[110]	●「松茸を百本持って申請に行ったら、あっさりと受理してもらうこ\n　とができたらしい」	●He took them a hundred matsutake mushrooms along with the paperwork, \nand they accepted it almost immediately.
+7789	遊太[110]	●「ただ、その前からすでに、俺は家の中では『｛遊；ゆう｝』と呼ばれていた」	●But they'd already started calling me “Yu” at home.
+7790	遊太[110]	●「その名前に、姉がふざけて『たん』をつけ、それがいつしか『遊\n　太』に……」	●As a joke, my sister started calling me Yutan, which turned into Yuta.
+7791	遊太[110]	●「俺の言動は完全に男子のものだったから、そっちのほうがしっく\n　りきたのだろう」	●Yuta is a boy’s name, and since I acted and spoke like a boy, I probably \nfelt like it fit better.
+7792	遊太[110]	「それにしても、やってくれるぜ、姉貴のやつ……」	Anyway, damn that sister of mine.
+7793	遊太[110]	●「これでまた、悩みの種がひとつ増えたことになる」	●Now I've got another thing to worry about.
+7794	遊太[110]	●「このミヤケンのコスを着るか着ないかで、人類の未来が決まって\n　しまうかもしれないからだ」	●The whole future of mankind might change depending on whether or not \nI wear this stupid Miyaken outfit.
+7795	遊太[110]	「くそっ……！」	Damn it!
+7796	遊太[110]	「俺は絶対に着ないからな、こんなコスチューム！」	No way am I wearing this stupid costume!
+7797	ムヒ[910]	「ふぎゃぎゃぎゃぎゃぎゃぎゃぎゃぎゃぎゃぎゃ！」	Hgyahgyahgyahgyahgyahgyahgyah!
+7798	遊太[110]	●「部屋に戻って来ると、起ち上げたままになっていたＰＣにメール\n　が届いていた」	●When I got back to my room, there was a message on my computer.
+7799	遊太[110]	●「姉からのメールだった」	●It was from my sister.

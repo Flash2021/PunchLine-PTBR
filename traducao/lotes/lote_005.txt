@@ -1,0 +1,200 @@
+1000	明香[410]	「霊媒師辞めるとまで言うてたさかい、よっぽどひどい目に｛遭；お｝うた\n　んやろ」	She was saying she was going to quit being a medium, so whatever \nhappened must have been really bad.
+1001	明香[410]	「せやけど、辞めてどないすんねんって話や」	But that doesn't mean she should give up, if you ask me.
+1002	明香[410]	「すぐに仕事が見つかるわけやなし、辞められたら困るのはこっち\n　やで」	It takes time to find a job, and if she gives up, it'll cause problems for me.
+1003	明香[410]	「家賃、｛払；はろ｝うてもらわなあかんのやからな」	I need her to pay that rent.
+1004	明香[410]	「なんとか自信を取り戻してやらな……」	If only there was some way to help her get her confidence back.
+1005	明香[410]	「そう思うて今、あの本を探しとんのや」	And that's why I'm looking for that book.
+1006	明香[410]	「『こうれいじゅつ入門』」	It’s called Cheeromancy for Dummies.
+1007	明香[410]	「あの本を使えば、きっと自信を取り戻してくれるはず……」	If I can use that book, I know she'll start feeling confident again.
+1008	明香[410]	「せやのに、いくら探しても見つからへんねん」	But I just can't find it.
+1009	明香[410]	「ほんま、どこ行ったんやろ、あの本……」	Where did that book go?
+1010	ラブラ[510]	「あれ？　変ねえ……」	Huh? That's weird.
+1011	ラブラ[510]	「この箱に入れておいた魔除けの護符、なくなってる……」	The talismans I had in this box are all gone.
+1012	ラブラ[510]	「なんで……？」	Why?
+1013	ラブラ[510]	「ま、いっか……」	Well, it doesn't matter.
+1014	ラブラ[510]	「どうせ霊媒師、辞めちゃうんだし……」	I'm quitting my job as a medium anyway.
+1015	ラブラ[510]	「これ以上続けていく自信ないもの……」	I just don't feel like I can keep it up.
+1016	ラブラ[510]	「はぁ……憂鬱だわ……」	Sigh... This is so depressing.
+1017	遊太[110]	●「チラ之助の部屋だ」	●This is Chiranosuke's room.
+1018	遊太[110]	●「いや、正確に言うと、ただの空き部屋なのだが……」	●I mean, more precisely, it's just an empty room.
+1019	遊太[110]	●「あいつに会える確率が高いという意味で、当面はひとまず『チラ\n　之助の部屋』と呼ぶことにしておこう」	●But since I can usually find him when I come in here, I've decided to call it \nChiranosuke's room.
+1020	遊太[110]	●「今は誰もいない」	●Nobody's here now.
+1021	遊太[110]	●「室内はひっそりと静まり返っている」	●The room is silent.
+1022	遊太[110]	「成木野は……留守か」	Narugino... Isn't here, huh?
+1023	遊太[110]	「テレビが点けっぱなしじゃないか……」	She left the TV on.
+1024	報道アナ[4210]	「続けて、昨日の夜、新宿区で発生した映画館の立て｛篭；こ｝もり事件に\n　ついてです」	And now an update on the movie theater hostage-taking that took place in \nShinjuku last night.
+1025	報道アナ[4210]	「こちらもバスジャック事件同様」	Just like the bus hijacking,
+1026	報道アナ[4210]	「ストレンジジュースの活躍により、人質となっていた観客は全員\n　無事に保護されました」	with the help of Strange Juice, all the hostages were successfully rescued.
+1027	報道アナ[4210]	「犯行グループのメンバーも、その場で現行犯逮捕され、現在警察\n　で取り調べが行われています」	The members of the armed group were arrested at the scene and are being \ninterrogated by the police.
+1028	報道アナ[4210]	「事件後、ストレンジジュースは報道陣の前に姿を現わし、インタ\n　ビューに応じました」	Afterward, Strange Juice appeared in front of the reporters and gave \nan interview.
+1029	記者Ａ[2510]	「本日２度目のお手柄となりますが、なにかご感想は？」	This is the second time today that you've saved the day. How does it feel?
+1030	ストレンジジュース[220]	「感想？　そんなものは特にない」	How does it feel? Hmm, it's nothing special.
+1031	記者Ｂ[2610]	「いずれもＱ－ｍａｙ会の犯行とのことですが……」	The Qmay Group is supposed to be responsible for both of these crimes.
+1032	ストレンジジュース[220]	「そのようだな」	That's what it looks like, yeah.
+1033	記者Ｃ[2710]	「声明の内容はご存知ですか？」	Do you know what they said in their message?
+1034	ストレンジジュース[220]	「いや、興味がない」	No, I'm not interested.
+1035	ストレンジジュース[220]	「私はただ、助けを求めている者がいれば、そこへ｛赴；おもむ｝くだけだ」	When people need help, I go to them. That's all.
+1036	記者Ａ[2510]	「いろいろと正体について取り沙汰されていますが……」	A lot of people are wondering about your true identity.
+1037	ストレンジジュース[220]	「その件についてはノーコメントでお願いしたい」	I'll have to go with, “No comment,” there.
+1038	記者Ｄ[2810]	「警察を無視した行動について、一部批判の声もあります」	Some people are criticizing you for not working with the police.
+1039	ストレンジジュース[220]	「ふんっ、知ったことか」	Hmph. I don't care.
+1040	ストレンジジュース[220]	「さて、そろそろいいかな？」	Now, is that all?
+1041	記者Ｂ[2610]	「すみません、最後にひと言！」	I'm sorry, one last thing!
+1042	記者Ｂ[2610]	「テレビを見ている人たちに、なにかメッセージがあれば……」	Do you have some message for the people watching at home?
+1043	ストレンジジュース[220]	「この世に悪のある限り、我が｛誅伐；ちゅうばつ｝の儀は終わらない」	As long as there is evil in this world, my ceremony of punishment will \nnever end.
+1044	ストレンジジュース[220]	「私に会いたくば悪を｛為；な｝せ」	If you want to meet me, just do evil.
+1045	ストレンジジュース[220]	「私は必ずそこに現われ、正義の｛鉄槌；てっつい｝を下すだろう」	I will appear and bring down the hammer of justice upon you.
+1046	遊太[110]	「うーん……それにしても信じがたいな……」	Hmm... It's hard to believe, though...
+1047	遊太[110]	「あのストレンジジュースの正体が、成木野だったとは……」	...that Strange Juice is actually Narugino.
+1048	遊太[110]	「やっぱりダメだ、信じられない……」	It's no good. I just can't believe it.
+1049	遊太[110]	「なにかの間違いなんじゃないのか……？」	It has to be some kind of mistake, right?
+1050	遊太[110]	●「俺はこの古来館に引っ越す前から成木野のことを知っていた」	●I knew Narugino before I moved to Korai House.
+1051	遊太[110]	●「初めて見かけたのはテレビ――」	●The first time I saw her was on TV.
+1052	遊太[110]	●「シーズメイのメンバーとして出ていたのを、俺は画面を通して見\n　たのだった」	●I saw her when she was on as part of She's May.
+1053	遊太[110]	●「そのときの衝撃は今でも忘れない」	●I can still remember the shock I felt.
+1054	遊太[110]	●「体中に電流が走り、俺はしばし我を忘れた」	●A bolt of lightning went through me, and for a while, I couldn't move.
+1055	遊太[110]	●「それからしばらくして、俺はこの古来館へと越して来ることにな\n　り……」	●I moved to Korai House not long after that.
+1056	遊太[110]	「あの成木野が……」	And Narugino is...
+1057	愛[310]	「うぉーっ、リスキルとかまじありえねー！」	A spawn camper?! You're kidding me!
+1058	愛[310]	「ふざけんなよ、くそっ！」	God damn it!
+1059	遊太[110]	●「｛愛；いと｝はオンラインゲームをしているようだ」	●Looks like Ito is playing an online game.
+1060	遊太[110]	●「ゲームの名前は『ニュークランド』」	●The name of the game is Nuke Land.
+1061	遊太[110]	●「ロボット対戦型のＦＰＳで、｛愛；いと｝はその上級者だった」	●It's an FPS where you fight with robots. Ito is a high-level player in it.
+1062	遊太[110]	●「それ以外のことは、なにも教えてくれなかった」	●She wouldn't tell me anything besides that.
+1063	愛[310]	「ふんっ、ＫＰＭがたったの２．２だと……？」	Hmph. A KPM of just 2.2?
+1064	愛[310]	「雑魚め……」	N00b.
+1065	遊太[110]	●「｛愛；いと｝の担任の教師だろうか、彼女の部屋の前でドア越しに声をかけ\n　る男性の姿を、たびたび見かけたことがある」	●Sometimes I would see a man outside her door, calling to her. I think \nhe might have been her teacher at school.
+1066	遊太[110]	●「おそらく｛愛；いと｝のことを気にかけてやって来ているのだろうが、彼女\n　がそれに応じたことはいまだかつて一度もない」	●He was probably here because he was worried about Ito, but I never saw \nher answer him. Not even once.
+1067	遊太[110]	●「彼女がドアを開くときと言えば、アマドンからの宅配が届くとき\n　ぐらいのものだ」	●The only time she ever opened her door was when she got a package from \nAmadon.
+1068	愛[310]	「左舷！　弾幕薄いよ、なにやってんのぉ！」	Port side! We need more firepower! What are you doing?
+1069	愛[310]	「アパム！　弾！　弾持って来い、アパァ――ム！」	Upham! Bullets! Bring me bullets! Upham!
+1070	遊太[110]	●「とにかく｛愛；いと｝の精神がかなりこじれているのは確かだと思う」	●Anyway, I think it's clear that Ito is, mentally, pretty screwed-up.
+1071	遊太[110]	「チッ……今日も結界は健在か……」	Tch... The barrier is still up, huh?
+1072	遊太[110]	「中には入れそうもないな……」	I don't think I can get inside.
+1073	遊太[110]	「バスジャックの首謀者にボディジャックされた挙句、ルームジャ\n　ックまでされるとは……」	Not only did the guy behind the bus hijacking also hijack my body, but \nhe hijacked my room, too.
+1074	遊太[110]	「寺岡龍都はよっぽど他人のものを乗っ取るのが好きらしい」	Ryuto Teraoka must really like hijacking people's stuff.
+1075	遊太[110]	「くそっ、｛絶対；ぜってー｝追い出してやるからな……！」	Damn it! I'm getting you out of there, I swear it!
+1076	遊太[110]	「ぎゃぁぁぁ――――っ！！！」	Gyaaahh!
+1077	遊太[110]	「またかよ……」	Again?
+1078	チラ之助[810]	「様子を見に来てやったのら」	I came to see how you were doing.
+1079	遊太[110]	「だったらずっとそばにいてくれりゃあいいのに……」	Then you should stay with me all the time.
+1080	チラ之助[810]	「あ、なにそれ？　告ってんの？」	What's that? Are you asking me to be your boyfriend?
+1081	遊太[110]	「告ってねえし！」	I am not!
+1082	チラ之助[810]	「で、ナンダーラガンダーラの手がかりは？」	So, any clues to the Nandara Gandara, then?
+1083	遊太[110]	「いや、特になにも……」	No, not really.
+1084	遊太[110]	「ただ明香が『交霊術入門』って本を探してるみたいだったけど…\n　…」	But Meika's looking for some book about... necromancy, I think? 
+1085	遊太[110]	「ただ明香が『交霊術入門』って本を、今探してるみたいだけど…\n　…」	But right now, Meika's looking for some book about... necromancy, I think? 
+1086	遊太[110]	「……へ？」	Huh?
+1087	チラ之助[810]	「ナンダーラガンダーラが見つからないなら、その本を使って見つ\n　け出せばいいのら」	If you can't find the Nandara Gandara, then use that book to find it.
+1088	遊太[110]	「どういうことだ……？」	What do you mean?
+1089	チラ之助[810]	「ったく、とろい奴らなぁ」	Man, you're so slow.
+1090	チラ之助[810]	「水に浸した湿布なみにとぅるとぅるらな」	You're as slow as a sloth swimming through molasses.
+1091	遊太[110]	「そうか、そういうことか！」	I see. So that's it!
+1092	遊太[110]	「交霊術入門には、文字通り、霊と交信する方法が記されているは\n　ず」	A book about necromancy will cover ways to talk to spirits.
+1093	遊太[110]	「だからそれを使えば、誰かとコミュニケーションを取ることが…\n　…」	So I could use it to communicate with people.
+1094	チラ之助[810]	「ふむ、そしたらいろいろできるら？」	That would be pretty handy, wouldn't it?
+1095	チラ之助[810]	「ナンダーラガンダーラのありかを聞き出したり、もし知らなかっ\n　たら『代わりに探してくれ～』って頼んだりさ」	You could ask them where the Nandara Gandara is, and if they don't know, \nyou could ask them to find it for you.
+1096	遊太[110]	「あとは寺岡に憑依された俺の体を、結界の外へと｛誘；おび｝き出すことも\n　できるかもな」	Or I could use it to lure Teraoka outside the barrier and get my body back!
+1097	チラ之助[810]	「えーと、確かその本は、明香が探してるんらったね？」	Um... Meika's looking for that book, right?
+1098	遊太[110]	「ああ」	Yes.
+1099	チラ之助[810]	「それじゃあとりあえず、明香の部屋――２０１号室に移動するの\n　ら」	Then let's start by going to Meika's room, Room 201.
+1100	明香[410]	「ない……やっぱりどこにもないわ……」	I can't find it. It's not here.
+1101	明香[410]	「困ったなぁ……」	What do I do?
+1102	明香[410]	「あの本さえあれば、ラブラに自信を取り戻させることができると\n　思うんやけど……」	I'm sure that if I can find that book, I can help Rabura get back her \nself-confidence.
+1103	チラ之助[810]	「ねえ遊たん、ちょっといい？」	Hey, Yutan. Got a second?
+1104	遊太[110]	「ん？」	Hmm?
+1105	チラ之助[810]	「もしかして、探してるのって、この本らったりしない？」	Is this the book she's looking for?
+1106	遊太[110]	「『よい子のためのこうれいじゅつ入門』……」	It’s called A Good Kid's Introduction to Cheeromancy.
+1107	遊太[110]	「そうだ！　たぶんこの本だ！」	That's it! It's probably this book!
+1108	遊太[110]	「だけどツッコミどころが２箇所もあるぞ！」	But there's two things I'm not sure about!
+1109	遊太[110]	「その１――『よい子のための』ってなんだ？」	Is cheeromancy, like... some different kind of necromancy?
+1110	遊太[110]	「その２――なんで電子レンジの中に？」	And secondly, what's it doing in the microwave?
+1111	チラ之助[810]	「さあ～、おいらに聞かれても……」	I couldn't say.
+1112	チラ之助[810]	「とにかく、この本を明香に見つけさせるのら」	Anyway, help Meika find this book.
+1113	チラ之助[810]	「今のキサマの霊力レベルでは、レンジの扉は重すぎて開くことは\n　できない」	With your current spirit power level, the door to the microwave is too heavy \nto open.
+1114	チラ之助[810]	「それに、そもそもおいらたちが本を手に入れても意味はないのら」	And it's not something that will do us any good, anyway.
+1115	チラ之助[810]	「住人の誰かに本を読ませて、交霊術を実践してもらわないと……」	We need one of the people who live here to read the book and perform \nthe rituals inside.
+1116	遊太[110]	「でも、どうやって見つけさせればいい？」	But how do I help them find it?
+1117	チラ之助[810]	「そんなの簡単なことら」	It's easy.
+1118	チラ之助[810]	「レンジのほうへと注意を向けさせればいいのら」	Just get them to look at the microwave.
+1119	遊太[110]	「ああ、なるほど！　レンジをチンすればいいのか！」	Oh, I see! I just have to turn on the microwave?
+1120	遊太[110]	「そうすれば明香は気になって、きっとレンジの中をのぞき込むは\n　ず！」	That will get Meika curious, and she'll look inside it!
+1121	チラ之助[810]	「明香の部屋のレンジをチンするのら！」	Turn on the microwave in Meika's room!
+1122	遊太[110]	「うーっ、くぅーっ……」	Gaaahh....
+1123	遊太[110]	「ダメだ……」	It's no good.
+1124	チラ之助[810]	「なにしてるのら？」	What are you doing?
+1125	遊太[110]	「レンジのタイマーのところがまわらないんだよ」	I can't get the timer on the microwave to turn.
+1126	遊太[110]	「手がすり抜けちゃって……」	My hands go straight through it.
+1127	チラ之助[810]	「それは霊力レベルが足りないからなのら」	That's because your spirit power level is too low.
+1128	遊太[110]	「じゃあ、またぶっ魂を集めなきゃいけないっていうのか？」	Then I need to get more Soul Fragments again?
+1129	チラ之助[810]	「そうなるね」	Yup.
+1130	遊太[110]	「チッ、面倒だな……」	Tch... What a pain.
+1131	チラ之助[810]	「あ、何度も言うようだけど、くれぐれも興奮しないようにね？」	Oh, I'll say it again. Make sure you don't get excited.
+1132	チラ之助[810]	「キサマが２度続けておパンツ様を見ると、７０億の人間が死んじ\n　ゃうんらから」	If you see panties twice in a row, seven billion people will die.
+1133	チラ之助[810]	「『霊力レベル』がアップして『２』になったのら！」	Your spirit power level went up! It is now level 2!
+1134	チラ之助[810]	「称号のランクも１段階上がって『中級霊術師』に！」	Your title went up a rank, too! It is now “Intermediate Spirit Power User”!
+1135	遊太[110]	「それじゃあさっそくレンジのタイマーをまわしてみよう！」	I'll try and turn that microwave timer now!
+1136	遊太[110]	「あ！？　なんだ！？」	Huh?! What?!
+1137	チラ之助[810]	「電気が止まったみたいなのら」	Looks like the power turned off.
+1138	明香[410]	「なんや、停電かいな」	Huh, the power's off?
+1139	明香[410]	「外のほうは明かりが点いとるな」	The lights are on outside, right?
+1140	明香[410]	「電気が止まったんは、この古来館だけってことか」	I guess that means it's only off inside Korai House.
+1141	明香[410]	「でも、なんでやろ？」	But why?
+1142	明香[410]	「ラブラか｛愛；いと｝が大量に電気を｛使；つこ｝うたんかな？」	Did Rabura or Ito use a bunch of power?
+1143	明香[410]	「いや、せやけど、この古来館に設定してある電流の許容量は相当\n　なもんやで」	No, Korai House is built to handle some pretty high voltages.
+1144	明香[410]	「ちょっとやそっとのことでは、ブレーカーは落ちひんようになっ\n　とる」	It shouldn't be that easy to trip the breaker...
+1145	明香[410]	「あのキッチンに置いてあるウチの発明品――『電子レンジ型火の\n　玉メイカー』でも使わん限り……」	...unless you used my invention in the kitchen, the Microwave \nFireball-Maker.
+1146	明香[410]	「ま、ええか」	Well, whatever.
+1147	明香[410]	「とにかくブレーカーを見に行ったろ」	I'll go look at the breaker, I guess.
+1148	明香[410]	「配電盤は１０１号室――成木野の部屋の地下にあるんや」	The box is under Room 101, Narugino's room.
+1149	明香[410]	「って、さっきからウチは、なにをブツブツとひとりごと言うとん\n　のやろ」	Wait, why am I mumbling all this to myself?
+1150	明香[410]	「どっか調子でも悪いんかなぁ……」	Is there something wrong with me, maybe?
+1151	遊太[110]	「俺がさっき起動させたのは電子レンジじゃなくて……」	Looks like what I just turned on wasn't a microwave.
+1152	チラ之助[810]	「『電子レンジ型火の玉メイカー』だったみたいらね」	It was the Microwave Fireball-Maker, yeah.
+1153	遊太[110]	「マズい……それはマズいぞ……！」	That's bad. That's very bad!
+1154	遊太[110]	「このままだと電気が復旧したときに『交霊術入門』の本が燃えち\n　ゃうかもしれないじゃないか！」	If the power comes back on, it might burn up the Introduction to \nCheeromancy book!
+1155	遊太[110]	「くっ！　タイマーが戻らない！」	Gah! I can't get the timer to turn!
+1156	遊太[110]	「逆向きにはまわせないようになってるみたいだ！」	It looks like it's set up to not turn backwards!
+1157	遊太[110]	「扉も重すぎて開かないし、コンセントのプラグも固くて抜けな\n　い！」	And the door's too heavy to move, and I can't unplug it, either!
+1158	チラ之助[810]	「ふむ、それは困ったのら」	Hmm, well, that's a problem.
+1159	遊太[110]	「いや、待てよ」	No, wait.
+1160	遊太[110]	「さっきこいつを動かしたらブレーカーが落ちた」	The breaker tripped when I turned this on, right?
+1161	遊太[110]	「ってことは、またブレーカーを上げても、やっぱりすぐに電気は\n　止まるんじゃないのか？」	Which means that even if she resets it, it'll stop again, right?
+1162	チラ之助[810]	「うーん、どうだろう？　それはないんじゃないかな？」	Hmm, I don't know. Probably not?
+1163	チラ之助[810]	「今のこの停電で、古来館に存在するすべての電化製品の電源が落\n　ちたかららよ」	The power outage we just had shut off all the appliances inside Korai \nHouse.
+1164	チラ之助[810]	「たとえばエアコンとかさ、たくさん電気を使うやつの電源が……」	The air conditioner, for instance, or other appliances that use a lot of \nelectricity.
+1165	遊太[110]	「だったらヤバいじゃないか！」	That's really bad, then!
+1166	遊太[110]	「本が燃えちゃって、交霊ができなくなる！」	The book will burn up, and they won't be able to communicate with me!
+1167	チラ之助[810]	「交霊……したいのら？」	Do you want to talk to them?
+1168	遊太[110]	「したいに決まってんだろ！」	Of course I do!
+1169	チラ之助[810]	「じゃあ、みんなを上手く誘導して、本が燃えないようにするしか\n　ないね」	Then you'll have to guide everyone to make sure the book doesn't burn up.
+1170	チラ之助[810]	「『火の玉メイカー』の中に本が入ってるって気づけば、きっとそ\n　の人がなんとかしてくれると思うのら」	If someone realizes that the book is inside the Fireball-Maker, they'll \ntake care of it.
+1171	遊太[110]	「つまり明香がブレーカーを上げる前に、どうにかしてラブラか｛愛；いと｝\n　をこのキッチンまで連れて来ればいいってことか」	In other words, I need to get Rabura or Ito into the kitchen before Meika \nresets the breaker?
+1172	チラ之助[810]	「まあ、そういうわけらから、せいぜいがんばってよ」	That's your job, I guess. Good luck with that.
+1173	遊太[110]	「くそっ……なんで助けてくれないんだ、あいつは……」	Damn it. Why won't he help me?
+1174	明香[410]	「うわ～、やっぱ『ボラえもん』の６巻は名作やわ～」	Wow, volume six of Boraemon is such a masterpiece!
+1175	明香[410]	「テーブルの上に置いてあったさかい、つい手に取ってもうてんけど」	It was sitting on the table, so I picked it up and read it,
+1176	明香[410]	「読み出したら面白すぎて、止まらんくなってもうたわ～」	and it was so good I couldn't stop.
+1177	明香[410]	「いや～、ほんま最高やで……『ボラえもん』の６巻」	Man, volume six of Boraemon really is the best.
+1178	遊太[110]	「確か、ブレーカーはこの部屋の地下にあるって言ってたな」	She said the circuit breaker was underneath this room, right?
+1179	遊太[110]	「この様子だと、しばらく時間は稼げそうだけど……」	From the look of it, I've got some time.
+1180	明香[410]	「あかん……目から変な汁が｛溢；あふ｝れて来そうやわ……」	Oh no... There's this weird fluid coming out of my eyes.
+1181	明香[410]	「これはあかん……あかんで……ううっ……」	This is no good. No good... Sob...
+1182	遊太[110]	「それにしても、この暗闇の中、よくマンガなんて読めるな」	It's kind of weird that she can read a book in all this darkness.
+1183	遊太[110]	「とにかくこの時間を有効に使って、なんとかしないと……」	I need to make good use of this time.
+1184	愛[310]	「うわー、うわー、最悪だー！」	This sucks!
+1185	愛[310]	「突然、停電とかありえねー！」	The power can't just go off like that!
+1186	愛[310]	「せっかく５０キル０デス達成しかけてたのにぃぃぃ―――っ！」	I almost had a 50 kill/0 death game, too!
+1187	愛[310]	「ばかぁぁぁ―――っ！」	You dummy!
+1188	ラブラ[510]	「まあ停電なんて、そのうち直るでしょ……」	Well, I'm sure the power will come back on eventually.
+1189	ラブラ[510]	「それよりもバナナよ……」	These bananas are much more important.
+1190	ラブラ[510]	「私の心を癒してくれるのはバナナしかないわ……」	The only thing that can heal my wounded heart is these bananas.
+1191	遊太[110]	「これで上手くいってくれるといいんだけど……」	I hope this works.
+1192	遊太[110]	「頼む、気づいてくれ、｛愛；いと｝！」	Please notice, Ito!
+1193	愛[310]	「あ、電気、戻ったんだ……」	Oh, the power's back on.
+1194	愛[310]	「ん？　電子レンジ？」	Hmm? The microwave?
+1195	愛[310]	「明香、なにか温めてたのかな？」	Was Meika cooking something?
+1196	愛[310]	「え……？　本……？」	Huh? A book?
+1197	愛[310]	「きゃっ！　なに！？」	Kyah! What?!
+1198	愛[310]	「大変！　止めないと！」	Oh no! I have to stop it!
+1199	愛[310]	「あれ！？　ダメだ！　タイマーのところがまわらない！」	Huh? It's not working! The timer dial isn't spinning!

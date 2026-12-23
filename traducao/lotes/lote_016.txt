@@ -1,0 +1,200 @@
+3200	チラ之助[810]	「川に流されてから３０時間以上が経過していた」	Over 30 hours had passed since it was first placed in the river.
+3201	チラ之助[810]	「そのため、男の顔はふやけてぶよぶよの状態に……」	So the man's face was swollen with water,
+3202	チラ之助[810]	「魚にも食べられちゃってたみたいで……」	and the fish seemed to have eaten some of it.
+3203	遊太[110]	「それで、警察は誤認しちゃったってわけか」	And that's why the police misidentified the man?
+3204	遊太[110]	「そのホームレスの男が寺岡だと……」	They thought the homeless guy was Teraoka.
+3205	遊太[110]	「あー、くそっ！　また振り出しに戻っちゃったじゃないか！」	Damn it! So we're back to where we started?
+3206	遊太[110]	「だったら俺の体を乗っ取ってるのは一体誰だって言うんだ！」	Then who's taken over my body?
+3207	チラ之助[810]	「確かにその件についても謎だけど、もうひとつ気になることがあ\n　るんじゃない？」	That's a mystery, of course, but there's one other question, isn't there?
+3208	遊太[110]	「というと……？」	What do you mean?
+3209	チラ之助[810]	「逃げた寺岡は、今なにをしてるのかってこと」	What's Teraoka doing right now?
+3210	遊太[110]	「もしかして、あの亀男が……！」	Is he Turtle Man?
+3211	チラ之助[810]	「可能性はないこともないね」	It's a possibility.
+3212	遊太[110]	「声はボイスチェンジャーかなにかで変えられてたしな」	Turtle Man was using a voice changer or something, after all.
+3213	遊太[110]	「だけど、だったらどうしてあいつはムヒをさらおうとなんて……」	But why would he want to attack Muhi?
+3214	チラ之助[810]	「さあ～？」	Who knows?
+3215	遊太[110]	「だからとぼけんなって！」	You know! So tell me!
+3216	遊太[110]	「あ、寝るのも禁止な！」	Aah! No going to sleep!
+3217	チラ之助[810]	「ぐっ……」	Grr...
+3218	チラ之助[810]	「とにかく――！」	Anyway!
+3219	遊太[110]	「ナンダーラガンダーラを探せって言うのか？」	You want me to find the Nandara Gandara, right?
+3220	遊太[110]	「もう十分だろう」	Enough of this.
+3221	遊太[110]	「どうせそんな書物、ありはしないんだ」	The thing doesn't even exist, anyway.
+3222	遊太[110]	「すべておまえのでっち上げ」	You're making this all up.
+3223	遊太[110]	「ナンダーラガンダーラはただの口実にすぎない」	The Nandara Gandara is just an excuse.
+3224	遊太[110]	「その口実を使って、おまえはなにか別のことを、この俺にさせよ\n　うと……」	You're using it to get me to do something entirely different.
+3225	チラ之助[810]	「遊たん、ひとつだけ言っておきたいことがあるのら」	Yutan, there's something I want you to know.
+3226	チラ之助[810]	「ナンダーラガンダーラはおいらのでっち上げなんかじゃない」	The Nandara Gandara isn't something I came up with.
+3227	チラ之助[810]	「絶対に、確実に、この館のどこかに存在する」	It exists, with absolute certainty, somewhere in this building.
+3228	チラ之助[810]	「それだけは信じてほしいのら」	That, at least, I want you to believe.
+3229	遊太[110]	「って言われてもねぇ……」	I don't know, though.
+3230	遊太[110]	「その根拠を示してもらわないと……」	I need some kind of proof.
+3231	チラ之助[810]	「おいらが幽霊だから、じゃダメかな？」	Is the fact that I'm a ghost not good enough?
+3232	チラ之助[810]	「ほら、言ったら？」	Remember what I said?
+3233	チラ之助[810]	「幽霊や幽体には、時間に関する物理法則は適応されないって」	Ghosts and astral bodies are exempt from physical laws regarding time.
+3234	遊太[110]	「だから……何なんだ？」	So... what does that mean?
+3235	チラ之助[810]	「うーん、わからないかなぁ？」	Hmm, can't you tell?
+3236	チラ之助[810]	「しょうがない、それじゃあ言っちゃうけど……」	Fine. I'll just come out and say it.
+3237	チラ之助[810]	「実はおいら――」	I'm actually...
+3238	チラ之助[810]	「未来からやって来たのら」	from the future.
+3239	遊太[110]	「な、なんだと……？」	Wh-What?
+3240	チラ之助[810]	「だから未来からやって来たって言ってるのら」	I'm from the future, I said.
+3241	チラ之助[810]	「おいらがいろいろと知ってるのはそういうわけ」	That's why I know all this stuff.
+3242	チラ之助[810]	「と、ここで普通だったら『バカな！』とか『ありえない！』とか」	Normally, someone who heard this would say, “That's stupid!” or “That's \nimpossible!”
+3243	チラ之助[810]	「そんな反応が返ってくるところらけど、キサマにはそれができな\n　い」	But you, however, can't do that.
+3244	チラ之助[810]	「なぜならキサマも、過去に戻ったことがあるからら」	Because you've already gone back in time.
+3245	チラ之助[810]	「おいらも同じなのらよ」	And I've done the same thing.
+3246	チラ之助[810]	「おいらたちの歴史を、最高にハッピーでピースフルなものにする\n　ために、おいらは時間をさかのぼってやって来た」	I've come back in time to make our history the happiest and most peaceful \none possible.
+3247	チラ之助[810]	「そのためにはどうしてもキサマの協力が必要なのら」	And for that to happen, I need your help, no matter what.
+3248	遊太[110]	「だったらどうして知ってることを全部教えてくれない！」	Then why don't you tell me everything you know?!
+3249	チラ之助[810]	「教えたら、歴史が変わってしまうかららよ」	If I told you, history would change.
+3250	チラ之助[810]	「最高にハッピーでピースフルな歴史を構築するには、キサマは無\n　知でなければならないのら」	To make the happiest, most peaceful future a reality, you need to remain \nignorant.
+3251	遊太[110]	「そんなこと、納得できるわけねえだろ！」	I can't just accept that!
+3252	チラ之助[810]	「キサマが納得しようと納豆食おうと、おいらのスタンスは変わら\n　ない」	Whether you accept it or not, my stance on this isn't going to change.
+3253	チラ之助[810]	「おいらはこれからも、適切なタイミングで、適切な情報を提示\n　し、適切な方向へとキサマを導いていく」	I'm going to continue to reveal the appropriate information at \nthe appropriate time, to lead you in the appropriate direction.
+3254	チラ之助[810]	「おいらがすることはただ……それだけら」	That's the one job that I have.
+3255	チラ之助[810]	「明香できちゃった事件」	Meika's Expecting
+3256	明香[410]	「これでよし、と」	That does it.
+3257	みかたん[210]	「Ｃパーツ、設置完了したんだ？」	Part C is in place?
+3258	明香[410]	「まあ、いちおうな」	Yeah, for now.
+3259	明香[410]	「で、成木野はなにしに来たんや？」	So, what did you come here for, Narugino?
+3260	みかたん[210]	「えーと、捜査の｛進捗；しんちょく｝状況はどうかなぁと思って」	Um, I was wondering how the investigation was going.
+3261	明香[410]	「完全に人任せやないかい」	You're just making me do all the work, aren't you?
+3262	みかたん[210]	「そんなことないよ」	That's not true.
+3263	みかたん[210]	「こう見えても私だって、いろいろと調べてるんだから」	It may not look like it, but I've been doing a bunch of research.
+3264	みかたん[210]	「亀男やムヒのこと……稽古の合間を縫ってね」	About Turtle Man and Muhi... in between my rehearsals, you know.
+3265	明香[410]	「なんの手がかりもなし、か……」	No clues at all, huh?
+3266	明香[410]	「こっちも同じや」	Same here.
+3267	明香[410]	「ネット使こうたり、探偵雇うたり、警察のデータベースにまで侵\n　入してみてんけど、役に立ちそうな情報はまったく……」	I tried looking online, hiring detectives, and even cracked into a police \ndatabase, but I found nothing useful at all.
+3268	明香[410]	「だがしかし！　あきらめるのはまだ早いで！」	However! It's too soon to give up.
+3269	明香[410]	「ウチには最強の秘密兵器があるんや！」	I still have my ultimate secret weapon!
+3270	みかたん[210]	「秘密兵器？」	Secret weapon?
+3271	明香[410]	「これや！」	This?
+3272	明香[410]	「｛霊像交；れいぞうこう｝！」	The Underworld Graphic Communicator!
+3273	みかたん[210]	「うん、確かに冷蔵庫だけど……で？」	Yes, you do have that refrigerator.  So?
+3274	明香[410]	「ちゃうちゃう、冷蔵庫やなくて霊像交――霊界画像交信機の略や」	No, no. It's not a refrigerator, it's an Underworld Graphic Communicator.
+3275	みかたん[210]	「なんなの、それ？」	What is that?
+3276	明香[410]	「文字通り、霊界と画像のやり取りができる機械のこと」	It's a machine that lets you communicate graphically with the underworld, \njust like the name says.
+3277	みかたん[210]	「霊界って、あの霊界のこと？」	You mean THE underworld? Where spirits live?
+3278	明香[410]	「せや」	Yup.
+3279	みかたん[210]	「それって、マジで言っちゃってる系？」	Are you serious about this?
+3280	明香[410]	「マジで言っちゃってる系」	I am serious about this.
+3281	みかたん[210]	「冗談とかじゃなく？」	You're not joking?
+3282	明香[410]	「冗談とかやなく」	I'm not joking.
+3283	みかたん[210]	「そっかそっか……」	I see, I see...
+3284	みかたん[210]	「すごいじゃん、明香！　大発明だよ、それ！」	Wow, Meika! That's a great invention!
+3285	明香[410]	「あ、ああ、せやけどな、これ、ウチの発明品とちゃうねん」	Y-Yeah, but this isn't my invention.
+3286	明香[410]	「おじいが作ったんや」	My grandpa made it.
+3287	みかたん[210]	「｛天華；てんが｝博士が？」	Dr. Tenga?
+3288	みかたん[210]	「で、どうやって使うの？」	So, how do you use it?
+3289	明香[410]	「まず、紙に伝えたい内容を書くやろ？」	First, you write what you want to know on a piece of paper, okay?
+3290	明香[410]	「たとえば、こんな感じで……」	Like this.
+3291	明香[410]	「ほんなら、次に霊像交の扉を開くんや」	And then you open the Communicator's door.
+3292	明香[410]	「すると中にＦＡＸが入っとるから、そこにさっきの紙をセット」	And there's a fax machine inside, so you put the paper in it.
+3293	明香[410]	「で、霊界への番号が登録された短縮ダイアルボタンを押して――\n　送信！」	And then you push the speed dial button loaded up with the number for \nthe underworld—and send!
+3294	明香[410]	「あとは、返事が届くのを待つだけや」	Then you just wait for an answer.
+3295	みかたん[210]	「え――ええっ！？　これでもう終わり！？」	Wh-What?! It's over already?
+3296	明香[410]	「ああ、そうやけど、なにか？」	Yeah. Why?
+3297	みかたん[210]	「あの、言いにくいんだけどさ……」	Um, this is hard for me to say, but...
+3298	みかたん[210]	「これって、冷蔵庫の中に、ただ普通のＦＡＸを入れただけなんじ\n　ゃないの？」	This is just a plain old fax machine inside a fridge, isn't it?
+3299	明香[410]	「ドキッ！」	Shock!
+3300	みかたん[210]	「（あ、ドキッてするんだ……）」	(Oh wow, she's shocked.)
+3301	明香[410]	「ほんまのこと言うとな、ウチも原理とか仕組みとかはようわかっ\n　とらんねん」	To tell you the truth, I have no idea how it works myself.
+3302	明香[410]	「分解していろいろと調べてみてんけど、さっぱり……」	I took it apart and looked at it, but I've got no idea.
+3303	みかたん[210]	「明香にもわからないってことは、よっぽどすごい超技術が使われ\n　てるんだね！」	If you don't know how it works, it must use some kind of incredibly \nadvanced technology, right?
+3304	みかたん[210]	「さすがは天華博士！」	That's Dr. Tenga for you!
+3305	みかたん[210]	「それで、返事はいつ届くの？」	So when do we get an answer?
+3306	明香[410]	「さあ～、いつやろう……？」	That's a good question. 
+3307	明香[410]	「実は、答えが返って来たことは今までに一度しかないねん」	Actually, I've only ever got an answer back from it once.
+3308	明香[410]	「何度も何度も試してみてんけどな」	I've tried it a ton of times, though.
+3309	明香[410]	「ほんで、そんときに届いたんが、これや」	And then I got this.
+3310	みかたん[210]	「な、なに、これ……？」	Wh-What is this?
+3311	明香[410]	「なにって……『ニンフ』って書いてあるやろ？」	It's a nymph. Obviously.
+3312	みかたん[210]	「ニンフって、ギリシャ神話に出て来る妖精の？」	Nymph? Like the fairies from Greek mythology?
+3313	みかたん[210]	「でも、なんで霊界から妖精の絵が……」	But why would you get a picture of a fairy from the underworld?
+3314	明香[410]	「それが、わからんねん」	No idea.
+3315	明香[410]	「メッセージは何度も送っとるさかい、どの質問に対する答えなの\n　かも……」	I sent a bunch of messages, so I don't even know what question it's \nanswering.
+3316	明香[410]	「ただ、これが妖精の絵であることは間違いないと思う」	But what I'm sure of is that it's a picture of a fairy.
+3317	明香[410]	「一度、妖精研究の第一人者であるポポ夫人に見てもろうたことが\n　あんねん」	I once showed it to Lady Popo, who's the leader in fairy research.
+3318	明香[410]	「ほんなら『確かにこれは妖精ですね、ニンフですね』って……」	And she said, “Yes, this is definitely a fairy. It's a nymph.”
+3319	みかたん[210]	「ポポ夫人って、あのアークレント共和国前大統領の、若い第３夫\n　人の？」	Lady Popo's the young third wife of the former president of the Republic \nof Arklent, right?
+3320	明香[410]	「第何夫人かまでは覚えとらんけど、たぶんその人や」	I forget which number wife she is, but yeah, probably her.
+3321	明香[410]	「合コンの達人、および冬虫夏草の栽培家としても有名な……」	She's famous for being a master of blind dates, as well as raising caterpillar \nfungus.
+3322	みかたん[210]	「知らんがな……」	What kind of hobbies are those?
+3323	みかたん[210]	「いずれにせよ、返信が一度しか来てないんじゃ、なんともねえ…\n　…」	Either way, it's hard to say anything if you've only ever gotten one answer.
+3324	みかたん[210]	「しかも、届いたのはヘンテコな妖精の絵だけだって言うし……」	And you say it's just a weird picture of a fairy, too.
+3325	明香[410]	「信じてくれへんのかいな？」	You don't believe me?
+3326	みかたん[210]	「うん、ちょっと……」	Yeah, not really.
+3327	明香[410]	「なんでやねん」	Why?
+3328	明香[410]	「この霊界画像交信機が本物であることは確かや」	I know for a fact that this Underworld Graphic Communicator is real.
+3329	明香[410]	「おじいはこの機械を終生大事にしとった」	Grandpa treasured this thing his whole life.
+3330	明香[410]	「夜は抱き枕みたいにかかえて一緒に寝とったぐらいや」	At night, he'd go to bed holding it like a pillow.
+3331	明香[410]	「そんな機械が、ただのガラクタなはずはない」	There's no way something like that could just be a piece of junk.
+3332	明香[410]	「きっとこの発明品には、なにか重大な秘密が隠されとるに違いな\n　いんや！」	I'm sure this invention contains some kind of important secret!
+3333	みかたん[210]	「うーん、秘密ねえ……」	Hmm, secret, huh?
+3334	みかたん[210]	「ま、いいや」	Well, whatever.
+3335	みかたん[210]	「とにかく、返事が来たら教えて？」	Anyway, tell me if you find an answer, okay?
+3336	みかたん[210]	「私、部屋に帰ってるから」	I'm going back to my room.
+3337	明香[410]	「とは言うたものの、ほんまはウチも、半信半疑なんやけどな……」	I said all that, but to be honest, I don't know how much I believe in it \nmyself.
+3338	ラブラ[510]	「なんか、いろいろと調べなきゃいけないことがあるけど、全然手\n　につかないわ……」	I know there's a lot of things I have to be looking into, but I just can't \nfocus.
+3339	ラブラ[510]	「だって、あの明香に子どもができたなんて……」	I mean, Meika? Pregnant?
+3340	ラブラ[510]	「明香、見た目は幼いけど、確か年は｛２０歳；はたち｝だって言ってた」	She looks really young, but she did say she was twenty.
+3341	ラブラ[510]	「だから年齢についてはＯＫだとしても、問題は相手よね」	So I mean, I guess she's old enough. But the question is who the daddy is.
+3342	ラブラ[510]	「ほんと、大丈夫なのかしら……？」	Is she really going to be okay?
+3343	ラブラ[510]	「電話……」	A phone call...
+3344	ラブラ[510]	「誰だろう……？」	Who's it from?
+3345	ラブラ[510]	「グ、グリーゼ様からだわ！」	I-It's from Gliese!
+3346	ラブラ[510]	「も、もしもし……」	H-Hello?
+3347	ラブラ[510]	「はい……はい……」	Yes... Yes...
+3348	ラブラ[510]	「ええっ！？　明日、うちに来るって言うんですか！？」	What?! You say you're coming tomorrow?!
+3349	ラブラ[510]	「い、いえ、大丈夫、ですけど……」	N-No, that's just fine.
+3350	ラブラ[510]	「わかりました」	I understand.
+3351	ラブラ[510]	「それじゃあ、お待ちしております……」	Okay, I'll be waiting.
+3352	ラブラ[510]	「明日……グリーゼ様が……うちに来る……」	Gliese is coming... to see me... tomorrow.
+3353	ラブラ[510]	「やべぇー！　ありえねぇー！」	Oh wow! This is amazing!
+3354	ラブラ[510]	「どうしよどうしよどうしよどうしよー！」	What do I do? What do I do? What do I do?
+3355	ラブラ[510]	「きゃぁぁぁ――――っ！」	Kyaaaaah!
+3356	遊太[110]	「チラ之助は……戻って来てないみたいだな」	Chiranosuke... isn't here, it looks like.
+3357	愛[310]	「ねえ、どう思う？　ムヒ」	Hey, what do you think, Muhi?
+3358	愛[310]	「ううん、明香のことじゃなくて……」	No, I don't mean about Meika.
+3359	愛[310]	「もちろん、明香のことも気になるけど……」	Of course, I mean I'm curious about Meika too, but...
+3360	愛[310]	「それよりも、あの亀男のこと」	More importantly, Turtle Man.
+3361	愛[310]	「なんであいつはムヒを連れ去ろうとなんてしたんだろう？」	Why did he try to kidnap you?
+3362	ムヒ[910]	「ふぎゅ～」	Hgyuh.
+3363	愛[310]	「あの動画やメールのこととは、なんの関係もなかったのかな？」	Did that video and message have nothing to do with it?
+3364	愛[310]	「ん？　どうしてそんなに落ち着いていられるのかって？」	Hmm? You want to know how I can stay so calm?
+3365	愛[310]	「うーん……なんでだろう？」	Hmm... I'm not sure.
+3366	愛[310]	「自分でもよくわからないんだ」	I don't really know myself.
+3367	愛[310]	「ただ、もしかしたら……」	But maybe...
+3368	愛[310]	「初めて本気で信頼できる人が、できたからかも……」	Maybe it's because for the first time, I feel like I have someone I can \nreally trust.
+3369	ムヒ[910]	「ふぎゅ？」	Hgyuh?
+3370	愛[310]	「なーんてね」	Just kidding.
+3371	遊太[110]	「ったく、忌々しい結界だ」	Damn it. I hate this barrier so much.
+3372	遊太[110]	●「それにしても、俺の体を乗っ取ってる奴は何者なんだろう？」	●But who's taken over my body, then?
+3373	遊太[110]	●「寺岡じゃないとするなら一体……」	●If it's not Teraoka, then who?
+3374	遊太[110]	●「これで俺とＱ－ｍａｙ会との接点は断たれたことになる」	●If it's not Teraoka, then that means there's no link between me and \nthe Qmay Group.
+3375	遊太[110]	●「すると俺が興奮することで、小惑星ＶＲ１が落ちて来るという因\n　果関係についても説明がつかないことに……」	●And that means there's no way to explain why me getting excited causes \nthe asteroid VR-1 to hit Earth.
+3376	遊太[110]	●「いや、もちろんこれまでも説明なんてついていなかったのだが…\n　…」	●No, of course, there wasn't an explanation before.
+3377	遊太[110]	●「しかしそれでもかろうじて細いラインのようなものは見えていた」	●But there was some kind of thin line connecting the two things.
+3378	遊太[110]	●「ところが今はもう、そのラインすら見当たらない」	●And now even that line is gone.
+3379	遊太[110]	●「本当になにがどうなっているのか……」	●What the hell is really going on here?
+3380	遊太[110]	●「チラ之助はただひたすらナンダーラガンダーラを見つけろと言う\n　ばかりで、大事なことはなにも教えてくれないし……」	●Chiranosuke just keeps telling me to find the Nandara Gandara and won't \ntell me anything important.
+3381	遊太[110]	「あー、イライラするぜ、まったく！」	Man, this is pissing me off!
+3382	チラ之助[810]	「…………」	...
+3383	遊太[110]	「な、なんだ、今回はおどかさないのか？」	What, you're not going to try and scare me this time?
+3384	遊太[110]	「ちょっと拍子抜けだな」	I'm a little disappointed.
+3385	遊太[110]	「おぼぎゃぁぁぁ――――っ！！！」	Obbohgyahhh!
+3386	チラ之助[810]	「フェイントなのら」	It was a feint!
+3387	遊太[110]	「つまらん小技を使うな！」	Don't trick me like that!
+3388	チラ之助[810]	「それで、なにか手がかりは？」	So, any clues?
+3389	遊太[110]	「残念ながら今回も特に……」	Unfortunately, still none.
+3390	遊太[110]	「ただ明香の部屋に『霊界画像交信機』――略して『霊像交』とか\n　いうマシンがあるみたいだったけど……」	But it looks like there's some machine called an Underworld Graphic \nCommunicator in Meika's room.
+3391	遊太[110]	「ただこの部屋に『霊界画像交信機』――略して『霊像交』とかい\n　うマシンがあるみたいで……」	But it looks like there's some machine called an Underworld Graphic \nCommunicator in this room.
+3392	チラ之助[810]	「な、なんですとぉぉぉ――――っ！」	WH-WHAT DID YOU SAY?!
+3393	チラ之助[810]	「だったらそれを使えばいいじゃん」	Then use that.
+3394	チラ之助[810]	「水餃子なみにとぅるとぅるらな」	You're slower than a sloth covered in molasses.
+3395	遊太[110]	「もしかして、霊像交宛てに『ナンダーラガンダーラを探してほし\n　い』的なメッセージを送れって言うのか？」	Are you telling me to send a message through the Communicator asking \nthem to search for the Nandara Gandara?
+3396	チラ之助[810]	「それ以外になにがあるのら？」	What else could I be saying?
+3397	遊太[110]	「だけど、霊像交は本当に機能するマシンかどうかわからないんだ\n　ぞ？」	But they don't even know if it actually works.
+3398	遊太[110]	「返信は一度しか送られて来たことがないって言ってたし……」	Meika said she only ever got a message back once.
+3399	チラ之助[810]	「そんなことは関係ないのら」	That doesn't matter.

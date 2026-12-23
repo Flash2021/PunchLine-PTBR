@@ -1,0 +1,200 @@
+5800	遊太[110]	●「｛壺内Ｑ冥；つぼうち・きゅうめい｝なのか、それとも別の誰かなのか……」	●Is it Kyumei Tsubouchi or someone else?
+5801	遊太[110]	●「もしも壺内じゃないとするなら、小惑星ＶＲ１とは一体どんな関\n　係が……」	●If it's not Tsubouchi, then what does all this have to do with VR-1?
+5802	遊太[110]	●「時計の針は午前０時をまわり、すでに日付は変わっている」	●It's past midnight, and a new day's begun already.
+5803	遊太[110]	●「今日は１２月３１日――大晦日」	●Today is December 31st. New Year's Eve.
+5804	遊太[110]	●「仮にＶＲ１が落ちて来るとすれば、そのタイムリミットまでには\n　もう１日を切っていることになる」	●If VR-1 is going to hit, I've got less than a day.
+5805	遊太[110]	●「でも、大丈夫だ……」	●But it should be fine.
+5806	遊太[110]	●「これまでの経験則から言って、俺が興奮しない限りはなにも起こ\n　らないはず……」	●From what I've learned so far, as long as I don't get excited, nothing \nwill happen.
+5807	遊太[110]	●「インターセプト作戦は成功し、ＶＲ１は核ミサイルによって撃破\n　されることになるだろう」	●Operation Intercept will succeed, and VR-1 will be shot down by nuclear \nmissiles.
+5808	遊太[110]	●「とはいえ……そんな保証などどこにもないというのも事実だった」	●But it's a fact that I don't have any proof of this, either.
+5809	遊太[110]	●「ただ今は、なすべきことをなすしかない」	●For now, I'll just have to do what I can.
+5810	遊太[110]	●「亀男を倒し、ムヒを奪還すること――」	●I’ll defeat Turtle Man and take back Muhi.
+5811	遊太[110]	●「それが｛喫緊；きっきん｝の課題であり、優先事項だ」	●That's my priority right now.
+5812	チラ之助[810]	「なるほど、話はわかったのら」	I see. I understand.
+5813	チラ之助[810]	「それじゃあ、明香とラブラに亀男をやっつけてもらうしかないね」	Then you'll just have to have Meika and Rabura take out Turtle Man for \nyou.
+5814	遊太[110]	「ダメだ、危険すぎる」	No, it's too dangerous.
+5815	チラ之助[810]	「そんなことは百も承知ら！」	I know that!
+5816	チラ之助[810]	「だけど、今のこの状況では、そうする以外に手はないのら」	But right now, there's no other way.
+5817	チラ之助[810]	「みかたんや｛愛；いと｝とは連絡の取りようがないし、シナモンがないから\n　ラブラに憑依することもできない」	You can't contact Mikatan or Ito, and without cinnamon, you can't possess \nRabura.
+5818	チラ之助[810]	「おまけに亀男はこんなことも言ってきている」	And then there's what Turtle Man said.
+5819	チラ之助[810]	「もしも古来館に誰かがいるとわかれば、そのときにはムヒの命は\n　ないって……」	If he finds out that somebody else is here at Korai House, Muhi's dead.
+5820	遊太[110]	「だからだよ！」	That's why!
+5821	遊太[110]	「だからなおさら、明香やラブラをあいつに会わせるわけにはいか\n　ないんだ！」	That's why I can't let Meika and Rabura anywhere near him!
+5822	チラ之助[810]	「でも、バレなきゃいいわけでしょ？」	But it's okay as long as he doesn't find out, right?
+5823	遊太[110]	「なに……？」	What?
+5824	チラ之助[810]	「ふたりが目の前にいるって、亀男に気づかれなければいいのら」	Turtle Man just needs to not realize that they're right in front of him.
+5825	遊太[110]	「それって、もしかして……」	Do you mean...
+5826	チラ之助[810]	「ふむ、そのとおり」	That's right.
+5827	チラ之助[810]	「明香の部屋にある発明品――フェイスメイカーと透メイカーを使\n　うのら」	Use the Face-Maker and Invisi-Maker, the inventions in Meika's room.
+5828	チラ之助[810]	「作戦はこうら」	Here's the plan.
+5829	チラ之助[810]	「――１――」	Step 1.
+5830	チラ之助[810]	「まずはフェイスメイカーメイカーを使って、｛愛；いと｝とそっくりな見た\n　目をしたフェイスメイカーを作る」	First, you use the Face-Maker-Maker to make a Face-Maker that looks just \nlike Ito.
+5831	チラ之助[810]	「それを明香に装着させ、服も｛愛；いと｝のものを着てもらう」	You give that to Meika to wear, and then dress her in Ito's clothes.
+5832	チラ之助[810]	「――２――」	Step 2.
+5833	チラ之助[810]	「ラブラのほうは、あのイカの着ぐるみ、透メイカーを着用」	Rabura wears that squid costume, the Invisi-Maker.
+5834	チラ之助[810]	「このとき、スタンガンも透メイカーの中に忍ばせておく」	We'll hide the stun gun in the Invisi-Maker.
+5835	チラ之助[810]	「――３――」	Step 3.
+5836	チラ之助[810]	「準備が整ったら、ふたりは屋上で待機」	Once everything's ready, they go to the roof and wait.
+5837	チラ之助[810]	「明香はソファに座り、ラブラは屋上の入り口付近に立って亀男を\n　待ち伏せる」	Meika sits on the sofa, and Rabura waits near the entrance to ambush \nTurtle Man.
+5838	チラ之助[810]	「――４――」	Step 4.
+5839	チラ之助[810]	「亀男がやって来たら行動開始」	When Turtle Man comes, the operation begins.
+5840	チラ之助[810]	「｛愛；いと｝に変装した明香が注意を引きつけているあいだに、透明化した\n　ラブラがこっそりと奴の背後に忍び寄る」	Meika distracts Turtle Man, while an invisible Rabura sneaks up behind him.
+5841	チラ之助[810]	「そして――」	And then...
+5842	チラ之助[810]	「バチバチバチバチ！」	Bzzzzt!
+5843	遊太[110]	「スタンガンか……」	The stun gun, huh?
+5844	遊太[110]	「ラブラが隠し持ってたスタンガンを奴の首筋に押し当てれば、め\n　でたくミッション・コンプリートってことに……」	Rabura puts the stun gun up to his neck, and it's mission complete.
+5845	遊太[110]	「いくつか聞きたいことがあるんだけど、いいか？」	I have some questions.
+5846	チラ之助[810]	「時間がないから手短にね」	There's not much time, so make it quick.
+5847	遊太[110]	「まずは配役の件についてだ」	First, about who's doing what.
+5848	遊太[110]	「ふたりの担当は逆のほうがいいんじゃないのか？」	Shouldn't it be the other way around?
+5849	遊太[110]	「ラブラが｛囮；おとり｝になって、明香が攻撃したほうが……」	Rabura can be the decoy, while Meika does the sneak attack.
+5850	チラ之助[810]	「まあ、性格的には、そのほうが合ってるような気もするよね」	Well, personality-wise, that might be better.
+5851	チラ之助[810]	「でも、明香はロボのくせに運動音痴なんだよ？」	But Meika's a robot, yet she's clumsy, right?
+5852	チラ之助[810]	「ラブラのほうが、いざとなったときには断然機動力は高いのら」	Rabura will be a lot more mobile if it comes to that.
+5853	チラ之助[810]	「ほら、バスジャック事件のときもそうだったら？」	You saw that during the bus hijacking, right?
+5854	チラ之助[810]	「それに、ラブラに｛愛；いと｝の役をさせるには、致命的な問題があるのら」	And there's a fatal problem with making Rabura play the role of Ito.
+5855	遊太[110]	「致命的な問題……？」	A fatal problem?
+5856	チラ之助[810]	「おっぱいの問題ら」	The problem of boobs.
+5857	チラ之助[810]	「ラブラのあのおっぱいでは、到底｛愛；いと｝の服を着ることはできそうも\n　ない」	With Rabura's boobs, she won't be able to fit in to Ito's clothing.
+5858	チラ之助[810]	「それとも、おっぱいを放り出したままの状態で、亀男を待ち伏せ\n　る？」	Or do you want her to try and ambush Turtle Man with her boobs hanging \nout?
+5859	チラ之助[810]	「確かにそれはそれで、敵の意表を突いた奇策ではあるけど――」	That would be one way to catch him off guard.
+5860	遊太[110]	「ラブラが納得するわけねえだろ！」	Rabura would never agree to that!
+5861	チラ之助[810]	「じゃあ、配役はこれで決まりら」	Then we'll have to leave things like this.
+5862	遊太[110]	「だけど、体格の問題でいうと、明香にも懸念点はあるんじゃない\n　のか？」	But in terms of physical size, Meika's not perfect either, right?
+5863	遊太[110]	「たとえ｛愛；いと｝の見た目をしたフェイスメイカーをつけてたとしても、\n　あの背格好じゃ一発でバレちゃうんじゃ……」	Even if she can use the Face-Maker to match Ito's face, their builds are \nnothing alike. Won't he catch on?
+5864	チラ之助[810]	「だから明香にはソファに座ってもらうのらよ」	That's why we're having Meika sit on the sofa.
+5865	チラ之助[810]	「座った姿勢だったら、そう簡単にはバレないら？」	If she's sitting down, it'll be harder to tell, right?
+5866	遊太[110]	「なるほど、作戦についてはわかった」	Okay, I understand the plan.
+5867	遊太[110]	「あとは、どうやってふたりにこのことを伝えるかだけど……」	The next question is how we share the plan with them.
+5868	チラ之助[810]	「ううん……」	Hmm...
+5869	チラ之助[810]	「実はその前に、もっと重大な課題が……」	There's actually a more serious problem.
+5870	チラ之助[810]	「明香とラブラ、ふたりの信頼関係に関する課題ら」	How much Meika and Rabura trust each other.
+5871	チラ之助[810]	「この作戦は、ふたりが協力しあわない限り、絶対に成功すること\n　はない」	This plan can't possibly work unless the two of them work together.
+5872	チラ之助[810]	「だけど、今のふたりの感じだと……」	But the way they're acting right now...
+5873	遊太[110]	「いや、そのことだったら、大丈夫だ」	No, I don't think you need to worry about that.
+5874	チラ之助[810]	「どうして……？」	Why?
+5875	遊太[110]	「根拠はない」	I don't have any proof.
+5876	遊太[110]	「でも、わかるんだよ」	But I can tell.
+5877	遊太[110]	「これまでずっとふたりのことを見てきたんだ」	I've been watching them this whole time.
+5878	遊太[110]	「あいつらは、そんなくだらないことで仲間を見捨てるようなやつ\n　らじゃない」	They're not the kind of people who'll give up on a friend over something \nso stupid.
+5879	遊太[110]	「きっと……やってくれるはずだ」	I'm sure they'll do it.
+5880	チラ之助[810]	「わかった」	Okay.
+5881	チラ之助[810]	「それじゃあ遊たんのこと、信じるのら」	All right. I'll believe what you say, Yutan.
+5882	チラ之助[810]	「明香とラブラのふたりに、どうにかして今の作戦を伝えるのら！」	Find some way to tell Meika and Rabura the plan!
+5883	遊太[110]	「よし……」	Okay.
+5884	遊太[110]	「とりあえず、準備は整ったみたいだ」	Everything's ready.
+5885	チラ之助[810]	「あとは、ちゃんとふたりが屋上に来てくれるかどうからね」	Now, we just see if they come to the roof.
+5886	遊太[110]	「大丈夫……」	It'll be fine.
+5887	遊太[110]	「きっと上手くいくさ」	I'm sure it'll work.
+5888	チラ之助[810]	「だといいんらけど……」	I hope so.
+5889	遊太[110]	「じゃあ、いつものように、さっそくぶっ魂集めから――」	I guess I'll start by gathering Soul Fragments like usual.
+5890	チラ之助[810]	「いや、今回はその必要はないのら」	No, there's no need this time.
+5891	チラ之助[810]	「キサマはもう十分に修行を積んだ」	You've done more than enough training.
+5892	チラ之助[810]	「今や、その霊力レベルはふた桁の『１０』に……」	Your spirit power level is now 10, a two-digit number.
+5893	チラ之助[810]	「そのへんのチンケな浮遊霊や地縛霊なんかよりも、格段に強い力\n　を持っているのらよ」	You're way stronger than your average earthbound spirit.
+5894	遊太[110]	「そう、なのか……？」	Really?
+5895	チラ之助[810]	「この短期間で、よくぞそこまでのレベルに達した」	You've done well to reach this level in such a short time.
+5896	チラ之助[810]	「もう、おいらが教えてやれることはなにも……」	There's nothing else for me to teach you.
+5897	遊太[110]	「おまえからなにかを教わった覚えはないけど……」	I don't remember you ever teaching me anything, though.
+5898	チラ之助[810]	「とにかく霊力レベルが『１０』もあれば、いろいろと楽勝なのら」	Anyway, with a spirit power level as high as 10, it'll be easy for you.
+5899	遊太[110]	「わかった、やってみよう」	Okay, I'll try it.
+5900	遊太[110]	「来ないな……」	Nobody's here.
+5901	遊太[110]	「明香も、ラブラも……」	Not Meika or Rabura...
+5902	チラ之助[810]	「ほらね、だから言ったのら」	I told you.
+5903	チラ之助[810]	「今のふたりの状況じゃあ、協力なんてできるわけないんだって」	The way they're acting right now, there's no way they could work together.
+5904	遊太[110]	「んなこと言ったって、そもそもこの作戦を立案したのはおまえな\n　んだぞ！」	But you were the one who came up with this plan in the first place!
+5905	チラ之助[810]	「確かにそうらけど、おいらはキサマの言葉を信じたからゴーサイ\n　ンを出したのら！」	Sure, but only because I believed you.
+5906	遊太[110]	「もういい」	Forget it.
+5907	遊太[110]	「そんなくだらんことで言い争ってる場合じゃない」	I don't have time for stupid arguments.
+5908	遊太[110]	「それよりも、これからどうするべきか考えよう」	I have to figure out what I'm going to do next.
+5909	遊太[110]	「亀男は、もうまもなくここにやって来るはずだ」	Turtle Man will be here soon.
+5910	チラ之助[810]	「っていうか、もう来ちゃってるみたいらけど……」	Actually, I think he's already here.
+5911	遊太[110]	「な、なんだと！？」	Wh-What?!
+5912	遊太[110]	「こうなったらもう最後の手段だ……」	I guess I'll just have to use my last resort.
+5913	遊太[110]	「俺が自分の力でなんとかするしか……」	I'll handle this with my own power.
+5914	チラ之助[810]	「自分の力って？」	Your own power?
+5915	遊太[110]	「いつもやってるみたいに時間を止めて、霊力を使うんだよ！」	I'll stop time and use my spirit power, like I always did!
+5916	遊太[110]	「で、あいつをボコボコにたたきのめしてやるんだ！」	And then I'll pound him flat!
+5917	チラ之助[810]	「うーん……」	Hmm...
+5918	チラ之助[810]	「残念らけど、それはできないと思うよ？」	I hate to say it, but I don't think you could do that.
+5919	遊太[110]	「なんでだよ！」	Why?
+5920	チラ之助[810]	「人ひとりをボコボコにするだけの霊力なんて、今のキサマにはな\n　いかららよ」	You don't have the spirit power to pound anyone flat.
+5921	チラ之助[810]	「パンチ力で言うと、少なくとも１００キロぐらいは必要なんじゃ\n　ないかな？」	You'd need to be able to lift 100 kilograms to match the force of a punch.
+5922	チラ之助[810]	「しかもそれを連続で繰り出さなきゃならない」	And you'd have to be able to do it repeatedly.
+5923	チラ之助[810]	「誰かの肉体に取り憑いてるならまだしも、霊力だけでそんなこと\n　をするのは……」	It would be one thing if you were possessing someone's body, but you can't \ndo it with just your spirit power...
+5924	遊太[110]	「だったら、どうすりゃいいって言うんだ！」	Then what do we do?
+5925	遊太[110]	「このままじゃ、ムヒの命が――！」	Muhi's life is in danger!
+5926	チラ之助[810]	「｛愛；いと｝……？」	Ito?
+5927	遊太[110]	「いや、違う」	No, that's not her.
+5928	遊太[110]	「｛愛；いと｝よりもだいぶ身長が低い」	She's too short to be Ito.
+5929	遊太[110]	「あれはたぶん――明香だ！」	That's probably Meika!
+5930	チラ之助[810]	「イカ……？」	A squid?
+5931	遊太[110]	「ラブラに決まってんだろ！」	That's Rabura, obviously!
+5932	遊太[110]	「やっぱりふたりとも、来てくれたんだ！」	The two of them did come!
+5933	愛[310]	「ラブラやな……？」	Rabura, right?
+5934	ラブラ[510]	「その声は……明香？」	That voice... Meika?
+5935	愛[310]	「作戦の内容、おまえにも伝わっとったんか」	You heard the plan too, huh?
+5936	ラブラ[510]	「そうじゃなかったら、こんな格好してるわけないでしょ？」	I wouldn't be wearing this otherwise, would I?
+5937	愛[310]	「ウチのもん、勝手に使うなや」	Don't use my stuff without telling me first.
+5938	ラブラ[510]	「しょうがないじゃない」	I didn't have a choice.
+5939	ラブラ[510]	「この透メイカーを着ろっていうのが、作戦の指示だったんだから」	The plan said for me to use this Invisi-Maker.
+5940	愛[310]	「ふんっ、余計なことせんでええねん」	Hmph. I don't need your help.
+5941	愛[310]	「帰れ」	Leave.
+5942	愛[310]	「ここはウチだけで十分や」	I can handle this myself.
+5943	愛[310]	「おまえの力なんか借りんでも、亀男のひとりやふたり――」	I don't need your help. I can take care of a Turtle Man or two.
+5944	ラブラ[510]	「そ、それはこっちのセリフよ！」	Th-That's my line!
+5945	ラブラ[510]	「あんたみたいなどんくさいのがいたって、足手まといになるだけ\n　だわ！」	A clumsy girl like you will just get in the way!
+5946	愛[310]	「くっ……！」	Tch
+5947	愛[310]	「今さらどういうつもりやねん！」	Why are you doing this now?
+5948	愛[310]	「成木野の頼み、断ったんやろ！？」	You told Narugino you weren't going to help, right?
+5949	愛[310]	「気が変わったとでも言うんか！」	Don't tell me you changed your mind!
+5950	ラブラ[510]	「そっちだって同じじゃない！」	What about you?
+5951	ラブラ[510]	「ムヒのこと、あんなに嫌ってたくせに！」	You hated Muhi!
+5952	愛[310]	「あかん、亀男が来たんや！」	Oh no! Turtle Man's here!
+5953	愛[310]	「ラブラ、配置につけ！」	Rabura, get in position!
+5954	ラブラ[510]	「なーんだ、やっぱり私の力が必要なんだ」	Hmph, I guess you do need my help.
+5955	愛[310]	「ちゃ、ちゃうわ！」	N-No! 
+5956	愛[310]	「今おまえが階段を下りてったら、あいつと鉢合わせてまうやろ\n　が！」	If you go downstairs right now, you'll run right into him!
+5957	ラブラ[510]	「はいはい……」	Right, right.
+5958	愛[310]	「ぐぬぬっ……」	Grr...
+5959	ラブラ[510]	「よし、準備完了！」	All set!
+5960	愛[310]	「ほな、作戦開始や！」	Okay, beginning the operation!
+5961	ストレンジジュース[220]	「さあ、正体を見せてもらおうか」	Now let's see who you really are.
+5962	明香[410]	「誰や、こいつ……」	Who is this guy?
+5963	愛[310]	「そんな……嘘……」	No... No way.
+5964	ラブラ[510]	「｛愛；いと｝、知ってるの？」	Ito, you know him?
+5965	愛[310]	「友田……」	Tomoda...
+5966	愛[310]	「この人の名前は｛友田千早；ともだ・ちはや｝――」	His name's Chihaya Tomoda.
+5967	愛[310]	「私のクラスの……担任だよ……」	He's my... homeroom teacher.
+5968	ストレンジジュース[220]	「担任って、それじゃあ……」	Homeroom teacher? Then...
+5969	友田[1010]	「ああ、そのとおり……」	Yeah, that's right.
+5970	友田[1010]	「俺は｛愛；いと｝が通っている高校の、教師だ」	I'm a teacher at Ito's high school.
+5971	愛[310]	「なんで……」	Why...
+5972	友田[1010]	「すべては｛愛；いと｝――おまえのためを思って、したことだ……」	Ito, I did it all for you.
+5973	愛[310]	「やめてよ！　わけわかんないこと言わないでくれる！？」	Shut up! That doesn't make any sense!
+5974	愛[310]	「あの動画に手を加えたのも、メールを送ってきたのも、全部あな\n　たなんでしょう！？」	You're the one who changed the video and sent me those messages, right?
+5975	友田[1010]	「そうだ……」	That's right.
+5976	愛[310]	「それが、私のためだって言うの！？」	So how is this for my sake?!
+5977	愛[310]	「ふざけないでよ！」	What is wrong with you?!
+5978	友田[1010]	「｛愛；いと｝、俺は知ってたんだよ……」	Ito, I know everything.
+5979	友田[1010]	「おまえが学校でされてきたこと……」	I know what happened to you at school.
+5980	友田[1010]	「その原因が俺にあったこと……全部な……」	And I know that I was the cause of it, too.
+5981	友田[1010]	「だが、そのことを知ったのは、おまえが学校に来なくなってから\n　のことだ」	But I only found out after you stopped coming to school.
+5982	友田[1010]	「俺はおのれの愚鈍さを呪ったよ」	I cursed my own stupidity.
+5983	友田[1010]	「どうしてもっと早く気づいてやれなかったのかと、激しく自分の\n　ことを責めた」	I blamed myself for not being able to realize what was going on sooner.
+5984	友田[1010]	「俺はなにもしてやることができなかった……」	I wasn't able to do anything for you.
+5985	友田[1010]	「そのことが……許せなかった」	And I couldn't forgive myself for it.
+5986	友田[1010]	「いや、それだけじゃない」	No, that's not all.
+5987	友田[1010]	「おまえに｛酷；ひど｝いことをした連中のことももちろん許せなかったし、\n　それに……」	I couldn't forgive the girls who'd done all those awful things to you, \neither.
+5988	友田[1010]	「なによりも俺が許せなかったのは……」	But what I really couldn't forgive...
+5989	友田[1010]	「｛愛；いと｝――おまえに会えなくなってしまったことだった」	...was the fact that I couldn't see you anymore.
+5990	友田[1010]	「俺はすべてを取り戻したかった」	I wanted to take back everything I lost.
+5991	友田[1010]	「やり直したかった、リセットしたかった」	I wanted to start over. To reset everything.
+5992	友田[1010]	「そのためには、元凶となったクラスの連中を排除しなければなら\n　ないと思った」	And for that, I needed to get rid of the girls in class who caused all this.
+5993	友田[1010]	「むろん復讐の意味もあった」	Of course, revenge was part of it, too.
+5994	友田[1010]	「｛愛；いと｝に代わって制裁を……そのつもりだった」	I was going to take revenge in your place.
+5995	友田[1010]	「そうすれば、きっと｛愛；いと｝が喜んでくれる、そう思って……」	I thought it would make you happy for sure.
+5996	明香[410]	「ゆがんだ愛情やな……」	Talk about a twisted love...
+5997	明香[410]	「｛虫酸；むしず｝が走るわ……」	It makes me sick.
+5998	友田[1010]	「確かに……」	True...
+5999	友田[1010]	「そう思う気持ちも俺の中にはあった」	Part of me felt the same way.

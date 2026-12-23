@@ -1,0 +1,200 @@
+6800	明香[410]	「そのオレンジをあいだに挿し込んで……」	So you add “orange” in the middle, and...
+6801	みかたん[215]	「｛Ｓｔ；セイント｝．｛ＯＲＡＮＧＥ；オレンジ｝　｛ＪＵＩＣＥ；ジュース｝	St. Orange Juice...
+6802	みかたん[215]	「ストレンジジュース……」	Strange Juice? 
+6803	明香[410]	「どや？　ミステリアスな感じがして、なかなかええやろ？」	Well? Nice and mysterious, right?
+6804	みかたん[215]	「うーん……」	Huh...
+6805	明香[410]	「嫌やったら『パンスト少女』のままでもええねんで？」	If you don't like it, you can keep being Pantyhose Girl.
+6806	みかたん[215]	「ぜひとも『ストレンジジュース』でお願いします！」	Strange Juice it is, then!
+6807	明香[410]	「ほな、決まりやな」	So it's decided.
+6808	明香[410]	「今日からおまえはストレンジジュース！」	From now on, you're Strange Juice.
+6809	明香[410]	「このコスを着て、悪党どもと戦うんや！」	You can wear this outfit and fight bad guys!
+6810	明香[410]	「東京でな」	In Tokyo.
+6811	みかたん[215]	「東京さ……帰るんず？」	We're... goin’ back to Tokyo?
+6812	明香[410]	「おまえはもう十分成長した」	You've grown up plenty.
+6813	明香[410]	「力の出し方も、加減の仕方も学んだ」	You've learned how to use your power, and how to limit it.
+6814	明香[410]	「すでにおまえは一人前のヒーロー、機は熟したってことや」	You're a full-grown hero now.  It's time.
+6815	みかたん[215]	「ユーバラボの連中は……？」	What about them Uber Labs people?
+6816	明香[410]	「もう東京にはおらんみたいや」	Looks like they're not in Tokyo anymore.
+6817	明香[410]	「ちゅうか、仮におったとしても、今のおまえならあっさりと返り\n　討ちにできるやろう」	And even if they were, you could flatten them if they tried anything.
+6818	明香[410]	「それが、東京に帰る理由のうちのひとつでもあんねん」	That's actually another reason we're going back to Tokyo.
+6819	みかたん[215]	「どういうこと……？」	Whaddaya mean?
+6820	明香[410]	「長野にあったユーバラボの施設な……」	The Uber Labs facility in Nagano...
+6821	明香[410]	「あれ、いつの間にかなくなっとってん」	It disappeared at some point.
+6822	みかたん[215]	「……え？」	Huh?
+6823	明香[410]	「理由はわからん」	I don't know why.
+6824	明香[410]	「せやけど、あんな大それたことをした連中や、簡単に組織が解体\n　したとは思えん」	But the kind of folks who could build something like that aren't just gonna \npack up and quit.
+6825	明香[410]	「おそらく、どこか見えへんところに潜伏して、活動を続けとるん\n　やと思う」	They're probably hiding somewhere and continuing their activities in secret.
+6826	みかたん[215]	「明香の力ば駆使しても、足取りをつかむこどは……」	Even you can't find ‘em, Meika?
+6827	明香[410]	「ああ、でけへん」	Nope. I can't.
+6828	明香[410]	「ただ、方法はある」	But there is one way.
+6829	明香[410]	「居場所がわからんのやったら、逆に連中を｛誘；おび｝き寄せたればええん\n　や」	If we don't know where they are, we can lure them out.
+6830	明香[410]	「ウチらが日本の中心で暴れまわっとったら、さすがに連中も黙っ\n　てはおれへんやろ」	If we're beating up bad guys in the heart of Japan, they'll be forced to act.
+6831	明香[410]	「いつか必ず、向こうのほうから接触してくるはず……」	At some point, they'll come after us.
+6832	明香[410]	「東京に戻るんは、そのためでもあるんや」	And that's another reason we're going to Tokyo.
+6833	愛[310]	「それで、この古来館に……？」	And then you came here to Korai House?
+6834	明香[410]	「その後のあいつの活躍っぷりについては、おまえも知ってのとお\n　りや」	As for what happened after that, you already know that part of the story.
+6835	明香[410]	「でも、もう終わりにしようかと思うとんねん」	But I'm thinking it's time to put an end to it.
+6836	明香[410]	「ヒーローはしまいってことや」	I'm having her get out of the hero business.
+6837	愛[310]	「どうして……」	Why?
+6838	明香[410]	「あいつ、もともと好きでヒーローになったわけやないしな」	She didn't become a hero because she wanted to.
+6839	明香[410]	「そろそろ普通の女の子に戻したらな、かわいそうやろ？」	It's not fair to keep her from going back to being a normal girl.
+6840	愛[310]	「もしかして、みかたんの体のことと、関係が……？」	Does this have something to do with her condition?
+6841	愛[310]	「やっぱり、そうなんだ……」	I thought so.
+6842	愛[310]	「みかたんは幼い頃、ユーバラボでハーキュリーウイルスに感染さ\n　せられた」	Mikatan was infected with the Hercules Virus at Uber Labs when she was \nyoung.
+6843	愛[310]	「要するに、彼女の中に秘められた力っていうのはユーバ化の力の\n　ことで……」	The power hidden inside her is the power to Uberfy, so...
+6844	明香[410]	「成木野の異変に気づいたんは、今から半年ほど前のことやった」	I realized about six months ago that something was wrong with Narugino.
+6845	明香[410]	「とある事件を解決したあと、あいつは部屋に帰って来るなりばた\n　りと倒れたんや」	She'd just finished up with a certain case, and when she went to her room, \nshe just collapsed.
+6846	明香[410]	「それからウチは、あいつの体のことを徹底的に調べた」	That's when I gave her a really thorough examination.
+6847	明香[410]	「そのときになって、初めてわかったんや」	And that was the first time I realized...
+6848	明香[410]	「ユーバ化の弊害のこと、代償のこと……」	...the damage Uberfication does, and the cost it carries.
+6849	明香[410]	「あいつの体はボロボロやった」	Her body was a mess.
+6850	明香[410]	「内臓も、血管も、血液も、筋肉も……」	Her organs, her blood vessels, her blood, her muscles...
+6851	明香[410]	「あらゆる検査結果が異常な数値を……」	Every test I ran came back abnormal.
+6852	明香[410]	「もちろんウチは、すぐにユーバ化することを止めた」	Of course, I told her to stop Uberfying immediately.
+6853	明香[410]	「せやのにあいつは……」	But she...
+6854	みかたん[210]	「あとどれぐらい持ちそうなの……？」	How much longer do I have?
+6855	明香[410]	「おまえはまだ若い」	You're still young.
+6856	明香[410]	「これ以上ユーバ化しなければ、数年でもと通りの体に……」	If you stop Uberfying, in a few years, you'll go back to normal.
+6857	みかたん[210]	「ユーバ化、し続けたら……？」	And if I don't?
+6858	みかたん[210]	「正直に答えて……」	Tell me the truth.
+6859	明香[410]	「持って、１年ってとこやろう……」	You've got about a year left.
+6860	みかたん[210]	「ふーっ……なーんだ、あと１年も持つんじゃない」	Whew! I've still got a whole year, huh?
+6861	明香[410]	「１年しかやろ！」	Only a year, you mean!
+6862	明香[410]	「それに、今までみたいな戦い方を続けとったら、限界の時期はど\n　んどん早まっていくことに……！」	And if you keep fighting like you are now, the limit will only get closer!
+6863	みかたん[210]	「大丈夫だよ」	Don't worry.
+6864	みかたん[210]	「私の体のことは、私が一番よくわかってる」	I know my own body better than anyone.
+6865	明香[410]	「わかっとらん！　わかっとらんのや、おまえはなにも――！」	You don't! You don't know anything!
+6866	みかたん[210]	「『今もどこかでひどい目に｛遭；お｝うて、泣いとる子たちがおるかもし\n　れん』」	“There might be a kid out there right now who's crying because of all \nthe bad stuff they're doing to her.”
+6867	みかたん[210]	「『そいつらを見捨てるつもりなんか、成木野』」	“Are you just gonna abandon her, Narugino?”
+6868	みかたん[210]	「明香、そう言ってたよね……？」	That's what you said, right, Meika?
+6869	みかたん[210]	「私はヒーローになるために生まれてきた」	I was born to be a hero.
+6870	みかたん[210]	「それが私の背負った宿命……でしょ？」	That's my destiny, right?
+6871	明香[410]	「頼む、成木野……」	Please, Narugino...
+6872	明香[410]	「もうやめてくれ……」	Stop it.
+6873	明香[410]	「ヒーローになんかなりたくなかったんやろ！？」	You didn't want to be a hero, right?
+6874	明香[410]	「アイドルになることが、おまえの夢やったんやろ！？」	Your dream was to be an idol, wasn't it?
+6875	明香[410]	「せやったら、それに専念したらええねや！」	So just focus on that, then!
+6876	みかたん[210]	「ダメだよ、明香……」	I can't, Meika.
+6877	みかたん[210]	「もうあと戻りなんてできない」	There's no stopping now.
+6878	みかたん[210]	「私は戦う……」	I'm going to fight.
+6879	みかたん[210]	「戦い続ける……」	I'm going to keep fighting...
+6880	みかたん[210]	「この体が……動かなくなるまで……」	...until my body... just won't work anymore.
+6881	明香[410]	「どうやらウチの見積もりはあまかったみたいや」	It looks like I was overly optimistic.
+6882	明香[410]	「最近、倒れる頻度がどんどん増しとる」	Lately, she's been collapsing more and more.
+6883	明香[410]	「もしかしたら、もう限界なのかもわからん」	She may already be at her limit.
+6884	明香[410]	「せやからウチは――」	That's why I—
+6885	ラブラ[510]	「ほ～れほ～れ」	Come on, come on!
+6886	みかたん[215]	「うわぁ～ん、諭吉ぃぃぃ！　諭吉ぃぃぃ！」	Money! Money!
+6887	みかたん[215]	「わの諭吉、返してぇ～！」	Gimme back m’ money!
+6888	ラブラ[510]	「さてと、そろそろ始めよっか、花火！」	I think it's about time we start those fireworks!
+6889	みかたん[210]	「♪きみのパン積みたいよ～、きみのパン積みたいよ～」	I wanna stack your buns! I wanna stack your buns!
+6890	みかたん[210]	「♪ピクルス置くとこないから～、きみのパン積みたい～」	I ain't got nowhere to put the pickles, so I wanna stack your buns!
+6891	みかたん[210]	「♪きみのパン積み上げて～、きみのパン積み上げて～」	I wanna stack your buns! I wanna stack your buns!
+6892	みかたん[210]	「♪ハシゴをかけ登り～、フラグ立てるのさ～」	Run all the way to the top, and plant my flag in 'em!
+6893	みかたん[210]	「♪あ～あ～、きみのパン積みたい～」	Oh, I wanna stack your buns!
+6894	みかたん[210]	「♪白くて～、やわらかで～、もちもちしている～」	So white, soft, and springy!
+6895	みかたん[210]	「♪そ～れは～破壊的なんだ～、きみのパン積み上げ～」	I wanna stack your awesome buns!
+6896	みかたん[210]	「♪ブルジュ～、ハリファーを～、超えるのさ～」	Higher than the Burj Khalifa!
+6897	愛[310]	「あれ～？　明香ー！　もう花火ないよー！」	Huh? Meika, we're out of fireworks!
+6898	明香[410]	「手持ちのは、さっきの線香花火で終わりや」	Those sparklers were the last ones I had on me.
+6899	明香[410]	「せやけど安心せい、とっておきのがある」	But don't worry, I've got one last thing saved.
+6900	ラブラ[510]	「とっておきの……？」	One last thing?
+6901	明香[410]	「打ち上げ花火や！」	A big rocket!
+6902	愛[310]	「打ち上げ花火って……」	A rocket?
+6903	ラブラ[510]	「そんなの、どこにもないじゃない……」	I don't see it.
+6904	明香[410]	「ここにはな」	It's not here.
+6905	明香[410]	「下のほうに用意してあんねん」	It's down there.
+6906	愛[310]	「下……？」	Down there?
+6907	明香[410]	「ええからついて来い」	Just follow me.
+6908	ラブラ[510]	「ん？　みかたん、なにしてるの？」	Hmm? Mikatan, what are you doing?
+6909	ラブラ[510]	「ふたりとも、もう行っちゃったわよ？」	The two of them already left.
+6910	みかたん[210]	「う、うん、わかってる……」	Y-Yeah, I know.
+6911	みかたん[210]	「ちょっと用事があるから、先に行ってて……？」	I've got something to take care of. Can you go on ahead?
+6912	ラブラ[510]	「用事……？」	Something to take care of?
+6913	みかたん[210]	「ああ、えーと……おそば、まだ残ってるでしょ？」	Yeah, um... there's still soba noodles left, right?
+6914	みかたん[210]	「もったいないから、食べきっちゃおうと思って……」	I figured it would be a waste not to eat them.
+6915	ラブラ[510]	「それじゃあ、すぐに来てね、待ってるから」	Okay, just come quick. We're waiting.
+6916	みかたん[210]	「なんで、よりによって、こんなときに……」	Why now, of all times...
+6917	みかたん[210]	「しまった……」	Oh no...
+6918	みかたん[210]	「薬……入れ忘れてた……」	I forgot my medicine.
+6919	みかたん[210]	「お願い……治まって……」	Please... Just get better for now.
+6920	みかたん[210]	「みんな、すごく、楽しそうにしてた……」	I was really looking forward to this.
+6921	みかたん[210]	「だから、今は……」	So for now...
+6922	みかたん[210]	「今だけは……」	Just for a few minutes...
+6923	明香[410]	「おーい、成木野ー、なにしとんねーん！」	Hey, Narugino, what are you doing?
+6924	愛[310]	「早く来なよー！」	Get over here!
+6925	愛[310]	「なんか、明香がすごいもの見せてくれるってー！」	Meika says she's gonna show us something amazing!
+6926	報道アナ[4210]	「番組の途中ですが、ここで臨時ニュースをお伝えします」	We interrupt this program to bring you breaking news.
+6927	報道アナ[4210]	「これまで衝突の危険性はないと見られていた小惑星ＶＲ１が、ま\n　もなく……」	Asteroid VR-1, which was believed to be on a course to avoid the Earth, \nwill shortly...
+6928	報道アナ[4210]	「まもなく……地球に……落下するとのことです」	It will shortly... impact the planet.
+6929	報道アナ[4210]	「繰り返します」	I repeat.
+6930	報道アナ[4210]	「小惑星ＶＲ１が、まもなく、地球に――」	Asteroid VR-1 will soon hit Earth.
+6931	【システム】[0]	人類滅亡マデ アト...15分	Time Until Humanity Is Destroyed... 15 Minutes.
+6932	宮沢賢治[120]	「ヒデリノトキハナミダヲナガシ」	When there's drought, shedding tears of sympathy,
+6933	宮沢賢治[120]	「サムサノナツハオロオロアルキ」	when the summer's cold, wandering upset,
+6934	宮沢賢治[120]	「ミンナニデクノボートヨバレ」	called a nobody by everyone,
+6935	宮沢賢治[120]	「ホメラレモセズ、クニモサレズ」	without being praised, without being blamed,
+6936	みかたん[210]	「ありがとう……」	Thank you...
+6937	みかたん[210]	「薬、持って来てくれて……」	For bringing me my medicine...
+6938	宮沢賢治[120]	「礼には及ばんよ」	There's no need to thank me.
+6939	宮沢賢治[120]	「東ニ病気ノコドモアレバ、行ッテ看病シテヤリ」	If there is a sick child to the east, I go and nurse them.
+6940	宮沢賢治[120]	「当然のことをしたまでだ」	That's just my job.
+6941	みかたん[210]	「ほんとに、ありがとう……」	Thanks, really...
+6942	みかたん[210]	「でも私、もう行かないと……」	But I have to go.
+6943	みかたん[210]	「みんな、待ってるから……」	Everyone's waiting...
+6944	宮沢賢治[120]	「♪ウンベイジ～ニ、ニョプラサ～ラ～、君に魔法をかけてあげる」	Unbejini Nyprasarah! I'll put a spell on you.
+6945	宮沢賢治[120]	「♪ウンベイジ～ニ、ニョプラク～ラ～、君の魔物を食べてあげる」	Unbejini Nyprakurah! I'll eat your demons for you.
+6946	みかたん[210]	「なんで、知ってるの……？　その歌……」	How do you know that song?
+6947	宮沢賢治[120]	「昔、ちよ子という女の子がよく聞かせてくれたんだ」	A girl named Chiyoko once sang it for me all the time.
+6948	宮沢賢治[120]	「とある研究施設で……」	At a certain lab...
+6949	みかたん[210]	「ユーバラボに……いたって言うの！？」	You were at Uber Labs?
+6950	宮沢賢治[120]	「俺はそこでこう呼ばれていた」	This is what they called me there.
+6951	宮沢賢治[120]	「パイン」	Pine.
+6952	遊太[110]	「バカな！！！　ありえない！！！」	No way! That's impossible
+6953	遊太[110]	「なにを言ってるんだ、あいつは！！！」	What is he talking about?
+6954	みかたん[210]	「嘘だよ、そんなの……」	That can't be true...
+6955	宮沢賢治[120]	「本当だ」	It is.
+6956	みかたん[210]	「だったら顔を見せてよ！」	Then let me see your face!
+6957	宮沢賢治[120]	「おまえが知ってるのは８歳の頃の顔だぞ？」	You only know my face from when I was eight years old.
+6958	宮沢賢治[120]	「見てもわからないんじゃないか？」	You wouldn't recognize me now, would you?
+6959	宮沢賢治[120]	「それに……あの施設にはまともな鏡が１枚もなかった」	And there weren't any real mirrors in the lab.
+6960	宮沢賢治[120]	「写真や動画についてはしょっちゅう撮られていたが、俺たちがそ\n　れを目にする機会もなかった」	They took photos and videos of us all the time, but we never got to see \nthem.
+6961	みかたん[210]	「じゃあ、あなたの体は……」	Then your body is...
+6962	宮沢賢治[120]	「そういうことだ」	That's right.
+6963	みかたん[210]	「助かったって言うの……？」	You survived, then?
+6964	みかたん[210]	「車で、あのダムに落ちたあと……」	After the car fell off the dam.
+6965	宮沢賢治[120]	「ああ、危うく死にかけたけどな、｛余水；よすい｝吐きの穴に飲み込まれて…\n　…」	Yeah. I almost didn't. I got pulled into one of the holes for the spillways.
+6966	宮沢賢治[120]	「だが、俺はあのときユーバ化していた」	But I was Uberfied back then.
+6967	宮沢賢治[120]	「それで、奇跡的に……」	And so, miraculously...
+6968	みかたん[210]	「ぐりちゃんは……？」	What about Guri?
+6969	宮沢賢治[120]	「わからない……」	I don't know.
+6970	宮沢賢治[120]	「手がかりもない……」	I don't have any clues.
+6971	みかたん[210]	「そう……」	I see.
+6972	宮沢賢治[120]	「まだ信じてもらえてないみたいだな……」	Looks like you still don't believe me, huh?
+6973	みかたん[210]	「そりゃそうでしょ……」	Of course not.
+6974	みかたん[210]	「顔も見せてもらってないのに……」	I haven't seen your face yet.
+6975	ラブラ[510]	「ちょっとみかたーん！　いつまでそば食べてるのよー！」	Hey, Mikatan, how long does it take to eat some soba?
+6976	愛[310]	「早く早くー！」	Hurry! Hurry!
+6977	宮沢賢治[120]	「行け、みんなのところに……」	Go. Be with everyone.
+6978	みかたん[210]	「だけど――」	But...
+6979	宮沢賢治[120]	「俺の話はもう終わった」	I've said all I have to say.
+6980	宮沢賢治[120]	「最期に、知っておいてもらいたかっただけなんだ、俺の正体を…\n　…」	I wanted you to know who I was before the end, is all.
+6981	みかたん[210]	「最期……？」	The end?
+6982	宮沢賢治[120]	「いいから早く行け！」	Just go!
+6983	宮沢賢治[120]	「おまえはみんなのところにいるべきだ」	You belong with everyone else.
+6984	みかたん[210]	「なに言ってるの……？」	What are you talking about?
+6985	明香[410]	「おーい、先に始めてまうでー！　ええねんなー！」	Hey, we'll start without you, okay?
+6986	みかたん[210]	「ああ、もう！」	Oh, jeez!
+6987	みかたん[210]	「それじゃあ、もう行くけど、あとで必ず話を聞かせてもらうか\n　ら！　いい！？」	Fine, I'll go, but promise you'll tell me what's going on later!
+6988	みかたん[210]	「はぁはぁ……お待たセイロンゾウー！」	Pant... Pant... Okay, I'm here-ity here!
+6989	明香[410]	「よし、みんなそろったな」	All right, everyone's here, then.
+6990	明香[410]	「ほな、いくで！」	Here we go!
+6991	明香[410]	「ポチッっとな」	Push the button!
+6992	愛[310]	「な、なに、これ……？」	Wh-What is this?
+6993	明香[410]	「暴力主義的｛革；かく｝メイカー」	It's the Revol-Maker! A revolution in violence!
+6994	明香[410]	「要は戦闘用のロボットや、人が乗って操縦するタイプの……」	It's basically a combat robot. The kind someone gets in and pilots.
+6995	ラブラ[510]	「えーと……打ち上げ花火、するんじゃなかったっけ？」	Um, weren't we shooting off a rocket?
+6996	明香[410]	「するで？」	We sure are!
+6997	明香[410]	「ほら、肩のところに迫撃砲がついとるやろ？」	See that gun on the shoulder?
+6998	明香[410]	「あれで、花火を打ち上げるんや」	That's what we'll use to shoot the firework!
+6999	ラブラ[510]	「な、なんかいろいろ、ヤバい気がするんですけど……」	Th-This seems kind of dangerous.

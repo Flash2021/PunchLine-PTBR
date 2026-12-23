@@ -1,0 +1,200 @@
+7200	チラ之助[810]	「答えたほうがいいんじゃない？」	Shouldn't you answer her?
+7201	遊太[110]	「わかってる」	I know.
+7202	遊太[110]	「ああ、ちょっと待ってくれ」	Yeah, just a second.
+7203	遊太[110]	「今、開けるから……」	I'll open the door right now.
+7204	遊太[110]	「こんばん……わんこ……」	Good evening... ning.
+7205	遊太[110]	●「ヤバい……」	●Oh crap...
+7206	遊太[110]	●「ヤバいヤバいヤバい……」	●Oh crap, oh crap, oh crap...
+7207	遊太[110]	●「なんかいろんな意味で、ヤバい……」	●This is not good, and in a lot of ways.
+7208	チラ之助[810]	「無理もないのら」	I can understand.
+7209	チラ之助[810]	「まともに人間と話すのは久しぶりのことだもんね」	It's been a long time since you've actually talked to another person.
+7210	チラ之助[810]	「しかも相手は成木野みかたんだし……」	And you're talking to Mikatan Narugino.
+7211	遊太[110]	「うるさい！」	Shut up!
+7212	遊太[110]	「いや、なんでもない、気にしないでくれ……」	No, it's nothing. Don't worry about it...
+7213	遊太[110]	「それで……どうしたんだ？」	So... What's up?
+7214	みかたん[210]	「えーと、その……ひとつ、聞きたいことがあって……」	Um, there was something I wanted to ask you.
+7215	みかたん[210]	「ある大切な本をね、びしょびしょにしちゃったの」	A really important book got soaked.
+7216	みかたん[210]	「お風呂の中で読んでたら、うっかり手をすべらせちゃって……」	I was reading it in the bath and my hand slipped.
+7217	遊太[110]	「で……？」	And?
+7218	みかたん[210]	「遊太くんなら、知ってるかなぁ～と思って……」	I thought you might know something.
+7219	遊太[110]	「なにを……？」	About what?
+7220	みかたん[210]	「その本を、もと通りにする方法」	A way to fix it...
+7221	みかたん[210]	「ページがしわしわになったり、くっついたりしないように」	So that the pages don't get wrinkly or stuck together.
+7222	遊太[110]	「なんで、そんなことを、俺に……？」	Why are you asking me this?
+7223	チラ之助[810]	「ったく、鈍いやつらなぁ……」	Jeez, you're dense.
+7224	チラ之助[810]	「そんなのただの口実に決まってるのら」	It's just an excuse.
+7225	遊太[110]	「口実……？」	An excuse?
+7226	みかたん[210]	「は……？」	Huh?
+7227	遊太[110]	「ごめん、ちょっと待っててくれ」	Sorry, wait a second.
+7228	遊太[110]	「どういうことなんだ……！」	What do you mean?
+7229	チラ之助[810]	「みかたんは、キサマのことを気にかけてやって来たのらよ」	Mikatan's here because she's worried about you.
+7230	チラ之助[810]	「彼女がストレンジジュースだってこと、忘れたの？」	Did you forget that she's Strange Juice?
+7231	遊太[110]	「あいつはバスジャック事件のことも、河原での一件のことも知っ\n　てるんだ……」	She knows about the bus hijacking and what happened at the river.
+7232	遊太[110]	「それで、俺の様子をうかがいに……」	So she came to check on me.
+7233	みかたん[210]	「ねえ、誰と話してるのー？」	Hey, who are you talking to?
+7234	遊太[110]	「ああ、えーと、電話だよ、電話」	Oh, um... I'm on the phone.
+7235	遊太[110]	「今、切るから」	I'll hang up now.
+7236	遊太[110]	「で、なんだっけ？」	So what did you need again?
+7237	みかたん[210]	「もうっ、びしょびしょになった本を復元する方法だよ」	How to fix a soaked book!
+7238	遊太[110]	「ああ、そうだった」	Oh, right.
+7239	遊太[110]	「だったら、電子レンジに入れるといいって、聞いたことがあるぞ」	Put it in the microwave, I heard.
+7240	遊太[110]	「２分ぐらい加熱してからほっとくと、もと通りになるらしい」	If you heat it for two minutes and let it sit, it'll go back to normal.
+7241	みかたん[210]	「へえ～、そうなんだ」	Huh, I see.
+7242	みかたん[210]	「でも、私のところの電子レンジ、壊れちゃってるからなぁ……」	But my microwave's broken.
+7243	みかたん[210]	「まっ、いいや」	Well, whatever.
+7244	みかたん[210]	「とにかく、ありがとう」	Thanks for your help.
+7245	遊太[110]	「他にも……なにか？」	Was there anything... else?
+7246	みかたん[210]	「えーと、あの……」	Um, well...
+7247	みかたん[210]	「ううん、なんでもない」	No, it's nothing.
+7248	遊太[110]	「ふぅーっ……」	Whew...
+7249	遊太[110]	「明香……」	Meika...
+7250	遊太[110]	「なんだよ、突然……」	What's up?
+7251	明香[410]	「聞きたいことがあんねん」	There's something I wanted to ask you.
+7252	明香[410]	「『よい子のためのこうれいじゅつ入門』って本、知らん？」	Ever hear of a book called A Good Kid's Introduction to Cheeromancy?
+7253	遊太[110]	「ああ、それならもちろん知って――」	Oh, yeah, of course.
+7254	遊太[110]	「るわけないだろ……？」	I've never heard of it. How could I have?
+7255	明香[410]	「ほんまに？」	Really?
+7256	遊太[110]	「ほんまに」	Really.
+7257	明香[410]	「いや、実は探しとんねん、その本」	Actually, I'm looking for that book.
+7258	明香[410]	「本棚にしまっといたはずやねんけど、いつの間にかなくなっても\n　うて……」	It was on my bookshelf, but it disappeared.
+7259	明香[410]	「ただ、犯人はわかっとる」	But I know who took it.
+7260	明香[410]	「成木野や」	Narugino...
+7261	明香[410]	「あいつがパクったんや、きっと」	She swiped it. I'm sure of it.
+7262	明香[410]	「あいつ、前からウチのとこにある本を無断で持って行きよるさか\n　い……」	She'd been taking stuff off my bookshelf without permission for a while.
+7263	遊太[110]	●「そうか……」	●I see.
+7264	遊太[110]	●「さっき成木野が言ってた『大切な本』っていうのは……」	●So that's the “important book” that Narugino was talking about.
+7265	明香[410]	「せやのにあいつは問い詰めてもしらを切りよる」	But when I try to ask her, she plays dumb.
+7266	明香[410]	「本なんて知らんの一点張りや」	She says she's got no idea what I'm talking about.
+7267	明香[410]	「そこであいつの部屋を探してみてんけど、見当たらなくてな……」	So I searched her room, but I couldn't find it.
+7268	明香[410]	「ほんなら、もしかしたら誰かに預けたんかも……」	Maybe she gave it to someone, I thought, 
+7269	明香[410]	「そう思うて、ここへとやって来たってわけや」	which is why I came here.
+7270	遊太[110]	「なるほどな……」	I see.
+7271	明香[410]	「せやけど、知らんのやろ？」	But you haven’t heard of it, right?
+7272	遊太[110]	「あ、ああ……」	Y-Yeah.
+7273	明香[410]	「それやったらもう最後の手段や」	Then I'll have to use my last resort.
+7274	明香[410]	「成木野はウチの大切な本を奪った」	Narugino stole an important book of mine.
+7275	明香[410]	「ならウチも、あいつの大切な本を奪ったる」	So I'm going to steal an important book of hers.
+7276	明香[410]	「いや、奪うっちゅうか、読めんようにしたるねん」	I mean, not steal, but make it so she can't read it.
+7277	遊太[110]	「それってもしかして……台本のことか？」	Do you mean... a script?
+7278	明香[410]	「ようわかったな、そのとおりや」	How could you tell? That's right.
+7279	明香[410]	「あいつが台本をしまった場所は知っとる」	I know where she stores her script.
+7280	明香[410]	「机の引き出しや」	It's in her desk drawer.
+7281	明香[410]	「せやからそこに鍵をかけたんねん」	But I locked it.
+7282	明香[410]	「あいつ、きっと泣きついて来よるで～」	I'm sure she's gonna come begging to me any minute now.
+7283	明香[410]	「『ごめん、明香ー！』」	“I'm sorry, Meika!”
+7284	明香[410]	「『あの本返すから、引き出しの鍵あけてー！』ってな」	“You can have the book back, so give me the key to the drawer!” she'll say.
+7285	遊太[110]	「よし、これで全部貼ったぞ……」	Okay, they're all up.
+7286	チラ之助[810]	「なかなかの手際のよさら、褒めてつかわそう」	Nicely done. You did good work.
+7287	遊太[110]	「ラブラの部屋に入るのに、ちょっと手こずったけどな」	It was a bit hard to get into Rabura's room, though.
+7288	遊太[110]	「一度明香のところに行って、バレないようにマスターキーをゲッ\n　トしなきゃならなかったから」	I had to go to Meika's room and swipe the master key when she wasn't \nlooking.
+7289	チラ之助[810]	「上出来らよ」	Great job.
+7290	チラ之助[810]	「ラブラの部屋にあった護符を手に入れて、こうして貼りつけるこ\n　とができたんらから」	You were able to get the talismans in Rabura's room and stick them up on \nthe walls.
+7291	チラ之助[810]	「どうしたのら？」	What's wrong?
+7292	チラ之助[810]	「なんか浮かない顔してるみたいらけど……」	You seem down.
+7293	遊太[110]	「いや、ほんとに、このままでいいのかなぁと、思って……」	I'm just really wondering if I'm doing the right thing.
+7294	チラ之助[810]	「いいのらよ、全然いいのら」	You totally are. This is just fine.
+7295	チラ之助[810]	「みかたんの机の引き出しには、明香がちゃんと鍵をかけてくれた\n　し」	Meika locked the drawer to Mikatan's desk.
+7296	チラ之助[810]	「『よい子のためのこうれいじゅつ入門』は、みかたんが『電子レ\n　ンジ型火の玉メイカー』の中へ……」	Mikatan put the cheeromancy book in that microwave, the Fireball-Maker.
+7297	チラ之助[810]	「この護符……」	These talismans, too.
+7298	チラ之助[810]	「今のところ歴史は順調に再現されてる」	History is repeating itself just fine so far.
+7299	チラ之助[810]	「なにも問題はないのら」	There's no problem at all.
+7300	遊太[110]	「だからこそだよ」	But that's the problem.
+7301	遊太[110]	「だからこそ、気になってるんだ」	That's what's bothering me.
+7302	遊太[110]	「このまま歴史が同じように進んだら、結末だって変わらないこと\n　になるだろ？」	If history just repeats itself, the outcome's not going to change, right?
+7303	遊太[110]	「いいのかよ？　本当に、このままで……」	Is this really right?
+7304	チラ之助[810]	「釈然としない？」	You're uncertain?
+7305	チラ之助[810]	「だったらキサマが納得するような説明をしてやってもいいけど、\n　その代わり、条件がある」	Then I'm willing to give you an explanation you'll accept, but in exchange, \nI have a condition.
+7306	遊太[110]	「条件……？」	A condition?
+7307	チラ之助[810]	「今だけは、黙っておいらの言うことに従ってほしいのら」	Just for now, don't ask anything and do what I tell you.
+7308	チラ之助[810]	「もう時間がないからね」	There's very little time left.
+7309	遊太[110]	「８時５０分――そろそろ俺の幽体が目覚める時間か……」	It's 8:50. About time for my astral body to wake up?
+7310	チラ之助[810]	「まずはテレビを点けてほしいのら」	First, turn on the TV.
+7311	チラ之助[810]	「ほら、早く」	Hurry.
+7312	チラ之助[810]	「次はニコ生配信用のＰＣを起ち上げて」	Then boot up the Niconico Livestreaming computer.
+7313	チラ之助[810]	「ありがとう」	Thanks.
+7314	チラ之助[810]	「これでひとまず準備完了ら」	All preparations are complete now.
+7315	遊太[110]	「俺の幽体をだますための準備か……」	Preparations to fool my astral body, huh?
+7316	チラ之助[810]	「だますなんて人聞きが悪い」	“Fool” is a very rude way to put it.
+7317	チラ之助[810]	「言っとくけど、おいらはこれまでキサマに対して、ほとんど嘘は\n　ついてないからね」	Just so we're clear, I barely lied to you at all.
+7318	チラ之助[810]	「『俺の体を乗っ取ったのは寺岡だー』とか『壺内だー』とか、言\n　い出したのはキサマのほうなんだから」	You were the one who kept saying it was Teraoka or Tsubouchi who took \nover your body.
+7319	チラ之助[810]	「というわけで、次のお願い……」	So my next request...
+7320	遊太[110]	「まだあんのかよ……」	There’s still more?
+7321	チラ之助[810]	「これで最後ら」	This is the last one.
+7322	チラ之助[810]	「押し入れの中に『秋奈ＢＯＸ』と書かれたダンボール箱があるは\n　ずら」	There's a cardboard box with a label that says “Akina Box” on it in \nthe closet.
+7323	チラ之助[810]	「それを開いてほしい」	I want you to open it up.
+7324	遊太[110]	「こいつか……」	This is it, huh?
+7325	遊太[110]	「おい、これは……！」	Wait, this is...
+7326	チラ之助[810]	「覚えてるよね？」	You remember it, right?
+7327	チラ之助[810]	「ナンダーラガンダーラ――」	The Nandara Gandara.
+7328	チラ之助[810]	「っていうか、ただの日記帳らけど……」	Actually, it's just a diary.
+7329	チラ之助[810]	「キサマの姉である秋奈が購入し、けれど一度も使われることなく\n　押し入れの奥へとしまい込まれてしまったのら」	Your sister bought it and put it away without using it once.
+7330	チラ之助[810]	「したがって、中にはまだなにも書かれていない」	So there's nothing in it right now.
+7331	遊太[110]	「いや、だけど姉貴のやつ、なんでこんなタイトルを……」	Why did my sister pick something with a title like this?
+7332	チラ之助[810]	「さあ～」	Who knows?
+7333	チラ之助[810]	「夜眠ってるときに、猫の幽霊に耳元で、変な指令をささやかれ\n　た、とかじゃないと思うけど……」	It probably wasn't because a cat spirit whispered strange orders into her \near at night, I think.
+7334	遊太[110]	「おまえのしわざか！」	It was you?!
+7335	チラ之助[810]	「そこにペンがあるら？」	There's a pen right there. See it?
+7336	チラ之助[810]	「それを使って、中のページにこう書くのら」	Use it to write this message on one of the pages.
+7337	チラ之助[810]	「って、言わなくてもわかるよね？」	Well, you don't need me to tell you what to write, do you?
+7338	チラ之助[810]	「もしかして、なんて書いてあったか、忘れちゃったとか……」	Did you forget what it said or something?
+7339	遊太[110]	「覚えてるよ……」	I remember.
+7340	遊太[110]	「『U-turn』……だろ？」	“U-Turn,” right?
+7341	チラ之助[810]	「だったら早く」	Then do it quick.
+7342	遊太[110]	●「俺はその言葉を白紙のページに――」	●I looked at the blank page of the diary and...
+7343	【システム】[0]	＠書き記した＠書かなかった	＠Wrote it. ＠Didn't write it.
+7344	チラ之助[810]	「ふむ、素直でよろしい」	Good. Glad you're willing to take orders.
+7345	遊太[110]	●「その後……俺はチラ之助の従順なしもべとなった」	●Afterward, I became Chiranosuke's loyal servant.
+7346	遊太[110]	●「チラ之助にやれと言われたことはすべて実行し、やるなと言われ\n　たことは一切やらなかった」	●I did everything he told me, and didn't do anything he told me not to do.
+7347	遊太[110]	●「その結果……」	●And as a result...
+7348	チラ之助[810]	「もう、なにしてるのら？」	Jeez, what are you doing?
+7349	遊太[110]	「嫌なんだ」	I don't want to.
+7350	遊太[110]	「今はまだ、書きたくないんだよ」	I don't want to write it yet.
+7351	チラ之助[810]	「どうして……」	Why?
+7352	遊太[110]	「負けを認めるような、気がするから……」	It feels like admitting defeat.
+7353	遊太[110]	「こいつが使われるのは、俺が失敗したとき……」	This gets used when I fail.
+7354	遊太[110]	「でも今回の俺は失敗なんてしない、絶対に……」	But this time, I won't fail. No matter what.
+7355	遊太[110]	「だから、そもそも書く必要なんてないんだよ、こんなもの……」	So I don't need to write it down at all.
+7356	チラ之助[810]	「はぁ……またか……」	Sigh... Again?
+7357	遊太[110]	「また？」	Again?
+7358	チラ之助[810]	「今日この時刻、この場所へとやって来たのはキサマが初めてじゃ\n　ない」	You're not the first person to be here at this place, at this time.
+7359	チラ之助[810]	「すでに何億、何十億というキサマたちがここを訪れている」	Hundreds of millions, if not billions of you, have come to this place.
+7360	チラ之助[810]	「そいつらが、今と同じようなことを言ったのらよ」	And they all said the same thing.
+7361	チラ之助[810]	「『俺は絶対に失敗なんてしない』」	I won't fail.
+7362	チラ之助[810]	「『だからこんなもの、書く必要はない』ってね」	So I don't need to write it.
+7363	チラ之助[810]	「まあいい」	Well, whatever.
+7364	チラ之助[810]	「ナンダーラガンダーラが必要とされるまでには、まだ時間がある」	There's time before the Nandara Gandara gets used.
+7365	チラ之助[810]	「ゆっくりと、考えるといいのら」	Take your time and think about it.
+7366	記者Ａ[2510]	「『その上で、報道機関を通じて、政府が隠蔽している事実につい\n　て広く一般に知らしめることが目的だった』」	Their goal, they said, was to use the media to spread awareness of \nsomething the government was hiding.
+7367	遊太[110]	「俺の幽体は今、この光景を見てるってわけか……」	My astral body's seeing the same thing right now.
+7368	遊太[110]	「真上の２０３号室で……」	Right above me, in Room 203.
+7369	遊太[110]	●「ニコ生配信用のＰＣは、起ち上げると同時に、自動的にサーバへ\n　と接続されるようになっていた」	●The streaming PC was set to automatically connect to the server when it \nbooted it up.
+7370	遊太[110]	●「部屋のあちこちに設置されたカメラ――」	●And all these cameras set up around the room...
+7371	遊太[110]	●「そのカメラがとらえた映像も、勝手にニコ生へと送信されるよう\n　に設定されていた」	●They’re also set up to stream as well.
+7372	遊太[110]	●「俺がしたことは特になにもなかった」	●I didn't do much of anything.
+7373	遊太[110]	●「ただ黙って、モニタの前に座っただけで……」	●I just sat in front of the monitor.
+7374	遊太[110]	●「つまり最初の２１日――あのときチラ之助の部屋で見た映像は、\n　録画ではなかったということになる」	●In other words, for the first day, what I saw in Chiranosuke's room wasn't \na recording.
+7375	遊太[110]	●「少なくともあれだけはリアルタイムのものだったのだ」	●That, at least, was real time.
+7376	遊太[110]	●「だとすると、録画に切り替わったのはいつだ……？」	●But then when did it change to a recording?
+7377	遊太[110]	●「そんなことを頭の片隅で考えながら、俺は目の前のＰＣを操り続\n　けていた」	●I asked myself this question as I sat in front of the computer.
+7378	遊太[110]	●「ここに座ったのは、なにも歴史を再現しようと思ったからではな\n　かった」	●I wasn't sitting here to try and recreate history.
+7379	遊太[110]	●「調べたいことがあったのだ」	●There was something I wanted to know.
+7380	遊太[110]	●「ＰＣは、調べものをするにはうってつけの道具」	●And the PC was the perfect place to look things up.
+7381	遊太[110]	●「まずは情報収集から始めよう」	●First, I needed to gather information.
+7382	遊太[110]	●「そう思って、ここに……」	●And that's why I was here.
+7383	遊太[110]	●「だが……」	●But...
+7384	みかたん[210]	「♪津軽産のリンゴちゃんは蜜がいっぱい～」	Tsugaru apples are the juiciest around!
+7385	みかたん[210]	「♪津軽産のニンニクゥはドラキュラも食うぅ～」	Tsugaru garlic's so good, Dracula will eat it!
+7386	みかたん[210]	「♪おすすめのグルメと言えば十和田バラ焼き～」	Our recommended dish is Towada Barayaki stew!
+7387	みかたん[210]	「♪い～ちご煮、じゃっぱ汁、ぅめえ～ど～」	Stewed strawberries, Jappa Soup, it's so good!
+7388	みかたん[210]	「♪た～げ～め～ごいめら～し～こ、がっ～ぱど～いるので～す～」	We've got all the cutest girls!
+7389	みかたん[210]	「♪ね～ぶ～た祭り、八～甲～田、大～間～崎のま～ぐ～ろ～」	The Nebuta Festival, Hakkoda, Cape Oma!
+7390	みかたん[210]	「♪あ～あ～、下北～、弘前～、八戸～、三味線～」	Oh, Shimokita! Hirosaki! Hachinohe! Shamisen!
+7391	みかたん[210]	「♪魅惑の～、Blue Forest～」	The enchanting blue forest!
+7392	みかたん[210]	「♪太宰も～、志功も～、寺山～修司も～」	The forest where Dazai, Shiko, and Shuji Terayama...
+7393	みかたん[210]	「♪生まれた～、Forest～」	...were all born!
+7394	遊太[110]	●「結局、役に立ちそうな情報はなにひとつ見つからなかった」	●In the end, I couldn't find any useful information.
+7395	遊太[110]	●「小惑星ＶＲ１のことも、｛ＡＦＳｐａＣ；アフスパック｝のことも、インターセプト\n　作戦のことも……」	●There was nothing about asteroid VR-1, or AFSpaC, or Operation \nIntercept.
+7396	遊太[110]	●「Ｑ－ｍａｙ会のことも、｛壺内Ｑ冥；つぼうち・きゅうめい｝のことも、それから、グリーゼ\n　のことも……」	●There was nothing about the Qmay Group, Kyumei Tsubouchi, or Gliese, \neither,
+7397	遊太[110]	●「ネットには｛公；おおやけ｝に明かされている情報以外のことはなにも載ってい\n　なかった」	●beyond what was available publicly on the internet.
+7398	遊太[110]	●「それらはすでに俺が知っていることばかりで……」	●It was all stuff I already knew.
+7399	遊太[110]	「ネットは頼りにならないってことか……」	I guess you can't count on the internet, huh?

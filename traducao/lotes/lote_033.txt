@@ -1,0 +1,200 @@
+6600	みかたん[210]	「なにが？」	With what?
+6601	愛[310]	「練習とか、ちゃんとしてるのかなぁって……」	I mean, are you practicing enough?
+6602	みかたん[210]	「してるしてる、全然してる！」	I am! I totally am!
+6603	みかたん[210]	「私、昼間は古来館にいないでしょ？」	I'm not at Korai House during the day, right?
+6604	みかたん[210]	「そのあいだはずーっと稽古場だもん」	I'm at practice then!
+6605	愛[310]	「そっか……」	I see.
+6606	愛[310]	「観に行ってもいい？」	Can I go see it?
+6607	みかたん[210]	「もちろん！　あとでチケットあげるね！」	Of course! I'll give you tickets later.
+6608	愛[310]	「自信のほどは……？」	How confident are you?
+6609	みかたん[210]	「任せといて！」	Leave it to me!
+6610	みかたん[210]	「と言いたいところなんだけど、実はちょっとへこんでるんだよね\n　……」	...is what I'd like to say, but I'm actually a little down about it.
+6611	みかたん[210]	「さっきラブラさんにダメ出し食らっちゃったから……」	Rabura just told me there's problems with it.
+6612	愛[310]	「どんなダメ出し……？」	What did she say?
+6613	みかたん[210]	「女の情念が足りないって……」	Not enough maidenly passion.
+6614	明香[410]	「ラブラが分けたったらええねや」	If only she could share some of hers, huh?
+6615	ラブラ[510]	「できるものなら、そうしたいわよ」	I would if I could.
+6616	みかたん[210]	「ねえ、明香えもん、恋ができる道具ってないかなぁ？」	Hey, Meikaemon, is there such a thing as a device that can make somebody \nfall in love?
+6617	みかたん[210]	「どうしたの？」	What's wrong?
+6618	明香[410]	「いや、あまりにもタイムリーやったもんやから……」	No, what you said was just perfect timing.
+6619	みかたん[210]	「？」	?
+6620	明香[410]	「待っとき！　今持って来たるさかい！」	Just hang on! I'll bring it right away!
+6621	明香[410]	「じゃじゃーん！　ラブメイカー！」	Ta-dah! The Love-Maker!
+6622	みかたん[210]	「なにそれ？」	What's that?
+6623	明香[410]	「ラブをメイクできる機械や」	It's a machine that makes love.
+6624	ラブラ[510]	「イカガワシイ……」	Naughty...
+6625	明香[410]	「せやから、そんなんちゃうねんて！」	I keep telling people, it's not like that!
+6626	明香[410]	「この機械、ラブメイカーはなぁ――！」	You see, this device, the Love-Maker...
+6627	愛[310]	「それにしても、みかたんってほんと単純だよね」	Man, Mikatan's really simple.
+6628	愛[310]	「昔から、あんな感じだったの？」	Was she always like that?
+6629	明香[410]	「ああ、昔からや、ずっと変わらん」	Yeah. She's never changed for as long as I've known her.
+6630	愛[310]	「ねえ、みかたんの子どもの頃の話、もっと聞かせて？」	Hey, can you tell me more about what Mikatan was like when she was \na kid?
+6631	愛[310]	「ふたりは、ずっとこの古来館で暮らしてきたの？」	You two have always lived in Korai House, right?
+6632	明香[410]	「いや、最初の頃はここにはおらんかった」	No, we didn't live here at first.
+6633	明香[410]	「ここは例の炎上したアパートの近くやったさかい、危険やってん」	The apartment that burned down was nearby, so it was too dangerous.
+6634	明香[410]	「ひとまず東京を離れる必要があったんや」	First, we had to get out of Tokyo.
+6635	明香[410]	「せやからウチらは、出会ったその日のうちに荷物をまとめて北へ\n　と向かった」	So the day we met, I got our things together and headed north.
+6636	明香[410]	「北へ北へ……」	North, then further north...
+6637	明香[410]	「たどりついたんは、人里離れた青森の山奥」	And we ended up deep in the mountains of Aomori.
+6638	明香[410]	「そこで一軒の粗末な小屋を借りて、ウチと成木野は暮らし始めた\n　んや」	I rented a tiny, run-down house for us, and Narugino and I began our life \ntogether.
+6639	明香[410]	「うーい、がんばれぇーい」	Yeah! 
+6640	明香[410]	「あとちょっとで休憩やでー」	Just a little more, and we'll take a break!
+6641	みかたん[210]	「もう……無理……」	I can't do any more.
+6642	みかたん[210]	「走れないよ……」	I can't run any more...
+6643	明香[410]	「この程度で、なに弱音吐いとんねん」	How can you give up already?
+6644	明香[410]	「そんなこっちゃあ、ヒーローにはなれへんで～」	You'll never be a hero like this.
+6645	みかたん[210]	「ヒーローになんて……なりたく……ないし……」	I don't... I don't want to be a hero.
+6646	みかたん[210]	「私の夢は……アイドルに……なることなんだから……」	My dream... is to be an idol.
+6647	明香[410]	「アイドルもヒーローも似たようなもんやろが」	Idols and heroes are basically the same thing, right?
+6648	明香[410]	「華麗な衣装着て、みんなの人気者になるっちゅー意味で」	They wear cool outfits, and everybody loves them.
+6649	みかたん[210]	「でもヒーローは……歌ったり……踊ったり……しないでしょ？」	But heroes... don't dance... or sing. Right?
+6650	明香[410]	「ほんなら、歌ったり踊ったりしながら、戦ったらええやん」	Then why not sing and dance while you fight?
+6651	みかたん[210]	「そんなヒーロー……見たことないし……」	I've never seen... a hero like that.
+6652	明香[410]	「よーし、休憩や」	Okay, break time.
+6653	明香[410]	「休憩が終わったら、神社の石段、うさぎ跳びで１０往復な」	Once break's over, I want you to do bunny hops up and down the stairs of \nthe shrine ten times.
+6654	みかたん[210]	「ねえ、いつになったら帰れるの？」	Hey, when do I get to go home?
+6655	明香[410]	「なんでそないなこと聞くん？」	Why are you asking that?
+6656	明香[410]	「ついこないだ『学校で友だちができたー』言うて、はしゃいどっ\n　たばっかりやのに……」	You were just telling me how excited you were that you made a friend at \nschool.
+6657	みかたん[210]	「だけどさぁ……」	But...
+6658	明香[410]	「しばらくは無理や」	Not for a while.
+6659	明香[410]	「連中はいまだに、おまえを探して東京中を嗅ぎまわっとる」	They're still searching all over Tokyo for you.
+6660	明香[410]	「その捜査の｛網；あみ｝が、どこか別の場所に移らん限り……」	Until they start looking somewhere else...
+6661	みかたん[210]	「ここにいたら、それが別の場所に移ったかどうかなんてわからな\n　いじゃん」	If we're here, we won't know when they do, right?
+6662	明香[410]	「３ヶ月に１度、ウチだけは東京に戻ろう思うとる」	I'm planning on going back to Tokyo once every three months.
+6663	明香[410]	「古来館のことも気になるさかいな」	I'm worried about Korai House, for one thing.
+6664	明香[410]	「そんときに様子を探って来たるわ」	When that happens, I'll take a look.
+6665	みかたん[210]	「えー、だったら私も連れてってよー」	What? Then take me with you.
+6666	明香[410]	「ダメや、危険やからここに来たんやで？」	No way. The whole reason we're here is that it's dangerous, right?
+6667	明香[410]	「わざわざ戸籍を偽造したんもそのためやし……」	That's why I gave you a fake birth certificate, too.
+6668	みかたん[210]	「『成木野みかたん』……」	Mikatan Narugino...
+6669	みかたん[210]	「それが、今の私の名前……」	That's my name now.
+6670	明香[410]	「せや、本当は『みか』にしたかってんけどな」	Yup. I wanted to just make it “Mika,”
+6671	明香[410]	「おまえに頼み込まれて『たん』を……」	but you asked me to add that “tan.”
+6672	みかたん[210]	「だって、そのほうがかわいいじゃん！」	It's cuter that way!
+6673	みかたん[210]	「アイドルのオーディションにも受かりやすそうだし！」	And it'll make it easier for me to pass an idol audition, I bet!
+6674	明香[410]	「はぁ……おまえ、自分の置かれた状況わかっとんのか？」	Sigh... Do you understand the situation you're in?
+6675	みかたん[210]	「わかってるよ……」	I do.
+6676	明香[410]	「おまえの体は普通の人間のもんとはちゃうんや」	Your body isn't like a normal person's.
+6677	明香[410]	「ユーバラボでハーキュリーウイルスに感染させられたおまえの体\n　は」	You were infected with the Hercules Virus at Uber Labs,
+6678	明香[410]	「ＤＮＡのメチル化やヒストン修飾によって形成されるクロマチン\n　構造が――」	and it's methylized your DNA and modified your histones to alter your \nchromosomes.
+6679	明香[410]	「要するにおまえの体は、めちゃめちゃ強くて、めちゃめちゃ速く\n　て、めちゃめちゃ頑丈にできとるってことや」	Basically, your body is super-strong, super-fast, and super-tough!
+6680	明香[410]	「いや、そのはずなんや、潜在的にはな……」	Or I mean, it should be. It's got that latent ability.
+6681	明香[410]	「せやからこうして、その秘められたポテンシャルを引き出すため\n　に、日々鍛錬を――」	That's why we're training every day to draw out that hidden potential.
+6682	みかたん[210]	「ねえ、見て見て、明香！」	Hey, look, look, Meika!
+6683	みかたん[210]	「アタリ！」	I won!
+6684	みかたん[210]	「これってもう１本もらえるんだよねぇ！？」	That means I can get another one, right?
+6685	みかたん[210]	「あのさぁ、明香……」	Hey, Meika...
+6686	みかたん[210]	「なんで私、ヒーローにならなきゃいけないの？」	How come I've gotta be a hero?
+6687	明香[410]	「だから何度も言うとるやろが」	I've told you this a bunch of times.
+6688	明香[410]	「そういう運命やねんて」	That's your destiny.
+6689	明香[410]	「ウチらはいずれ『ジャスティスパンチ』っちゅう名前の秘密部隊\n　を結成し、人類を救うことになる」	Someday, we're going to form a secret force called Justice Punch and save \nhumanity.
+6690	明香[410]	「その一歩前の段階として、おまえはヒーローになっとかなあかん\n　ねん」	And the first step to making that happen is making you a hero.
+6691	みかたん[210]	「その戦隊の名前、ダサいから嫌なんだけど……」	That team name's dumb, and I don't like it.
+6692	明香[410]	「ほな、どんな名前がええねん？」	So what name do you want, then?
+6693	みかたん[210]	「『プリティーキューティーミンキームーン』とか」	Pretty Cutie Minky Moon, maybe?
+6694	明香[410]	「長い！」	Too long!
+6695	明香[410]	「それに、なんかいろいろかぶっとる！」	And it's copying a bunch of stuff, too!
+6696	明香[410]	「憎くないんか……？」	Don't you hate them?
+6697	明香[410]	「石形をあんな目にあわせた犯人たちのこと……」	The people who did that to Ishigata.
+6698	みかたん[210]	「それは……もちろん……」	That's... Yeah, of course.
+6699	明香[410]	「せやったら、成木野みかたんよ、ヒーローになれ！」	So, Mikatan Narugino, be a hero!
+6700	明香[410]	「正義のヒーローになって、石形の｛仇；かたき｝を討つんや！」	Be a superhero, and avenge Ishigata!
+6701	みかたん[210]	「でも……石形さんは……」	But Mr. Ishigata...
+6702	明香[410]	「そんなことは望んでない？」	That isn't what he wants?
+6703	明香[410]	「仮にそうやったとしても、こうは思っとるはずや」	Even if that's true, I bet I know what else he'd say.
+6704	明香[410]	「『もう二度と、おまえと同じような境遇の子は生み出したらあか\n　ん』……ちゃうか？」	“I never want another kid to have to go through what you went through.” \nAm I wrong?
+6705	明香[410]	「今もどこかでひどい目に｛遭；お｝うて、泣いとる子たちがおるかもしれ\n　ん」	There might be a kid out there right now who's crying because of all \nthe bad stuff they're doing to her.
+6706	明香[410]	「そいつらを見捨てるつもりなんか、成木野！」	Are you just gonna abandon her, Narugino?
+6707	明香[410]	「おまえの敵はユーバラボの連中だけやない」	Your enemy isn't just Uber Labs.
+6708	明香[410]	「世界中に存在するすべての悪党どもが、おまえの敵や」	It's all the bad guys in the world!
+6709	明香[410]	「そいつらをおまえの力で懲らしめたれ！」	Use your power to teach them a lesson!
+6710	明香[410]	「泣いてる子たちを助けたれ！」	Save the crying children!
+6711	明香[410]	「おまえはヒーローになるために生まれてきた！」	You were born to be a hero!
+6712	明香[410]	「それがおまえの背負った――宿命や！」	That is your destiny!
+6713	明香[410]	「それから８年間、ウチはずっと成木野の面倒を見続けてきた」	For the next eight years, I took care of Narugino.
+6714	明香[410]	「せやから、あいつのことはなんでも知っとる」	So I know everything there is to know about her.
+6715	明香[410]	「９歳の冬に、スキーの授業で遭難しかけたことも……」	How she almost got stranded on a mountain in skiing class when she was \nnine...
+6716	明香[410]	「１０歳のときに、空手の県大会で６年生の子を倒して優勝したこ\n　とも……」	Or how when she was ten, she beat a sixth-grade boy to win at \nthe prefectural tournament.
+6717	明香[410]	「１１歳のときに、初めてバレンタインの本命チョコを渡して、見\n　事に玉砕したことも……」	Or when she was eleven, how she gave a boy her first real Valentine’s Day \nchocolate, and got rejected hard.
+6718	明香[410]	「１２歳のときには――」	And when she was twelve...
+6719	みかたん[215]	「男子が合唱コンクールの練習、真面目にやってけねのー！」	The boys aren't taking choir practice seriously!
+6720	明香[410]	「言うて、大泣きしながら帰って来たこともあった」	She said as she came home crying.
+6721	明香[410]	「ああ、そうそう、同じ頃、スッポンと間違えてイシガメを食うて\n　食中毒になったこともあったな」	Oh, right. That was about the time she mixed up a pond turtle with an edible \nsoftshell turtle and got food poisoning.
+6722	明香[410]	「１週間、熱は下がらんし、食べたそばからすぐ戻してまうしで大\n　変やったわ」	Her fever didn't go down for a week, and anything she ate she'd throw up.
+6723	明香[410]	「それからやねん、あいつが亀が苦手になったんは……」	That's how she came to hate turtles.
+6724	明香[410]	「１３歳、中１の夏にはこんなこともあった」	Oh, and this happened when she was thirteen, in her first year of middle \nschool.
+6725	みかたん[215]	「なに、これ……」	What happened?
+6726	不良Ａ[3310]	「ああ、悪りぃ悪りぃ」	Oh, sorry! Sorry!
+6727	不良Ａ[3310]	「おまえらが作ったの？　このハリボテ」	Did you guys make this papier-mâché?
+6728	みかたん[215]	「東京の人……？」	Are y’all from Tokyo?
+6729	不良Ｂ[3410]	「ぷぷっ、東京の人だって」	Heh. “Are y’all from Tokyo,” she said.
+6730	不良Ａ[3310]	「神奈川だよ」	I'm from Kanagawa.
+6731	不良Ａ[3310]	「まあ、おまえらには、東京と神奈川の区別なんてつかねえかもし\n　れねえけど」	Well, you guys wouldn't know the difference between Tokyo and Kanagawa \nanyway, maybe.
+6732	不良Ａ[3310]	「修学旅行で来たんだよ」	We're here on a field trip.
+6733	不良Ａ[3310]	「その行程の中に、地元の中学生たちと交流しましょーみたいなや\n　つがあってさ」	And part of that trip is that we're supposed to meet the local kids or \nsomething.
+6734	みかたん[215]	「なして壊した……？」	Why didja break that, then?
+6735	不良Ｂ[3410]	「壊したんじゃねえよ」	I didn't break it.
+6736	不良Ｂ[3410]	「勝手に壊れたんだって、な？」	It just broke on its own, right?
+6737	不良Ｃ[3510]	「そうそう、ぶつかったら勝手に」	Yeah, when I hit it, the thing just broke on its own.
+6738	みかたん[215]	「ぶつかった……？」	Ya hit it?
+6739	不良Ａ[3310]	「そう怖い顔すんなよ」	Don't get so pissed off.
+6740	不良Ａ[3310]	「謝ってんだからいいだろ？」	I apologized, so it's okay, right?
+6741	みかたん[215]	「謝って済むようなこどでねぇし！」	Apologizin’ ain't good enough!
+6742	みかたん[215]	「このねぶた、みんなでがんばって作ったのに！」	We put an awful lotta hard work inta this!
+6743	不良Ｂ[3410]	「ブタ？　ブタなの、これ？」	What is it supposed to be anyway? Some kind of penguin thing?
+6744	不良Ｃ[3510]	「バカ、違げーよ！」	You idiot. That's not it.
+6745	みかたん[215]	「っ……！」	...!
+6746	不良Ａ[3310]	「ま、とにかくそういうわけだから」	Anyway, so that's what happened.
+6747	不良Ａ[3310]	「行こうぜ」	Let's go.
+6748	みかたん[215]	「待ぢなが！」	Wait!
+6749	不良Ｂ[3410]	「あ？　なんだ、テメエ……」	Huh? What's your problem?
+6750	不良Ｃ[3510]	「やんのか、ごらぁ」	You want to fight?
+6751	不良Ａ[3310]	「まあ、待てって」	Hey, wait a second.
+6752	不良Ａ[3310]	「こいつ、なんかよく見たらかわいくね？」	She's kinda cute, isn't she?
+6753	不良Ｂ[3410]	「あ、ああ、確かに……」	Y-Yeah, you're right.
+6754	不良Ａ[3310]	「ちょっと付き合えよ」	Come with us.
+6755	みかたん[215]	「やめろ！　放してけ！」	No! Lemme go!
+6756	不良Ａ[3310]	「テ、テメエ……！　下手に出てりゃあいい気になりやがって！」	Y-You little...! I was gonna try and be nice, but I guess not!
+6757	みかたん[215]	「許さね……」	I'm a-gonna make you pay!
+6758	明香[410]	「成木野の力が初めて覚醒したんはこのとき」	That was the first time Narugino's powers awoke.
+6759	明香[410]	「といっても、ウチは直接現場を見たわけやないねんけどな」	Of course, I didn't get to see it myself.
+6760	明香[410]	「相手の中学生たちから話を聞いたんや」	I heard it from the middle school kids she beat up.
+6761	明香[410]	「菓子折り持って、病院に見舞いに行ったときに……」	When I went to the hospital to apologize...
+6762	明香[410]	「一度栓がはずれてからは、成木野の内に秘められた力はとめどな\n　くあふれてくるようになった」	Once she'd gotten the knack for it, the power hidden in Narugino started \nto overflow.
+6763	明香[410]	「それからのあいつは｛八面六臂；はちめんろっぴ｝の大活躍や」	And from then on, there was no stopping her.
+6764	明香[410]	「学校に忍び込んだスク水泥棒を捕まえたり、幼い女の子を連れ去\n　ろうとしたおっさんの変質者をボコボコにしたりな」	She caught a guy who snuck into the school in search of school swimsuits, \nand beat up a pervert who was trying to kidnap a young girl.
+6765	明香[410]	「ひったくり、スリ、痴漢、コンビニ強盗をひっ捕らえたこともあ\n　ったし」	She caught pickpockets, thieves, train molesters, and even some guys \ntrying to rob a convenience store.
+6766	明香[410]	「街なかで刃物を持って暴れとった薬物中毒の男を取り押さえたこ\n　ともあった」	She even took down a drug addict who was flailing around with a knife in \nthe middle of town.
+6767	明香[410]	「もちろん、いずれの場合も、あいつが素顔をさらすことはなかっ\n　た」	Of course, she always hid her face.
+6768	明香[410]	「いついかなるときに事件が発生してもいいように、あいつは常に\n　パンティストッキングを持ち歩いとったんや」	I had her walk around with a pair of pantyhose at all times, so she'd be \nready if something happened.
+6769	明香[410]	「あいつが誰かと戦うときは、いつでもそれをかぶっとった」	She always wore them when she fought someone.
+6770	明香[410]	「せやから正体がバレることはなかってん」	So nobody ever found out who she was.
+6771	明香[410]	「それでも目撃者は何人もおる」	But there were still a bunch of witnesses.
+6772	明香[410]	「噂はまたたく間に広まっていき、いつしかあいつは地元の人々か\n　らこう呼ばれるようになった」	The rumors spread really fast, and before long, the locals were calling \nher this...
+6773	明香[410]	「正体不明の正義の使者、津軽のヒーロー『パンスト少女』と……」	The hero of Tsugaru, the unknown bringer of justice, “Pantyhose Girl.”
+6774	みかたん[215]	「うわ～ん……『パンスト少女』なんて嫌だぁー」	Waah! I don't wanna be no Pantyhose Girl!
+6775	みかたん[215]	「なんが変態みてだし！」	I sound like some kinda dirty ol’ pervert!
+6776	明香[410]	「まあ、見た目は明らかに変態やけどな」	Well, you certainly look like one.
+6777	みかたん[215]	「明香がかぶれって言ったんだべ！」	You're told me I hadda wear it, Meika!
+6778	明香[410]	「しゃーないやろ、正体を隠すためや」	You don't have a choice, do you? You have to hide your identity.
+6779	明香[410]	「パンストやったら、軽いし、コンパクトやし、持ち歩いとっても\n　怪しまれることがない」	Pantyhose are light, compact, and nobody will be suspicious if you're \ncarrying them.
+6780	みかたん[215]	「したばって……」	But...
+6781	明香[410]	「とはいえ、これ以上おまえをあんな姿で戦わせようとは思うとら\n　ん」	But I don't want to keep making you fight dressed like that.
+6782	明香[410]	「見てるこっちのほうが居たたまれなくなってくるさかいな」	Just watching you feels awkward.
+6783	明香[410]	「そこで――」	And so...
+6784	明香[410]	「じゃじゃーん！」	Ta-dah!
+6785	みかたん[215]	「なに、それ……？」	What's that?
+6786	明香[410]	「決まっとるやろ？　戦闘用のコスチュームやんか」	It's your new combat outfit, of course.
+6787	みかたん[215]	「作ったの……？」	Ya made it?
+6788	明香[410]	「ああ、ひと月ほど、夜なべしてな」	Yeah. I stayed up every night for a month.
+6789	明香[410]	「新しい呼び名も考えたったで？」	I even thought up a new name for you.
+6790	明香[410]	「正義のヒーロー『ストレンジジュース』や！」	You will be Strange Juice, the hero of justice!
+6791	みかたん[215]	「ストレンジジュース……？」	Strange Juice?
+6792	明香[410]	「正義は英語で言うと｛ＪＵＳＴＩＣＥ；ジャスティス｝やろ？」	It's from the word “justice,” you see?
+6793	明香[410]	「その文字を入れ替えると｛Ｓｔ；エスティー｝．｛ＪＵＩＣＥ；ジュース｝になる」	You rearrange the letters and you get “St. Juice.”
+6794	みかたん[215]	「それだば、セイントジュースだし」	Don’t that mean “Saint Juice?” 
+6795	みかたん[215]	「なんが、アテナの｛聖闘士；せいとうし｝みてでイマイチだなぁ」	Like one of them people who fights all th’ time for their goddess Athena. \nThat ain’t me.
+6796	明香[410]	「せやからそこに、おまえの名前から『た』を抜いたものを加えた\n　んや」	So I just took the “ta” out of your name and added it in.
+6797	みかたん[215]	「みかんってこど？」	Ya mean... like “Mikan”?
+6798	明香[410]	「英語で言うと？」	What's “Mikan” supposed t’ mean?
+6799	みかたん[215]	「マンダリン・オレンジ」	As you know, it’s what we Japanese call the mandarin orange.

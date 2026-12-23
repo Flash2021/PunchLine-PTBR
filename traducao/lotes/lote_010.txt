@@ -1,0 +1,200 @@
+2000	愛[310]	「あれは……」	That's...
+2001	愛[310]	「あれは、背中を、掻いた跡……」	I was scratching my back.
+2002	みかたん[210]	「背中掻いたぐらいであんなふうになる！？」	You were rubbing your back, and it did all that?
+2003	愛[310]	「私の背中はひとよりも硬いの！」	My back's harder than most people's!
+2004	愛[310]	「それで、トゲトゲみたいな突起物が生えかかってるの！」	And it's got these little spike-like protrusions on it!
+2005	愛[310]	「ステゴザウルスみたいな｛菱形；ひしがた｝のやつがね！」	Like a stegosaurus, you know!
+2006	みかたん[210]	「そ、それってちょっと……よくない病気だと思う」	Th-That's... probably a really bad disease, I think.
+2007	愛[310]	「いいから、ほっといてよ！」	Just leave me alone!
+2008	みかたん[210]	「い、｛愛；いと｝ちゃん……」	I-Ito...
+2009	みかたん[210]	「｛愛；いと｝ちゃん……なにしてるの……？」	Ito... What are you doing?
+2010	みかたん[210]	「もう、わかったよ！　わかったから、｛愛；いと｝ちゃん！　大丈夫だか\n　ら！　落ち着いて！」	I-I get it! I get it! Ito, it's okay! Just calm down!
+2011	ムヒ[910]	「ふぎゃぎゃぎゃぎゃぁぁぁ――――っ！」	Hgyahgyahgyaahh!
+2012	愛[310]	「ふぎゃぎゃぎゃぎゃぁぁぁ――――っ！」	Fgyahgyahgyaahh!
+2013	みかたん[210]	「誰かー！　誰か来てー！」	Somebody! Somebody come here, quick!
+2014	みかたん[210]	「｛愛；いと｝ちゃんがー！　｛愛；いと｝ちゃんが大変だー！」	Ito! Ito's in trouble!
+2015	明香[410]	「なんやなんやー！」	What's going on?
+2016	ラブラ[510]	「どうしたのー！」	What happened?
+2017	ラブラ[510]	「な、なにしてるの……？」	Wh-What are you doing?
+2018	明香[410]	「まさか――狐憑き！？」	Don't tell me she's possessed by a fox?!
+2019	明香[410]	「ラブラ、除霊の準備や！」	Rabura, get ready to do an exorcism!
+2020	ラブラ[510]	「だから除霊なんてできないって……」	I told you, I can't do exorcisms!
+2021	みかたん[210]	「違うの！　ふたりとも聞いて！」	It's not like that! Guys, listen to me!
+2022	みかたん[210]	「｛愛；いと｝ちゃんはね！」	Ito's...
+2023	みかたん[210]	「｛愛；いと｝ちゃんはただ――背中にステゴザウルスみたいなトゲトゲが生\n　えてきてるだけなの！」	Ito's just got... She's just got spikes on her back like a stegosaurus!
+2024	明香[410]	「それってあかんやつやん……」	That's not good.
+2025	ラブラ[510]	「狐憑きのほうがまだマシな気が……」	I think she'd be better off being possessed by a fox.
+2026	明香[410]	「ああ、そう言えば、さっきも言うてたな……」	Oh, come to think of it, she was saying something about that.
+2027	明香[410]	「体がかゆいー、体がかゆいーって……」	Her body was really itchy, she said.
+2028	明香[410]	「まさか、背中にステゴサウルスみたいなトゲトゲが生えてきてる\n　とは思いもよらんかったけど……」	I certainly didn't think that it was because she had stegosaurus spikes \non her back, though.
+2029	ラブラ[510]	「でも、そのことと生鮭にかぶりついてることとは、なんの関係も\n　ないわよね？」	But that doesn't explain why she's eating raw salmon, right?
+2030	明香[410]	「ブラッシングしとるのも、意味不明やな」	It doesn't explain why she's brushing herself, either.
+2031	みかたん[210]	「きっと｛愛；いと｝ちゃんは、なにか別の生物に進化しようとしてるんだと\n　思う！」	I think Ito is evolving into some kind of different creature!
+2032	みかたん[210]	「だから無性に生鮭が食べたくなったり、針金みたいな剛毛を整え\n　たりしなくちゃいけないんだよ！」	That's why she has to chow down on raw salmon and brush her needle-like \nhair!
+2033	明香[410]	「それってますますあかんやつやん……」	That's even worse.
+2034	みかたん[210]	「ねえ、明香えもん！　なにか生物の進化を止める道具はないの\n　！？」	Meikaemon, do you have any inventions that can stop evolution?
+2035	明香[410]	「そんなんあるか！」	Of course not!
+2036	愛[310]	「あー、生鮭おいしー」	Oh, raw salmon is so good!
+2037	愛[310]	「イクラがいっぱい詰まってておいしー」	It's loaded with raw fish eggs! So yummy!
+2038	愛[310]	「だけど背中はかゆいー」	But my back itches so much!
+2039	愛[310]	「トゲトゲのところが超かゆいー」	Especially the spikes! They're really itchy!
+2040	愛[310]	「なーんてね……」	Haha... Fooled you.
+2041	明香[410]	「なーんてね……やないわ！」	You most certainly did not!
+2042	明香[410]	「なんやねん、その茶色い毛むくじゃらの生き物は！」	What the heck is that brown furry creature?!
+2043	ラブラ[510]	「熊よね、どっからどう見ても……」	It's definitely a bear.
+2044	愛[310]	「違う！　この子は弟のムヒ！　曳尾谷ムヒ！　小学２年生！」	No! This is my little brother, Muhi! Muhi Hikiotani! He's in second grade!
+2045	愛[310]	「最近やっと九九の八の段が言えるようになったの！」	He's just learned his times tables!
+2046	愛[310]	「さあムヒ、パパとママのところに帰ろうね？」	Come on, Muhi. It's time to go home to Mom and Dad.
+2047	明香[410]	「しょーもない嘘つくなや！」	You're a terrible liar!
+2048	明香[410]	「言うたやろ！？　この古来館はペット禁止やて！」	I told you, no pets allowed in Korai House!
+2049	みかたん[210]	「でも、ラブラさんは亀、飼ってるよね？」	But Rabura's got her turtle, right?
+2050	みかたん[210]	「私が大っ嫌いなあの亀を……」	Even though I hate turtles.
+2051	明香[410]	「亀はええねん」	Turtles are fine.
+2052	明香[410]	「鳴いたり騒いだりはせえへんし、室内を傷つけることもないから\n　な」	They don't cry or make a fuss or damage the rooms.
+2053	明香[410]	「入居者を女性のみに限定しとるのも、そのせいや」	That's why I only let girls stay here, too.
+2054	明香[410]	「男は鳴いたり騒いだり、室内を滅茶苦茶にしたりするやろ？」	Boys cry and make fusses and mess up their rooms, right?
+2055	明香[410]	「言うまでもなく、熊なんてもってのほかや！」	And obviously, bears are out of the question!
+2056	みかたん[210]	「そう言えば明香は、毛の生えた動物が苦手だったよね？」	Come to think of it, you don't like furry animals, do you?
+2057	明香[410]	「苦手とか、煮豆とか、そんなことは関係ないねん」	That's got nothing to do with it.
+2058	明香[410]	「ウチはただ、ここを守りたいだけなんや」	I just want to protect this place.
+2059	明香[410]	「亡くなったおじいが｛遺；のこ｝してくれた、この古来館をな」	My grandfather left me Korai House when he died.
+2060	みかたん[210]	「でも、どうしてこんなところに子熊が？」	But what's a baby bear doing here?
+2061	愛[310]	「拾ったの、雨の日に……」	I found him on a rainy day.
+2062	愛[310]	「ダンボール箱の中で鳴いてるのを見つけて、それで……」	I saw him crying in a cardboard box, and...
+2063	ラブラ[510]	「かわいそうだから連れて帰って来たってわけね？」	You took pity on him and took him home?
+2064	愛[310]	「最初は拾う気なんてなかったの」	At first, I didn't mean to.
+2065	愛[310]	「だけど、たまたま持ってた｛鮭缶；しゃけかん｝をあげたら、ついて来ちゃって…\n　…」	But I gave him a can of salmon I just happened to be carrying, and he \nfollowed me home.
+2066	みかたん[210]	「いつのこと？」	When was this?
+2067	愛[310]	「１ヶ月ぐらい前かな？」	About a month ago?
+2068	ラブラ[510]	「よく隠し通してこれたわね」	I don't know how you managed to keep him hidden for that long.
+2069	愛[310]	「基本的に今は冬ごもりの時期だから、１日中ほとんど寝て過ごし\n　てるの」	He's supposed to be doing its winter hibernation right now, so he spends \nmost of his day asleep.
+2070	愛[310]	「だからよっぽどのことがない限り、鳴いたりはしないし、暴れた\n　りもしない」	So he almost never cries or damages anything.
+2071	愛[310]	「ただ私と一緒に暮らしてるから、どうしても完全な冬ごもりって\n　わけにはいかなくて……」	But since he's living with me, he can't go into full hibernation.
+2072	明香[410]	「なるほど、事情はわかった」	All right, I understand the situation.
+2073	明香[410]	「ほんまに捨てられとったんなら、同情はするわ」	If it was really abandoned, I'm sympathetic.
+2074	明香[410]	「かわいそうな話やと思う」	I do feel bad.
+2075	明香[410]	「せやけどな、成木野もラブラも、冷静になって考えてほしいねん」	But Narugino, Rabura, I want you to calm down and think about this.
+2076	明香[410]	「ここにおるんは熊やで！？」	It's a bear!
+2077	明香[410]	「わかるか！？　熊！」	Do you understand? A bear!
+2078	明香[410]	「Ｋ・Ｕ・Ｍ・Ａ――熊！」	B. E. A. R. BEAR!
+2079	明香[410]	「英語で言うと｛ＢＥＡＲ；ベア｝！」	Un oso! Ein Bär! KUMA! 
+2080	明香[410]	「子熊とは言うても、危険な動物であることに変わりはない」	Even if it's a baby bear, it's still a dangerous creature!
+2081	明香[410]	「動物愛護管理法で言うところの『特定動物』ってやっちゃ」	Under animal protection laws, it’s a specially-designated creature.
+2082	明香[410]	「この特定動物を飼うには、都道府県の知事の許可が必要になる」	If you want to keep one, you need the government’s permission.
+2083	明香[410]	「ところで｛愛；いと｝、ちゃんとその許可はもらっとんのやろな？」	By the way, Ito... you got permission, right?
+2084	明香[410]	「せやろな」	Of course not.
+2085	明香[410]	「ほな、しゃーない」	I guess I don't have a choice, then.
+2086	明香[410]	「悪いけど、保健所に通報させてもらうで」	Sorry, but I'm calling animal control.
+2087	愛[310]	「待ってよ！」	Wait!
+2088	明香[410]	「どき！」	Move!
+2089	ムヒ[910]	「ふぃぎー！」	Hgyah!
+2090	明香[410]	「な、なんや！　やんのか、こら！」	Wh-What? You want to fight!
+2091	愛[310]	「もしも通報なんてしたら、私、この古来館に火つけてやるから！」	If you call animal control, I'll set fire to Korai House!
+2092	明香[410]	「なんやと～！？　やれるもんならやってみぃや！」	What?! Just try it!
+2093	愛[310]	「ムヒは絶対に放さない！」	I won't let go of Muhi! 
+2094	愛[310]	「絶対に！　絶対に！」	Never! Never-ever!
+2095	愛[310]	「私にはこの子しかいないんだよ！」	He's all I have!
+2096	愛[310]	「この子だけなの！」	He's all!
+2097	愛[310]	「私のこと……わかってくれるのは……」	He's the only one... who understands me.
+2098	ムヒ[910]	「ふぎゅぅ……」	Hgyah...
+2099	みかたん[210]	「ねえ明香、なんとかならないかなぁ？」	Hey, Meika, isn't there something we can do?
+2100	みかたん[210]	「ちょっとぐらいならいいでしょ？　ここにいさせてあげても」	He can stay here for a little, right?
+2101	みかたん[210]	「こんなに言ってるのに、引き離すのはかわいそうだよ」	It would be sad to tear them apart when it means this much to her.
+2102	明香[410]	「なに言うてんねん、成木野！」	What are you talking about, Narugino?!
+2103	ラブラ[510]	「私からもお願いするわ」	I think you should let it stay, too.
+2104	明香[410]	「ラブラまで！」	Et tu, Rabura?!
+2105	ラブラ[510]	「別にいいじゃない、熊の１頭や２頭」	Who cares about a bear or two?
+2106	明香[410]	「ええことあるかぁ！」	I care!
+2107	みかたん[210]	「ずっとって言ってるわけじゃないの」	I don't mean forever!
+2108	みかたん[210]	「明香が言ったとおり、熊は危険な動物だと思う」	You're right. Bears are dangerous animals.
+2109	みかたん[210]	「でもね、だからこそ、不自然だと思わない？」	But doesn't that make this seem strange?
+2110	みかたん[210]	「そんな危険な動物の子どもが、ダンボールに入れられて、捨てら\n　れてたなんて……」	What's the baby of a dangerous animal like that doing abandoned in \na cardboard box?
+2111	ラブラ[510]	「確かに、マスコミが知ったら大騒ぎになるぐらいの大事件よね」	True. If the media found out, they'd make a big deal out of it.
+2112	ラブラ[510]	「なんだか陰謀の匂いがするわ」	It feels like some kind of conspiracy.
+2113	みかたん[210]	「というわけで、いろいろと調べてみたほうがいいと思うんだ」	So I think we should look into it.
+2114	みかたん[210]	「この子をしかるべき場所に引き渡すのは、それからでも……」	We can turn him over to the authorities once we've done that.
+2115	みかたん[210]	「とにかく、なにかあったら、私が責任を取るから……」	If anything happens, I'll take responsibility.
+2116	みかたん[210]	「だからお願い、明香……」	So please, Meika...
+2117	明香[410]	「わかった」	Fine.
+2118	明香[410]	「成木野がそこまで言うんやったら……」	If it's really that important to you, Narugino...
+2119	明香[410]	「せやけど、期限は決めさせてもらうで？」	But I'm setting a time limit, okay?
+2120	明香[410]	「除夜の鐘や！」	Midnight on New Year's Eve!
+2121	明香[410]	「この件については、除夜の鐘が鳴り終わるまでに必ず決着をつけ\n　ること！」	You need to settle this before the New Year's Eve bell finishes ringing.
+2122	明香[410]	「そんときになってもなにもわからんかったら、容赦なく通報させ\n　てもらうさかい……ええな？」	If you still haven't figured anything out, I'm calling animal control, and \nno arguing this time!
+2123	みかたん[210]	「よかったね、｛愛；いと｝ちゃん！」	Isn't that great, Ito?
+2124	愛[310]	「は？　なにが？」	Huh? Isn't what great?
+2125	みかたん[210]	「だって、その子と一緒にいられることになったんだよ？　嬉しく\n　ないの？」	You get to stay with him, right? Aren't you happy?
+2126	愛[310]	「期限付きじゃ、意味ないじゃん」	If it's only for a while, there's no point.
+2127	愛[310]	「年が開けたら、もう終わり……」	Once the new year starts, it's over.
+2128	愛[310]	「ムヒはどっかに連れて行かれる」	Muhi will be taken away.
+2129	愛[310]	「ったく、なんて約束してくれたのよ」	Jeez... Why did you make a promise like that?
+2130	ラブラ[510]	「ちょっと、その言い方はないんじゃない？」	Hey, you don't have to be so mean about it.
+2131	ラブラ[510]	「みかたんは、あなたとその子のことをかばってくれたのよ？」	Mikatan was trying to help you and the baby bear, you know?
+2132	愛[310]	「別に頼んだわけじゃないし……」	I didn't ask for your help.
+2133	ラブラ[510]	「いい加減にしなさい！」	Enough!
+2134	みかたん[210]	「ラブラさん……」	Rabura...
+2135	愛[310]	「出てって……」	Leave.
+2136	愛[310]	「もう、出てってよ！」	Just leave!
+2137	ラブラ[510]	「｛愛；いと｝が｛従姉妹；いとこ｝だって話はしたわよね？」	I told you Ito's my cousin, right?
+2138	ラブラ[510]	「昔はあんな子じゃなかったんだけどなぁ……」	She didn't used to be like that.
+2139	ラブラ[510]	「カブトムシやクワガタを｛捕；と｝るのが得意で、いつも野原を駆けまわ\n　ってた」	She loved finding neat little bugs, so she spent all her time running around \nin open fields.
+2140	ラブラ[510]	「小学校や中学校では、何度も学級委員を……」	She was part of the student council a bunch of times in middle and \nelementary school.
+2141	ラブラ[510]	「と言っても、優等生タイプの真面目なやつじゃなくて、明るく\n　て、はつらつとした感じの……」	But she wasn't the serious goodie-goodie type. She was cheerful and lively.
+2142	ラブラ[510]	「きっとみんなから慕われてたんだと思うわ」	I think everyone looked up to her.
+2143	ラブラ[510]	「それが、今年に入ってからかなぁ、ガラッと変わっちゃって……」	But this year everything suddenly changed.
+2144	ラブラ[510]	「学校も休みがちになって、春先からはついに不登校に……」	She started skipping school. Then in spring, she just stopped going \naltogether.
+2145	みかたん[210]	「なにがあったんですか……？」	What happened?
+2146	ラブラ[510]	「それが、なかなか教えてくれないのよね」	She won't tell me.
+2147	みかたん[210]	「お父さんやお母さんから、なにか話は……？」	Did her mom and dad tell you anything?
+2148	ラブラ[510]	「特になにも……」	Nothing, really.
+2149	ラブラ[510]	「たぶん原因なんて知らないんじゃない？」	They probably don't know the cause.
+2150	みかたん[210]	「どうして？」	Why?
+2151	ラブラ[510]	「関心がないからよ、自分の娘に」	Those two don't care about their daughter.
+2152	ラブラ[510]	「あのふたりにとって興味があるのは、息子の｛壱也；いちや｝くんだけ」	All they care about is their son, Ichiya.
+2153	ラブラ[510]	「｛愛；いと｝よりも２つ上のお兄ちゃんで、今は浪人中……」	He's two years older than her, and he's trying to get into college right now.
+2154	ラブラ[510]	「｛愛；いと｝がここに越して来たのも、そのことが理由のうちのひとつなの\n　よ」	That's one reason Ito's here right now.
+2155	愛の父親[4810]	「まったく、どうしようもない娘だよ、｛愛；いと｝は」	Ito's such a useless girl.
+2156	愛の父親[4810]	「学校にも行かず、部屋に閉じこもったきり出て来ない」	She doesn't go to school. She locked herself in her room and won't come \nout. 
+2157	愛の父親[4810]	「一体なんのために高い学費を払ってやってると思ってるんだ」	Why does she think we're paying those high tuition fees?
+2158	愛の母親[4910]	「ほんとに、お兄ちゃんの壱也が大事な受験を控えてるっていうの\n　に……」	That's right. Her brother Ichiya's got those important exams coming up.
+2159	愛の母親[4910]	「壱也の精神衛生上もよくないでしょう？」	She's a bad influence on him, isn't she?
+2160	愛の母親[4910]	「隣の部屋で妹が遊びほうけてるって思ったら、勉強に集中できな\n　いじゃない」	He probably can't concentrate on his studies with her playing all those \ngames in the next room.
+2161	愛の父親[4810]	「それに、世間の目もある」	And what will other people think about this?
+2162	愛の父親[4810]	「こんなことが知れたら、都議会で｛文教；ぶんきょう｝委員の理事を務めているこ\n　の私の面目が丸つぶれではないか」	If this gets out, my reputation as head of the board of education will be \nruined!
+2163	愛の母親[4910]	「次の選挙にも響くかもしれないし……」	It might hurt you in the next election.
+2164	愛の母親[4910]	「ほんと、困ってるのよねぇ……」	It's just a mess, really.
+2165	みかたん[210]	「それで、ラブラさんが｛愛；いと｝ちゃんを……」	And so you brought her....
+2166	ラブラ[510]	「そう、この古来館に連れて来たの」	That's right. I brought her here to Korai House.
+2167	みかたん[210]	「｛愛；いと｝ちゃん、きっと寂しいんですね……」	She must be lonely, huh?
+2168	ラブラ[510]	「寂しさにあまえるのは卑怯よ」	She needs to make the effort to change that, though.
+2169	みかたん[210]	「でも……」	But...
+2170	みかたん[210]	「そうだ！　明日の夜、パーティでもしませんか？」	I know! Why don't we have a party tomorrow?
+2171	ラブラ[510]	「パーティ？」	A party?
+2172	みかたん[210]	「クリスマスパーティですよ！」	A Christmas party!
+2173	みかたん[210]	「ほら、明日ってイブでしょ？　だからみんなで一緒に！」	You know! Tomorrow's Christmas Eve, right? So we can all have a party \ntogether!
+2174	みかたん[210]	「もちろん｛愛；いと｝ちゃんも誘って！」	Of course, we'll invite Ito, too!
+2175	ラブラ[510]	「ああ、えーと……どうしよっかな……」	Oh, um... I dunno...
+2176	みかたん[210]	「もしかして、予定が……？」	Do you have plans?
+2177	ラブラ[510]	「うん、ちょっとね……」	Yeah, kind of.
+2178	みかたん[210]	「じゃあ、明日は無理ですね……」	I guess we can't do it tomorrow, then.
+2179	ラブラ[510]	「ううん、大丈夫、なんとかするわ」	No, it's fine. I'll work something out.
+2180	みかたん[210]	「いいですよ、無理しなくても」	It's okay. You don't need to worry about it.
+2181	ラブラ[510]	「無理とかじゃなくて、本当に」	No, really. I'll make it work.
+2182	ラブラ[510]	「せっかく｛愛；いと｝のためにパーティをしてくれるっていうんだもの」	You're trying to put on a party for Ito's sake.
+2183	ラブラ[510]	「私のせいでお流れになんてできないでしょ？」	I can't let it get ruined for my sake, can I?
+2184	みかたん[210]	「本当に、大丈夫なんですか？」	Are you sure?
+2185	ラブラ[510]	「ええ」	Yeah.
+2186	みかたん[210]	「それじゃあ、約束ですよ？」	Okay, then it's a promise.
+2187	ラブラ[510]	「だけど｛愛；いと｝、来てくれるかしら？」	But will Ito come?
+2188	みかたん[210]	「みんなで押しかけちゃえばいいんですよ！」	We can all go to her room!
+2189	ラブラ[510]	「｛愛；いと｝の部屋に？」	To Ito's room?
+2190	みかたん[210]	「そうです！」	That's right!
+2191	ラブラ[510]	「明香が反対しないといいけど……」	I hope Meika's not opposed to it.
+2192	みかたん[210]	「反対なんてさせません！　私が説得してみせます！」	I won't let her be! I'll persuade her!
+2193	みかたん[210]	「でも、その代わり……」	But in exchange...
+2194	ラブラ[510]	「その代わり……？」	In exchange...
+2195	みかたん[210]	「遊太くんへの声かけは、お願いします」	Can you talk to Yuta for me?
+2196	ラブラ[510]	「えー、あいつも呼ぶのぉ～」	Huh? You're having him come, too?
+2197	みかたん[210]	「だって、同じ古来館の住人じゃないですか」	I mean, we all live in the same house, right?
+2198	ラブラ[510]	「そうだけどさぁ……」	That's true, but...
+2199	ラブラ[510]	「仕方ない、わかったわ、私に任せといて」	Oh, fine. Leave it to me.

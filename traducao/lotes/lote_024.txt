@@ -1,0 +1,200 @@
+4800	明香[410]	「あかん！　ウチは許さんで！」	No! I won't allow it!
+4801	みかたん[210]	「明香が許そうと許すまいと、私たちはヴィレヴァンに行くの！」	Whether you allow it or not, I'm going to Village Vanguard!
+4802	みかたん[210]	「ヴィレヴァンに行って、巨大なハンバーガーをむさぼるように食\n　べ尽くすの！」	I'm going to Village Vanguard and chowing down on a giant hamburger!
+4803	みかたん[210]	「そう決めたの！　判決は出たの！　控訴は棄却されたの！」	That's my decision! The jury has decided! Your appeal has been denied!
+4804	明香[410]	「おまえなぁ……」	Listen, you...
+4805	みかたん[210]	「というわけだから、ムヒのこと、よろしく頼むね～」	So take care of Muhi, okay?
+4806	みかたん[210]	「まだ晩ご飯あげてないんだって、だから――」	Ito says she hasn't fed him yet, so—
+4807	明香[410]	「ちょっと待てぇ！　なんでウチがあいつの面倒みなあかんねん！」	Hold it! How come I have to look after him?
+4808	みかたん[210]	「だって、また亀男がやって来たら困るでしょ？」	Well, you don't want Turtle Man coming back, right?
+4809	明香[410]	「そんなん知るか！」	That's not my problem!
+4810	みかたん[210]	「とにかく、頼んだからね」	Anyway, thanks.
+4811	みかたん[210]	「それじゃあ」	Bye.
+4812	明香[410]	「あのアホんだら……」	That stupid girl...
+4813	ちよ子[1110]	「いやぁーっ！　やめて！　放してよ！」	No! Stop! Let me go!
+4814	壺内Ｑ冥[1710]	「うるさい、黙ってついてくるんだ」	Shut up and come with me.
+4815	パイン[1130]	「待て！　ちよ子をどこに連れて行くつもりだ！」	Wait! Where are you taking Chiyoko?
+4816	壺内Ｑ冥[1710]	「安心しろ」	Don't worry.
+4817	壺内Ｑ冥[1710]	「ちょっと頭の中をのぞかせてもらうだけだよ」	I'm just going to take a little peek inside her head.
+4818	壺内Ｑ冥[1710]	「メスで切り開いてな」	With a knife.
+4819	ぐり子[1120]	「そんな……！」	No!
+4820	壺内Ｑ冥[1710]	「おまえらもよく知ってるとおり、我々はおまえらの体にハーキュ\n　リーウイルスを感染させた」	You already know we've infected you with the Hercules Virus.
+4821	壺内Ｑ冥[1710]	「ユーバ化の能力を与えるためにな」	That's what gives you the ability to Uberfy.
+4822	壺内Ｑ冥[1710]	「だが、いつまで経ってもめぼしい成果が現れない」	But after all this time, there's still been no progress.
+4823	壺内Ｑ冥[1710]	「これまで機械を使って様々な検査を繰り返してきたが、数値はい\n　ずれも正常なものばかり……」	We've tried using machines to run every examination we can think of, and \nall the numbers end up normal.
+4824	壺内Ｑ冥[1710]	「このままでは｛埒；らち｝があかないのだよ」	We're not going to get anywhere at this rate.
+4825	壺内Ｑ冥[1710]	「そこで、自分のこの目で確かめてみることにしたのだ」	And so I've decided to look with my own eyes,
+4826	壺内Ｑ冥[1710]	「おまえらの脳に、変化が現れていないかどうかを……」	and see whether there's been any changes to your brains.
+4827	パイン[1130]	「だったら俺の体を使え！」	Then use me instead!
+4828	ちよ子[1110]	「パイン――！」	Pine!
+4829	壺内Ｑ冥[1710]	「ダメだ、キサマは反抗的だからな」	No, you're too rebellious.
+4830	壺内Ｑ冥[1710]	「すべてを手際よく行なうためにも、まずは従順なこいつから……」	If I want this to go smoothly, I need to start with her, the passive one.
+4831	ちよ子[1110]	「いやぁーっ！　やめてぇーっ！」	No! Stop it!
+4832	ぐり子[1120]	「ちよ子――！」	Chiyoko!
+4833	壺内Ｑ冥[1710]	「邪魔だ！　どけ！」	Get out of the way!
+4834	ぐり子[1120]	「きゃっ……！」	Kyah!
+4835	パイン[1130]	「この野郎……！」	You bastard!
+4836	パイン[1130]	「うっ……ううっ……」	Waah... Waaah...
+4837	壺内Ｑ冥[1710]	「ああ、私としたことが、なんということを……」	Oh no. What have I done?
+4838	壺内Ｑ冥[1710]	「うっかりと、大事な実験体の額に傷をつけてしまった」	I've injured the forehead of one of our important guinea pigs!
+4839	ちよ子[1110]	「パイン、大丈夫！？　しっかりして！」	Pine, are you okay?! Hang in there!
+4840	壺内Ｑ冥[1710]	「まあ、いいか……」	Well, it doesn't matter.
+4841	壺内Ｑ冥[1710]	「どのみちいずれ、私がメスで切り刻むことになるわけだしな」	Eventually, I was going to cut it open anyway.
+4842	パイン[1130]	「許さねえ……許さねえぞ……」	I'll make you pay for this...
+4843	パイン[1130]	「ちよ子は絶対に渡さない！」	You're never getting your hands on Chiyoko!
+4844	パイン[1130]	「絶対に！！！　絶対に！！！」	Never! Never!
+4845	壺内Ｑ冥[1710]	「これだ！　この力を待っていたのだよ！」	This is it! This is the power I've been waiting for!
+4846	壺内Ｑ冥[1710]	「でかしたぞ、パイン！」	You did it, Pine!
+4847	壺内Ｑ冥[1710]	「キサマはついにユーバ化の能力を手に入れたのだ！」	You've finally gained the ability to Uberfy!
+4848	遊太[110]	「なあチラ之助、宮沢賢治はなんでグリーゼをボコったりしたんだ\n　ろう？」	Hey, Chiranosuke, how come Kenji Miyazawa beat up Gliese?
+4849	遊太[110]	「そもそも宮沢賢治って何者なんだ？」	Who is Kenji Miyazawa, anyway?
+4850	遊太[110]	「どうしてあいつはあんな格好を……」	And why does he dress like that?
+4851	遊太[110]	「例の動画についても謎のままだ」	I'm still confused about that video, too.
+4852	遊太[110]	「あれを作ったのが｛愛；いと｝だったっていうのは本当なのか？」	Was it really Ito who made it?
+4853	遊太[110]	「だとしたら、あいつは同級生の死について、なんらかの形で関わ\n　ってたことになる」	That would mean she's involved in her classmates’ deaths somehow.
+4854	遊太[110]	「動画にリストアップされてた人間が、立て続けに２人も死んだん\n　だ」	Two of the people on that list are dead already.
+4855	遊太[110]	「どう考えても偶然とは……」	It can't be a coincidence.
+4856	遊太[110]	「なあ、黙ってないで、なんとか言ったらどうなんだ？」	Hey, come on. Say something, would you?
+4857	チラ之助[810]	「ナンダーラガンダーラを手に入れろ」	Find the Nandara Gandara.
+4858	チラ之助[810]	「おいらに言えることはそれだけら」	That's all I can say.
+4859	遊太[110]	「はぁ……冷たいな」	Sigh... You're so cold.
+4860	遊太[110]	「みんなのことはどうでもいいのかよ？」	Don't you care about what happens to everyone?
+4861	チラ之助[810]	「どうでもよくないから、ナンダーラガンダーラを手に入れろと言\n　っているのら」	I do. That's why I'm telling you to find the Nandara Gandara.
+4862	チラ之助[810]	「そうすれば、最高にハッピーでピースフルな未来が待っている」	That's the way to the happiest and most peaceful future.
+4863	遊太[110]	「そんなこと言ったって、気になるんだよ」	Sure, but it's still bugging me.
+4864	遊太[110]	「ここ数日のあいだに起こったいろんな事件のことが……」	All this stuff's happened over the last few days.
+4865	チラ之助[810]	「誰もキサマに事件の謎を解いてくれなんて頼んでないのら」	Nobody's asking you to solve these mysteries.
+4866	チラ之助[810]	「キサマは探偵でも、刑事でも、赤い蝶ネクタイをした小学生でも\n　ない」	You're not a detective, a policeman, or an elementary school kid in a red \nbow tie.
+4867	チラ之助[810]	「キサマはただの幽体」	You're just an astral body.
+4868	チラ之助[810]	「キサマに課せられた使命はただひとつ――自分の体を取り戻すこ\n　と」	And you have one job: getting your body back.
+4869	遊太[110]	「Ｑ－ｍａｙ会の教祖――｛壺内；つぼうち｝に乗っ取られた体を、か……？」	The body that was taken over by Tsubouchi, the founder of the Qmay \nGroup?
+4870	チラ之助[810]	「ギクッ！」	Twitch!
+4871	遊太[110]	「やっぱりそうか……」	I knew it.
+4872	遊太[110]	「俺の体に取り憑いてるのは、１ヶ月前に集団自殺した｛壺内Ｑ冥；つぼうち・きゅうめい｝な\n　んだな？」	It's Kyumei Tsubouchi, the guy who died in the mass suicide a month ago, \nwho's possessing my body, isn't it?
+4873	遊太[110]	「吹けない口笛を吹くな！」	Don't whistle when you don't even know how to whistle!
+4874	チラ之助[810]	「なんでそう思ったのら？」	What made you think that?
+4875	遊太[110]	「そう考えれば、いろいろと説明がつくからだよ」	It explains a lot.
+4876	遊太[110]	「あのグリーゼって米国の諜報員は、こんなことを言ってた」	Remember what that American spy named Gliese said?
+4877	遊太[110]	「Ｑ－ｍａｙ会は｛ＡＦＳｐａＣ；アフスパック｝のサーバにハッキングを仕掛け、シ\n　ステム全体を支配している……」	The Qmay Group's jacked into the AFSpaC server and taken over its \nsystems.
+4878	遊太[110]	「だけどそのサーバは、完全にぶっ壊れたわけじゃないらしい」	But the server itself hasn't been totally destroyed.
+4879	遊太[110]	「そうじゃなければ、明香にウイルスの駆除を頼もうとなんてする\n　はずがないからな」	If it was, they wouldn't come to Meika and ask her to get rid of the virus.
+4880	遊太[110]	「それが完全にイカれちまったら、インターセプト作戦は終了だ」	If the server's taken out, though, Operation Intercept is doomed.
+4881	遊太[110]	「小惑星ＶＲ１が地球に衝突し、人類は滅亡することになる」	VR-1 will collide with Earth, and humanity is finished.
+4882	遊太[110]	「で、そのトリガーを握ってるのが――」	And the person with his hands on the trigger is...
+4883	チラ之助[810]	「壺内Ｑ冥ってこと？」	Kyumei Tsubouchi, you're saying?
+4884	遊太[110]	「そうだ」	That's right.
+4885	遊太[110]	「もしもそうなら、俺が興奮することでＶＲ１が落ちて来るって流\n　れも説明することができるだろ？」	If that's the case, it explains how me getting excited connects with VR-1 \nhitting, right?
+4886	遊太[110]	「俺の幽体と肉体は魂の緒でつながってる」	My astral body is connected to my physical one by a Soul Cord.
+4887	遊太[110]	「だから俺が興奮すると、その魂の緒を伝わって、俺の体を乗っ取\n　ってる壺内のことも同時に興奮させちゃうことになるんだ」	So when I get excited, that travels along the cord, and excites Tsubouchi, \ntoo, since he's in my body.
+4888	遊太[110]	「その結果、壺内は理性を失い、錯乱状態に陥って――」	And as a result, he goes crazy.
+4889	遊太[110]	「久しぶりに寝やがったな」	It's been a while since you've fallen asleep like that.
+4890	チラ之助[810]	「とにかく、さっさとナンダーラガンダーラを手に入れるのら！」	Just find the Nandara Gandara!
+4891	チラ之助[810]	「最高にハッピーでピースフルな未来のために！」	For the sake of the happiest and most peaceful future!
+4892	遊太[110]	「はぁ……結局なにも教えてくれないってわけか」	Sigh... In the end, you're not telling me anything, huh?
+4893	遊太[110]	「霊像交、か……」	The Underworld Graphic Communicator...
+4894	遊太[110]	「ん？　待てよ……」	Hmm? Wait a second.
+4895	遊太[110]	「なにか大事なことを忘れてるような気が……」	I feel like I'm forgetting something important.
+4896	遊太[110]	「ああ、そうだ、思い出したぞ！」	Oh, right? I remember!
+4897	遊太[110]	「確か２６日の夜、この霊像交宛てにＦＡＸが送られてきたんだ」	On the night of the 26th, a fax was sent to this thing.
+4898	遊太[110]	「なにが書かれてたのかはわからない」	I don't know what it said.
+4899	遊太[110]	「誰が送ってきたのかも……」	Or who sent it.
+4900	遊太[110]	「あの紙はどこだ……？」	Where's that paper?
+4901	遊太[110]	「霊像交から出てきたＦＡＸ用紙は……」	The fax that came out of the Underworld Graphic Communicator is...
+4902	遊太[110]	「これか……？」	Is this it?
+4903	遊太[110]	「プレゼントを探せ……」	“Find the present.”
+4904	遊太[110]	「プレゼントってなんだ……？」	What's the present?
+4905	遊太[110]	「プレゼント、プレゼント……」	Present... Present...
+4906	遊太[110]	「うーむ……」	Hmm...
+4907	遊太[110]	「ラブラは不在か……」	Rabura's not here, huh?
+4908	遊太[110]	「ん？　テーブルの上になにか書いてあるな……」	Hmm? There's something on the table.
+4909	遊太[110]	「くっ……あのバカ！」	Tch... That idiot!
+4910	遊太[110]	「悲劇のヒロインを気取ってる場合か！」	Is this really the time to be playing the tragic heroine?
+4911	遊太[110]	「他にもやることがあるだろうに……！」	There's other stuff to do right now!
+4912	遊太[110]	「おーい、チラ之助ー！」	Hey, Chiranosuke!
+4913	遊太[110]	●「返事はない」	●There's no answer.
+4914	遊太[110]	●「チラ之助はいないようだ」	●Looks like Chiranosuke isn't here.
+4915	遊太[110]	「成木野、まだ帰って来てないのか……」	Narugino's not back yet, huh?
+4916	遊太[110]	「｛愛；いと｝とハンバーガーを食べてから帰るって言ってたけど……」	She said she was going to stop with Ito and get a hamburger before she \ncame home, but...
+4917	遊太[110]	「それにしても気になるな」	I wonder what that was all about.
+4918	遊太[110]	「あんなに元気そうだったやつが、突然倒れるなんて……」	She always seems so full of energy. Why would she just collapse all of \na sudden?
+4919	遊太[110]	「しかも、明香はこんなことを……」	And then there was what Meika said...
+4920	遊太[110]	●「本当にナンダーラガンダーラはこの部屋のどこかにあるのだろう\n　か？」	●Is the Nandara Gandara really in here?
+4921	遊太[110]	●「もしもそうなら、誰かを上手く誘導して、それを取って来させな\n　ければならない」	●If it is, I need to lead someone here so they can get it.
+4922	遊太[110]	●「結界が張られているため、俺が室内に入ることはできないからだ」	●The barrier's stopping me from getting it myself.
+4923	遊太[110]	「まいったな……」	What a mess.
+4924	遊太[110]	「一体どうすれば……」	What am I supposed to do?
+4925	チラ之助[810]	「おっす、おら、ちんのすけ！　ピーマン食べれる～？」	Hey! I'm Chinnosuke! Can you eat green peppers?
+4926	遊太[110]	「チラ之助だろ！」	You're Chiranosuke, not Chinnosuke!
+4927	チラ之助[810]	「調子はどうなのら？」	How you doing?
+4928	遊太[110]	「調子？」	How am I doing?
+4929	チラ之助[810]	「ナンダーラガンダーラを手に入れる方法は見つかったのかと聞い\n　ているのら」	I'm asking if you found a way to get the Nandara Gandara.
+4930	遊太[110]	「それが……」	Well...
+4931	チラ之助[810]	「収穫ゼロ？」	No luck?
+4932	遊太[110]	「ああ……」	Yeah.
+4933	遊太[110]	「だけど、明香の部屋で、気になるものを見つけたんだ」	But I found something interesting in Meika's room.
+4934	遊太[110]	●「俺は霊像交に送られてきたＦＡＸの件についてチラ之助に伝えた」	●I told Chiranosuke about the fax sent to the Underworld Graphic \nCommunicator.
+4935	チラ之助[810]	「ああ、その件ね」	Oh, that.
+4936	チラ之助[810]	「おいらもすっかりと忘れてたよ」	I forgot all about it too.
+4937	遊太[110]	「だけど、すぐそこのキッチンで、気になるものを見つけたんだ」	But I found something interesting in the kitchen.
+4938	チラ之助[810]	「送信者は不明」	The sender isn't named.
+4939	チラ之助[810]	「ただ『プレゼントを探せ』とだけ記されている」	It just says, “Find the present.”
+4940	チラ之助[810]	「じゃあ、そのプレゼントとやらを探すべきなんじゃない？」	So, shouldn’t you go find the present?
+4941	遊太[110]	「なんでだよ……？」	Why?
+4942	遊太[110]	「っていうか、そもそもプレゼントってなんだ？」	Wait, what is the present, anyway?
+4943	チラ之助[810]	「じぇじぇ！」	Ge-ge!
+4944	遊太[110]	「｛古；ふ｝りぃよ」	That reference is old.
+4945	チラ之助[810]	「プレゼントって言葉を聞いて、なにも思い出さないのら？」	Doesn't the word “present” remind you of anything?
+4946	遊太[110]	「ああ、悪いけどまったく――」	No, sorry. I don't have a clue.
+4947	遊太[110]	「そうか、思い出したぞ！」	That's right! I remember!
+4948	遊太[110]	「２７日の夜、｛愛；いと｝のスマホに届いた謎のメール！」	On the night of the 27th, Ito got that weird message on her phone!
+4949	遊太[110]	「あの文面にも、確かプレゼントって言葉が……」	The word “present” appeared in the message.
+4950	チラ之助[810]	「そのプレゼントって、良い物なのかな？　それとも悪い物？」	Is that present a good thing? Or a bad thing?
+4951	遊太[110]	「たぶん後者のほうだろう」	Probably the latter.
+4952	遊太[110]	「｛愛；いと｝のもとに届いたメールはそれだけじゃない」	That wasn't the only message she got.
+4953	遊太[110]	「同じアドレスから、もう１通、別のメールが届いてる」	She got another one from the same address.
+4954	遊太[110]	「２３日の夜のことだ」	On the night of the 23rd.
+4955	遊太[110]	「どう考えても、まともな人間が送って来たメールとは思えない」	It didn't look like it was sent by a sane, normal person.
+4956	遊太[110]	「これだけじゃなんとも言えないけど、もしかしたら｛愛；いと｝の同級生が\n　亡くなったこととも関係してるのかも……」	I don't have enough evidence to say for sure, but it's possible that it has \nsomething to do with Ito's classmates’ deaths.
+4957	チラ之助[810]	「そうらね」	That's right.
+4958	遊太[110]	「ところで、２通のメールの送信者は、アドレスが同じであること\n　から同一人物である可能性が高い」	And both messages were sent from the same address, so it's probably \nthe same person.
+4959	遊太[110]	「ってことは、｛愛；いと｝に贈ったプレゼントってやつも……」	Which means that this “present” that was sent to Ito...
+4960	チラ之助[810]	「まあ、もらって嬉しいものではなさそうだね」	Well, it probably isn't something she'll like.
+4961	遊太[110]	「なんか、嫌な予感がするな……」	I've got a bad feeling.
+4962	チラ之助[810]	「なにやら不穏な人物が、｛愛；いと｝に対して『プレゼント』とやらを贈っ\n　たらしい」	It appears that someone potentially dangerous has sent Ito a “present.”
+4963	チラ之助[810]	「どうにかしてそいつを見つけ出し、それがなんなのかを突き止め\n　るのら！」	Find them, and find out what this present is!
+4964	チラ之助[810]	「ごいすー、ごいすーだよ、遊たん！」	Noice! Noice, Yutan!
+4965	遊太[110]	「業界人か……」	That meme's really old.
+4966	チラ之助[810]	「またしても『霊力レベル』が一気に２つもアーップ！」	Your spirit power level went up two levels!
+4967	チラ之助[810]	「なんと『７』から一足飛びに『９』へと上昇したのら！」	You've jumped from 7 to 9!
+4968	チラ之助[810]	「称号のランクも２階級特進で『｛霊綾波；れい・あやなみ｝』に！」	Your rank's gone up two levels to “Absolute Terror Spirit!”
+4969	遊太[110]	「こんなとき、どんな顔すればいいか、わからないの」	I don't know what kind of face I'm supposed to make right now.
+4970	チラ之助[810]	「笑えばいいと思うのら！」	I think you should smile!
+4971	虎八郎[5310]	「い、いけません、龍之進殿！」	Y-You mustn't, Ryunoshin!
+4972	龍之進[5410]	「よいではないか虎八郎」	And why not, Torahachiro?
+4973	虎八郎[5310]	「はっ、はぅっ……！」	Hahh... Aaah...
+4974	龍之進[5410]	「ふっ、おぬし、すでに相当な堅物ではないか」	Heh. You're already rock-hard, aren't you?
+4975	虎八郎[5310]	「こ、これは先ほど、蜂に刺されたせいでござる！」	I... I was stung by a bee a minute ago!
+4976	龍之進[5410]	「さあ抜け、虎八、その三本目の刀を！　一戦まじえようではないか！」	Now, Torahachiro, draw your third sword! Let us fight!
+4977	虎八郎[5310]	「うわぁーっ、まぶしぃーっ！　なんという黒い輝き！」	Wow, it's so bright! It's shiny and black!
+4978	龍之進[5410]	「いざ、尋常に勝負！」	Now, let us fight!
+4979	虎八郎[5310]	「アッー!　あぁぁぁぁぁぁっ！」	Aaah! Aaaaaah!
+4980	明香[410]	「な、なんと破廉恥な……！」	How indecent.
+4981	明香[410]	「愛のやつ、いつもこんなもん聞いとんのかいな！」	Does Ito listen to this stuff all the time?
+4982	明香[410]	「あー、けしからん！　けしからんけしからんけしからーん！」	It's naughty! Naughty, naughty, naughty!
+4983	明香[410]	「も、もっとけしからんもんは、ないやろか……」	D-Does she have anything naughtier?
+4984	明香[410]	「あ、いや、そういう意味やないで！？」	No, I don't mean it like that!
+4985	明香[410]	「もしもあったら、没収せなあかんやろ～？」	I-If she does, I have to confiscate it, right?
+4986	明香[410]	「愛の健全なる成長を妨げるような有害コンテンツは断固として……」	I can't let her have anything that could impede her healthy mental \ndevelopment...
+4987	明香[410]	「け、けしからん！　実にけしからんぞぉー！」	N-Naughty! This is so naughty!
+4988	明香[410]	「あー、けしからんわー」	It's so naughty!
+4989	明香[410]	「まったくもってけしからん」	Truly, truly naughty.
+4990	明香[410]	「けしからん、けしからん……」	Naughty naughty...
+4991	明香[410]	「お、おー……」	O-Ooohh...
+4992	明香[410]	「な、なんやねんな、これ……」	Wh-What is this?
+4993	明香[410]	「まさか……爆弾……！？」	Is it a bomb?!
+4994	明香[410]	「間違いない、これは爆弾や……」	I'm sure of it. This is definitely a bomb.
+4995	明香[410]	「内部にギッシリと爆薬が詰まっとる」	It's loaded with explosives.
+4996	明香[410]	「移動することはでけへん」	I can't move it.
+4997	明香[410]	「もちろん、ふたを開くことも……」	Of course, I can't open it either.
+4998	明香[410]	「鍋の中にはジャイロセンサーや光センサーが仕込まれとって、起\n　爆装置と連動しとるんや」	The pot's loaded with gyroscopes and optic sensors that are linked with \nthe detonator.
+4999	明香[410]	「それらが反応したら、即爆発――」	If I trigger them, it'll blow immediately.

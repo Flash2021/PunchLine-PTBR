@@ -1,0 +1,200 @@
+11000	遊太[111]	「よし。この試験管の薬品を少し混ぜて……と」	Okay, time to mix up the stuff in this test tube a little.
+11001	ラブラ[512]	「……あれ？　亀西くん？」	Huh? Kamenishi?
+11002	ラブラ[512]	「まさか、私を慰めに水槽から出てきてくれたの？」	Did you come out of the aquarium to make me feel better?
+11003	ラブラ[512]	「でも、危ないから水槽へお帰り」	But it's dangerous, so get back in there.
+11004	ラブラ[512]	「ありがとう。おまえだけは、最後まで私の味方なんだね」	Thank you. Until the end, you'll be my only true friend.
+11005	明香[411]	「また何か起きたんか？」	Something else happened?
+11006	明香[411]	「――なんやて！？　亀男が……！！」	What? Turtle Man?
+11007	明香[411]	「また霊像交が動き出したかと思って見てみたら、おじいからとん\n　でもないメッセージが届きよった！」	I heard something else come in on the Underworld Graphic Communicator, \nand I got an unbelievable message from Grandpa!
+11008	明香[411]	「それで、おじい、ウチらはどうしたらいいねん？」	So Grandpa, what do we do?
+11009	明香[411]	「……ふむ……ふむ……ふむ。わかったで、おじい」	Hmm... Hmm... Hmm... I understand, Grandpa.
+11010	明香[411]	「ストレンジジュース抜きでは、ちょっと心許ないけど、古来館の\n　ためや。ウチがんばるで！」	It's gonna be tough without Strange Juice, but this is for Korai House! \nI'll do my best!
+11011	明香[411]	「まずは、フェイスメイカーとボイスメイカーの準備やな」	First, I need to get a Face-Maker and Voice-Maker ready.
+11012	明香[411]	「なんや？　いったい何が起こってんねん？」	Huh? What's going on?
+11013	明香[411]	「ん？」	Hmm?
+11014	明香[411]	「ウチの格好……」	What I'm wearing...
+11015	明香[411]	「あかん！　このままでは｛愛；いと｝に見えへん」	Oh no! I won't look like Ito like this!
+11016	明香[411]	「そうや、｛愛；いと｝の部屋に行って服を借りてこよ」	I know. I'll go to Ito's room and borrow an outfit.
+11017	明香[411]	「む！　バナナの皮！？」	Hmm? A banana peel?
+11018	明香[411]	「ロボットに同じ技は二度通用せーへんで！」	You can't use the same trick on a robot twice!
+11019	明香[411]	「危ないところやった。ほな、行こか」	That was close. Okay, time to go.
+11020	明香[411]	「善は急げや。ほな、行こか」	I'd better hurry.  Okay, time to go.
+11021	明香[411]	「ウチ、いつの間に混ぜてしまったんやろ？」	When did I mix these?
+11022	明香[411]	「……収まったようやな」	Looks like they settled down.
+11023	明香[411]	「なんやようわからんが、今はそれどころやない。気にせんとこ」	I don't know what's going on, but I don't have time to think about it right \nnow.
+11024	明香[411]	「これで準備万端。亀男め、いつでも来いや！」	Everything's set. Turtle Man, I'm ready for you!
+11025	明香[411]	「おじいの作戦と、ウチの発明品があれば、向かうところ敵なしや\n　で！」	With Grandpa's plan and my inventions, nothing can stop me!
+11026	遊太[111]	「だめだ……。明香は服装の問題に気づいてない。このままでは、\n　変装がすぐにバレてしまう」	It's no good. Meika hasn't realized the problem with her clothes.  Turtle \nMan will see through her disguise.
+11027	遊太[111]	「どうやったら明香に伝えることができるんだ……？」	How can I tell her about it?
+11028	遊太[111]	「そうだ、ラブラの方は……？」	That's right. What about Rabura?
+11029	ラブラ[511]	「ＦＡＸに書かれてた作戦によると、透メイカーを借りてくる必要\n　があるんだけど……」	The plan on the fax said I need an Invisi-Maker.
+11030	ラブラ[511]	「明香とは顔を合わせたくないのよね……」	But I don't want to see Meika right now.
+11031	ラブラ[511]	「うーん……明香のやつ、どこかに行ってくれないかしら……」	Hmm... I wish she'd just go somewhere.
+11032	遊太[111]	「くそっ！　ラブラのやつ、まだケンカのこと引きずってるのか？」	Damn it! Rabura's still upset about the fight they had?
+11033	遊太[111]	「それどころじゃないだろう……！」	Now's not the time for this!
+11034	ラブラ[511]	「あ、明香が部屋を出て行ったみたいね」	Looks like Meika left her room.
+11035	ラブラ[511]	「となると、今がチャンスね！　明香の部屋に忍び込もう」	Which mean's now's my chance! I'll sneak into her room!
+11036	ラブラ[511]	「えーと……透メイカー、透メイカーは、っと……」	Hm... Where's the Invisi-Maker?
+11037	ラブラ[511]	「あっ、これね！」	Oh, this is it!
+11038	ラブラ[511]	「早速、着てみようかしら」	I'll put it on now.
+11039	ラブラ[511]	「……えーっと……」	Um...
+11040	ラブラ[511]	「これ、どうやって使うのかしら？」	How do I use this?
+11041	ラブラ[511]	「考えてみれば、これを使うところ見たことないじゃない」	I just realized I've never seen her use it.
+11042	ラブラ[511]	「きゃっ！！！」	Kyah!
+11043	ラブラ[511]	「なによ、またバナナの皮～！？」	What? Another banana peel?
+11044	ラブラ[511]	「あら？　ここにスイッチがあったのね」	Huh? There's a switch here.
+11045	ラブラ[511]	「よし！　これで透メイカーの準備はＯＫね！」	Okay, now the Invisi-Maker is ready to go!
+11046	ラブラ[511]	「ま、まずいわ……使い方が全然わからない……」	Oh no... I don't know how to use it at all.
+11047	ラブラ[511]	「とりあえず、一旦脱ごうかしら？」	Maybe I'll take it off.
+11048	ラブラ[511]	「げげっ！」	Gaah!
+11049	ラブラ[511]	「まずい！　透メイカーを破いてしまったわ！！」	Oh no! I broke the Invisi-Maker!
+11050	ラブラ[511]	「ど、どどどどどどーしよう……っ！！」	Wh-Wh-What do I do?!
+11051	遊太[111]	「どうやれば、作戦の準備を終えられたんだ……？」	How could I have helped them finish getting ready for the plan?
+11052	遊太[111]	「亀男め！　必ず撃退してやるからな！」	Turtle Man! I'm gonna get you, I swear it!
+11053	チラ之助[811]	「今回のイタゴラは、明香が｛愛；いと｝の変装を完璧に準備でき\n　なくて中断したよね？」	This Trick Chain failed when Meika couldn't get her Ito disguise right, \ncorrect?
+11054	チラ之助[811]	「だったらさ。明香に自分の姿を見せてあげられたら、結果が変わ\n　るんじゃない？」	Then wouldn't things turn out differently if you could show Meika how she \nlooked?
+11055	チラ之助[811]	「でも、まずは明香の注意を引きつけないと、見向きもしてくれな\n　いかもね」	But first you'd need to attract her attention, or she wouldn't notice.
+11056	チラ之助[811]	「たとえば、何かを使って大きな音と煙を立てるとか」	For example, you could use something to make a loud noise and a lot of \nsmoke.
+11057	チラ之助[811]	「今回のイタゴラは、明香が試験管の化学変化に気づいただけで中\n　断したよね？」	This Trick Chain failed when Meika noticed the chemical reaction in \nthe test tube, but nothing else happened, right?
+11058	チラ之助[811]	「だったらさ。明香の視線の先に何かが見えれば、結果が変わるん\n　じゃない？」	Then wouldn't things turn out differently if Meika saw something else?
+11059	チラ之助[811]	「たとえば、自分自身の姿とか」	For example, her own outfit.
+11060	チラ之助[811]	「今回のイタゴラは、ラブラが透メイカーを壊してしまって中断し\n　たよね？」	This Trick Chain failed when Rabura destroyed the Invisi-Maker, right?
+11061	チラ之助[811]	「だったらさ。壊さないように、ぶったまげさせたら、結果が変わ\n　るんじゃない？」	Then wouldn't things turn out differently if you shocked her before that \nhappened?
+11062	チラ之助[811]	「たとえば、困ったときはイタズラの定番ネタの出番らね」	For example, there's one thing you can always count on when you need to \nplay a trick.
+11063	遊太[111]	「今回も、成木野の部屋か」	I'm back in Narugino's room, huh?
+11064	チラ之助[812]	「今回もタイムリミットがあるから注意ら」	There's another time limit, so be careful.
+11065	チラ之助[812]	「最後ということで、これまで培ってきた『経験』を活かす時らよ」	This is the last one, so use all the experience you've gained so far.
+11066	チラ之助[811]	「この最後のレベル上げを終えれば、キサマはとっておきの称号の\n　ランクをさずかる」	If you can complete this last leveling-up process, I'll give you a special \ntitle.
+11067	チラ之助[811]	「期待して頑張るのら」	Look forward to it, and work hard.
+11068	みかたん[211]	「うーん……そんなにイマイチかなあ……」	Is it really that bad?
+11069	みかたん[211]	「っていうか、女の情念って、どういう感じを言うんだろう？」	How do you express maidenly passion, anyway?
+11070	みかたん[211]	「ラブラさん、自分でもわかって言ってるのかな？」	Does Rabura even know herself?
+11071	みかたん[211]	「前に秋奈さんに聞いたんだけど、ラブラさんって、まだ男の人と\n　付き合ったこと一度もないみたいだし」	Akina once told me that Rabura's never even been on a date.
+11072	みかたん[211]	「それって、私と同じじゃない……」	So she's the same as me, isn't she?
+11073	みかたん[211]	「あれ？　動いてる……？」	Huh? It turned on?
+11074	みかたん[211]	「タイマー仕掛けてたかな……」	Did I set the timer?
+11075	みかたん[211]	「あれ？　点いてる？」	Huh? It's on?
+11076	みかたん[211]	「点けっぱなしにしてたかなぁ」	Did I leave it on?
+11077	みかたん[211]	「あれ？　消えちゃった」	Huh? It turned off.
+11078	みかたん[211]	「調子悪いのかな……」	Is it broken?
+11079	?[212]	「あれ？　換気扇が止まってる」	Huh? The fan’s not on.
+11080	?[212]	「点け忘れてたかな……」	Did I forget to turn it on?
+11081	?[212]	「あれ？　火が消えちゃった」	Huh? It turned off.
+11082	みかたん[211]	「あれ？　開いてる？」	Huh? It's open?
+11083	みかたん[211]	「開けっ放しにしてたのかな……？」	Did I leave it open?
+11084	みかたん[211]	「きゃっ！」	Kyah! 
+11085	みかたん[216]	「いったーい……！　なして、こんなとこにバナナの皮が……」	Ow! What's a banana doing here?
+11086	みかたん[216]	「っていうか、ついこの間も、こんなことあったような……？」	And didn't this just happen a while ago?
+11087	みかたん[216]	「あっ、おそば茹でてる途中だった！」	Oh, I was making soba!
+11088	遊太[111]	「あとはイタゴラを組んで、成木野に護符を剥がす依頼を伝えるだ\n　けだな」	Now I just have to set up a Trick Chain to get Narugino to remove \nthe talismans.
+11089	チラ之助[811]	「うむ。いかにもら」	Yup. That's right.
+11090	遊太[111]	「今の俺のレベルなら、かなり色んなことできるし、楽勝だな」	At my level, I can do all kinds of things, so this should be easy.
+11091	チラ之助[811]	「きちんと経験を重ねてきたキサマなら、おそらく楽勝かもしれな\n　いね」	You've gained a lot of experience, so maybe so.
+11092	チラ之助[811]	「もっとも、その能力と経験と、キサマが培ってきた想いすべて\n　が、今この日のために必要らったのら」	Of course, all those abilities and experience, everything you've gone \nthrough, were needed for this day.
+11093	遊太[111]	「なんのことだ？」	What are you talking about?
+11094	チラ之助[811]	「まあ、ともかく、まずはナンダーラガンダーラを見つけること」	Well, anyway, first find the Nandara Gandara.
+11095	チラ之助[811]	「そのためのチェックポイントは、もうすぐそこら」	The checkpoint for that process is almost upon us.
+11096	遊太[111]	「それを言うなら、ゴールはもうすぐそこ、だろ？」	You mean the finish line, not the checkpoint, right?
+11097	遊太[111]	「よし、やってやるか！」	Okay, time to get started!
+11098	チラ之助[812]	「ぼんやりしてると、シレイを達成できるタイミングを逃してしま\n　うらよ」	If you're not on top of your game, you might miss the chance to complete \nyour order.
+11099	みかたん[211]	「それにしても、このおそば、茹で時間長すぎない？」	Man, how long are these soba noodles supposed to cook?
+11100	みかたん[211]	「麺は腰が命」	The firmness of a noodle is the most important part.
+11101	みかたん[211]	「ってことで、腰が売りの新製品買ってみたんだけど……」	So I bought some ultra-firm noodles, but...
+11102	みかたん[211]	「こんなに茹で時間が長いおそばって、どうなの？」	Are you really supposed to cook them this long?
+11103	明香[411]	「ここは慎重に……慎重に」	Carefully, carefully...
+11104	明香[411]	「これは、明香特製の打ち上げ花火『打ち止メイカー』のための特\n　殊な火薬や」	This is the special propellant for my rocket, the “Finish-Maker.”
+11105	明香[411]	「最後を飾る、とってのおきの花火の火薬やからな」	I've been saving this for one last big boom.
+11106	明香[411]	「ちょっとした静電気でもおこしてしもうたら、引火して大事や」	Even the slightest static electricity will ignite it, and then I'd be in big \ntrouble.
+11107	明香[411]	「そおっと、そおっと」	Softly, softly...
+11108	明香[411]	「今ウチの集中力は並大抵ちゃうで」	I'm concentrating super-hard right now!
+11109	明香[411]	「仮に目の前にネズミが出てきても、ウチはびびったりせーへん\n　で！」	Even if a rat were to run in front of me, it wouldn't scare me a bit!
+11110	ラブラ[511]	「やっぱり冬もビールよねぇ」	Beer tastes so good in winter, you know?
+11111	ラブラ[511]	「あったかいおこたに入って飲む、キンキンに冷えたビール……う\n　～ん贅沢♪」	Warm blankets and cold beer... This is so nice.
+11112	ラブラ[511]	「いろいろあった年末だけど、今日はぱぁーっと飲むぞ～♪」	It’s not been the greatest way to end the year, but I'm gonna drink.
+11113	ラブラ[511]	「それにしてもビールのおつまみは、鮭とばよねぇ」	Dried salmon strips go so well with beer, too.
+11114	愛[311]	「さて……私は頼まれていた買い出しに行ってきますか」	All right, I'm off to go buy the things they asked for.
+11115	愛[311]	「ムヒ？　お留守番よろしくね？」	Muhi, be good while I'm gone, okay?
+11116	ムヒ[911]	「ふぎゃ！」	Hgyah!
+11117	ラブラ[511]	「あらら？　おつまみ、もう無いの？　変ねえ……」	Huh? I'm out of snacks already? That's strange.
+11118	ラブラ[511]	「……あ、そーだ」	Oh, I know. 
+11119	ラブラ[511]	「みかたんの部屋に行けば、何かもらえるでしょ」	If I go to Mikatan's room, I can probably get something.
+11120	遊太[111]	「よし。あとは、｛愛；いと｝宛てにメールを送信っと」	Okay, now to send the message to Ito.
+11121	遊太[111]	「よし。あとは、このまま成木野の携帯に電話をかけて……」	Okay. Now to call Narugino's cell phone.
+11122	留守電[4611]	「お留守番電話サービスに接続します」	Connecting you to the answering machine service.
+11123	留守電[4611]	「合図の音が鳴りましたら、２０秒以内でメッセージをどうぞ」	You have up to twenty seconds to leave a message after the beep.
+11124	留守電[4611]	「終わりましたらシャープを押してください」	Press the pound key when done.
+11125	遊太[111]	「俺だ、伊里達遊太だ」	It's me, Yuta Iridatsu.
+11126	遊太[111]	「成木野、頼みがある。俺の部屋に入って、貼ってある護符を全部\n　剥がしてくれ」	Narugino, I need a favor. Go to my room, and take down all the talismans \nthat are up everywhere.
+11127	遊太[111]	「今すぐだ。緊急事態なんだ。頼むぞ！」	Do it now. It's an emergency. Please!
+11128	遊太[112]	「『１０３号室の護符を剥がしてくれ』……と」	“Take the talismans down in Room 103.” There we go.
+11129	遊太[112]	「結局、鮭はムヒが綺麗に平らげてしまったか……」	I guess Muhi ate all the salmon, huh?
+11130	ラブラ[512]	「もしかして、私と一緒に飲みたいの？」	Do you want to drink with me?
+11131	ラブラ[512]	「それとも、酒のつまみに食べて欲しいのかな～？」	Or did you want me to eat you as a snack?
+11132	ラブラ[512]	「って。んわけないか……」	Of course you didn't.
+11133	ラブラ[512]	「あーあ、一緒にお酒飲んでくれる男ほしいなあー」	Man, I want a boyfriend to drink with!
+11134	ラブラ[512]	「明香はああ言ってたけど、明日はちゃんと来るのかしら……？」	Meika said things will be fine, but is tomorrow really going to come?
+11135	ラブラ[512]	「……あれ？　ゴン様？」	Huh? Gon?
+11136	ラブラ[512]	「もしかして、寂しくて私の側に来たんですか？」	Did you come to me because you're lonely?
+11137	ラブラ[512]	「良かったら一緒に飲みます？」	Want to drink with me?
+11138	ラブラ[512]	「あーあ、今年の男運は最悪だったなあ」	Man, I had terrible luck with men again this year.
+11139	ラブラ[512]	「……ちゃんと来年、くるわよね……？」	Next year's coming, right?
+11140	ラブラ[511]	みーかたーん、何かおつまみになるものないー？」	Mikatan, you got any snacks?
+11141	みかたん[211]	「わ。いきなり、どうしたんです？」	Wah! What's this about?
+11142	ラブラ[511]	「いやー、景気づけに、ちょっとだけのつもりで飲み始めてるんだ\n　けどね」	Oh, I started drinking a little, you know.
+11143	ラブラ[511]	「おつまみが切れてしまったから、ここなら何かあるかなあ、と」	And I ran out of snacks to go with the beer. I figured you might have \nsomething.
+11144	みかたん[211]	「会が始まる前に酔いつぶれないでくださいね」	Don't pass out drunk before the party, okay?
+11145	ラブラ[511]	「大丈夫だいじょうぶ。これくらいなら、始まる頃には酔いも覚め\n　るから」	I'm fine. I've barely had any, so it'll all be out of my system by the time \nthe party starts.
+11146	ラブラ[511]	「それよりも、おつまみじゃなくてもいいから、何か食べ物ない？」	Anyway, it doesn't have to be beer snacks. Got any food?
+11147	みかたん[211]	「えーと……どうだろう？　今おそば茹でてて手が離せないので、\n　あがって適当に食べていいですから」	Hmm... I'm not sure? I'm cooking the soba noodles now, so I can't move. \nCome in and look for something if you want.
+11148	ラブラ[511]	「御意ぎょい」	Roger that.
+11149	ラブラ[511]	「お邪魔しまーす」	I'm coming in!
+11150	ラブラ[511]	「あら？　美味しそうな、フルーツトマト発見！」	Huh? I found some good-looking cherry tomatoes.
+11151	ラブラ[511]	「いっただっきまーす♪」	Time to chow down! ♪
+11152	ラブラ[511]	「ねえ、みかたーん。誰かから電話あったみたいよ？　留守電も入\n　ってるわね」	Hey, Mikatan, looks like you got a phone call. There's a message.
+11153	みかたん[211]	「え？　おかしいな。いつ鳴ったんだろう？」	Huh? That's strange. When did it ring?
+11154	ラブラ[511]	「ほらね」	See for yourself.
+11155	みかたん[211]	「本当だ。確認してみますね」	You're right. I'll take a look.
+11156	留守電[4611]	「こちらは、留守番電話サービスです」	This is the answering machine service.
+11157	留守電[4611]	「只今、１件のメッセージをお預かりしています。１件目、今日の\n　２０時……」	You have one new message. Message 1: Today, at 8:00 PM...
+11158	留守電[4611]	「――メッセージは以上です。もう一度お聞きになる場合は……」	To listen to this message again, press...
+11159	みかたん[211]	「……護符？　ああ、あの……」	Talismans? Oh, those...
+11160	みかたん[211]	「でも、どういうことなんだろう？」	But what's that about?
+11161	ラブラ[511]	「どうしたの？」	What do you mean?
+11162	みかたん[211]	「ああ、えっと……遊太くんから頼み事されたんです」	Oh, um... Yuta asked me to do something.
+11163	みかたん[211]	「今すぐ部屋に来てほしいらしいですけど、私、おそば茹でてる途\n　中だしな……」	I'm supposed to go to his room right away, but I'm making soba now.
+11164	ラブラ[511]	「だったら、すぐに行ってきなさいよ。おそばなら、私が見ててあ\n　げるから」	Go, then. I'll watch the soba.
+11165	ラブラ[511]	「それに、今夜の会に呼ばなきゃいけないでしょ、遊太を」	You need to tell him to come to the party tonight, anyway.
+11166	みかたん[211]	「はぁ……忘れてなかったんですね」	Oh, you didn't forget, huh?
+11167	みかたん[211]	「わかりましたよ、行ってきます」	All right. Off I go.
+11168	みかたん[211]	「おそばのこと、お願いしますね」	Take care of the soba noodles for me.
+11169	ラブラ[511]	「ねえ、みかたーん。他にもなんか食べ物ないー？」	Hey, Mikatan, got anything else to eat?
+11170	みかたん[211]	「冷蔵庫の中から適当に食べてください」	Grab something from the fridge.
+11171	みかたん[211]	「だけど、もう少しで会が始まるから、食べ過ぎないでくださいよ」	But the party's starting soon, so don't eat too much, okay?
+11172	みかたん[211]	「遊太くん？　入るよ？」	Yuta? I'm coming in.
+11173	みかたん[211]	「あれ？　鍵がかかってる……。留守なのかな？」	Huh? It's locked. Is he not there?
+11174	みかたん[211]	「じゃあ、勝手に入って、護符を剥がせってこと？」	I guess I'm supposed to go inside and take down the talismans.
+11175	みかたん[211]	「でも、どうやったらいいんだろう……」	But how do I get inside?
+11176	愛[311]	「あ、いたいた、みかたーん！」	Oh, there you are. Mikatan!
+11177	みかたん[211]	「あ、｛愛；いと｝ちゃん」	Ito!
+11178	愛[311]	「はい、これでいい？」	Is this right?
+11179	みかたん[211]	「はい？」	I'm sorry?
+11180	愛[311]	「さっきメールで頼まれたハバネロ。至急って書いてあったから、\n　急いで帰ってきたんだからね」	The habanero you just asked for in your message. You said it was \nan emergency so I ran out and bought them.
+11181	みかたん[211]	「あの、｛愛；いと｝ちゃん？　なんのことか……」	Um, Ito? What are you talking about?
+11182	ラブラ[511]	「みかたん、遊太は誘えた？」	Mikatan, were you able to invite Yuta?
+11183	ラブラ[511]	「……って、ん？　みかたん、その手に持ってるのは……！」	Wait, Mikatan, that thing in your hand.
+11184	ラブラ[511]	「いただき！」	It's mine!
+11185	みかたん[211]	「あっ！」	Oh!
+11186	ラブラ[511]	「美味しそうな、フルーツトマト発見！　いっただっきまーす♪」	What a yummy-looking tomato! Time to chow down!
+11187	愛[311]	「あ、ああ……」	Uh... Uh...
+11188	みかたん[211]	「ラブラさん……それ、トマトじゃなくて……」	Rabura, that's not a tomato.
+11189	愛[311]	「タバスコより１０倍は辛いと言われる、激辛唐辛子のハバネロな\n　んだけど……」	That's a super-hot habanero pepper. They say it's ten times as hot as \ntabasco sauce.
+11190	ラブラ[511]	「……むぐっ！」	Mguh!
+11191	ラブラ[511]	「うぎゃぁぁぁぁああああああ――――――――――――――――\n　――っ！！！！！！！！！！」	UGYAAAAAAAAAAAAAH!
+11192	みかたん[211]	「それが……」	Well...
+11193	ラブラ[511]	「留守？　ってことは、さっきの留守電はイタズラだったんじゃな\n　いの？」	He's not here? So maybe that was a prank call.
+11194	みかたん[211]	「うーん、そうだったんですかねぇ……」	Hmm... I don't know.
+11195	みかたん[211]	「って、ラブラさん！　おそば見てくれるんじゃなかったんですか\n　！？」	Wait, Rabura! Weren't you going to watch the soba noodles for me?
+11196	ラブラ[511]	「あ、ごめんごめん。つい気になっちゃって」	Oh, sorry. Sorry. I was just curious.
+11197	みかたん[211]	「もう……！」	Jeez!
+11198	明香[411]	「な、なんや！？　何事や！？」	Wh-What? What's going on?
+11199	明香[411]	「――あ！　し、しもたっ！」	Aah! O-Oh no!

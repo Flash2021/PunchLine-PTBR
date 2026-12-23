@@ -1,0 +1,200 @@
+3800	みかたん[210]	「腕試しに出てみたらって、勧めたの」	I suggested doing it to test her skills.
+3801	愛[310]	「でも、なんで黒歴史なの？　優勝したんでしょ？」	But why do you want to forget it? Didn't you win?
+3802	明香[410]	「優勝なんてしてもうたからや」	It's because I won.
+3803	明香[410]	「せめて手ぇ抜いて、どこかのタイミングで負けておいたらよかっ\n　てんけど……」	The plan had been to take it easy, and then at the right moment, \ndeliberately lose, but...
+3804	明香[410]	「おかげでウチは、その日から一躍有名人や」	Anyway, because of that, I became famous after that day.
+3805	明香[410]	「ほら、さっき言うたやろ？」	Remember what I just said?
+3806	明香[410]	「ウチに課せられた使命は、ひとりの少女を保護し、育成し、支援\n　してやることやって」	My job is to protect, raise, and support a certain girl.
+3807	明香[410]	「その少女っていうんは他ならぬ――」	And that girl is none other than...
+3808	みかたん[210]	「えへへっ、この私のことなんだよね～」	Heheheh, it's me!
+3809	明香[410]	「せやからウチは、表舞台になんか立ったらあかんかってん」	That's why I'm not supposed to be the one in the spotlight.
+3810	明香[410]	「ウチが有名になったら、ウチと密接な関係にあるストレンジジュ\n　ースの正体がバレる危険性が高まる」	If I became famous, that might lead to people finding out who Strange Juice \nis, because she's so closely related to me.
+3811	明香[410]	「それだけは、絶対に避けなあかんことやったんや」	That's something I needed to avoid, no matter what.
+3812	明香[410]	「なのに……」	But...
+3813	明香[410]	「翌日からは勧誘の嵐……」	The day after that, it was one call from recruiters after another.
+3814	明香[410]	「世界各国の様々な組織から、ウチに来てんかー、ウチに来てんか\n　ーっちゅう、しつこいぐらいのラブコールを受けた」	All kinds of organizations from every country on Earth were calling me \nall day, trying to get me to join.
+3815	明香[410]	「セキュリティ関連の企業から始まり、軍や捜査機関、諜報機関、\n　びっくりするような闇の組織からのお誘いもあった」	Security companies, militaries, police organizations, spy rings... Even \nunderground organizations you wouldn't believe.
+3816	明香[410]	「ああ、あとそれから、怪しげな宗教団体からもな」	Oh, and then there was a weird cult, too.
+3817	愛[310]	「それで、どうしたの？」	So what happened, then?
+3818	明香[410]	「当たり前やろ、全部断ったわ」	Obviously, I turned them all down.
+3819	明香[410]	「それだけやのうて、勧誘してきた組織のサーバはことごとくクラ\n　ッシュさせたった」	Then I crashed all their servers.
+3820	明香[410]	「ＤＥＦＣＯＮの記録も抹消した」	I deleted the DEFCON records, too.
+3821	明香[410]	「もちろん本名や住所なんて、そもそも最初から登録しとらんかっ\n　たけどな」	Of course, I never registered with my real address or name.
+3822	明香[410]	「それでも念のため、世界中のコンピュータから、ウチに関するデ\n　ータの痕跡は洗いざらい消し去ったんや」	But just in case, I deleted every trace of my existence from every computer \nin the world.
+3823	愛[310]	「ストレンジジュースを……みかたんを、守るために？」	To protect Strange Juice... that is, Mikatan?
+3824	明香[410]	「それからもうひとつ、この古来館を守るために……」	And one more thing. To protect Korai House.
+3825	明香[410]	「おじいとの思い出がたくさん詰まった、この館を……」	This house has so many memories of my Grandpa.
+3826	明香[410]	「せやけど今は、さらに理由が増えたわ」	But now I've got even more reasons.
+3827	明香[410]	「ここには、成木野がおって、ラブラがおって、｛愛；いと｝がおる」	Narugino's here, Rabura's here, and you're here.
+3828	明香[410]	「あとは、シャイなせいでほとんど顔は見せへんけど、伊里達もな」	And there's also Iridatsu, who's too shy to ever say hello.
+3829	明香[410]	「ウチはここでの暮らしを守りたい」	I want to protect the life we have here.
+3830	明香[410]	「他愛ないことで、笑いあったり、ふざけあったり、ケンカしたり\n　する日々を……」	The days we spend laughing, joking, and fighting over the silliest of things...
+3831	明香[410]	「ずっとずっと、いつまでもな」	I want them to go on forever.
+3832	みかたん[210]	「こ、これってもしかして……」	I-Is this...
+3833	明香[410]	「霊像交や！」	The Underworld Graphic Communicator!
+3834	報道アナ[4210]	「今日未明、東京都渋谷区のマンションの敷地内で」	Early this morning, a girl was found unconscious and covered in blood...
+3835	報道アナ[4210]	「若い女性が血を流して倒れているのが発見され、まもなく死亡が\n　確認されました」	...on the grounds of a condo building in Shibuya, Tokyo. The girl passed \naway shortly thereafter.
+3836	報道アナ[4210]	「亡くなったのは、都内の女子校に通う｛井路芽子；しょうろ・めいこ｝さんで」	The deceased's name was Meiko Shoro, who went to a Tokyo girl's school.
+3837	報道アナ[4210]	「同じマンションの屋上に遺書が残されていたことから、警察では\n　飛び降り自殺を図ったものとみて詳しい動機を調べています」	A suicide note was found on the roof of the building, and the police are \ninvestigating to see if she may have leapt off.
+3838	【システム】[0]	人類滅亡マデ アト...５日	Time Until Humanity Is Destroyed... 5 Days.
+3839	愛[310]	「ラ、ラブラ……なにそれ？」	R-Rabura, what's that?
+3840	ラブラ[510]	「見ればわかるでしょ？　私が敬愛するイケメン俳優のゴン様よ」	Can't you tell? It's my beloved hottie and favorite actor, Gon!
+3841	愛[310]	「ゴン様……」	Gon?
+3842	愛[310]	「で、なんでそれを……？」	So, what are you doing with that?
+3843	ラブラ[510]	「ちょっと預かってもらおうと思って」	I was hoping you could hang onto it for a while.
+3844	愛[310]	「どうして？」	Why?
+3845	ラブラ[510]	「それは……」	Because...
+3846	愛[310]	「わかった、誰か男の人が来るんだ？」	I know. It's because a man's coming over, right?
+3847	ラブラ[510]	「ギクッ！」	Gulp!
+3848	愛[310]	「その人に人形を見られたくないから私の部屋に……」	You're bringing it to my room because you don't want him to see it.
+3849	ラブラ[510]	「な、なんでわかったのよ……？」	H-How could you tell?
+3850	愛[310]	「そりゃあ、わかるって……」	Of course I could tell.
+3851	愛[310]	「小さい頃からの付き合いだし」	We've known each other since we were little.
+3852	ラブラ[510]	「まあいいわ、とにかくそういうわけなの」	Well, whatever. Anyway, that's the deal.
+3853	ラブラ[510]	「だからお願い」	So please.
+3854	ラブラ[510]	「ちょっとだけでいいからこの人形、預かって、ね？」	Hang onto this doll for me for a little while.
+3855	愛[310]	「いいけど……その男の人が誰なのか、教えてくれたらね」	Okay...  If you tell me who the man is.
+3856	ラブラ[510]	「はぁ……仕方がない、それじゃあ教えてあげる」	Sigh... Fine. I'll tell you.
+3857	ラブラ[510]	「これから私の部屋に来るのはね、グリーゼって人なの」	The man coming to visit me is named Gliese.
+3858	ラブラ[510]	「グリーゼ８３２ｃって星からやって来た宇宙人で――」	He's an alien from a star called Gliese 832c.
+3859	愛[310]	「ちょ、ちょっと待った！」	H-Hold it!
+3860	愛[310]	「今なんて……？」	What did you just say?
+3861	ラブラ[510]	「だからぁ、グリーゼ様は宇宙人なのよ」	I said he's an alien.
+3862	ラブラ[510]	「はるばる１６．１光年先の惑星から、この地球を視察するために\n　やって来た……」	He's come 16.1 light years from his home planet in order to observe Earth.
+3863	愛[310]	「ラブラ、大丈夫……？」	Rabura, are you okay?
+3864	ラブラ[510]	「全然大丈夫」	I'm totally fine.
+3865	愛[310]	「（そうは思えないんだけど……）」	(I don't think you are.)
+3866	愛[310]	「どこで知り合ったの？」	Where'd you meet him?
+3867	ラブラ[510]	「ニコ生で」	Nico Livestreaming.
+3868	ラブラ[510]	「彼、私の放送の視聴者だったの」	He was a viewer on one of my streams.
+3869	ラブラ[510]	「それで、何度かやり取りを交わしてるうちに仲良くなって……」	We chatted a bunch and got to know each other.
+3870	愛[310]	「付き合ってるとか？」	Are you dating?
+3871	ラブラ[510]	「や、やめてよぉ～、そんなんじゃないってばぁ～」	S-Stop it. It's nothing like that!
+3872	愛[310]	「でも、会ったことはあるんだよね？」	But you've met him, right?
+3873	ラブラ[510]	「１度だけ、３日前に……」	Just once. Three days ago.
+3874	愛[310]	「３日前って、クリスマスイブじゃん」	Three days ago was Christmas Eve, right?
+3875	愛[310]	「ああ、そっか、だからあのとき帰って来るのが遅かったんだ」	Oh, I see. That's why you were late then.
+3876	ラブラ[510]	「えへへ……」	Heheheh...
+3877	ラブラ[510]	「まあ、とにかくそういうわけだから、ゴン様のこと、よろしく頼\n　んだわよ」	Well, anyway, that's the situation. So hang onto Gon for me.
+3878	ラブラ[510]	「なんなら、もらってくれちゃってもかまわないから……」	You can keep him if you want.
+3879	ラブラ[510]	「それじゃあね」	See you.
+3880	愛[310]	「要らねえ～」	I am NOT keeping this thing.
+3881	ちよ子[1110]	「ねえ、ぐりちゃん、パイン、キャッチボールしようよ！」	Hey, Guri, Pine, let's play catch!
+3882	パイン[1130]	「嫌だよ、おまえ下手くそだから……」	No, you suck at it.
+3883	ぐり子[1120]	「まあ、いいじゃんいいじゃん、付き合ってあげようよ」	Aw, come on. Let's play with her.
+3884	パイン[1130]	「ほら、やっぱり届かないじゃないか……」	See? It didn't go far enough.
+3885	ぐり子[1120]	「ふふふっ……」	Heheheh...
+3886	ちよ子[1110]	「ごめんごめん、次こそは――！」	Sorry, sorry! Next time, it'll be fine!
+3887	ミケ[6510]	「にゃーっ！」	Meow!
+3888	ちよ子[1110]	「あ、ちょっとミケ！」	Oh, wait, Callie!
+3889	ちよ子[1110]	「ボール持ってかないでよー、もう！」	Don't take our ball! Jeez!
+3890	ぐり子[1120]	「キャッチボールか……」	Catch, huh?
+3891	ぐり子[1120]	「キャッチボールって普通、パパとやったりするものなんだよね？」	Catch is something you usually play with your dad, right?
+3892	パイン[1130]	「そうみたいだな……」	I guess so.
+3893	パイン[1130]	「でも、俺たちには両親なんていないから……」	But we don't have any parents.
+3894	ぐり子[1120]	「もしかして、研究員の誰かが、そうだったり……」	Maybe one of the scientists is our dad?
+3895	パイン[1130]	「まさか、ありえないよ」	No way.
+3896	パイン[1130]	「本当の両親が、こんなところに自分の子どもを閉じ込めるわけな\n　いだろう？」	If they were our real parents, why would they lock us up in a place like this?
+3897	パイン[1130]	「来る日も来る日も実験の繰り返し……」	Where we have to do experiments every day...
+3898	パイン[1130]	「わけのわからない注射を打たれて、血を採られて、頭に変な装置\n　つけられて……」	They give us weird shots, or take our blood, or put these machines on our \nheads.
+3899	ぐり子[1120]	「それ以外は、自由にさせてもらってるけどね……」	Other than that, they let us do whatever we want, though.
+3900	ぐり子[1120]	「勉強も、ちゃんと教えてもらってるし……」	They teach us stuff, too.
+3901	パイン[1130]	「だけど、普通じゃないだろ、こんなの……！」	But this isn't normal!
+3902	パイン[1130]	「映画やマンガで見る世界とは全然違う……！」	It's not like the stuff I see in movies and manga!
+3903	パイン[1130]	「俺たちは生まれたときからここ――『ユーバラボ』にいる」	We've been here in Uber Labs since we were born.
+3904	パイン[1130]	「それでもわかるよ」	But even so, I can tell.
+3905	パイン[1130]	「この施設が、異常だってことぐらい……」	This place isn't normal.
+3906	パイン[1130]	「なあ、ぐり子、ここから逃げ出そう！」	Hey, Guriko, let's run away!
+3907	パイン[1130]	「ちよ子と、それからミケも一緒に連れて……！」	We can take Chiyoko and Callie!
+3908	ぐり子[1120]	「無理だよ、どうやって逃げるって言うの……？」	It's impossible. How would we run?
+3909	ぐり子[1120]	「敷地のまわりには、電流の流れたフェンスがあるし……」	There's an electric fence around the lab.
+3910	ぐり子[1120]	「もしもそこを抜けられたとしても、一番近い村までは何十キロも\n　あるんだよ……？」	And even if we got out, the nearest village is dozens of kilometers away!
+3911	パイン[1130]	「それじゃあ、このままでいいって言うのかよ！」	Then you just want to stay here?
+3912	ぐり子[1120]	「わかった……」	Fine.
+3913	ぐり子[1120]	「だったら、石形さんに、相談してみない……？」	But let's talk to Mr. Ishigata.
+3914	ぐり子[1120]	「あの人なら、きっと……」	I'm sure he’ll...
+3915	遊太[110]	「ついに犠牲者が……」	There's finally been a victim.
+3916	遊太[110]	「井路芽子って名前は、あの動画のリストに載ってた」	Meiko Shoro's name was on that list.
+3917	遊太[110]	「つまり、予告通りになっちまったってことだ」	In other words, it turned out just as the advance notice said.
+3918	チラ之助[810]	「｛愛；いと｝はまだ知らないみたいらね」	It looks like Ito doesn't know about this yet, huh?
+3919	遊太[110]	「ああ、きっとニュースを見てないんだろう」	Yeah, I'm sure she doesn't watch the news.
+3920	チラ之助[810]	「ところで、本当に自殺らったのかな？」	By the way, was it really a suicide?
+3921	遊太[110]	「動画を作った奴が、殺したってことか？」	Do you mean the person who made that video killed her?
+3922	チラ之助[810]	「うん……」	Yeah.
+3923	遊太[110]	「だとしたら、｛愛；いと｝の身が危険だ」	That means Ito's in danger.
+3924	遊太[110]	「次に狙われるのは｛愛；いと｝かもしれない」	She might be the next victim.
+3925	遊太[110]	「なんとかして｛愛；いと｝に――」	We need to let Ito...
+3926	遊太[110]	「いや、｛愛；いと｝だけじゃなくて、他のみんなにもこのことを伝えない\n　と！」	No, not just Ito, we need to let everyone else know, too.
+3927	遊太[110]	「だけど、どうすればいい？」	But what do we do?
+3928	遊太[110]	「また霊像交宛てにメッセージを送るか……」	Send another message to the Underworld Graphic Communicator?
+3929	チラ之助[810]	「それもひとつの手らけど、もっと手っ取り早い方法があるのら」	That's one option, but there's a faster way.
+3930	遊太[110]	「なんだよ、その方法って……」	What's that?
+3931	チラ之助[810]	「ズバリ――誰かの体に憑依しちゃえばいいのら！」	You can just possess someone.
+3932	チラ之助[810]	「だからぁ、住人の誰かに取り憑いちゃえばいいってこと」	I said, you can just possess one of the girls’ bodies.
+3933	チラ之助[810]	「そうすれば、その誰かの体を借りて、普通に口で説明することが\n　できるでしょ？」	And then you'll be able to just explain to them yourself, right?
+3934	遊太[110]	「おい、ちょっと待てよ！」	Hey, wait!
+3935	遊太[110]	「誰かに憑依できるなんて話、聞いてねえぞ！」	I never heard anything about being able to possess people!
+3936	チラ之助[810]	「だって言ってないもん」	Because I never told you.
+3937	遊太[110]	「どうしてもっと早く教えてくれなかった！」	Why didn't you tell me?
+3938	チラ之助[810]	「教えても意味がなかったかららよ、これまでは……」	Because until now, there was no point.
+3939	チラ之助[810]	「霊力レベルが『７』以上にならないと、憑依することはできない\n　のら」	You can't possess someone with a spirit power level of less than 7.
+3940	チラ之助[810]	「今のキサマのレベルは『６』――」	Your current spirit power level is 6.
+3941	チラ之助[810]	「あともう一段階あげれば『７』になるから、やっと教えてやれる\n　ようになったってわけ」	You're only one level away from 7, so there's finally a reason to tell you.
+3942	遊太[110]	「チッ、それじゃあまたぶっ魂集めをしなきゃいけないってわけか\n　……」	Does that mean that I have to go get more Soul Fragments?
+3943	チラ之助[810]	「憑依っていうのはね、そう簡単にできるもんじゃあないのらよ」	Possessing someone isn't a simple matter.
+3944	チラ之助[810]	「他にもいくつか制約があって……」	There are other restrictions on it.
+3945	チラ之助[810]	「憑依のルールその１－１」	Rule of Possession Number 1-1:
+3946	チラ之助[810]	「基本的に宿主の意識が明瞭なときに、憑依をすることはできない」	You can't possess someone whose mind is fully alert.
+3947	チラ之助[810]	「憑依の際、宿主はトランス状態になっている必要がある」	The host needs to be in a trance state for it to work.
+3948	チラ之助[810]	「ああ、宿主っていうのは、取り憑く相手のことね？」	Oh, by host, I mean the person you're possessing, okay?
+3949	遊太[110]	「トランス状態っていうのは……？」	What do you mean by “trance state”?
+3950	チラ之助[810]	「簡単に言うと、意識がぶっ飛んだ状態のこと」	Put simply, they've gotta be out of it.
+3951	チラ之助[810]	「失神したときなんかも、この状態になるね」	Being unconscious would be one version of such a state.
+3952	チラ之助[810]	「憑依のルールその１－２」	Rule of Possession Number 1-2:
+3953	チラ之助[810]	「とはいえ宿主の意識が明瞭なときであっても、強引に憑依できな\n　いこともない」	But even if they are fully alert, it's possible to take over their body \nby force.
+3954	チラ之助[810]	「その場合は憑依の前に、さらに一段と霊力を高めておく必要があ\n　る」	If you want to do that, you need to increase your spirit power level even \nmore.
+3955	遊太[110]	「シナモンか……」	Cinnamon, huh?
+3956	遊太[110]	「シナモンの効果を利用すればいいんだな？」	I just have to use the power of cinnamon, right?
+3957	チラ之助[810]	「まあ、そういうことになるね」	Yes, I suppose that would be correct.
+3958	チラ之助[810]	「憑依のルールその２－１」	Rule of Possession Number 2-1:
+3959	チラ之助[810]	「宿主は誰でもいいというわけではない」	You can't possess just anybody.
+3960	チラ之助[810]	「原則的に、霊的な波長の近い人間にしか憑依することはできない」	You can only possess someone who has a similar spiritual wavelength to \nyou.
+3961	遊太[110]	「霊的な波長ってなんだよ？」	What's a spiritual wavelength?
+3962	チラ之助[810]	「幽霊や幽体とは、固有の振動数を持った波のようなものなのら」	Ghosts and astral bodies are like waves with a certain vibration frequency.
+3963	チラ之助[810]	「このへん、詳しく説明すると長くなっちゃうから割愛させていた\n　だくのら」	I'll skip the explanation, because it gets long.
+3964	遊太[110]	「ふんっ、まあいい、続けてくれ」	Hmm, well, whatever. Continue.
+3965	チラ之助[810]	「憑依のルールその２－２」	Rule of Possession Number 2-2:
+3966	チラ之助[810]	「ただし宿主が生まれつき霊媒体質の場合は、この限りではない」	But if the host has a born talent as a medium, you can make an exception.
+3967	チラ之助[810]	「霊的な波長が合わなくても、取り憑くことができる」	You can possess them regardless of their spiritual wavelength.
+3968	遊太[110]	「つまり汎用的な存在ってわけか……」	In other words, anybody can possess them, huh?
+3969	チラ之助[810]	「そもそも霊媒師って、そういうもんでしょ？」	That's what mediums are, right?
+3970	チラ之助[810]	「だから職業として成り立ってるわけで……」	That's how they're able to do their jobs.
+3971	遊太[110]	「なるほどな」	I see.
+3972	チラ之助[810]	「ところで、この古来館にもいたよね？」	By the way, there's one here, right?
+3973	チラ之助[810]	「ひとり、代々霊媒体質を受け継いでる人物が……」	A girl whose family has been mediums for generations.
+3974	遊太[110]	「そうか、ラブラか！」	That's right! Rabura!
+3975	遊太[110]	「ラブラになら、取り憑くことができるんだな！」	I can possess her, right?
+3976	チラ之助[810]	「とまあそういうわけで、最後のルールら」	Which leads us to our last rule.
+3977	チラ之助[810]	「憑依のルールその３」	Rule of Possession Number 3.
+3978	チラ之助[810]	「憑依にはタイムリミットがある」	There's a time limit to possessing someone.
+3979	チラ之助[810]	「宿主と憑依体との霊的な波長が近ければ近いほど、憑依していら\n　れる時間は長くなる」	The closer your spiritual wavelength to the host, the longer you can \npossess someone.
+3980	チラ之助[810]	「逆に言うと、遠ければ遠いほど、その時間は短くなるってことに\n　……」	And conversely, the farther away your wavelength, the shorter the time.
+3981	遊太[110]	「俺がラブラに憑依していられる時間は？」	How long can I possess Rabura?
+3982	チラ之助[810]	「ふたりの波長は、あんまり近くないから……」	Your wavelengths aren't very close, so...
+3983	チラ之助[810]	「持って７分ってところじゃないかな？」	About seven minutes at most.
+3984	遊太[110]	「たったの７分か、短いな……」	Just seven minutes, huh? That's not long.
+3985	チラ之助[810]	「その時間を過ぎたら、キサマはラブラの体から強制排除されてし\n　まうので注意してほしいのら」	Once that time's passed, you'll be forced out of Rabura's body. Keep that \nin mind.
+3986	チラ之助[810]	「さて、なにか質問は？」	Now, any other questions?
+3987	チラ之助[810]	「なければ、さっそくらけど、行動を開始してもらいたいのら」	If not, it's time for you to get to work.
+3988	チラ之助[810]	「まずさしあたってやるべきことは、シナモンの粉末を見つけるこ\n　と」	Your first job is to find ground cinnamon.
+3989	チラ之助[810]	「みかたんの部屋にあったやつは、もう使っちゃったからね」	You used the stuff in Mikatan's room already.
+3990	チラ之助[810]	「では健闘を祈る――さらばら！」	Good luck, then, and farewell!
+3991	明香[410]	「あれ～？　おっかしいなぁ……」	Huh, that's strange.
+3992	明香[410]	「数が足りひん」	I'm missing some.
+3993	明香[410]	「ボイスメイカーとフェイスメイカーの数が……」	There should be more Voice-Makers and Face-Makers.
+3994	明香[410]	「ボイスメイカーとは、喉もとに貼りつけて使う超小型のボイスチ\n　ェンジャーのこと」	The Voice-Maker is a tiny voice changer you use by putting it on your \nthroat.
+3995	明香[410]	「声帯に特殊な電気信号を流すことで、声質を自在に変えることが\n　できる便利な機械や」	It sends special electrical signals through your vocal chords, letting you \nchange your voice to sound like whatever you want.
+3996	明香[410]	「一方フェイスメイカーとは、要するに変装用のシリコンマスクの\n　ことや」	The Face-Maker, on the other hand, is essentially a silicon mask for \ndisguising yourself.
+3997	明香[410]	「恐ろしく精巧に出来ていて、近づいて見ないと偽物だとはまった\n　く気づかん」	It's incredibly detailed, and you have to get close to realize that it's a fake.
+3998	明香[410]	「ちなみに、隣に置いてあるフェイスメイカーメイカーを使えば、\n　ある人物とそっくりな見た目をしたマスクを作ることもできる」	By the way, if you use the Face-Maker-Maker next to them, you can make \nmasks that look just like someone.
+3999	明香[410]	「ただし、それを作るには、その人物の正面、および横顔の画像デ\n　ータが必要なんやけど……」	But to do that, you need pictures of their head from the front and side.

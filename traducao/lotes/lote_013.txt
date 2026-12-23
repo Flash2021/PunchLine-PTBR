@@ -1,0 +1,200 @@
+2600	明香[410]	「土下座でもして頼み込んだら、もしかしたら黙っててくれるかも\n　しれへん」	If you get on your knees and beg, she might not tell anyone.
+2601	明香[410]	「せやけどな、そしたら｛愛；いと｝の身を危険にさらすことにもなりかねん\n　のやで？」	But that might put her in danger too, right?
+2602	明香[410]	「ウチらはこれまでに何百人もの悪党たちを刑務所にガンガンぶち\n　込んできた」	We've put hundreds of bad guys in jail.
+2603	明香[410]	「その仲間が｛愛；いと｝を襲ったらどうする？　責任取れるんか？」	What if one of their friends attack Ito? Can you take responsibility for \nthat?
+2604	明香[410]	「ストレンジジュースの正体は、絶対に誰にも明かしたらあかんね\n　ん」	Nobody can be allowed to find out who Strange Juice is.
+2605	明香[410]	「永遠に、ウチらだけの秘密にしとかんとな」	It has to be our secret forever.
+2606	みかたん[210]	「わかったよ……」	Fine...
+2607	ストレンジジュース[220]	「どうぞ、入りたまえ」	Come in.
+2608	ストレンジジュース[220]	「ドアは開けたままにしておいてくれるかな？」	Would you leave the door open?
+2609	ストレンジジュース[220]	「なにかあったら、すぐに出動できるようにね」	I need to be able to roll out immediately if something happens.
+2610	ストレンジジュース[220]	「やあやあ、待っていたよ」	Hey, I've been waiting for you!
+2611	ストレンジジュース[220]	「きみがみかたんの友だちの｛愛；いと｝くんだね？」	You're Mikatan's friend Ito, right?
+2612	ストレンジジュース[220]	「噂は聞いているよ、あっはっはっはっは」	I've heard all about you! Ahahahaha!
+2613	愛[310]	「こんなキャラだったっけ？　ストレンジジュースって……」	Was Strange Juice's personality always like this?
+2614	ストレンジジュース[220]	「ああ、私は、いつも、こんなキャラだよ」	Yup. This is what I'm like.
+2615	ストレンジジュース[220]	「特にリラックスしているときはね、あっはっはっはっは」	Especially when I'm relaxed. Ahahahaha!
+2616	愛[310]	「あなた……ほんとにストレンジジュースなの？」	Are you... really Strange Juice?
+2617	ストレンジジュース[220]	「疑っているのかね？」	You don't believe me?
+2618	愛[310]	「悪いけど、思いっきり」	Sorry, but no. Not a bit.
+2619	ストレンジジュース[220]	「そうか」	I see.
+2620	ストレンジジュース[220]	「じゃあ、これでも？」	What about now?
+2621	ストレンジジュース[220]	「信じてもらえたかな？」	Do you believe me now?
+2622	愛[310]	「う、うん、まあ……」	Hmm... I guess.
+2623	愛[310]	「ところで、みかたんは……？」	By the way, where's Mikatan?
+2624	愛[310]	「さっき電話があって、ここに来るようにって言われたんだけど…\n　…」	She just called me and told me to come here.
+2625	ストレンジジュース[220]	「おや？　妙だな」	Huh? That's strange.
+2626	ストレンジジュース[220]	「きみのことを迎えに行ったはずだが……廊下で会わなかったか\n　い？」	She should have gone to get you. You didn't pass her in the hallway?
+2627	愛[310]	「ううん」	Nope.
+2628	ストレンジジュース[220]	「そうかそうか」	I see, I see.
+2629	ストレンジジュース[220]	「まあ、すぐに戻って来るだろうて」	Well, I'm sure she'll be back soon.
+2630	ストレンジジュース[220]	「その前に、トイレをお借りしてもいいかな？」	But first, can I use the bathroom?
+2631	愛[310]	「別に、私の部屋じゃないし」	Go ahead. This isn’t even my room.
+2632	ストレンジジュース[220]	「では遠慮なく……」	All right, I will.
+2633	ストレンジジュース[220]	「さあ、これから私はトイレに入るぞー！」	Okay, I am about to enter the bathroom!
+2634	ストレンジジュース[220]	「今からね、私は、この、トイレに入るのだ！」	I am! About! To enter! The bathroom!
+2635	愛[310]	「なんでイチイチそんなこと宣言するのよ……」	Why are you saying that out loud?
+2636	ストレンジジュース[220]	「あっはっはっは、それもそうだねえ」	Ahahaha, good point.
+2637	ストレンジジュース[220]	「実に愉快だなぁ、あっはっはっはっは」	That's hilarious, huh? Ahahaha.
+2638	ストレンジジュース[220]	「よーし、私は今、トイレに入ったぞー！」	Okay! I am now inside the bathroom!
+2639	ストレンジジュース[220]	「｛愛；いと｝くん、ちゃんとこっちを見てくれているかい？」	Ito, can you look this way?
+2640	愛[310]	「う、うん、見てるけど……」	Y-Yeah... I am...
+2641	ストレンジジュース[220]	「ではそのままで頼むよ」	All right, just keep doing that.
+2642	ストレンジジュース[220]	「決して目をそらさぬように……いいね？」	Make sure you don't look away, got it?
+2643	愛[310]	「（なにそれキモいんだけど……）」	(What? That's really disgusting.)
+2644	ストレンジジュース[220]	「ん？　なにか言ったかい？」	Hmm? Did you say something?
+2645	愛[310]	「ううん、なにも……」	No, nothing.
+2646	愛[310]	「ねえ、だけど、ドアぐらいは閉めたほうが……」	Listen, shouldn't you at least shut the door, though?
+2647	ストレンジジュース[220]	「私は奔放な性格でね」	I have a very free-spirited personality.
+2648	ストレンジジュース[220]	「用を足すときも常に奔放でありたいと、そう思っているのだよ」	I want to be free even when I'm relieving myself.
+2649	ストレンジジュース[220]	「気にしないでくれたまえ」	Don't let it bother you.
+2650	愛[310]	「（気になるっつーの……）」	(It really does bother me, though.)
+2651	みかたん[210]	「これでよしと……」	There we go.
+2652	みかたん[210]	「次に透メイカーのスイッチを入れて……」	Now, I just need to turn on the Invisi-Maker.
+2653	みかたん[210]	「ＯＫ！」	Okay!
+2654	みかたん[210]	「さらに音を立てないようにこっそりと外へ……」	Then I go outside, without making any noise...
+2655	みかたん[210]	「抜き足……差し足……忍び足と……」	Sneak, sneak, sneakity-sneak...
+2656	みかたん[210]	「ふぅーっ……上手くいったみたいね」	Whew... Looks like it worked.
+2657	みかたん[210]	「あとはこれを脱いで室内に戻れば……」	Now to just take this off and go back into the room.
+2658	みかたん[210]	「よし、行こう！」	Okay, here we go!
+2659	みかたん[210]	「ごめんごめん、ちょっと明香に捕まっちゃって！」	Sorry, sorry. Meika needed to talk to me about something.
+2660	愛[310]	「嘘……なんで……？」	No! How?
+2661	みかたん[210]	「ん？　どうかした？」	Hmm? What's going on?
+2662	みかたん[210]	「っていうか、ストレンジジュースは？」	Wait, where's Strange Juice?
+2663	愛[310]	「トイレの中に……いるはず……」	She's inside the bathroom... I think.
+2664	みかたん[210]	「そっかそっかぁ～」	I see. I see.
+2665	みかたん[210]	「ストレンジジュースはトイレの中にいるんだぁ～」	Strange Juice is in the bathroom.
+2666	みかたん[210]	「一方、この私は玄関から入って来たんだよねぇ～」	And meanwhile, I came in from the door, right?
+2667	みかたん[210]	「ってことは、どういうことかな？」	What does that mean?
+2668	みかたん[210]	「ね？　これでわかったでしょ？」	See? Now you understand.
+2669	みかたん[210]	「私がストレンジジュースじゃないって」	I'm not Strange Juice.
+2670	愛[310]	「なるほど、そういうことか」	I see. So that's it.
+2671	愛[310]	「きっとトイレの中に、秘密の抜け穴かなにかが！」	There must be some secret exit or something in the bathroom!
+2672	みかたん[210]	「そ、そんなものないってば！」	O-Of course not!
+2673	愛[310]	「じゃあ、確認させて？」	Okay, let me take a look.
+2674	みかたん[210]	「いや、それは……」	No, that's...
+2675	みかたん[210]	「だって今、ストレンジジュースはおトイレの真っ最中なわけで…\n　…」	I mean, Strange Juice is using it right now.
+2676	愛[310]	「いいじゃん、別に見られたって」	Who cares if we see her?
+2677	愛[310]	「そもそもドア、全開なんだしさ」	She's left the door wide open.
+2678	みかたん[210]	「ダメだよ！　ダメに決まってる！」	No! Definitely no!
+2679	みかたん[210]	「ね、そうでしょ！？　ストレンジジュース！」	You think so too, right, Strange Juice?
+2680	ストレンジジュース[220]	「当たり前ではないか、そんなもの」	Of course I do.
+2681	ストレンジジュース[220]	「いくら私が奔放な性格とはいえ、奔放しているところを本邦初公\n　開というわけにはいかんのだよ、あっはっはっはっはっは」	Even if I am a free spirit, I can't let the whole world see me being \nfree-spirited! Hahahaha!
+2682	みかたん[210]	「ね？」	Right?
+2683	愛[310]	「だったら早く出て来てなさいよ、ストレンジジュース！」	So come on out already, Strange Juice.
+2684	ストレンジジュース[220]	「わかっている、わかっているとも」	I know! I know!
+2685	ストレンジジュース[220]	「そう急かさないでくれたまえよ」	Don't hurry me.
+2686	ストレンジジュース[220]	「急いては事を仕損じると言うではないか」	Haste makes waste, you know.
+2687	みかたん[210]	「仕損じないでねー」	Don't make any waste, okay? 
+2688	ストレンジジュース[220]	「大丈夫大丈夫、大乗仏教、あっはっはっはっは」	It'll be just fine! Ahahahaha!
+2689	愛[310]	「ねえ、ストレンジジュースって、いつもこんな感じなの？」	Hey, is Strange Juice always like this?
+2690	みかたん[210]	「う、うん、わりとそうかな……？」	Hmm... Usually?
+2691	愛[310]	「ところで、さっきから気になってたことがあるんだけど……」	By the way, I've been wondering.
+2692	愛[310]	「みかたん、なんか｛背負；しょ｝ってない？」	Mikatan, are you carrying something?
+2693	みかたん[210]	「え、ううん、なにも……」	Huh? Um... No, nothing...
+2694	みかたん[210]	「そんなふうに見える？」	Does it look like I am?
+2695	愛[310]	「うん、見える」	Yes, it does.
+2696	愛[310]	「だってちょっと前かがみになってるし」	You're bending forward a little.
+2697	みかたん[210]	「ああ、これ？」	Oh, this?
+2698	みかたん[210]	「これは、その……役作りだよ」	This is... just me practicing for my part.
+2699	みかたん[210]	「今度舞台で、お婆ちゃんの霊に取り憑かれたスキージャンプの選\n　手の役をすることになってて……」	In the next play I’m in, I'm playing the part of a ski jumper who's possessed \nby the spirit of an old woman.
+2700	愛[310]	「どんな役だ……」	What kind of part is that?
+2701	みかたん[210]	「ふぁ～あ……それにしても今日は疲れたなぁ～」	Yawn... Anyway, I'm really tired.
+2702	みかたん[210]	「ちょっとベッドで休ませてもらおうかなぁ～」	I'm gonna lie in bed.
+2703	愛[310]	「は？」	Huh?
+2704	みかたん[210]	「別にいいでしょ？　少し横になるだけだって」	It's okay, right? I'm just gonna lie down for a bit.
+2705	みかたん[210]	「連日の稽古で、もうクタクタなんだよぉ」	I've been practicing all day for days now, and I'm exhausted.
+2706	みかたん[210]	「それじゃあ、お休みなさーい」	Good night!
+2707	愛[310]	「ちょ、ちょっとま――！」	Hey, wait—
+2708	みかたん[210]	「ぐぅ……ぐぅ……」	Zzz... Zzz....
+2709	みかたん[210]	「うっししししし……♪」	Heheheheh...
+2710	みかたん[210]	「バレてない、バレてない」	I fooled her. I've totally fooled her.
+2711	みかたん[210]	「あとは、トイレの中で透メイカーを脱いで、ストレンジジュース\n　のコスを着れば……」	Now I just need to take off the Invisi-Maker in the bathroom and put on \nmy Strange Juice outfit.
+2712	みかたん[210]	「ＯＫ！　着替え完了っと」	Okay, I'm all changed!
+2713	みかたん[210]	「えーと……このイカはどうしよう？」	Um... What do I do with this squid?
+2714	みかたん[210]	「念のため、透明にして、外に出しといたほうがいいかもね」	Just in case, I should turn it invisible and put it outside, right?
+2715	ストレンジジュース[220]	「いやぁ～、お待たせお待たせ」	Whew, sorry to keep you waiting.
+2716	ストレンジジュース[220]	「おかげさまで、スッキリさわやか爽快な気分だよ」	I feel so fresh and relieved now.
+2717	ストレンジジュース[220]	「ところで、今みかたんはどこにいるのかな？」	By the way, where's Mikatan right now?
+2718	愛[310]	「ベッドで寝てる……はず」	She's sleeping in bed... I think.
+2719	ストレンジジュース[220]	「そうかそうか、ベッドでねえ……」	I see, I see. In bed, huh?
+2720	ストレンジジュース[220]	「きっと疲れているのだろう」	She must be tired.
+2721	ストレンジジュース[220]	「しばらく休ませてあげなさい」	Let her rest for a bit.
+2722	ストレンジジュース[220]	「さあ、もう十分だろう？」	Okay, you're satisfied now, right?
+2723	ストレンジジュース[220]	「これで、私とみかたんが別人だとわかったはずだ」	You should understand that Mikatan and I are different people now.
+2724	愛[310]	「いいえ、まだよ」	No, not yet.
+2725	ストレンジジュース[220]	「まだ……？」	No?
+2726	愛[310]	「この布団をひっぺがしてみないことには……」	Not until I rip off these blankets.
+2727	ストレンジジュース[220]	「ちょ、ちょっと待ちたまえ、｛愛；いと｝くん！」	W-Wait, Ito! 
+2728	愛[310]	「止めても無駄！」	There's no stopping me now!
+2729	愛[310]	「きっとこのベッドには誰も――」	I'm sure this bed is—
+2730	ストレンジジュース[220]	「｛愛；いと｝くん！」	Ito!
+2731	ラブラ[510]	「きゃぁぁぁ――――っ！！！」	Kyaaaah!
+2732	愛[310]	「なに、今の声……？」	What was that voice?
+2733	ストレンジジュース[220]	「ラブラだ！」	It's Rabura!
+2734	ストレンジジュース[220]	「誰だ、キサマ……」	Who are you?
+2735	【システム】[0]	人類滅亡マデ アト...７日	Time Until Humanity is Destroyed... 7 Days.
+2736	亀男[1020]	「これはこれは……」	Well, would you look at that.
+2737	亀男[1020]	「こんなところで、あの有名なストレンジジュースに会えるとは…\n　…」	I didn't expect to run into the famous Strange Juice here.
+2738	ストレンジジュース[220]	「誰だ、キサマは……」	Who are you?
+2739	亀男[1020]	「名乗るほどの者ではない」	Nobody important.
+2740	ストレンジジュース[220]	「ラブラを――その女を放せ」	Release Rabur—that girl!
+2741	亀男[1020]	「ふっ……」	Heh.
+2742	ラブラ[510]	「お願い、助けて……」	Please... Help me...
+2743	亀男[1020]	「いいか、動くなよ」	Listen, don't move.
+2744	亀男[1020]	「少しでも動けば、こいつの喉をかっさばく」	Move, and I slice open her throat.
+2745	ラブラ[510]	（ごくり……）	(Gulp...)
+2746	ストレンジジュース[220]	「目的はなんだ……？」	What do you want?
+2747	愛[310]	「よくもムヒを……」	How dare you do that to Muhi?!
+2748	愛[310]	「うわぁぁあああぁぁああぁあぁあぁああぁああぁああぁ――――\n　っ！！！！」	Uwaaaahhhhhhhhhh!
+2749	愛[310]	「あ、あぁっ……うぅっ……」	Aaaah... Ugh...
+2750	ラブラ[510]	「｛観自在菩薩；かんじーざいぼーさつ｝、｛行深般若波羅蜜多時；ぎょうじんはんにゃはーらーみったーじー｝……」	Kanjizaibosatsu, Gyojinhannya Haramittaji...
+2751	亀男[1020]	「なかなか気が利いているではないか、｛経；きょう｝を唱えるとはな」	Nice of you to chant a sutra...
+2752	ラブラ[510]	「｛照見五蘊皆空；しょうけんごーうんかいくう｝、｛度一切苦厄；どーいっさいくーやく｝、｛舎利子；しゃりーしー｝……」	Shokengounkaiku, Doissaikuyaku, Sharishi...
+2753	亀男[1020]	「せいぜい成仏してくれるといいが……」	I hope it means you all go to heaven.
+2754	ラブラ[510]	「じょ、成仏……？」	Heaven?
+2755	亀男[1020]	「おまえらを、始末するってことだよ」	Because I'm going to kill you all.
+2756	ラブラ[510]	「な……どうして……」	Wh-Why?!
+2757	亀男[1020]	「見られたからには仕方がない」	I don't have a choice. You saw me.
+2758	亀男[1020]	「口封じのためだ」	And now I need to make sure you don't talk.
+2759	ラブラ[510]	「そんな……」	But...
+2760	チラ之助[810]	「遊たん！　なにをボケッとしてるのら！」	Yutan! What are you doing?
+2761	チラ之助[810]	「霊力ら！　霊力を使うのら！」	Your spirit power! Use your spirit power!
+2762	チラ之助[810]	「今この部屋にはシナモンの粒子が充満してる！　だから――！」	This room's filled with ground cinnamon right now! So...
+2763	遊太[110]	「そ、そうか！　わかった！」	R-Right! I've got it!
+2764	亀男[1020]	「すまんな、悪く思うなよ……」	Sorry. I hope you don’t hate me for this.
+2765	ラブラ[510]	「いやぁぁぁ――――っ！！！」	No!
+2766	亀男[1020]	「な、なんだ……？」	Wh-What?
+2767	亀男[1020]	「うっ……！」	Ugh!
+2768	亀男[1020]	「ぐっ……！」	Gah!
+2769	亀男[1020]	「なんだ、これは……！」	Wh-What the hell's going on?!
+2770	亀男[1020]	「そうか！」	So that's it!
+2771	亀男[1020]	「あのイカと同じ奴がもうひとり――！」	It's another one of those squid things!
+2772	【システム】[0]	「うっ……！」	「うっ……！」
+2773	【システム】[0]	「ぐっ……！」	「ぐっ……！」
+2774	【システム】[0]	「なんだ、これは……！」	「なんだ、これは……！」
+2775	【システム】[0]	「そうか！」	「そうか！」
+2776	【システム】[0]	「あのタコと同じ奴がもうひとり――！」	「あのタコと同じ奴がもうひとり――！」
+2777	亀男[1020]	「バカな……」	Impossible.
+2778	亀男[1020]	「どこにもいない、だと……？」	They aren't anywhere in the room?
+2779	亀男[1020]	「一体、なにが、どうなって……」	Wh-What the hell's going on?!
+2780	遊太[110]	「うぉぉぉぉおおおぉぉぉぉおおおおぉぉぉおぉおおぉぉぉ―――\n　―っ！！！！」	Uwooaaahh!
+2781	亀男[1020]	「えーい、くそ！」	Damn it!
+2782	亀男[1020]	「やむをえん！　ここは一時撤退だ！」	I guess I don't have a choice! I'll retreat for now!
+2783	遊太[110]	「逃がすかぁぁぁ――――っ！」	You won't get away!
+2784	遊太[110]	「くっ、ダメだ……霊力が使えない！」	Gah... It's no good. I can't use my spirit power here!
+2785	チラ之助[810]	「ここにはシナモンがないからね」	There's no cinnamon, after all.
+2786	遊太[110]	「だったら時間を止めてでも……！」	Then even if I have to stop time...
+2787	チラ之助[810]	「それも無理なんじゃない？」	That's impossible, though, right?
+2788	チラ之助[810]	「さっきので、力は全部使い果たしちゃったら？」	You used all your power back there, didn't you?
+2789	遊太[110]	「それじゃあ一体どうすれば……！」	But then what do I do?!
+2790	宮沢賢治[120]	「待てぇーい！」	Hold it!
+2791	亀男[1020]	「なんだ、キサマ……」	Who the hell are you?
+2792	宮沢賢治[120]	「雨ニモマケズ、風ニモマケズ」	Not losing to the rain, not losing to the wind...
+2793	宮沢賢治[120]	「雪ニモ、夏ノ暑サニモマケヌ、丈夫ナカラダヲモチ」	Not losing to the snow, nor the summer’s heat, with a strong body.
+2794	宮沢賢治[120]	「欲ハナク、決シテ怒ラズ、イツモシヅカニワラッテヰル」	Unfettered by desire, by no means offending anyone, and always smiling \nsilently.
+2795	宮沢賢治[120]	「サウイフモノニ、ワタシハナリタイ」	Such a person, I wish to become.
+2796	宮沢賢治[120]	「正義のスーパーお助けマン――『｛宮沢賢治；みやざわ・けんじ｝』見参！」	Super helper-man of justice, Kenji Miyazawa, is here!
+2797	愛[310]	「誰……？」	Who's that?
+2798	ラブラ[510]	「ストレンジジュースの仲間……？」	One of Strange Juice's buddies?
+2799	宮沢賢治[120]	「行くぞ、とうっ！」	Here I go! Jump!

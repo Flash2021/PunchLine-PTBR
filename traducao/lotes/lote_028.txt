@@ -1,0 +1,200 @@
+5600	愛[310]	「そう思われたかったの！　そう見せたかったの！」	That's what I wanted you to think! That's the person I wanted to be!
+5601	愛[310]	「そんなふうになんて、誰も思ってないって知っててもね！」	Even if I knew that nobody really thought of me that way!
+5602	みかたん[210]	「ひとつだけ、間違ってることがあるよ」	There's one thing you got wrong.
+5603	みかたん[210]	「虐められてたことは、ダサいことでも、かっこ悪いことでもない\n　と思う」	It's not stupid or pathetic to get bullied.
+5604	みかたん[210]	「悪いのは絶対に虐めてたほうだよ」	It's the person bullying you who's at fault.
+5605	みかたん[210]	「虐める人って、自分に自信がないから虐めるわけでしょう？」	They're bullying you because they don't have any confidence in themselves, \nright?
+5606	みかたん[210]	「そのくせ努力もしないで、怠惰で、臆病で、ずっとその場にとど\n　まったままで……」	But they don't try to fix that. They're lazy, cowardly, and stuck in a rut.
+5607	みかたん[210]	「そうして自分よりも弱い人間を見つけては、雑草のように踏みつ\n　けていくんだ」	So they find someone who's weaker than they are and trample them like \na weed.
+5608	みかたん[210]	「そうすることで、安心するから」	That's what makes them feel better.
+5609	みかたん[210]	「自分のほうが上なんだぞって、束の間の優越感を得ることができ\n　るから」	It makes them think, for just an instant, that they're better than someone \nelse.
+5610	みかたん[210]	「あとは、自分よりも上の人間を、引きずり下ろすこともあるね」	The other thing they can do is pull down people who are better than they \nare.
+5611	みかたん[210]	「自分は階段をのぼろうともせずに、他人の足を引っ張るんだ」	They try to pull down others, instead of improving themselves.
+5612	みかたん[210]	「そうすれば、なんとなく、上になったような気分になれるから」	And that's how they feel like maybe they're better off.
+5613	みかたん[210]	「苦しいことやつらいこともなく、簡単に、お手軽に、ちっぽけな\n　自尊心を満たすことができるから」	It's a simple, easy, and petty way to fulfill their need for self-respect \nwithout having to endure any pain.
+5614	みかたん[210]	「勝負をしないから負けることはないし、冒険もしないから傷つく\n　こともない」	They're not actually joining in the game, so they'll never lose, and they're \nnot going on any adventures, so they'll never get hurt.
+5615	みかたん[210]	「そうして自分は安全な場所にとどまったままで、誰かの成功を｛妬；ねた｝\n　み、｛嫉；そね｝み、｛羨；うらや｝みながら」	All they do is stay in a safe place, jealous of other people's success,
+5616	みかたん[210]	「その人たちの失敗を願い、敗北をあざ笑うようにして生きている」	wishing for their defeat and laughing at their failure.
+5617	みかたん[210]	「そういう人たちのほうがよっぽど――」	I think people like that...
+5618	みかたん[210]	「よっぽど私は……ダサいと思う！」	They're the ones who are really stupid!
+5619	みかたん[210]	「｛卑怯；ひきょう｝で、｛愚劣；ぐれつ｝で、｛狡猾；こうかつ｝で、小心者のくせに｛傲慢；ごうまん｝で……」	They're stupid cowards and cheaters, who think they're so great, even \nthough they're really just wimps!
+5620	みかたん[210]	「少なくとも私は、そういう人たちが大っ嫌い！」	I, at least, hate people like that!
+5621	愛[310]	「みかたん……」	Mikatan...
+5622	愛[310]	「もっと早く、出会ってればよかった……」	I wish I'd met you sooner.
+5623	愛[310]	「そうすれば、こんなことにはならずに済んだかもしれないのに…\n　…」	Then this wouldn't have happened.
+5624	愛[310]	「私があんな動画を作ったせいで、みんなは……」	Because I made that video, they all...
+5625	愛[310]	「みんなは……」	They all...
+5626	愛[310]	「私……ほんとはすごく、怖かったの……」	I was actually really scared.
+5627	愛[310]	「動画のことも、メールのことも……」	About the video... About the messages...
+5628	愛[310]	「だけど、古来館のみんなと一緒にいると、そういうの、全部吹き\n　飛んじゃって……」	But when I was with the rest of Korai House, all of that went away.
+5629	愛[310]	「みんなの笑顔を見てると、動画やメールのことは、まるで嘘みた\n　いに思えてきて……」	When I looked at your smiles, the whole thing felt like a nightmare that \nhad never really happened.
+5630	愛[310]	「ごめんね……」	I'm sorry.
+5631	愛[310]	「ほんとに……ごめん……」	I'm really sorry.
+5632	みかたん[210]	「大丈夫だよ、もう大丈夫……」	It's okay... It's okay now.
+5633	みかたん[210]	「心配しないで……？」	Don't worry.
+5634	みかたん[210]	「私が必ず、守ってあげるから……」	I promise I'll protect you.
+5635	みかたん[210]	「ずっとそばに、いてあげるから……」	I'll stay by you forever.
+5636	チラ之助[810]	「これで歴史は変わったのら」	History has changed now.
+5637	チラ之助[810]	「｛愛；いと｝は死なずに済んだのら」	Ito didn't die.
+5638	遊太[110]	「そうだな……」	Yeah...
+5639	遊太[110]	「そりゃあ、嬉しいに決まってるだろ、そのことはな……」	I mean, of course I'm happy. About that, anyway.
+5640	遊太[110]	「だけど、もうひとつ重要な問題があるんだよ」	But there's another important problem.
+5641	チラ之助[810]	「みかたんのことら……？」	You mean Mikatan?
+5642	遊太[110]	「あいつと、俺と……」	Her and me...
+5643	遊太[110]	「もうひとりの、仲間のことだ」	And our other friend.
+5644	愛[310]	「明香……？」	Meika?
+5645	みかたん[210]	「ちょっと明香、こんなとこでなにしてんのよ……？」	Meika, what are you doing here?
+5646	明香[410]	「動けへんねん……」	I can't move.
+5647	愛[310]	「動け、ない……？」	You can't move?
+5648	明香[410]	「またや……」	Again.
+5649	明香[410]	「またしても腹パン、食らわされてもうてな……」	I took another punch to the stomach.
+5650	明香[410]	「Ｘパーツ、せっかく交換したばっかりやっちゅーのに……」	I had just swapped in Part X, too.
+5651	みかたん[210]	「詳しく説明して！　誰にやられたの！？」	Tell me more! Who hit you?
+5652	明香[410]	「あの黒ずくめの男――亀男や」	That guy in black... Turtle Man.
+5653	みかたん[210]	「あいつが、またここに来たっていうの！？」	He came back?
+5654	明香[410]	「せや……」	Yeah.
+5655	愛[310]	「ねえ、ムヒは……？」	What about Muhi?
+5656	愛[310]	「ムヒは……どこ……？」	Where's Muhi?
+5657	明香[410]	「すまん、｛愛；いと｝……」	I'm sorry, Ito.
+5658	明香[410]	「なんもしてやることが、でけへんかった……」	There was nothing I could do.
+5659	みかたん[210]	「それじゃあ、まさか……」	Don't tell me...
+5660	明香[410]	「さらわれてもうてん、亀男に……」	Turtle Man took him.
+5661	愛[310]	「っ……！」	...!
+5662	みかたん[210]	「待って！　待ってよ、｛愛；いと｝ちゃん！」	Wait! Wait, Ito!
+5663	みかたん[210]	「行っちゃダメ！」	Don't go!
+5664	みかたん[210]	「｛愛；いと｝ちゃん！！！」	Ito!
+5665	【システム】[0]	人類滅亡マデ アト...１日	Time Until Humanity Is Destroyed... 1 Day.
+5666	ラブラ[510]	「はぁ……」	Sigh...
+5667	ラブラ[510]	「結局、帰って来ちゃった……」	I ended up coming back.
+5668	ラブラ[510]	「あわせる顔なんてないのにね……」	Even though there's no way I can face them...
+5669	みかたん[210]	「よかった、ラブラさん、戻って来てくれたんだ！」	Good, you're back, Rabura!
+5670	ラブラ[510]	「ちょっと、ノックぐらいしなさいよ……」	Hey, at least knock.
+5671	みかたん[210]	「そんなことより、大変なんです！」	Forget that. There's big trouble!
+5672	ラブラ[510]	「なにが……？」	What happened?
+5673	みかたん[210]	「ムヒが、亀男にさらわれて……！」	Turtle Man took Muhi!
+5674	みかたん[210]	「それで、その後を追って、｛愛；いと｝ちゃんが……！」	And then Ito ran after him!
+5675	みかたん[210]	「｛愛；いと｝ちゃんが、古来館を出て行っちゃって……！」	She left Korai House!
+5676	ラブラ[510]	「そう……」	I see.
+5677	みかたん[210]	「そうって……一緒に探してくださいよ！」	You see? Come look for her with me, please!
+5678	ラブラ[510]	「ごめん、疲れてるのよ……」	I'm sorry. I'm tired.
+5679	みかたん[210]	「疲れてるとか、そんなこと言ってる場合じゃないんですよ！」	Is this really the time for that?
+5680	みかたん[210]	「｛愛；いと｝ちゃんとムヒのこと、心配じゃないんですか！？」	Aren't you worried about Ito or Muhi?
+5681	ラブラ[510]	「別に……」	Not really.
+5682	ラブラ[510]	「なんかもう、いろんなことがどうでもよくなっちゃって……」	I just don't care about anything anymore.
+5683	みかたん[210]	「もしかして、この前のケンカのこと、まだ根に持ってるんですか\n　……？」	Are you still mad about that fight?
+5684	みかたん[210]	「もういいです、わかりました」	Forget it. I understand.
+5685	みかたん[210]	「見損ないましたよ、ラブラさん」	I'm disappointed in you, Rabura.
+5686	ラブラ[510]	「見損なった、か……」	Disappointed in me, huh?
+5687	遊太[110]	「神社には……来てないみたいだな」	She's not at the shrine, it looks like.
+5688	チラ之助[810]	「亀男の姿もないのら」	I don't see Turtle Man, either.
+5689	遊太[110]	「一体どこに行ったんだ、｛愛；いと｝のやつ……」	Where did Ito go?
+5690	チラ之助[810]	「部屋にも戻って来てないのら」	She's not back in her room.
+5691	遊太[110]	「この音は……」	This sound...
+5692	チラ之助[810]	「｛愛；いと｝のスマホのメール着信音ら！」	It's the sound of Ito's smartphone!
+5693	遊太[110]	「あいつ、スマホを置いて行ったのか……」	She left her phone?
+5694	チラ之助[810]	「とにかく、届いたメールを見てみるのら！」	Take a look at the message she got.
+5695	遊太[110]	「１０分以内だと……！？」	In 10 minutes?
+5696	遊太[110]	「なんでだ！　どうして亀男はいない！」	Why? Why isn't Turtle Man here?
+5697	チラ之助[810]	「どこかに隠れてるのかも……」	He might be hiding somewhere.
+5698	遊太[110]	「っ……！」	...!
+5699	遊太[110]	●「俺とチラ之助は、血まなこになってあたりを探した」	●Chiranosuke and I searched frantically.
+5700	遊太[110]	●「社殿の中や、その裏、周辺の森……」	●We looked in the shrine, behind it, in the surrounding forest...
+5701	遊太[110]	●「だが、亀男の姿はどこにも見当たらず……」	●But we never did find Turtle Man.
+5702	遊太[110]	「まずいな、もう時間がないぞ……」	Damn it, there's no time!
+5703	チラ之助[810]	「こうなったら、亀男のほうに出て来てもらうしかないのら！」	We'll just have to lure out Turtle Man!
+5704	遊太[110]	「出て来てもらう……？」	Lure him out?
+5705	チラ之助[810]	「さっき届いたメールに返信を送って、あいつを｛誘；おび｝き寄せるのら」	Answer his message to draw him out.
+5706	チラ之助[810]	「このままだとムヒが危険だし、それに、｛愛；いと｝がこの神社にやって来\n　ちゃう可能性も……」	At this rate, Muhi's in danger, and there's a chance Ito will come to \nthe shrine, too.
+5707	チラ之助[810]	「そうなったら、さっきの努力は水の泡……」	If that happens, all your work will have been for nothing.
+5708	チラ之助[810]	「結局、時間が変わっただけで、｛愛；いと｝が殺される歴史は繰り返される\n　ことに……！」	The timeline will have changed, but Ito will still be killed.
+5709	遊太[110]	「だけど、｛誘；おび｝き寄せるって、どこに……？」	But lure him where?
+5710	チラ之助[810]	「そんなの決まってるのら」	Where else?
+5711	チラ之助[810]	「おいらたちにとって一番都合のいい場所――」	To the place that's best for us.
+5712	遊太[110]	「古来館か……！」	Korai House?
+5713	遊太[110]	「いいか？　送るぞ」	Ready? I'm sending it.
+5714	遊太[110]	「上手くいってくれるといいんだけど……」	I hope this works.
+5715	チラ之助[810]	「ねえ、今の文章の中で、ひとつ気になったことがあるんだけど…\n　…」	There was one thing I was wondering about in that message.
+5716	遊太[110]	「なんだ？」	What?
+5717	チラ之助[810]	「『大事なものをお渡ししたいので』」	“I want to give you something important.”
+5718	チラ之助[810]	「『大事なもの』ってなんら？」	What's “something important”?
+5719	遊太[110]	「嘘だよ」	It's a lie.
+5720	チラ之助[810]	「……え？」	Huh?
+5721	遊太[110]	「亀男を｛誘；おび｝き寄せるには、交換条件が必要だろ？」	I needed something to give Turtle Man to lure him out, right?
+5722	遊太[110]	「ただやみくもに懇願したところで、あいつが来てくれるとは思え\n　なかった」	I mean, it doesn't feel like begging would cut it.
+5723	遊太[110]	「だから、はったりを仕掛けたんだよ」	So I bluffed.
+5724	遊太[110]	「それがなんなのか気になってるあいだは、ムヒに手出しもできな\n　いはずだし……」	He won't be able to touch Muhi as long as he's curious about what it is.
+5725	チラ之助[810]	「ふむ、なかなか上手いこと考えたね」	Hmm. Smart.
+5726	遊太[110]	「で、どうすりゃいいんだ？」	So, what do I do?
+5727	チラ之助[810]	「なにが？」	With what?
+5728	遊太[110]	「あいつがここにやって来たあとのことだよ」	I mean, after he's come here.
+5729	遊太[110]	「ひとまず、明香やラブラの安全を考えて、場所は屋上を指定して\n　おいたけど……」	I told him to come to the roof, because I figured that's what would be \nsafest for Meika and Rabura.
+5730	遊太[110]	「さあっておまえ、なにも考えてなかったのかよ！」	You don't know? You didn't think of anything?
+5731	チラ之助[810]	「しょうがないのら！」	Don't look at me!
+5732	チラ之助[810]	「さっきは一刻を争う緊急事態だったし……！」	We were in a big hurry back there!
+5733	遊太[110]	「はぁ……ったく……」	Sigh... Sheesh.
+5734	遊太[110]	「とにかく、亀男が来るまでのあいだに、なにか方法を考えないと\n　な……」	I guess I need to think of something by the time Turtle Man gets here.
+5735	チラ之助[810]	「亀男をぶっ飛ばせ！」	Beat Up Turtle Man!
+5736	明香[410]	「ふぅーっ……」	Whew...
+5737	明香[410]	「もうちょっと時間はかかりそうやけど、まあ、なんとかなりそう\n　やな」	It's gonna take a little more time, but I think this will work.
+5738	明香[410]	「Ｘパーツのスペア、買うといてよかったわ」	I'm glad I bought another Part X.
+5739	明香[410]	「さあ、早いとこ修理を終わらせて、ウチも｛愛；いと｝とムヒを探しに行か\n　んと……！」	Now, time to get this repair work done, and go look for Ito and Muhi with \neverybody else!
+5740	遊太[110]	「明香は故障した箇所の修理中か……」	Meika's repairing the damage she took, huh?
+5741	遊太[110]	「とにかく早く、使えそうなものを探さないとな」	For now, I need to find something that will help me.
+5742	遊太[110]	「これは……ボイスメイカーとフェイスメイカー」	This is... the Voice-Maker and Face-Maker?
+5743	遊太[110]	「確か、前に明香が言ってたな」	This is what Meika said about them, right?
+5744	遊太[110]	「でも、今の俺は実体を持たない存在……」	But right now, I don't have a body.
+5745	遊太[110]	「こんなものがあったところで、役に立ちそうもないな」	They aren't going to do me any good.
+5746	遊太[110]	「あとは……」	There's also...
+5747	遊太[110]	「透メイカーか……」	The Invisi-Maker, huh?
+5748	遊太[110]	「これも、今の俺にとっては意味のないものだ」	This doesn't do me any good, either.
+5749	遊太[110]	「そもそもなにもしなくても、俺の姿は誰にも見えないわけだし…\n　…」	Nobody can see me anyway.
+5750	遊太[110]	「他になにかないのかよ……！」	Is there anything else?
+5751	遊太[110]	「亀男を倒すための武器みたいなものは……！」	Like a weapon or something that I could use to defeat Turtle Man?
+5752	遊太[110]	「こいつはたぶん――スタンガンだ」	This is probably a stun gun.
+5753	遊太[110]	「これなら使える」	I think I can use this.
+5754	遊太[110]	「使えるぞ、きっと……」	I'm sure I can use this.
+5755	明香[410]	「それにしても、ラブラのやつ、一体なに考えとんのや……」	What's Rabura thinking, though?
+5756	明香[410]	「さっき成木野が、ウチの部屋に来て言うとったわ」	Narugino just came to my room and told me
+5757	明香[410]	「｛愛；いと｝とムヒを一緒に探してほしいって頼んだら、断られたって……」	that when she asked for help finding Ito and Muhi, Rabura said no.
+5758	明香[410]	「なんでも、この前のケンカのこと、まだ根に持ってるとかなんと\n　か……」	Something about her still being upset about that fight.
+5759	明香[410]	「ほんま、そんな奴やとは思わんかったわ……」	Really, I didn't think she was like that.
+5760	明香[410]	「実の｛従姉妹；いとこ｝の命にかかわることやっちゅうのに……」	Her cousin's life is in danger.
+5761	明香[410]	「意地はってる場合やないやろが、あのどアホ……！」	Now's not the time to be stubborn, you dummy!
+5762	ラブラ[510]	「もう、どうでもいいのよ……」	I just don't care anymore.
+5763	ラブラ[510]	「どうなったっていいの……」	It doesn't matter.
+5764	ラブラ[510]	「どうせ人類は……滅亡するんだし……」	Humanity's going to go extinct, anyway.
+5765	ラブラ[510]	「あの明香が私の頼みなんて、聞いてくれるわけないもの……」	Meika would never do what I asked her.
+5766	ラブラ[510]	「ねえ、そうでしょ……？　明香……」	I'm right, aren't I, Meika?
+5767	遊太[110]	●「成木野の姿はない」	●Narugino's not here.
+5768	遊太[110]	●「｛愛；いと｝やムヒのことを探して、古来館を出て行ってしまったからだ」	●She left Korai House looking for Ito and Muhi.
+5769	遊太[110]	●「今どこにいるのかもわからない」	●I don't know where she is now.
+5770	遊太[110]	●「連絡を取る手段もなさそうだった」	●I don't think I have any way to get in touch with her.
+5771	遊太[110]	●「なぜなら――」	●Because...
+5772	遊太[110]	「あのバカ……！」	That idiot!
+5773	遊太[110]	「ケイタイ、置き忘れて行きやがったんだ」	She left her cellphone!
+5774	遊太[110]	「ったく、どいつもこいつも……」	What is wrong with everyone?
+5775	遊太[110]	「これじゃあ、ストレンジジュースの力は借りられそうもないな…\n　…」	I guess I can't count on Strange Juice's help.
+5776	遊太[110]	「自力でなんとかするしか……」	I'll have to do this on my own.
+5777	遊太[110]	「自力で……」	On my own...
+5778	遊太[110]	「自力で……？」	On my own?
+5779	遊太[110]	「そうだ、シナモン――！」	That's right! Cinnamon!
+5780	遊太[110]	「っておい、なんでだよ！」	Wait, what the heck?
+5781	遊太[110]	「シナモンのビン、なくなってんじゃねえか！」	The cinnamon's gone!
+5782	遊太[110]	「この前見たときには、確かに２本あったはずなのに……」	Last time I looked, there were two bottles here.
+5783	遊太[110]	「そのうち１本は俺が使っちゃったからいいとして、残りの１本は\n　どこだ！」	I used one of them, so that's gone, but where's the other?
+5784	遊太[110]	「なんで消えちゃったんだよ、くそっ……！」	Why did it disappear?
+5785	遊太[110]	「とにかく、シナモンがなければラブラに憑依することはできない」	Without cinnamon, I can't possess Rabura.
+5786	遊太[110]	「時間を止めずに霊力を使うのも不可能……」	And I can't use my spirit power without stopping time.
+5787	遊太[110]	「やれることが、かなり限られてきたな……」	There's not much I can do at all.
+5788	遊太[110]	「ん……？　メール……？」	Hmm? A message?
+5789	遊太[110]	「亀男からの返信だ……！」	It's from Turtle Man!
+5790	遊太[110]	「これは、ある意味朗報かも……」	This is good news, in a sense.
+5791	遊太[110]	「今のところ｛愛；いと｝もムヒも無事だってことがわかったし、こっちの思\n　惑通りに亀男を誘導することにも成功しそうだ」	I know that Ito and Muhi are both safe, and I think I can lure him out!
+5792	遊太[110]	「問題があるとすれば『誰もいないというのが本当なら』ってとこ\n　ろか……」	The thing that worries me is the “if it's really true that nobody's there” \npart.
+5793	遊太[110]	「実際には、ここには明香とラブラがいるわけで……」	Meika and Rabura are here.
+5794	遊太[110]	「まずいな……」	This is bad.
+5795	遊太[110]	「ふたりがいることがバレたら、ムヒは……」	If he finds out they're here, Muhi is...
+5796	遊太[110]	●「俺の体はこの部屋の中にある」	●My body is in this room.
+5797	遊太[110]	●「このドアの向こう側に……」	●It's on the other side of this door.
+5798	遊太[110]	●「だけど、それって本当なのか……？」	●But is that really true?
+5799	遊太[110]	●「俺の体に取り憑いている人物についても依然として謎のままだ」	●I still don't know who's possessing my body.

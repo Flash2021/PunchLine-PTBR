@@ -1,0 +1,200 @@
+6400	明香[410]	「それは純粋な、プラトニックな恋の成就を目的として作った道具\n　なんや」	It was made to help create pure, platonic love.
+6401	明香[410]	「使い方は簡単――」	It's easy to use.
+6402	明香[410]	「そのおわんを、誰か意中の相手の頭にかぶせて、わきについたス\n　イッチを入れるだけ」	Just put the bowl on the head of someone you like, and press the switch.
+6403	明香[410]	「そうすると、その人の脳内には、ＰＥＡ――フェニルエチルアミ\n　ンっちゅう神経伝達物質が大量に分泌されることになる」	Then it'll cause the emission of a neurotransmitter called PEA, \nphenylethylamine, in large amounts in the person's brain.
+6404	明香[410]	「ＰＥＡとは恋愛のホルモンとも呼ばれとるもので」	PEA is also called the love hormone.
+6405	明香[410]	「恋をしたときのドキドキ感や、うっとりとした感じは、この物質\n　の作用によるものと言われとるんや」	The way your heart goes pitter-pat and you feel all dizzy when you're in \nlove is said to be due to this hormone.
+6406	明香[410]	「で、その結果、おわんをかぶったその人は、真っ先に視界に飛び\n　込んできた人物のことを好きになってまう」	And as a result, the person wearing it will fall in love with the first person \nthey see.
+6407	明香[410]	「要は｛惚；ほ｝れ薬の機械版――惚れさせマシーンっちゅうわけやな」	It's basically a mechanical version of a love potion.  A love machine, \nyou might call it.
+6408	愛[310]	「それって……すごくない？」	Isn't that... really amazing?
+6409	明香[410]	「まあ、嘘やし」	Well, sure, if I hadn't made the whole thing up.
+6410	明香[410]	「今言うたことは全部ハッタリ」	Everything I just said was a bluff.
+6411	明香[410]	「ラブメイカーは、そのハッタリも含めての発明品なんや」	Part of the way the Love-Maker works includes that bluff.
+6412	愛[310]	「ごめん、意味がわからないんだけど……」	I'm sorry, I don't understand.
+6413	明香[410]	「プラシーボ効果って知っとるか？」	You ever hear of the placebo effect?
+6414	明香[410]	「なんの薬理作用も持たないただの｛偽薬；ぎやく｝を『これはよく効くお薬で\n　すよー』言うて処方すると」	If you give someone a sugar pill that has no medicinal effects all, and \ntell them it's a powerful drug,
+6415	明香[410]	「それを飲んだ人の症状に改善が見られることがある」	a lot of the time, the person taking it will get better.
+6416	明香[410]	「ラブメイカーは、それを応用したもんなんや」	The Love-Maker uses that effect.
+6417	愛[310]	「じゃあこれは……ただのおわんってこと？」	Then this is... just a bowl?
+6418	明香[410]	「夢がいっぱい詰まったおわんやね、ロマンチックやろ？」	It's a bowl filled with dreams. Romantic, isn't it?
+6419	愛[310]	「それって発明品って言えるのかな？」	Can you really call that an invention?
+6420	明香[410]	「世の中の発明品なんて、だいたいそんなもんやで？」	Most inventions in the world are like that.
+6421	明香[410]	「なんちゃらクラスターだの、なんちゃらイオンだの、コラーゲン\n　入りなんちゃらだの、音質が変わるＬＡＮケーブルだの……」	That whatsits-cluster, those ion thingies, that stuff with the collagen, \nLAN cables that supposedly make music sound better...
+6422	明香[410]	「人間って基本的には単純やから、専門用語を並べて説明される\n　と、ころっとだまされてまうねんなぁ」	Humans are pretty simple creatures, so if you just use a lot of complicated \nwords to explain things, it's easy to trick them.
+6423	愛[310]	「なーんだ、期待して損しちゃった」	Huh, I feel bad for getting my hopes up.
+6424	明香[410]	「誰か、使いたかった相手でもおるん？」	Was there somebody you wanted to use it on?
+6425	愛[310]	「私はいないけど、みかたんには……」	Not me, but Mikatan...
+6426	明香[410]	「成木野に……？」	Narugino?
+6427	愛[310]	「ああ、ところで遊太のことだけど、みかたんが呼んで来てくれる\n　って」	Yeah. By the way, she said she'd go get Yuta.
+6428	愛[310]	「今夜の会のこと、もしかしたら忘れちゃってるかもしれないから\n　って」	He might've forgotten about the party tonight.
+6429	明香[410]	「まさか、成木野が気になってる相手は……」	Is the person Narugino likes...
+6430	愛[310]	「さあ～、どうだろうね？」	Who knows?
+6431	明香[410]	「…………」	...
+6432	遊太[110]	●「誰もいないようだ……」	●Seems like nobody is here.
+6433	遊太[110]	●「チラ之助の姿はない……」	●I don't see Chiranosuke.
+6434	みかたん[210]	「♪素敵、素～敵、素～敵、地味に好～き～」	Wonderful! Wonderful! Wonderful! I really love you!
+6435	みかたん[210]	「♪う～ちわで扇ぐあなたの～姿が～」	The way you wave your fan!
+6436	みかたん[210]	「♪酢飯、酢～飯、ちらし寿～司～」	Sushi rice, sushi rice, chirashi sushi!
+6437	みかたん[210]	「♪な～しくずし的な～逃避～行～」	We find ourselves running away!
+6438	みかたん[210]	「どうですか？」	What do you think?
+6439	ラブラ[510]	「うーん……イマイチ」	Hmm... Needs work.
+6440	みかたん[215]	「えー、なしてそんなこど言うんですか！？」	What? Why ya sayin' that?
+6441	みかたん[215]	「明日が舞台の初日だっていうのに……！」	The performance is tomorrow!
+6442	ラブラ[510]	「だって、率直に感想をって言ってたから……」	I mean, you asked for an honest appraisal.
+6443	みかたん[210]	「どのへんがダメでした？」	What was wrong with it?
+6444	ラブラ[510]	「そうねぇ……」	Well...
+6445	ラブラ[510]	「もっとこう、女の情念っていうか、中島きゆみ的な要素がないと\n　……」	It needs a little more maidenly passion, I think.
+6446	みかたん[210]	「どうすれば中島きゆみになれるんでしょう？」	How can I give it more maidenly passion?
+6447	ラブラ[510]	「とりあえず、恋をしないとダメね」	I think you need to fall in love, for one thing.
+6448	ラブラ[510]	「あれからできた？　好きな人」	Did you find a boy you liked?
+6449	みかたん[210]	「できるわけないじゃないですか」	Of course not.
+6450	みかたん[210]	「例の｛恋話；こいばな｝をしてから、まだ１０日しか経ってないんですよ？」	It's only been ten days since we talked about it!
+6451	ラブラ[510]	「あ、そう言えば、遊太は？」	Oh, what about Yuta?
+6452	みかたん[210]	「遊太くん……？」	Yuta?
+6453	ラブラ[510]	「好きって言ってなかったっけ？」	Didn't you say you liked him?
+6454	みかたん[210]	「言ってないですよ！」	I did not!
+6455	ラブラ[510]	「でもクリスマスパーティのときに誘えって……」	But you insisted he be there for the Christmas party.
+6456	みかたん[210]	「だからあれは、ひとつ屋根の下で暮らす仲間として――！」	That's just because he lives in the same house as we do!
+6457	ラブラ[510]	「早く呼んで来なさいよ」	Go get him.
+6458	ラブラ[510]	「遊太のことよ」	Yuta...
+6459	ラブラ[510]	「『今夜の会のこと、もしかしたら忘れちゃってるかもしれないか\n　ら』」	“He might have forgotten about tonight.”
+6460	ラブラ[510]	「さっきそう言ってたでしょ？」	Didn't you say that earlier?
+6461	みかたん[210]	「確かに、言いましたけど……」	I did, but...
+6462	みかたん[210]	「はぁ……わかりましたよ」	Sigh... Fine.
+6463	みかたん[210]	「行けばいいんでしょ、行けば」	I'll go.
+6464	ラブラ[510]	「うむ」	Good.
+6465	ラブラ[510]	「私、前に言ったわよね？」	Remember what I said?
+6466	ラブラ[510]	「初ガツオは春にしか食べられないって……」	You only get one chance to eat that first skipjack tuna in spring.
+6467	ラブラ[510]	「くれぐれも旬を逃さないように」	Don't miss your chance!
+6468	みかたん[210]	「余計なお世話ですぅ！」	I don't need your advice!
+6469	遊太[110]	「いるのは、ムヒだけか……」	Only Muhi's here, huh?
+6470	遊太[110]	●「チラ之助の部屋で見た映像は録画だった」	●The video I saw in Chiranosuke's room was just a recording.
+6471	遊太[110]	●「ということは、今俺の体は、この部屋には存在しないのかもしれ\n　なかった」	●Which means that my body might not be here now.
+6472	遊太[110]	●「いちおう魂の緒は室内に向かって伸びているが、向こう側の壁を\n　突き抜けて外に出てしまっているのかもしれないし」	●My Soul Cord's pointing toward the room, but it's possible that it might be \njust going through the room's wall and out the other side.
+6473	遊太[110]	●「一度地下に潜ってから、どこか別の場所で先端をのぞかせている\n　という可能性も考えられないこともなかった」	●It's also possible that it went underground, then popped out somewhere \nelse.
+6474	遊太[110]	●「もしも後者のほうだとすると、体の位置を特定するのは不可能…\n　…」	●If that's true, there's no way to find where my body is.
+6475	遊太[110]	●「ただ幽体である俺を中心とした、半径２１６ｍの円内のどこかに\n　いるということがわかるだけだ」	●But I know that it's gotta be somewhere in a 216 meter radius of my astral \nbody.
+6476	遊太[110]	●「一体今、俺の体はどこでなにをしているのだろう……？」	●Where is my body, and what's it doing?
+6477	遊太[110]	●「それを操っているのは何者で、目的はなんなのか……？」	●Who's controlling it, and what do they want?
+6478	遊太[110]	●「考えても答えは見つかりそうもなかった」	●Thinking about it didn't seem like it was going to lead me to the answer.
+6479	遊太[110]	「ぼえぇぇぇ――――っ！！！」	Bwweeeehhh!
+6480	チラ之助[810]	「久しぶりにおどかしてみたのら」	It's been a while, so I decided to surprise you.
+6481	チラ之助[810]	「で、なにか方法は見つかったのら？」	So, any ideas?
+6482	遊太[110]	「まあ、いちおうひとつだけ……」	I do have one, I guess.
+6483	遊太[110]	「なんか成木野が、俺の部屋に行くみたいで……」	It looks like Narugino's going to my room.
+6484	遊太[110]	「だからあいつに、ナンダーラガンダーラを取って来させようかと\n　……」	So I figured I might ask her to get the Nandara Gandara.
+6485	遊太[110]	「あれ？『それらぁー！』って叫ばないのか？」	Huh? You're not going to yell, “That's it!”?
+6486	チラ之助[810]	「だって、その作戦は一度失敗してるじゃん、明香のときに」	Well, that plan already failed once before, with Meika, right?
+6487	チラ之助[810]	「似たようなことをやっても、同じことの繰り返しになるだけだと\n　思うのら」	I think that trying the same thing's just going to give you the same result.
+6488	遊太[110]	「じゃあ、どうすりゃいいって言うんだよ……！」	So what do I do, then?
+6489	遊太[110]	「結界のせいで、俺は１０３号室の中には――！」	The barrier is keeping me from going inside Room 103...
+6490	遊太[110]	「そうか、その手があったか……！」	That's it! I've got it!
+6491	遊太[110]	「どうして今までこんな簡単なことに気づかなかったんだ！」	How did I miss something so simple!
+6492	チラ之助[810]	「……？」	...?
+6493	遊太[110]	「行こう！　１０３号室の前だ！」	Let's go to the entrance to Room 103!
+6494	遊太[110]	「この部屋の周囲には、結界が張りめぐらされてる」	There's a barrier up around this room.
+6495	遊太[110]	「その結界を生み出してるものとはなにか……？」	What's generating the barrier?
+6496	遊太[110]	「護符だ、魔除けの護符」	Talismans. Protective talismans.
+6497	遊太[110]	「それが室内の壁や天井に貼りつけられてるから、俺はこの中に入\n　れないわけで……」	They're placed along the walls and ceilings, and so I can't go in.
+6498	遊太[110]	「だったらその護符を……なくしちゃえばいいんじゃないか？」	So why not get rid of the talismans?
+6499	チラ之助[810]	「なくす……？」	Get rid of them?
+6500	遊太[110]	「成木野に頼んで、剥がしてもらうんだよ！」	We'll ask Narugino to take them down!
+6501	チラ之助[810]	「ああ、なるほど！」	Oh, I see!
+6502	チラ之助[810]	「遅ればせながら、それらぁぁぁ――――っ！」	I know it's late, but, “That's it!”
+6503	チラ之助[810]	「そうと決まれば、さっそく行動開始！」	All right, time to get to work.
+6504	チラ之助[810]	「伊里達遊たん――これがキサマに下す最後のシレイとなる」	Yutan Iridatsu, this is your last order.
+6505	チラ之助[810]	「みかたんに頼んで、１０３号室の護符を剥がしてもらうのら！」	Ask Mikatan to remove the talismans around Room 103.
+6506	遊太[110]	「最後の……？」	Last order?
+6507	チラ之助[810]	「そう、最後のら」	That's right. This is the last one.
+6508	チラ之助[810]	「だから、心してかかるように……」	So make sure you don't slack off.
+6509	チラ之助[810]	「やべー！！！　まじまじやべー、超やべー！！！」	Oh shit! Oh shit! Oh shit, oh shit!
+6510	チラ之助[810]	「すげーな、遊たん！！！　最高だよ！！！」	Holy shit, Yutan! You da man!
+6511	遊太[110]	「テンション上がりすぎだろ……」	You're getting too excited.
+6512	チラ之助[810]	「というわけで『霊力レベル』はふたつアップして『１２』に――」	Your spirit power level's gone up twice,
+6513	チラ之助[810]	「称号のランクも２段階上がって『すごい霊』になったのら！」	and your title's gone up two levels to “Awesome Spirit”!
+6514	遊太[110]	「最後の称号がそれかよ……」	That's the title for the last rank?
+6515	チラ之助[810]	「遊たん、見て！　結界が……！」	Yutan, look! The barrier...
+6516	遊太[110]	「消えた……消えたぞ……」	It's gone! It's gone!
+6517	遊太[110]	「上手くいったってことか……？」	Does that mean it worked?
+6518	みかたん[210]	「いちおう頼まれたとおり、護符みたいなものを剥がしてきたけど……」	I took off the talismans like I was asked, but...
+6519	みかたん[210]	「うーん……」	Hmm...
+6520	みかたん[210]	「って、いけない！」	Oh, no!
+6521	みかたん[210]	「おそば茹でたままだった！」	The soba noodles are still boiling!
+6522	みかたん[210]	「うわ～ん、のびちゃうよ～！」	Oh, no! They'll get soggy!
+6523	遊太[110]	「それじゃあさっそく、ご対面といくか……」	Okay, let's go meet him.
+6524	遊太[110]	「自分の体に会いに行くっていうのも、なんだか気持ちが悪いけど……」	It feels weird to go meet your own body, though.
+6525	チラ之助[810]	「だったらやめる？」	You want to stop, then?
+6526	遊太[110]	「やめるわけねえだろ！」	Of course not!
+6527	遊太[110]	「よし、行こう！」	Okay, let's go!
+6528	遊太[110]	「チッ……やっぱりか……」	Tch... I knew it.
+6529	チラ之助[810]	「やっぱり？」	You knew what?
+6530	遊太[110]	「おまえの部屋で見た映像は録画だった」	The video I saw in your room was a recording.
+6531	遊太[110]	「だから、もしかしたらここにはいないかもって、そう思ってたんだよ」	So I figured my body might not be here.
+6532	遊太[110]	「そしたら、案の定だ……くそっ！」	And I was right, damn it!
+6533	遊太[110]	「体はなくても、ナンダーラガンダーラはどこかにあるはず」	Even if my body isn't here, the Nandara Gandara still should be.
+6534	遊太[110]	「それを探そう」	Let's look for it.
+6535	チラ之助[810]	「っていうか……」	You know...
+6536	チラ之助[810]	「探すまでも、ないみたいだけど……」	I think I can save you the trouble.
+6537	チラ之助[810]	「ほら、あそこ」	Look over there.
+6538	遊太[110]	「そんな……嘘だろ……」	No... No way.
+6539	遊太[110]	「見つけた……」	I found it.
+6540	遊太[110]	「ついにナンダーラガンダーラを……」	I finally found the Nandara Gandara.
+6541	遊太[110]	「なんで鍵がかかってんだよ！！！」	Why is it locked?!
+6542	チラ之助[810]	「そんなこと、おいらに言われても……」	Don't ask me.
+6543	チラ之助[810]	「とにかくこれじゃあ、中を見ることはできそうもないね」	But I don't think you can see what's inside like this, can you?
+6544	チラ之助[810]	「カバーも留め金のところも金属でできてるし……」	The cover and the lock are made of metal.
+6545	遊太[110]	「ふざけんなよ！　ありえねえだろ！」	Damn it! This isn't possible!
+6546	チラ之助[810]	「ありえてるんだから、しょうがないのら」	It is possible. That's how it happened.
+6547	遊太[110]	「なあ、でも、待ってくれ……」	Hey, but wait a second.
+6548	遊太[110]	「これって本当にナンダーラガンダーラなのか……？」	Is this really the Nandara Gandara?
+6549	チラ之助[810]	「表紙にそう書いてあるんだから、そうなのら」	It says so on the cover, so yeah.
+6550	遊太[110]	「だったらおまえは猫の額に犬って書いてあったら、その猫は犬に\n　なるとでも言うのか？」	So, what, if I write “dog” on a cat's forehead, does it turn the cat into \na dog?
+6551	遊太[110]	「文字で書いてあったら、なんでもかんでもそのとおりになるのか\n　ってことだよ」	Just because you write something on something doesn't necessarily mean \nanything.
+6552	遊太[110]	「よく見ろよ」	Look carefully.
+6553	遊太[110]	「これ、手書きの文字なんだぜ？」	This text is handwritten!
+6554	遊太[110]	「おまけに日本語で『古代インドの聖典』って書いてある」	And it says “Ancient Indian Holy Text” in Japanese.
+6555	遊太[110]	「たちの悪い冗談としか思えないだろ……」	It looks like somebody's idea of a bad joke.
+6556	チラ之助[810]	「だけどこれが『古代インドの聖典　ナンダーラガンダーラ』って\n　いうタイトルの書物であることは間違いないよね？」	But it's definitely a book titled “Ancient Indian Holy Text,” right?
+6557	チラ之助[810]	「猫に『イヌ』って名前をつけたら、その猫は『イヌ』と呼ばれる」	If you name a cat “dog,” people will start calling it “dog.”
+6558	遊太[110]	「そんなんありかよ！　インチキだろ！」	What the hell? That's cheating!
+6559	チラ之助[810]	「どこがインチキなのら？」	How is it cheating?
+6560	チラ之助[810]	「『イヌ』を探せと言われて探したら、『イヌ』と名づけられた猫\n　が見つかった」	You were told to find a “dog,” and you found a cat named “Dog.”
+6561	チラ之助[810]	「ただそれだけのことじゃないか」	That's all there is to it, right?
+6562	チラ之助[810]	「まあ、中に書いてあることがデタラメだったら、そう言われても\n　仕方がないけどね」	Well, if what's inside is all nonsense, I suppose that would be a different \nmatter.
+6563	遊太[110]	「書いてあることは、事実なんだろうな……？」	What's inside the book is true, right?
+6564	遊太[110]	「それを読めば、肉体を取り戻すことが……？」	If I read it, I can get my body back?
+6565	チラ之助[810]	「できる」	Yup.
+6566	遊太[110]	「なあ、一体なんて書いてあるんだよ……？」	Can you just tell me what's in it?
+6567	チラ之助[810]	「それを言ってもいいなら、とっくの昔に教えてるって」	If I could, I would've told you a long time ago.
+6568	チラ之助[810]	「いずれにせよ、キサマが鍵を手に入れたときに、すべての答えは\n　明らかになる」	Either way, when you acquire the key, all will be revealed.
+6569	チラ之助[810]	「あとはただ……時が満ちるのを、待つだけら」	All that's left is to wait for the right time.
+6570	遊太[110]	「なんだよ、それはよ……！」	What does that mean?
+6571	ラブラ[510]	「ねえ、このくそ寒いのに、なんで流しそうめんなわけ……？」	Hey, why are we eating somen noodles when it's this cold outside?
+6572	明香[410]	「そうめんやのうて、そばやけどな」	It's not somen, it's soba, though.
+6573	ラブラ[510]	「どっちでもいいわよ！」	They're basically the same!
+6574	ラブラ[510]	「冷たいことに変わりはないでしょ！？」	It's still cold either way, right?
+6575	みかたん[210]	「だって｛愛；いと｝ちゃんが……」	But Ito said...
+6576	愛[310]	「おそば、食べ終わったあとは花火するんでしょ？」	We're doing fireworks after we finish eating.
+6577	愛[310]	「だったら冷たいほうがいいかなぁって……」	So maybe it would be better to eat something cold.
+6578	ラブラ[510]	「花火、冷たいそば……なんの関係もないわよね？」	Fireworks, cold soba noodles... These two things have nothing to do with \neach other, right?
+6579	愛[310]	「火、水、｛相殺；そうさい｝……関係あるじゃん」	Fire, water... They cancel each other out. So they're related, right?
+6580	ラブラ[510]	「さすがはゲーム脳ね……」	Sounds like somebody's played too many video games.
+6581	愛[310]	「もしかして、怒ってる？」	Are you mad?
+6582	ラブラ[510]	「別に怒ってはいないけど……」	I'm not mad, but...
+6583	愛[310]	「バルス！」	Balse!
+6584	ラブラ[510]	「あんた、ケンカ売ってんでしょ……？」	Are you picking a fight with me?
+6585	明香[410]	「まあまあ、このそば、味のほうはそこそこなんやから、許したっ\n　てーな」	Now, now. This soba's pretty good, so forgive her.
+6586	ラブラ[510]	「ほんとでしょうね……？」	You'd better be right about that.
+6587	愛[310]	「ヤングエグゼクティブ！」	Young executive!
+6588	愛[310]	「ペロペロ！」	Lickety-lick!
+6589	ラブラ[510]	「うわ～、素敵な食感～」	Wow, the texture on this is wonderful!
+6590	ラブラ[510]	「くちの中に入れた瞬間とろけていくような～」	It's like it melts the instant you put it in your mouth!
+6591	ラブラ[510]	「って、コシ、ゼロってことじゃないのよ！」	Wait, that's because it's overcooked.
+6592	みかたん[210]	「ごめんなさい……」	I'm sorry.
+6593	みかたん[210]	「遊太くんのところに行ってるあいだに、茹で過ぎちゃって……」	It got overcooked when I was going to Yuta's room.
+6594	明香[410]	「で、伊里達は？」	So, where's Iridatsu?
+6595	みかたん[210]	「部屋にいなくて……」	He wasn't in his room.
+6596	愛[310]	「どこ行ったのかな？」	Where'd he go?
+6597	みかたん[210]	「さあ～？」	No idea.
+6598	愛[310]	「ところでみかたん、明日から舞台の本番なんだよね？」	By the way, Mikatan, your performance is tomorrow, right?
+6599	愛[310]	「大丈夫なの？」	Are you gonna be okay?

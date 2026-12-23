@@ -1,0 +1,200 @@
+1800	友田[1010]	「全然学校来ねえしさ」	You aren't coming to class at all.
+1801	友田[1010]	「メールとかも返してくれねえし、電話かけても出てくれねえし」	You aren't answering my texts or phone calls, either.
+1802	愛[310]	「ごめん……」	I'm sorry.
+1803	友田[1010]	「別に謝らなくてもいいけど……」	You don't need to apologize, but...
+1804	友田[1010]	「生活費とかは、大丈夫か？」	Do you have enough money to get by?
+1805	愛[310]	「うん、仕送りもらってるし……」	Yeah. I'm getting some sent to me.
+1806	友田[1010]	「バイトとかは？」	Are you working a part-time job or anything?
+1807	愛[310]	「してない……」	No.
+1808	友田[1010]	「じゃあ、普段はなにしてんだよ？」	Then what are you doing all day?
+1809	愛[310]	「わりと忙しいほうだと思う……」	I'm pretty busy.
+1810	愛[310]	「ロボットに乗って敵と戦ったり、熊の世話をしたりで……」	I'm piloting robots to fight enemies and taking care of a bear.
+1811	友田[1010]	「ははっ、そいつは確かにてんてこ舞いだな」	Haha. Yeah, sounds like you're pretty busy.
+1812	愛[310]	「ねえ、あの、ひとつ聞きたいことがあるんだけど……」	Hey, can I ask you something?
+1813	友田[1010]	「なんだよ？」	What?
+1814	愛[310]	「最近学校で、なにか変わったことってなかった？」	Has anything weird happened in class today?
+1815	友田[1010]	「うーん、変わったこと、変わったことねぇ……」	Hmm... Anything weird...
+1816	友田[1010]	「｛設楽；したら｝先生と｛久遠；くおん｝先生の不倫が学校にバレた」	The education board found out that Mr. Shitara and Mrs. Kuon were having \nan affair.
+1817	友田[1010]	「そのぐらいかな？」	That's about the only thing.
+1818	愛[310]	「｛莉菜；りな｝は？　元気？　私と同じクラスの……」	How's Rina? Is she doing okay? The girl from my class...
+1819	友田[1010]	「｛浅家莉菜；あさか・りな｝のことか？」	Rina Asaka? 
+1820	友田[1010]	「だったら、元気だぞ」	She's fine.
+1821	友田[1010]	「元気すぎて｛鬱陶；うっとう｝しいぐらいだ」	She's got so much energy that it's actually a little aggravating.
+1822	愛[310]	「じゃあ｛坑渡留美；あなたり・るみ｝は？　｛緯尾瑠珈；いお・るか｝は？　｛生筒慧流；きどう・けいる｝は？」	Then what about Rumi Anatari? Or Ruka Io? Or Keiru Kido?
+1823	友田[1010]	「ちょ、ちょっと待てよ」	W-Wait a second.
+1824	友田[1010]	「あいつらが一体どうしたっていうんだ？」	Is something going on with them?
+1825	愛[310]	「別に……」	No...
+1826	愛[310]	「ただ……知りたかっただけ」	I just... was curious.
+1827	愛[310]	「元気なのかどうか……」	If they're doing well...
+1828	愛[310]	「でも、もういいや、わかったから……」	But forget it. I understand.
+1829	友田[1010]	「なんかよくわかんねえけど……本当に大丈夫なのか？」	I don't really understand, but are you sure you're okay?
+1830	愛[310]	「なにが？」	Why?
+1831	友田[1010]	「たとえば、その……心のほうとかさ」	I mean, um... mentally.
+1832	愛[310]	「余計なお世話」	It's none of your business.
+1833	友田[1010]	「そっか……」	I see.
+1834	友田[1010]	「でも、なにかあったら、ちゃんと言うんだぞ？」	But if something happens, tell me, okay?
+1835	友田[1010]	「相談に、乗ってやるからさ……」	You can talk to me about whatever.
+1836	友田[1010]	「ああ、そうそう、大事なこと、伝えそびれるところだった」	Oh, right. There was something important I almost forgot to tell you.
+1837	友田[1010]	「昨日、行ったんだよ、古来館」	I went to Korai House yesterday.
+1838	友田[1010]	「例のやつ、返そうと思って……」	I wanted to give that thing back to you.
+1839	友田[1010]	「だけど、ピンポン押しても出て来てくれなかったから……」	But you didn't answer the door when I rang it.
+1840	愛[310]	「例のやつ……？」	That thing?
+1841	友田[1010]	「ほら、おまえから預かってたあの本、古代インドの聖典――」	You know. That book you gave me. The old Indian holy text—
+1842	愛[310]	「ああ、それなら返さなくてもいいよ」	Oh, you don't need to give that back.
+1843	友田[1010]	「いや、そういうわけにはいかねえだろ、あんな貴重な本」	No, I have to. That book's really valuable.
+1844	友田[1010]	「つーか、すでに返しちまったし」	I kind of already gave it back, anyway.
+1845	愛[310]	「……え？」	Huh?
+1846	友田[1010]	「昨日、部屋の前まで行ったときに、ドアノブのところにかけとい\n　たんだよ」	When I went to your room yesterday, I hung it on the doorknob.
+1847	友田[1010]	「ケースに入れてな。だから……」	It was in a case. So...
+1848	愛[310]	「わかった、あとで見とく」	Fine. I'll look for it later.
+1849	友田[1010]	「おう、それじゃあな」	Thanks. Bye.
+1850	愛[310]	「わ、ちょ、ムヒ！」	Wait, Muhi!
+1851	愛[310]	「顔出しちゃダメじゃない！　ったくもう！」	Don't poke your head out! Jeez!
+1852	遊太[110]	「今日も結界は生きてるらしい」	The barrier's still working.
+1853	遊太[110]	「それにしても寺岡は、一体俺の部屋でなにをやってるんだ……？」	What the heck is Teraoka doing in my room, though?
+1854	遊太[110]	「どゎぁぁぁ――――っ！！！」	Dwaaaah!
+1855	遊太[110]	「してない」	No.
+1856	チラ之助[810]	「嘘つきは肉棒の交わりなのら」	Liars don't get laid, you know?
+1857	遊太[110]	「意味わかんねえよ……」	What the hell does that mean?
+1858	チラ之助[810]	「で、なにか見つかったのら？」	So, did you find anything?
+1859	遊太[110]	「ああ、聞いてくれ、チラ之助！　朗報だ！」	Yeah, listen to this, Chiranosuke! Great news!
+1860	遊太[110]	「どうやら｛愛；いと｝の部屋のドアノブに――」	On Ito's doorknob...
+1861	遊太[110]	「まだなにも言っていないが？」	I didn't say anything yet, though.
+1862	チラ之助[810]	「聞かなくてもわかるのら」	You don't have to tell me. I already know.
+1863	チラ之助[810]	「ナンダーラガンダーラが見つかったのら？」	You found the Nandara Gandara, right?
+1864	遊太[110]	「ああ、古代インドの聖典が、そこにあるって……」	Yeah. There's an old Indian holy text there.
+1865	チラ之助[810]	「それじゃあとりあえず｛愛；いと｝の部屋――１０２号室に移動するのら」	All right, let's go to Ito's room, then. Room 102.
+1866	遊太[110]	「どうやらこの部屋のドアノブに――」	On the doorknob in this room...
+1867	遊太[110]	「｛愛；いと｝のやつ、すっかりと忘れちゃってるみたいだな……」	Ito's totally forgotten.
+1868	遊太[110]	「ドアノブのところに、本があるってこと……」	She doesn't even remember there's a book on her doorknob.
+1869	遊太[110]	「っ、なんだよ、これ……」	Wh-What is this?
+1870	チラ之助[810]	「どうやらこの中に入ってるっぽいね」	Looks like it's inside.
+1871	チラ之助[810]	「でも、今のキサマの霊力レベルでは、おそらくこれを開くのは不\n　可能」	But at your current spirit power level, you won't be able to open it.
+1872	遊太[110]	「やれやれ……なんてこった……」	Dang it... I knew it wasn't going to be that easy.
+1873	遊太[110]	「それじゃあまた昨日や｛一昨日；おととい｝みたいなことをしなきゃいけないっ\n　て言うのか？」	So do I have to do what I did yesterday again?
+1874	チラ之助[810]	「｛愛；いと｝をドアのところまで誘導して、本の存在を思い出させるのら！」	Lead Ito to the door, and get her to remember the book!
+1875	遊太[110]	「って言っても、どうやって誘導すりゃあいいんだ？」	But where do I start, though?
+1876	チラ之助[810]	「とりあえず、あの子熊――ムヒをドアのほうに近づけてみたら？」	Why not start by trying to get that bear, Muhi, over to the door?
+1877	遊太[110]	「あいつを……？」	Him?
+1878	チラ之助[810]	「とはいえ、そう簡単にはいかないだろうから……」	It's probably not going to be that easy, though. So...
+1879	遊太[110]	「ぶっ魂集めから開始か……」	I should start by getting Soul Fragments, huh?
+1880	チラ之助[810]	「ふむ、健闘を祈る」	Indeed. Good luck.
+1881	チラ之助[810]	「お見事なのら！」	Splendidly done!
+1882	チラ之助[810]	「『霊力レベル』がアップして『３』になったのら！」	Your spirit power went up a level! It is now level 3.
+1883	チラ之助[810]	「称号のランクも１段階上がって『高級霊術師』に！」	Your title went up a rank, too! It is now “Advanced Spirit Power User”!
+1884	遊太[110]	「ふっ、ちょろいもんだぜ！」	Hah! Too easy!
+1885	愛[310]	「あ、そうだ、忘れてた」	「あ、そうだ、忘れてた」
+1886	愛[310]	「友田のやつ、確か貸してた本をドアノブのところにかけといたって……」	「友田のやつ、確か貸してた本をドアノブのところにかけといたって……」
+1887	明香[410]	「ふぅーっ……よかった」	Whew... That was close.
+1888	明香[410]	「閉店間際の時間やったけど、どうにか部品、調達することができ\n　たわ」	I managed to get the parts I needed just before the store closed.
+1889	明香[410]	「それにしてもあいつ、変わっとるなぁ……」	Anyway, what a weirdo.
+1890	明香[410]	「ウチのもんなんか見て、なにを照れとんねん、まったく……」	Why would you blush over looking at me there? Sheesh...
+1891	明香[410]	「まあ、せやけど、しゃーないのか……」	I guess they can't help it.
+1892	明香[410]	「複雑な事情があんのやし……」	Their whole situation's pretty complicated.
+1893	明香[410]	「ほんま、大変やなぁ、あいつ……」	Really, they've got it rough.
+1894	愛[310]	「よかった、戻って来て」	Good, it's back.
+1895	愛[310]	「返さなくてもいいです、なんて言ったけど、もちろんあれは嘘」	I told him I didn't need it back, but of course that's a lie.
+1896	愛[310]	「だってこの本『｛性転換；せいてんかん｝だよ、｛弥生；やよい｝ちゃん』は――」	This book, “It's Sex Change Time, Yayoi!” is—
+1897	チラ之助[810]	「ＢＬ界の巨匠『｛醐醍院獰；ごだいいん・どう｝』がまだ同人作家だった頃の作品で」	—from all the way back from when Indyan Hollytex, the giant of the BL \nworld, was still just a dojin author.
+1898	チラ之助[810]	「今では入手するのが極めて困難な、超ウルトラ激レアプレミア本\n　として世に知られているものだからら！」	It's an ultra-super-premium rare book that's extremely difficult to get!
+1899	遊太[110]	「おまえ、なんだよ、突然……」	What's gotten into you?
+1900	チラ之助[810]	「ＢＬの話となれば、黙ってはいられないのら！」	I can't stay quiet when BL is involved!
+1901	チラ之助[810]	「それにしても、うらやましいなぁ～、｛愛；いと｝のやつ……」	Man, I'm so jealous of Ito, though!
+1902	チラ之助[810]	「あの伝説の薄い本――『性転換だよ、弥生ちゃん』を持っていた\n　とは……」	To think that she has a copy of that legendary dojinshi, It's Sex Change \nTime, Yayoi.
+1903	チラ之助[810]	「あ、もしかして知らない？『性転換だよ、弥生ちゃん』」	Oh, you haven’t heard of It's Sex Change Time, Yayoi?
+1904	遊太[110]	「知ってるわけねぇーだろ……」	Of course not.
+1905	チラ之助[810]	「よし、わかった、説明しよう！」	All right, I'll explain, then!
+1906	チラ之助[810]	「『性転換だよ、弥生ちゃん』のあらすじはこうら」	Here's the basic plot of It's Sex Change Time, Yayoi.
+1907	チラ之助[810]	「弥生ちゃんはボーイズラブが大好きな女の子」	Yayoi is a BL-loving girl.
+1908	チラ之助[810]	「いつか男の子になって、男の子として」	She has a strange, rotten wish.
+1909	チラ之助[810]	「男の子たちとあんなことやこんなことをしてみたいという変則\n　｛腐女；ふじょ｝チックな願望を持っていた」	Someday she wants to become a boy, and do all kinds of naughty things \nwith the other boys.
+1910	チラ之助[810]	「そこで弥生ちゃんはタイのバンコクへと｛赴；おもむ｝き――」	And so Yayoi travels to Bangkok, in Thailand...
+1911	遊太[110]	「ああ、もうわかった、十分だ」	Okay, okay. I get it. That's enough.
+1912	遊太[110]	「とにかく、あの友田ってやつは」	Anyway, this Tomoda guy...
+1913	遊太[110]	「さっきの電話で『｛醐醍院獰；ごだいいん・どう｝の【性転換だよ、弥生ちゃん】』と言\n　おうとしてたわけだな？」	...was talking about this old book by Indyan Hollytex, called “It's Sex \nChange Time, Yayoi,” right?
+1914	遊太[110]	「それを｛愛；いと｝が途中で｛遮；さえぎ｝ったため『古代インドの聖典――』と聞こえ\n　てしまったと……」	And I misheard it as “old Indian Holy Text” since Ito cut him off.
+1915	チラ之助[810]	「うん、そういうことみたいらね」	Yes, so it seems.
+1916	遊太[110]	「なあ、叫んでもいいか？」	Hey, is it okay if I scream?
+1917	チラ之助[810]	「どうぞ」	Go ahead.
+1918	遊太[110]	「なんだよ、それぇぇぇ―――っ！！！」	WHAT THE HELL?!
+1919	愛[310]	「ったく……」	Sheesh.
+1920	愛[310]	「うるさいなぁ！　誰！？」	Gah, you're so loud! Who is it?
+1921	みかたん[210]	「はーひふーへほー！　俺様、背筋マン！」	Fee-fi-fo-fum! I am Posture Man!
+1922	愛[310]	「みかたんか……」	Mikatan, huh?
+1923	みかたん[210]	「ねえ、開けてよ」	Come on, open up!
+1924	愛[310]	「用件は？」	What do you want?
+1925	みかたん[210]	「じゃっぱ汁をね、大量に作っちゃったから、もしよかったら食べ\n　ないかなぁと思って」	I made too much Jappa soup.
+1926	愛[310]	「なに、じゃっぱ汁って……？」	What the heck is Jappa soup?
+1927	みかたん[210]	「津軽の郷土料理」	It's a dish from Tsugaru.
+1928	みかたん[210]	「タラとか野菜とかを味噌で煮込んで、みんなで美味しいね、美味\n　しいねって言いながら、はふはふして食べる鍋のこと」	You stew fish and vegetables in a pot with miso, and everybody says “Yum \nyum!” and blows on it as they eat it.
+1929	愛[310]	「要らない」	I'm not hungry.
+1930	みかたん[210]	「嘘！　今、お腹鳴ったよね！」	Liar! I just heard your tummy rumble!
+1931	愛[310]	「鳴ってない」	You did not.
+1932	みかたん[210]	「鳴ったよ、ここまで聞こえてきたもん」	I did. I could hear it from here.
+1933	みかたん[210]	「ほらね？」	See?
+1934	愛[310]	「それじゃあ開けるけど、鍋置いたらすぐに出てってよ？」	Okay, I'll open the door, but once you leave the pot here, go away, okay?
+1935	みかたん[210]	「｛御意；ぎょい｝｛御意；ぎょい｝～」	As you wish! As you wish!
+1936	愛[310]	「ちょっと、この中に隠れてて？」	Hide in here, okay?
+1937	愛[310]	「すぐに出してあげるから……ごめんね？」	I'll let you out soon. Sorry.
+1938	みかたん[210]	「こんばんわんこ♪」	Good evening-ning!
+1939	みかたん[215]	「さあ、食おー！　食おー！」	Okay, let's eat!
+1940	みかたん[215]	「｛愛；いと｝ちゃんも、食うべ！」	Ito, you jes’ gotta try this!
+1941	みかたん[210]	「ああ、えーと、シーズメイに青森出身の子がいてね」	Um... One of the girls from She's May is from Aomori.
+1942	みかたん[210]	「それで、津軽弁が｛伝染；うつ｝っちゃって……」	So I picked up her Tsugaru dialect.
+1943	みかたん[210]	「このじゃっぱ汁もそう！」	It's the same with this Jappa soup!
+1944	みかたん[210]	「作り方、その子に教えてもらったんだぁ～」	She told me how to make it!
+1945	愛[310]	「どうでもいいけど、帰ってくれない？」	I don't care. Can you please leave?
+1946	愛[310]	「鍋置いたらすぐに出て行くって約束したでしょ？」	You promised to just set the pot down and leave, didn't you?
+1947	みかたん[210]	「でも一緒に食べたほうが美味しいよ？」	But it tastes better if you eat it together!
+1948	愛[310]	「ひとりが好きなの」	I like being alone.
+1949	みかたん[210]	「そっか……」	I see.
+1950	みかたん[210]	「それじゃあ……しょうがないけど……」	I guess... I have to, then.
+1951	みかたん[210]	「なに？　今の声……」	What was that voice?
+1952	愛[310]	「私……」	Me.
+1953	みかたん[210]	「……え？」	Huh?
+1954	愛[310]	「私が……鳴いた」	I made that noise.
+1955	愛[310]	「ふぎゃー！　ふぎゃーふぎゃー！」	Hgyah! Hgyah! Hgyah!
+1956	愛[310]	「……ね？」	See?
+1957	みかたん[210]	「あの……よくわからないんだけど……」	Um, I don't really understand,  but...
+1958	みかたん[210]	「なんなの、それ……？」	What is that?
+1959	愛[310]	「発作……みたいなもの」	It's like... a coughing fit?
+1960	愛[310]	「熱い湯気を吸い込むと、今みたいな声が出ちゃうの」	When I breathe in hot steam, I give off noises like that.
+1961	愛[310]	「たぶん、その鍋のせいだと思う」	I think it's because of that pot of soup.
+1962	みかたん[210]	「えーと、その……｛愛；いと｝ちゃん、大丈夫？」	Um... Ito, are you okay?
+1963	みかたん[210]	「なにか悩み事とかあったりするんじゃないかと……」	Do you have something on your mind or something?
+1964	みかたん[210]	「ちゃんと表に出てる？」	Are you going outside?
+1965	みかたん[210]	「寒いからって、部屋の中に閉じこもってばかりいると――」	I know it's cold, but if you stay in your room all the time...
+1966	愛[310]	「ふぎゃぁぁぁ――――っ！」	Fgyaaaaah!
+1967	みかたん[210]	「おかしく、なっちゃうよ……頭とか心とか精神的なやつとか……」	...you'll go crazy. I mean, like, an actual mental health problem.
+1968	愛[310]	「心配してくれるのはありがたいけど、私はいたって普通だから」	I'm happy you're concerned for me, but I'm totally normal.
+1969	みかたん[210]	「普通じゃない！　全然普通じゃないよ、｛愛；いと｝ちゃん！」	You're not normal! You're not normal at all, Ito!
+1970	愛[310]	「大丈夫だって、ちゃんと外にも出てるし」	I'm fine. I'm going outside.
+1971	みかたん[210]	「そうは見えないけど……」	It doesn't look like it.
+1972	みかたん[210]	「だって、髪の毛なんてぼわぼわになってるじゃん」	Your hair's a mess.
+1973	みかたん[210]	「女の子なんだから、身だしなみには気をつけないと」	You're a girl, so you need to take better care of your appearance.
+1974	愛[310]	「（余計なお世話だっつーの……）」	(Nobody asked for your advice.)
+1975	みかたん[210]	「え？」	Huh?
+1976	愛[310]	「なんでもない……」	Nothing.
+1977	みかたん[210]	「そうだ！　髪、とかしてあげるよ！」	I know! I'll fix your hair up!
+1978	みかたん[210]	「えーと、ブラシはと……」	Um... Where's the brush?
+1979	みかたん[210]	「あった」	Here it is.
+1980	愛[310]	「あ、それは……」	Oh, that's...
+1981	みかたん[210]	「ん？　針金みたいな髪が｛絡；から｝まってる……」	Hmm? The hair that's stuck to this looks like needles...
+1982	みかたん[210]	「｛愛；いと｝ちゃんって、見かけによらず剛毛なんだね！」	Ito, your hair's a lot stiffer than it looks, huh?
+1983	愛[310]	「失礼じゃない……？」	That's rude, isn't it?
+1984	みかたん[210]	「あ、ごめん、そういうつもりじゃ……」	Oh, sorry... I didn't mean it...
+1985	みかたん[210]	「って、なにあれ！」	Wait, what is that?
+1986	みかたん[210]	「｛鮭；さけ｝……？」	Salmon?
+1987	愛[310]	「そうだけど……？」	Yes, why?
+1988	みかたん[210]	「なんで床の上に……」	What's it doing on the floor?
+1989	愛[310]	「食べてたから」	I was eating it.
+1990	みかたん[210]	「い、｛愛；いと｝ちゃん！」	I-Ito?!
+1991	愛[310]	「なに？」	What?
+1992	みかたん[210]	「そんな食べ方、おかしいよ！」	That's not how you're supposed to eat it.
+1993	愛[310]	「どこが？」	Why not?
+1994	みかたん[210]	「どこがって、生のままだしさ！」	It's not cooked!
+1995	愛[310]	「お刺身だって、お寿司だって、生のまま食べるじゃん」	You eat sashimi and sushi raw, right?
+1996	みかたん[210]	「そうだけど、せめてお醤油ぐらいはつけたほうが……」	True, but you should at least put some soy sauce on it or something.
+1997	愛[310]	「うるさいなぁ！　ひとがどんな食べ方しようと勝手でしょ！」	Oh, shut up. I'll eat it any way I want!
+1998	みかたん[210]	「ねえ、それじゃあ、あれはなに……？」	So what's that, then?
+1999	みかたん[210]	「柱が傷だらけになってるけど……」	The wall's all scratched up.

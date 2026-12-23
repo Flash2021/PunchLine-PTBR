@@ -1,0 +1,200 @@
+3400	チラ之助[810]	「とにかく明香の部屋――２０１号室に移動するのら」	For now, let's go to Meika's room, Room 201.
+3401	チラ之助[810]	「これがその霊像交ら？」	So this is the Underworld Graphic Communicator?
+3402	遊太[110]	「ああ、天華博士とかいうやつが作ったみたいなんだけど……知っ\n　てるか？」	Yup... I guess some guy named Dr. Tenga made it. You know him?
+3403	チラ之助[810]	「｛台初天華；だいはつ・てんが｝博士は、世界的に有名な科学者であり、天才発明家だっ\n　たのら」	Dr. Tenga Daihatsu is a world-famous scientist and genius inventor.
+3404	チラ之助[810]	「確か、この部屋のどこかに遺影があったはずらけど……」	I'm pretty sure there's a picture of him somewhere in this room.
+3405	チラ之助[810]	「ああ、そうそう、この人ら」	Oh, yeah. This guy.
+3406	遊太[110]	「亡くなってるんだな……？」	He's dead, right?
+3407	チラ之助[810]	「うん、８年前に……」	Yeah. He died eight years ago.
+3408	チラ之助[810]	「生前は数々の発明品を世に送り出し、それでひと財産を築いたみ\n　たいなのら」	Before he died, he invented many things, and earned himself a fortune.
+3409	チラ之助[810]	「この古来館も、その財産のうちのひとつ」	Part of that fortune included the Korai House.
+3410	チラ之助[810]	「明香はそれを相続し、いろいろあって、今の大家になったってわ\n　け」	Meika inherited it, and eventually became the landlady here.
+3411	遊太[110]	「相続……？」	Inherited it?
+3412	遊太[110]	「明香はロボットなのに、相続なんてできたのか？」	She's a robot. Can she inherit things?
+3413	チラ之助[810]	「戸籍のデータをいじったんじゃない？」	She probably altered her government records, right?
+3414	チラ之助[810]	「明香のハッキングスキルは神レベルだし、役所や政府のサーバに\n　侵入するのなんてお手の物でしょ」	Meika's got the hacking skills of a god. She can break into government \nor municipal computers with ease.
+3415	チラ之助[810]	「で、話をもとに戻すけど、この霊像交の件」	Anyway, back on topic. So this is the Underworld Graphic Communicator.
+3416	チラ之助[810]	「これって、ごく普通の平凡な冷蔵庫の中に、ごく普通の平凡なＦ\n　ＡＸが収められてるだけみたいらよ？」	It looks like a completely ordinary fax machine, placed inside a completely \nordinary refrigerator, though.
+3417	遊太[110]	「なんでわかんだよ？」	How can you tell?
+3418	チラ之助[810]	「中を透視して見たからら」	I used clairvoyance to look inside it.
+3419	遊太[110]	「そんなこともできんのか、おまえ……」	You can do that?
+3420	チラ之助[810]	「それにしても不思議らなぁ」	It's strange, though.
+3421	チラ之助[810]	「天華博士ともあろうものが、どうしてこんな冗談みたいな発明品\n　を作ったんだろう？」	Why would somebody as smart as Dr. Tenga make a joke of an invention \nlike this?
+3422	遊太[110]	「さあな……」	No idea.
+3423	チラ之助[810]	「まあいいや」	Well, whatever.
+3424	チラ之助[810]	「とにかくこの霊像交は、こんな見た目をしてはいるけど、中にあ\n　るのは普通のＦＡＸなのら」	Anyway, regardless of what it may look like, what's inside is a completely \nordinary fax machine.
+3425	チラ之助[810]	「電話線もしっかりとつながってるから、当たり前のようにＦＡＸ\n　として使用することができる」	It's hooked up to a phone jack, so you can use it to send ordinary faxes.
+3426	チラ之助[810]	「したがって、さっきキサマが言ったとおり、このマシンに向けて\n　メッセージを送れば……」	Thus, like you said before, if you use this machine to send a message...
+3427	遊太[110]	「いや、でも、待ってくれ」	No, wait a second.
+3428	遊太[110]	「疑問点が３つある」	I've got three questions here.
+3429	遊太[110]	「まず１つめ――どうやってこいつのＦＡＸ番号を調べればいい？」	First, how do I find this thing's fax number?
+3430	チラ之助[810]	「そんなことは自分で考えるのら」	Figure that out on your own.
+3431	遊太[110]	「じゃあ、２つめ」	Okay, second.
+3432	遊太[110]	「今の俺の霊力レベルで、紙に文字を書くことは可能なのか？」	At my present spirit power level, can I put letters onto a piece of paper?
+3433	チラ之助[810]	「いや、不可能だろうね」	No, that's probably impossible.
+3434	遊太[110]	「ってことは、またしてもぶっ魂を集めなきゃいけないと？」	Which means I need more Soul Fragments?
+3435	チラ之助[810]	「うむ、さらなる向上を目指してほしいのら」	Indeed. You need to work on your self-improvement more.
+3436	遊太[110]	「それじゃあ最後――３つめだ」	Okay, on to my last question.
+3437	遊太[110]	「仮に霊力レベルがあがって、紙に文字を書くことができるように\n　なったとしよう」	Even if my spirit power level were to get high enough that I could put \nletters on paper,
+3438	遊太[110]	「でもそのときに、どうしてわざわざＦＡＸなんか送る必要があ\n　る？」	why would I have to go through all the trouble of sending that paper via \nfax?
+3439	遊太[110]	「紙にメッセージを記したら、あとはそれを明香の目につくところ\n　に置くなり貼りつけるなりすれば済むことなんじゃないのか？」	Couldn't I just write down my message on a piece of paper, and put it \nsomewhere where Meika could see it?
+3440	チラ之助[810]	「親戚のおばちゃんが送ってきがちな｛佃煮；つくだに｝よりもあまい！」	You're as naïve as a newborn baby!
+3441	チラ之助[810]	「いいか、遊たん、考えてほしいのら」	Listen up, Yutan. Think about this.
+3442	チラ之助[810]	「もしも突然『ナンダーラガンダーラを探せ』なんて書かれた紙切\n　れが」	Let's say, all of a sudden, a piece of paper reading, “Look for the Nandara \nGandara,” 
+3443	チラ之助[810]	「部屋のどこかに置いてあったとしたら、キサマならどうする？」	was placed somewhere in your room. What would you do?
+3444	遊太[110]	「ああ、そっか……」	Oh, I see.
+3445	遊太[110]	「きっとイタズラかなにかだと思って捨てちゃうだろうな……」	I'd probably think it was a prank and throw it away.
+3446	チラ之助[810]	「でしょ？」	Right?
+3447	チラ之助[810]	「要するに、そういうことらよ」	That's the problem.
+3448	チラ之助[810]	「メッセージに説得力を与えるためには、霊像交に向かってそれを\n　送るのが一番なのら」	You need to send the message through the Underworld Graphic \nCommunicator to make it believable.
+3449	チラ之助[810]	「特に明香が霊像交の機能を信じているなら、なおさらね」	Especially given how much Meika believes in it.
+3450	チラ之助[810]	「霊像交宛てに『ナンダーラガンダーラを探せ』的な感じの誘導メ\n　ッセージを送るのら！」	Send some kind of message telling them to find the Nandara Gandara \nthrough the Underworld Graphic Communicator!
+3451	チラ之助[810]	「うわー、やったやった、すごいのら！」	Wow, you did it! Amazing!
+3452	チラ之助[810]	「なんと『霊力レベル』が一気に２つもアップして『６』になったのら！」	Your spirit power level went up twice! It is now level 6.
+3453	チラ之助[810]	「称号のランクも２段階上がって『｛霊騎士；れいきし｝』に！」	And your title's gone up twice, too!  It is now “Spirit Knight”!
+3454	遊太[110]	「で、どうすりゃいいんだ……？」	So, what do I do first?
+3455	チラ之助[810]	「まずは霊像交のＦＡＸ番号をどうにかして突き止めるのら」	First, you need to find the Underworld Graphic Communicator's fax number \nsomehow.
+3456	遊太[110]	「ＦＡＸ番号、か……」	Its fax number, huh?
+3457	明香[410]	「え……？　まさか……！」	Huh? It can't be!
+3458	明香[410]	「そんな……嘘やろ……」	No, that's impossible.
+3459	明香[410]	「おじい……」	Grandpa...
+3460	明香[410]	「おじいから……メッセージが……」	A message from Grandpa.
+3461	明香[410]	「やっぱり、おじいの言うてたことはほんまやったんや……」	What Grandpa said was real!
+3462	明香[410]	「この霊界画像交信機は本物……」	The Underworld Graphic Communicator is real.
+3463	明香[410]	「おじいは身を持って、そのことを証明してくれた……」	He proved it himself.
+3464	明香[410]	「ありがとうな、おじい……」	Thank you, Grandpa!
+3465	明香[410]	「ウチ、めっちゃ嬉しいで……」	I'm so happy!
+3466	明香[410]	「せやけど、ナンダーラガンダーラってなんや……？」	But what's the Nandara Gandara, though?
+3467	明香[410]	「ウチが送ったメッセージと、なにか関係があるんか……？」	What's it got to do with the message I sent?
+3468	明香[410]	「ん……？　待てよ……」	Hmm? Wait a second.
+3469	明香[410]	「ナンダーラガンダーラ……」	Nandara Gandara...
+3470	明香[410]	「なんや、どっかで聞いたことがあるような……」	I know I've heard that somewhere before.
+3471	明香[410]	「いや、ちゃうわ、聞いたんやない」	No, wait. I didn't hear it.
+3472	明香[410]	「見たんや」	I saw it.
+3473	明香[410]	「ナンダーラガンダーラって書いてあるもんを、どっかで……」	I saw something that called itself the Nandara Gandara somewhere.
+3474	明香[410]	「どこや……」	Where...
+3475	明香[410]	「どこで見たんや……」	Where did I see it?
+3476	明香[410]	「あれは……えーと……確か……」	That was, um...
+3477	明香[410]	「せや、思い出した！」	That's right! I remember!
+3478	明香[410]	「秋奈や！　秋奈の部屋で見たんやった！」	Akina! I saw it in Akina's room!
+3479	明香[410]	「伊里達が引っ越して来る前に……」	Before the other Iridatsu moved in.
+3480	遊太[110]	「な――なんだって……！？」	Wh-What?!
+3481	明香[410]	「もしかしたら、まだあの部屋にあるかもわからん」	It might still be there!
+3482	明香[410]	「行ってみよう！」	I'll go look!
+3483	遊太[110]	「一体どういうことだ……」	What's going on here?
+3484	遊太[110]	「とにかく、明香のあとを追わないと！」	For now, I've gotta follow Meika!
+3485	遊太[110]	「チッ、遅かったか……」	Tch, I'm too late, huh?
+3486	遊太[110]	「どうすればいい……」	What do I do?
+3487	遊太[110]	「結界のせいで、中に入ることはできないし……」	The barrier means I can't get inside.
+3488	遊太[110]	「せめて室内の様子だけでも……」	If I could at least see what's going on in there...
+3489	遊太[110]	「そうだ！」	I know!
+3490	遊太[110]	「チラ之助、大変だ！」	Chiranosuke, big trouble!
+3491	チラ之助[810]	「知ってる」	I know.
+3492	チラ之助[810]	「明香が遊たんの部屋に入ったのら？」	Meika's gone into your room, right?
+3493	遊太[110]	「ダメだ、マイクが遠すぎて声が聞こえない！」	It's no good. The microphone's too far away for me to hear what they're \nsaying!
+3494	遊太[110]	「一体なにを話してるんだ……！？」	What are they talking about?
+3495	チラ之助[810]	「日本の少子高齢化について」	The decrease in Japan's birthrate.
+3496	遊太[110]	「そんなくだらないことなわけねえだろ！」	They aren't talking about something that stupid!
+3497	チラ之助[810]	「全然くだらなくなんかないのら」	It's not stupid at all.
+3498	遊太[110]	「ああ、そうだな、確かにくだらなくはないかもしれない」	Yeah, you're right. Maybe it's not stupid.
+3499	遊太[110]	「だけど明香はナンダーラガンダーラを求めて俺の部屋に行ったん\n　だ」	But Meika went to my room looking for the Nandara Gandara.
+3500	遊太[110]	「だからきっと、そのことについて……」	So she has to be asking about it.
+3501	チラ之助[810]	「ほらね？　だから言ったら？」	See? I told you.
+3502	チラ之助[810]	「絶対に古来館のどこかにナンダーラガンダーラは存在するって」	The Nandara Gandara does indeed exist somewhere within Korai House.
+3503	遊太[110]	「おまえ、やけに落ち着き払ってるな？」	You're really calm about this, huh?
+3504	遊太[110]	「これはめちゃめちゃ切迫した緊急事態なんだぞ！」	This is a really tense situation! An emergency!
+3505	遊太[110]	「俺の体を乗っ取ってるのが何者なのかはわからない」	I don't know who took over my body!
+3506	遊太[110]	「でも、なにか良からぬことを｛企；たくら｝んでるのは間違いないんだ」	But I know they're up to no good!
+3507	遊太[110]	「そんな奴と、今、明香は向かい合って話してる！」	And Meika's talking to them right now?
+3508	遊太[110]	「ヤバいだろ、どう考えても……！」	She has to be in danger, right?
+3509	チラ之助[810]	「そんなこと言ったって……」	But still...
+3510	チラ之助[810]	「今のところは、ただ黙って成り行きを見守ることしかできないの\n　ら」	All you can do right now is silently watch and see what happens.
+3511	チラ之助[810]	「それにしても、まいったなぁ……」	Still, what a mess.
+3512	チラ之助[810]	「まさかよりによって、遊たんの部屋にナンダーラガンダーラがあ\n　るとは……」	I didn't think the Nandara Gandara would be inside your room.
+3513	遊太[110]	「おまえ、未来のこと、全部知ってるんじゃなかったのかよ？」	Don't you know everything about the future?
+3514	チラ之助[810]	「前に言わなかった？」	Didn't I tell you before?
+3515	チラ之助[810]	「おいらはなにも全知全能な存在ってわけじゃないのら」	I'm not omniscient or anything.
+3516	チラ之助[810]	「それより、遊たんのほうこそどうなのら？」	What about you, Yutan?
+3517	チラ之助[810]	「部屋の中で、なにかそれっぽい書物を見かけたことは？」	Did you ever see anything in that room that looks like a book?
+3518	遊太[110]	「いや、ないな……」	No, I didn't.
+3519	遊太[110]	「いちおうプライバシーを尊重して、姉貴の私物にはほとんど手を\n　つけてないし……」	I decided to respect my sister's privacy and never went through most of \nher things.
+3520	遊太[110]	「っておい！　そんなこと言ってるあいだに明香の姿が消えてる\n　ぞ！」	Wait, Meika just went offscreen while we were talking!
+3521	チラ之助[810]	「きっと部屋を出たのら」	She must have left the room.
+3522	遊太[110]	「やっぱりそうか、自分の部屋に戻ってる」	I knew it. She's gone back to her own room.
+3523	遊太[110]	「ナンダーラガンダーラは……」	As for the Nandara Gandara...
+3524	遊太[110]	「くっ……持ってねえじゃねえか！」	Tch... She doesn't have it!
+3525	遊太[110]	「見つけることができなかったのか？」	Could she not find it?
+3526	遊太[110]	「それとも、俺の体に取り憑いてるあいつに隠されたのか？」	Or did the guy possessing my body hide it from her?
+3527	遊太[110]	「俺の部屋で……なにを話したんだ、明香……」	What did you talk about in my room, Meika?
+3528	明香[410]	「ああ、成木野、ちょうどいいところに……」	Oh, Narugino. Perfect timing.
+3529	みかたん[210]	「ん？」	Huh?
+3530	明香[410]	「実はな……」	You see...
+3531	みかたん[210]	「ええ！？　霊像交に返信が届いたって言うの！？」	Huh? You got an answer on the Underworld Graphic Communicator?
+3532	明香[410]	「そうなんや」	That's right.
+3533	みかたん[210]	「それで、内容は？」	So what did it say?
+3534	明香[410]	「これや」	This.
+3535	みかたん[210]	「ナンダーラガンダーラって、なに？」	What's the Nandara Gandara?
+3536	明香[410]	「さあ～？」	I don't know.
+3537	明香[410]	「それを、成木野に聞こうと思うてん」	I was going to ask you.
+3538	明香[410]	「なにか思い当たることは……？」	Any clue?
+3539	みかたん[210]	「でも……これって本物なのかな？」	But is this real?
+3540	明香[410]	「ウチが作ったとでも？」	You think I made it myself?
+3541	みかたん[210]	「ううん、そうじゃなくて、誰かのイタズラなんじゃないかって…\n　…」	No, I mean, maybe it's somebody playing a prank.
+3542	みかたん[210]	「明香には悪いけど、普通に考えたら霊界からＦＡＸが送られて来\n　るなんて考えられないことでしょう？」	I hate to say it, but most of the time, faxes don’t come from the underworld.
+3543	明香[410]	「確かに、現実的ではないな……」	That's true, that's not very realistic.
+3544	明香[410]	「せやけど、単なるイタズラやとも思えんのや」	But I don't think it's just a prank.
+3545	明香[410]	「仮に霊界からのものやなかったとしても、なにか意味があるとし\n　か……」	Even if it's not from the underworld, it still has to have some meaning.
+3546	みかたん[210]	「うーん、意味か……」	Hmm... Meaning, huh?
+3547	みかたん[210]	「もしかして、１回目の返信と、なにか関係があったりとか……」	Maybe it's got something to do with the first answer you got?
+3548	明香[410]	「これのことか？」	You mean this?
+3549	みかたん[210]	「そう、それ」	Yeah, that.
+3550	明香[410]	「妖精の絵と、ナンダーラガンダーラ……」	The picture of a fairy and the Nandara Gandara...
+3551	明香[410]	「なんの接点もないように思えるけどな……」	I don't see anything they have in common, though.
+3552	みかたん[210]	「そもそもそれ、本当に妖精の絵なの？」	Is this really a picture of a fairy, anyway?
+3553	明香[410]	「間違いない」	I'm sure of it.
+3554	明香[410]	「せやから言うたやろ？」	I told you, right?
+3555	明香[410]	「例の若い第３夫人か？　に見てもろうたら、妖精やって言われた\n　んや」	That young lady, what was her name? She looked and said she was \npositive.
+3556	明香[410]	「『ニンフなんですから大事にしてください』ともな」	“Its your nymph, okay?” she said.
+3557	ラブラ[510]	「｛和歌医大産婦人科；わかいだい・さんふじんか｝って、和歌山医大のことかしら？」	Did she say that Meika's a nympho? Is that how she got pregnant?
+3558	ラブラ[510]	「とにかく、そこで診てもらったら陽性だったと……」	I think I heard her say that the tests came back positive.
+3559	ラブラ[510]	「これはもう決定的ね！」	This settles it!
+3560	愛[310]	「妊婦だとも言ってたし……」	Now, I'm sure she's pregnant.
+3561	ラブラ[510]	「ええ、そうね」	Yes, that's right.
+3562	ラブラ[510]	「っておい！　いつのまに――！」	Wait, when did you get here!?
+3563	愛[310]	「えへっ♪　気になったから来ちゃった」	Heheh! I was curious, so I came.
+3564	みかたん[210]	「ねえ、それって、ポポ夫人のところに直接行って、見てもらった\n　ってこと？」	Do you mean you went to Lady Popo and had her look at it directly?
+3565	みかたん[210]	「ほんとに？」	Really?
+3566	明香[410]	「なんや、｛疑；うたご｝うてるんか？」	What, you don't believe me?
+3567	みかたん[210]	「そういうわけじゃないけどさ……」	That's not it, but...
+3568	明香[410]	「証拠ならあんねんで」	I've got this photo as proof.
+3569	明香[410]	「超コンパの写真、もろうて来たんや」	Listen, her judgment on this matter isn't just sound, it’s ultrasound.
+3570	愛[310]	「超音波の写真……」	Ultrasound...
+3571	ラブラ[510]	「胎児の様子を撮影するやつね」	That's what they use to take pictures of the baby, right?
+3572	みかたん[210]	「ああ、そういえば言ってたね」	Oh, I remember what you said.
+3573	みかたん[210]	「ポポ夫人は合コンの達人だって」	Lady Popo is a master of setting up blind dates.
+3574	みかたん[210]	「その夫人が主催したコンパってこと？」	Don't tell me that was where you met her?
+3575	みかたん[210]	「まさか、明香が参加したわけじゃないよね？」	You didn't go on a blind date, did you?
+3576	明香[410]	「ちゃうちゃう、ただ写真をもろうて来ただけや」	No, I just got a picture of her at a group date.
+3577	みかたん[210]	「見せてよ」	Let me see.
+3578	明香[410]	「そこにある」	It's right there.
+3579	みかたん[210]	「超がつくぐらいだから、よっぽど大規模なコンパなんだろうけど\n　……」	If she's a master at it, there must be a lot of people here.
+3580	みかたん[210]	「って、何人いるのよ、これ！」	Wait, there's so many!
+3581	みかたん[210]	「すごい数じゃん！」	Look at them all!
+3582	明香[410]	「せやな」	Yeah.
+3583	みかたん[210]	「女の子の比率高けー！」	And so many of them are girls!
+3584	みかたん[210]	「しかもみんなかわいいー！」	And they're all cute!
+3585	ラブラ[510]	「い、いったい何人身ごもってるのかしら……？」	H-How many is she carrying?
+3586	愛[310]	「少なくとも３つ子以上なのは確かだよね……」	A minimum of three, that's for sure.
+3587	明香[410]	「ああ、それからもうひとつ、もろうたもんがあんねん」	Oh, there was one other thing she gave me.
+3588	明香[410]	「そこに置いてあるやろ？」	It's right over there.
+3589	みかたん[210]	「こ、これはもしや――冬虫夏草の栽培セット！」	I-Is this... a set for growing caterpillar fungus?
+3590	みかたん[210]	「ポポ夫人、その道でも有名だって言ってたもんね」	You said she was famous for that, too.
+3591	みかたん[210]	「めちゃめちゃ伸びてるけど、生え始めてからどのぐらいなの？」	It's really big. How long has it been growing?
+3592	明香[410]	「３ヶ月って言うてたかなぁ」	Three months, I was told.
+3593	愛[310]	「３ヶ月……」	Three months...
+3594	ラブラ[510]	「一番安静にしなきゃいけない時期じゃない……」	That's the time when you need to be most careful.
+3595	みかたん[210]	「それで……どうするつもりなの？　これ」	So, what are you going to do with it?
+3596	明香[410]	「もちろん育てるつもりや」	Of course, I'm going to raise it.
+3597	みかたん[210]	「でも、大丈夫かな？　危険じゃない？」	But is that okay? It's not dangerous?
+3598	みかたん[210]	「だって、冬虫夏草って菌類なんでしょ？」	I mean, this is a fungus, right?
+3599	みかたん[210]	「もしも誰かの傷口とかに入っちゃったら……」	If anybody has a cut, and it gets in it...

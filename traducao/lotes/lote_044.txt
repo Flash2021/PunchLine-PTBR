@@ -1,0 +1,200 @@
+8800	遊太[110]	●「チラ之助が歴史改変の許可を出すと言った時刻まで、残り１時間\n●　を切った」	●There was less than an hour left until Chiranosuke gave me permission \nto change history.
+8801	遊太[110]	●「俺はひとり、部屋の中で、その時が訪れるのを静かに待ち続けた」	●I quietly waited in my room for the time to come.
+8802	遊太[110]	●「ドアのチャイムが聞こえてきたのは、それからまもなくのことだ\n●　った」	●A moment later, I heard the doorbell ring.
+8803	遊太[110]	「誰だ、こんな時間に……」	Who could it be at this hour?
+8804	遊太[110]	「グ、グリーゼ……！」	G-Gliese!
+8805	グリーゼ[710]	「こんばんは」	Good evening.
+8806	遊太[110]	「（うっ……ううっ……あぁっ……）」	(Ah... aaahh...)
+8807	グリーゼ[710]	「うかつでしたね」	That was foolish of you.
+8808	グリーゼ[710]	「私を逃すべきではなかったのでは……？」	You shouldn't have let me get away, should you?
+8809	遊太[110]	「キ、キサマ……」	Y-You bastard...
+8810	グリーゼ[710]	「あなたがなにをたくらんでいるのか、だいたい見当はつきました\n　よ」	I know more or less what you're planning.
+8811	グリーゼ[710]	「私の邪魔はさせません」	I won't let you interfere.
+8812	グリーゼ[710]	「しばらく眠っていただきます」	You're going to sleep for a while.
+8813	遊太[110]	「（うっ……ううっ……）」	(Aah... aaaah...)
+8814	グリーゼ[710]	「それでは、おやすみなさい」	Sweet dreams.
+8815	グリーゼ[710]	「宮沢賢治さん……」	Kenji Miyazawa...
+8816	遊太[110]	●「薄れゆく意識の中で、俺は考えた」	●As my mind faded into blackness, I thought to myself...
+8817	遊太[110]	●「どうしてこんなことになってしまったのか……」	●Why had this happened?
+8818	遊太[110]	●「たぶんこれは、チラ之助にとっても想定外のことだったはず……」	●This probably wasn't something Chiranosuke expected either.
+8819	遊太[110]	●「おそらくすでに、予定されていた歴史の流れは大きく変わってし\n●　まっていたのだ」	●The history he'd been expecting had probably changed.
+8820	遊太[110]	●「俺はこれまでにいくつかの局面で、チラ之助が定めた掟を破って\n●　きた」	●I'd broken his “rule” several times already.
+8821	遊太[110]	●「そのことが原因となって、あいつにとっても予測不能な事態が発\n●　生してしまったのだろう」	●And the result was an event he was unable to predict.
+8822	遊太[110]	●「今思えば、江戸川の河川敷で――」	●Thinking back, history might have changed
+8823	遊太[110]	●「あのホームレスを助けたときから、歴史の軌道は大きくそれてし\n●　まっていたのかもしれない」	●ever since I saved that homeless man next to the Edo River.
+8824	遊太[110]	「全部、俺のせいだ……」	It's all my fault.
+8825	遊太[110]	「俺のせいで、みんなは……」	Because of me, everyone will...
+8826	遊太[110]	●「目覚めたのは翌日の夕方――」	●I woke up the next morning.
+8827	遊太[110]	●「それでも俺はあきらめずに、どうにかして最悪の結末を阻止しよ\n●　うと奮闘した」	●I tried my hardest after that to avoid the disaster that was coming.
+8828	遊太[110]	●「だが、その努力の甲斐も｛虚；むな｝しく……」	●But my efforts were in vain.
+8829	遊太[110]	●「ダメだ……！　やっぱりあいつを逃がすわけにはいかない！」	●No! I can't just let him get away!
+8830	ラブラ[510]	「待ちなさいよ！　どこに行くつもり！」	Wait! Where do you think you're going?
+8831	宮沢賢治[120]	「どいてくれ！」	Move!
+8832	ラブラ[510]	「嫌よ！　グリーゼ様を追いかけるつもりなんでしょ！」	No! You're going after Gliese, right?
+8833	宮沢賢治[120]	「はぁはぁ……明香、聞きたいことがある」	Meika, I want to ask you something.
+8834	宮沢賢治[120]	「今日の午前４時頃、なにをしてた……？」	What were you doing at 4:00 AM in the morning?
+8835	明香[410]	「な、なんやねんな、突然……」	Wh-What's this about?
+8836	宮沢賢治[120]	「いいから答えてくれ！」	Just answer me!
+8837	明香[410]	「｛ＡＦＳｐａＣ；アフスパック｝っちゅうところのサーバに、ハッキングを……」	I was hacking into the server of some place called AFSpaC.
+8838	宮沢賢治[120]	「なんてことだ……」	Oh no...
+8839	明香[410]	「なあ、どないしたん……？」	Hey, what's wrong?
+8840	宮沢賢治[120]	「ラブラに頼まれたからか……？」	Did Rabura ask you to?
+8841	明香[410]	「それもあるけど、そのあとすぐに、今度はグリーゼがやって来て\n　……」	That was part of it, but after that, Gliese came, too.
+8842	明香[410]	「ラブラのやつ、土下座までしよってん……」	Rabura got on her knees and begged.
+8843	明香[410]	「さすがにそんなことまでされたら、無視するわけにはいかんやろ」	I couldn't just ignore that.
+8844	明香[410]	「それに加えて、グリーゼのダメ押しや」	And then Gliese came and asked me, too.
+8845	明香[410]	「時間もないとか言うとったし……」	He said there was no time.
+8846	明香[410]	「せやから、調べるだけは調べてみたろう思て……」	So I decided to just give it a look.
+8847	明香[410]	「でも、なんで知っとんねん、そんなこと……？」	But how did you know that?
+8848	宮沢賢治[120]	「なあ明香、おまえのところのコンピューターに、外部から侵入す\n　ることは可能か？」	Hey, Meika, is it possible to infiltrate your computer from the outside?
+8849	明香[410]	「まあ、まず無理やろな」	Nah, probably not.
+8850	明香[410]	「ウチんとこのファイアウォールは鉄壁やさかい」	My firewalls are impregnable.
+8851	宮沢賢治[120]	「だったら最近、おまえ以外で、そこのマシンを触った人間は…\n　…？」	Then has anybody but you touched that machine?
+8852	明香[410]	「そんなもんおるわけ――」	Of course not—
+8853	明香[410]	「あ、ひとりおったわ……」	Wait, there was one person.
+8854	宮沢賢治[120]	「誰だ……？」	Who? 
+8855	明香[410]	「グリーゼや」	Gliese.
+8856	明香[410]	「さっきの話んときに、マシンを見せてほしいっちゅうから……」	He said he wanted to see it.
+8857	宮沢賢治[120]	「触らせたんだな！？」	You let him touch it, right?
+8858	明香[410]	「あ、ああ……」	Y-Yeah.
+8859	明香[410]	「せやけど、ちょっとだけやで……？」	But just for a little!
+8860	宮沢賢治[120]	「そのときおまえはなにをしてた！」	What were you doing then?
+8861	明香[410]	「お茶、入れとった……」	Making tea.
+8862	明香[410]	「いちおうグリーゼは、客人やさかい……」	He was a guest, after all.
+8863	チラ之助[810]	「たぶんそのときにグリーゼは――ぐり子は、明香のマシンの中へ\n　とトロイの木馬的な感じのウイルスを潜り込ませたんだろうね」	I think Gliese—Guriko—put some kind of Trojan virus on Meika's machine \nthen.
+8864	チラ之助[810]	「なんらかのデータメディアを使って、直接さ」	Using some kind of physical data storage media.
+8865	チラ之助[810]	「そのウイルスに感染した明香のマシンは無防備な状態となってい\n　た」	The virus made Meika's machine defenseless.
+8866	チラ之助[810]	「だけど明香はそのことには気づかず、｛ＡＦＳｐａＣ；アフスパック｝のサーバに対\n　してハッキングを……」	But Meika didn't realize this and hacked into the AFSpaC servers.
+8867	チラ之助[810]	「その結果、Ｑ－ｍａｙ会のハッキングチームは明香のマシンを経\n　由して」	As a result, the Qmay Group's team was able to use her machine as a relay \nto get in,
+8868	チラ之助[810]	「サーバへの侵入にまんまと成功してしまったってわけら」	and succeeded in hacking their server.
+8869	遊太[110]	「だからか……」	So that's why...
+8870	遊太[110]	「だから友田は｛愛；いと｝の部屋に爆弾を……」	That's why Tomoda put the bomb in Ito's room.
+8871	遊太[110]	「たぶん、あいつは知ってたんだ……」	I think he knew.
+8872	遊太[110]	「Ｑ－ｍａｙ会の連中がサーバにアクセスするには、明香のマシン\n　によるハッキングが必要だってことを……」	He knew that the Qmay Group needed to jack into Meika's machine to get \ninto the server.
+8873	遊太[110]	「そこで爆弾を仕掛けて、古来館もろともマシンを吹っ飛ばそうと\n　……」	So he planted a bomb to destroy both Korai House and Meika's machine.
+8874	遊太[110]	「とにかく……もう終わりだ、なにもかも……」	But it's all over now.
+8875	チラ之助[810]	「悪いけど、励ましたりなんてしないよ」	Sorry, but I'm not going to try to make you feel better.
+8876	チラ之助[810]	「だって実際に、もう終わりだから……」	The fact is, it's already over.
+8877	チラ之助[810]	「米国の軍事衛星からは、すでに搭載された数十発の核ミサイルが\n　すべて発射されている」	The US Military's satellite has already launched several dozen nuclear \nmissiles.
+8878	チラ之助[810]	「今はエンジン部分は切り離されて、核弾頭のみが慣性で飛行して\n　る状態らけど」	The engines of the missiles have been purged, and warheads are flying on \npure momentum.
+8879	チラ之助[810]	「ＶＲ１との距離がぐんぐんと狭まっていることに違いはないのら」	They're getting closer to VR-1 every second.
+8880	チラ之助[810]	「確か計算によると、両者が衝突するのは３０日の午前７時２０分\n　ぐらいじゃなかったかな？」	According to the calculations, they'll hit at 7:20 on the 30th, I think?
+8881	チラ之助[810]	「もっとも厳密に言うと、直接衝突するわけじゃないんらけどね」	Of course, they won't collide, exactly.
+8882	チラ之助[810]	「数十発の核弾頭は、ＶＲ１の超至近距離で爆発するようになって\n　る」	The missiles are going to blow up at point-blank range from the asteroid.
+8883	チラ之助[810]	「なぜかって？」	Why, you ask?
+8884	チラ之助[810]	「地球を基準とした場合のＶＲ１の相対的な速度は、およそ秒速１\n　５ｋｍ――」	VR-1's relative speed compared to Earth is approximately 15km a second.
+8885	チラ之助[810]	「一方、核弾頭のほうは秒速１２ｋｍで宇宙空間を進行している」	Meanwhile, the nuclear missiles are flying at 12km a second through space.
+8886	チラ之助[810]	「ものすごい速さだよねぇ～」	Incredibly fast, huh?
+8887	チラ之助[810]	「だから両者が直接衝突した場合、核反応が起こる前に、弾頭はペ\n　チャンコになっちゃうのら」	So if they were to directly collide, the warheads would just get smushed.
+8888	チラ之助[810]	「というわけで、そのへんのことはすべて織り込み済みで、爆発の\n　タイミングは調整されてるってわけ」	And so they're set to go off a little bit away.
+8889	チラ之助[810]	「って、そんな細かいことはどうでもいいか……」	I guess that doesn't matter though, does it?
+8890	チラ之助[810]	「いずれにせよ、その爆発によって、ＶＲ１の軌道はほんの少しだ\n　けずれることになる」	Either way, the launch is going to send VR-1 just slightly off course.
+8891	チラ之助[810]	「ずれた結果どうなるのかは、キサマも知ってのとおりら」	And you know what happens then.
+8892	チラ之助[810]	「今日この日の午前４時頃が、人類保存計画にとって最も重要なタ\n　イミングらった」	Four o’clock this morning was the most important moment for the Humanity \nPreservation Project.
+8893	チラ之助[810]	「Ｑ－ｍａｙ会の連中が核ミサイルを発射するのは、だいたいそれ\n　ぐらいの時間になると決まっていたから」	It was around this moment that the Qmay Group was going to launch \nthe nuclear missiles.
+8894	チラ之助[810]	「連中にとっては、それより遅すぎても早すぎてもダメらった」	It couldn't be too soon or too late.
+8895	チラ之助[810]	「なぜなら、遅すぎたらＶＲ１の軌道を変えても、地球に衝突させ\n　るには間に合わないし」	If it was too late, even changing VR-1's course wouldn't make it hit Earth.
+8896	チラ之助[810]	「逆に早すぎたら早すぎたで、今度はＶＲ１は地球をまたいで、反\n　対側を通り過ぎていってしまうことになるからら」	And if it was too early, VR-1 would just go flying in front of it.
+8897	チラ之助[810]	「まさに運命の時だったのらよ、今日の午前４時前後という時刻は\n　……」	4:00 AM this morning was the critical moment.
+8898	チラ之助[810]	「なのにキサマは……」	But you...
+8899	チラ之助[810]	「まあ、くどくどとまわりくどいことを言っていても仕方がない」	Well, there's no point in beating around the bush.
+8900	チラ之助[810]	「結論を言おう」	I'll just get to the point.
+8901	チラ之助[810]	「人類保存計画は――失敗した」	The Humanity Preservation Project is a failure.
+8902	チラ之助[810]	「核ミサイルが発射されてしまった以上、もうどうすることもでき\n　ない」	Now that the nuclear missiles have been launched, there's nothing left \nto do.
+8903	チラ之助[810]	「これにてＶＲ１が地球に衝突することは確定的となった」	VR-1 is going to hit Earth, no matter what.
+8904	チラ之助[810]	「つまりキサマは落ちてしまったってこと」	In other words, you fell off
+8905	チラ之助[810]	「約束の地へとつながっていた、たった１本のピアノ線からね」	from the only tightrope that connected to the promised land.
+8906	チラ之助[810]	「もうキサマが、最高にハッピーでピースフルな未来にたどりつく\n　ことは決してないだろう」	You'll never reach the happiest, most peaceful future.
+8907	チラ之助[810]	「残念らけど、あきらめてほしいのら……」	I'm sorry, but I want you to give up.
+8908	遊太[110]	「なあ、どうしてそんなふうに平然としていられるんだ……？」	Hey, how can you be so calm?
+8909	チラ之助[810]	「まあ、おいらには、次があるからね」	Well, for me, there's a next time.
+8910	チラ之助[810]	「キサマにはないけど」	For you, there is no next time.
+8911	チラ之助[810]	「大事なことだから３回言ったのら」	It's important, so I said it three times.
+8912	チラ之助[810]	「おいら、ほんとのこと言うと、キサマにはものすごい可能性を感\n　じてたのらよ」	To tell you the truth, I felt a lot of possibilities in you.
+8913	チラ之助[810]	「これまでにキサマはいくつもの掟破りを犯してきた」	You've broken the rules a lot.
+8914	チラ之助[810]	「いわば劣等生中の劣等生……」	You're one of the worst students I've ever had.
+8915	チラ之助[810]	「でもね、出来の悪い生徒だからこそかわいいって気持ちも、おい\n　らの中にはあったのら」	But you know, sometimes the worst students are the ones we love \nthe most.
+8916	チラ之助[810]	「これまでに何十億という失敗例を見てきたけど、キサマみたいな\n　やつは初めてで……」	I've seen billions of failures, but never one like you.
+8917	チラ之助[810]	「もっとも、その何十億という失敗を犯してきたのも、同じキサマ\n　であることに違いはないんらけど……」	Of course, it was all the same you who failed those billions of times, \nthough.
+8918	チラ之助[810]	「でも、なんと言うか、その中でも特にキサマは、反抗的で、独創\n　的で、奇抜だったのら」	But you were unique. You were rebellious. You were creative.
+8919	チラ之助[810]	「だからこそおいらは、ひそかにキサマの活躍に期待してた」	So I was hoping for great things from you.
+8920	チラ之助[810]	「なにか新しい未来を切り｛拓；ひら｝き、未知のピアノ線を引いてくれるん\n　じゃないかって、わくわくしながら見守ってたのら」	I was hoping that maybe you could open up the way to a new future. \nYou could lay down a new tightrope.
+8921	チラ之助[810]	「だけど、こんな結果になってしまって……」	But this is how it turned out, instead.
+8922	チラ之助[810]	「正直、期待はずれらったよ……」	To be honest, I'm disappointed.
+8923	チラ之助[810]	「さてと、負け｛戦；いくさ｝は決まった」	Anyway, your loss is certain now.
+8924	チラ之助[810]	「次は敗戦処理ら」	Now it's time to prepare for defeat.
+8925	チラ之助[810]	「なにをすべきかは……言わなくてもわかるよね？」	You don't need me to tell you what to do now, right?
+8926	チラ之助[810]	「次の遊たんにバトンを託すのら」	Pass the baton to the next Yutan.
+8927	チラ之助[810]	「希望という名の、バトンを……」	The baton named hope...
+8928	遊太[110]	「覚悟はできてる……」	I'm ready.
+8929	遊太[110]	「これが俺の……落とし前だ」	This is my way... of ending this.
+8930	ちよ子[1110]	「ダメ、そんなの絶対許さないから！」	No! I'm not letting you do that!
+8931	ぐり子[1120]	「なんで!?」	Why?
+8932	ちよ子[1110]	「だって、それは……」	Because that's...
+8933	パイン[1130]	「どうしたんだ？」	What's wrong?
+8934	ぐり子[1120]	「もう、返してよ！」	Give it back!
+8935	ちよ子[1110]	「やだ！」	No! I'm not letting you do that!
+8936	ぐり子[1120]	「返してってばぁ！」	I said give it back!
+8937	パイン[1130]	「だ、大丈夫か、ちよ子……？」	A-Are you okay, Chiyoko?
+8938	ちよ子[1110]	「大丈夫じゃないぃぃぃ……」	I'm not okay!
+8939	パイン[1130]	「ぐり子、やりすぎだろ……」	Guriko, that's going too far.
+8940	ぐり子[1120]	「ふんっ……」	Hmph...
+8941	パイン[1130]	「あーあ、ひざこぞう、擦りむけちゃってるし……」	Look, your knee's scraped up.
+8942	ちよ子[1110]	「ねえ、シュッシュしてぇー」	Give it a spray!
+8943	パイン[1130]	「ああ、ちょっと待ってろ」	Yeah, just give me a second.
+8944	ちよ子[1110]	「パインじゃなくて、ぐりちゃんに言ったの！」	I was talking to Guri, not you.
+8945	パイン[1130]	「……へ？」	Huh?
+8946	ちよ子[1110]	「だってパイン、下手くそだから……」	‘Cause you're terrible at it.
+8947	ちよ子[1110]	「ぐりちゃーん、お願ぁーい、シュッシュしてシュッシュ！」	Guri! Please, give it a spray!
+8948	ぐり子[1120]	「あー、もう、わかったよ！」	Oh, fine.
+8949	ぐり子[1120]	「シュッシュね、シュッシュ」	I'll spray some stuff on it.
+8950	ちよ子[1110]	「えへっ♪　ありがとう、ぐりちゃん！」	Thanks, Guri!
+8951	愛[310]	「なんだ、起きてんじゃん」	Huh, you're awake.
+8952	遊太[110]	「チャイムぐらい鳴らしてくれ……」	At least ring the doorbell.
+8953	愛[310]	「鳴らしたけど？」	I did, though.
+8954	愛[310]	「ひどい顔……」	You look awful.
+8955	愛[310]	「目の下、くまができてる……」	There's bags under your eyes.
+8956	愛[310]	「寝てないの……？」	Haven't you slept?
+8957	遊太[110]	「ゆうべからずっと、ぐり子のことを……」	I've been thinking about Guriko since last night.
+8958	寺岡[610]	「９年の歳月は人を変える」	Nine years is long enough to change someone.
+8959	寺岡[610]	「変わらないきみらのほうが、どうかしてるのさ」	If you haven't changed, it's because something's wrong with you.
+8960	愛[310]	「ぐり子って……誰？」	Who's Guriko?
+8961	遊太[110]	「さあ、誰なんだろうな……」	I don't even know.
+8962	遊太[110]	「あいつはもう、ぐり子じゃないのかも……」	Maybe that's not Guriko anymore.
+8963	愛[310]	「……？」	...?
+8964	遊太[110]	「で、なにしに来たんだ……？」	So, what are you doing here?
+8965	愛[310]	「ああ、えーとね、ラブラのことなんだけど……どこに行ったか知\n　らない？」	Oh, um... it's about Rabura. Do you know where she went?
+8966	愛[310]	「昨日からずっと姿を見かけてなくて……」	I haven't seen her since yesterday.
+8967	愛[310]	「それで、部屋に行ってみたら、置き手紙が……」	And she left a letter in her room.
+8968	遊太[110]	「安心しろ……」	Don't worry.
+8969	遊太[110]	「ラブラなら明日、３０日の深夜には戻って来る……」	She'll be back by the night of the 30th.
+8970	愛[310]	「遊太には、言ったんだ、いつ戻って来るのか……」	She told you when she's come back?
+8971	遊太[110]	「ん、あ、ああ……」	Hmm? Y-Yeah.
+8972	愛[310]	「なんだ、よかった」	Good, I'm glad.
+8973	愛[310]	「富士の樹海にでも行ったんじゃないかと思って心配しちゃった」	I was wondering if she might've wandered off to go kill herself or something.
+8974	愛[310]	「だったら、予定通りやってもいいかな……？」	Then I guess we can do it as planned, huh?
+8975	愛[310]	「みかたんとのお食事会」	Our dinner with Mikatan.
+8976	愛[310]	「今日ね、ふたりで一緒に晩ご飯作ることになってるの」	The two of us are supposed to make dinner together tonight.
+8977	遊太[110]	●「今日は成木野が倒れて、｛愛；いと｝に病院へと運ばれる日……」	●Today's the day when Narugino collapses and Ito takes her to the hospital.
+8978	愛[310]	「あ、そうだ」	Oh, I know.
+8979	愛[310]	「もしよかったら、遊太も一緒にどう……？」	Why don't you join us?
+8980	遊太[110]	「俺は、俺は……」	I... I...
+8981	みかたん[210]	「落ち着いたみたい……」	It looks like I'm a little better.
+8982	遊太[110]	「おい、まだ休んでろって……」	Hey, stay lying down.
+8983	みかたん[210]	「だから大丈夫だって言ってるでしょ……？」	I told you, I'm okay.
+8984	みかたん[210]	「薬さえ飲めば、もと通りになるんだから……」	Once I take my medicine, I'm back to normal.
+8985	みかたん[210]	「それにしても｛愛；いと｝ちゃん、遅いね……」	Ito's late, though.
+8986	みかたん[210]	「私の部屋にお味噌取りに行ったきり、全然帰って来ないし……」	She went to my room to get some miso, and she hasn't come back.
+8987	遊太[110]	「ああ、かれこれ３０分以上経つな……」	Yeah, it's been over thirty minutes.
+8988	遊太[110]	「味噌を取りに行ったのは、おまえの発作が起きる前のことだった\n　から……」	She went to get it before you collapsed, so...
+8989	遊太[110]	●「おかしい、歴史が変わってる……」	●That's strange. History's changed.
+8990	遊太[110]	●「前の歴史では、成木野が倒れたときには、すぐそばに｛愛；いと｝がいたは\n●　ず……」	●Last time, when Narugino collapsed, Ito was right there.
+8991	遊太[110]	●「俺が料理に参加したからか……？　それともなにか別の理由が…\n●　…？」	●Is it because I joined in the cooking? Or some other reason?
+8992	みかたん[210]	「ちょっと、様子見てくるね」	I'll go take a look, okay?
+8993	遊太[110]	「おまえは動くなって……」	You need to stay put.
+8994	みかたん[210]	「もう、しつこいよ？」	Jeez, I get it.
+8995	遊太[110]	「｛愛；いと｝のスマホ、か……」	Ito's smartphone, huh?
+8996	遊太[110]	●「そう言えば、ひとつ気になってたことがあったんだ」	●Come to think of it, there's something I was wondering about.
+8997	遊太[110]	「この歴史は変わってないってわけか……」	That didn't change, I guess.
+8998	遊太[110]	●「友田はたぶん、まだ病院にいると思う」	●Tomoda's probably still in the hospital.
+8999	遊太[110]	●「言うまでもなく、俺が両手両足の骨を折ったからだ」	●Obviously, because I broke all his limbs.

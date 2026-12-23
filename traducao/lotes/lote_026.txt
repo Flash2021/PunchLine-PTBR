@@ -1,0 +1,200 @@
+5200	明香[410]	「とにかくそんなわけで、その日、ウチはふたりの住むアパートに\n　向かったんや」	Anyway, on that day, I went to the apartment where they lived.
+5201	明香[410]	「時刻は深夜、殴りつけるような雨が降っとった」	It was late at night, and the rain was pouring hard.
+5202	明香[410]	「その雨に打たれながら、成木野はしゃがみ込んで泣いとった」	Narugino was crouching down in the rain and sobbing,
+5203	明香[410]	「黒焦げになったアパートの、湯気が立ち昇る残骸の中で……」	in the middle of the smoking remains of what used to be her apartment.
+5204	明香[410]	「どないなっとんねん……」	What happened here?
+5205	明香[410]	「泣くな！　うるさい！」	Don't cry! It’s annoying!
+5206	みかたん[210]	「誰……？」	Who's there?
+5207	明香[410]	「ウチか？」	Me?
+5208	明香[410]	「ウチはな、今日からおまえの保護者になるもんや」	I'm your guardian from now on.
+5209	みかたん[210]	「ほごしゃ……？」	Guardian?
+5210	明香[410]	「詳しいことは後で説明したる」	I'll explain the rest later.
+5211	明香[410]	「とにかく――逃げるんや！」	For now, just get out of here!
+5212	みかたん[210]	「でも、石形さんが……石形さんが……」	But Mr. Ishigata... Mr. Ishigata is...
+5213	明香[410]	「これを見ぃ！」	Look at this!
+5214	明香[410]	「そいつはもうこの世にはおらんねん！」	He's gone! He's dead!
+5215	隣人Ａ[3110]	「おい、一体なにがあったんだ……？」	Hey, what happened here?
+5216	隣人Ｂ[3210]	「見ろ、あそこに子どもがいるぞ！」	Look, there's a kid over there!
+5217	明香[410]	「あかん、行くで！」	Oh no! Let's go!
+5218	明香[410]	「ったく、いつまで泣いとんねん！」	Jeez... Stop crying!
+5219	明香[410]	「おまえはこれからヒーローになんねんで！」	You're going to be a hero!
+5220	明香[410]	「正義のヒーローに！」	A real superhero!
+5221	明香[410]	「なのに、そんなふうにめそめそしとったら笑われるやろが！」	So if you keep crying like that, people will laugh at you!
+5222	みかたん[210]	「ねえ……あなたほんとに……誰なの？」	Hey... Who are you, really?
+5223	明香[410]	「ウチの名前は台初明香」	My name's Meika Daihatsu.
+5224	明香[410]	「おまえを保護し、育成し、支援するためにやってきた――ロボッ\n　トや」	I'm going to protect you, raise you, and support you—and I'm a robot.
+5225	愛[310]	「ちょ、ちょっと待って……」	W-Wait a second.
+5226	愛[310]	「全然状況がつかめないんだけど……」	I don't understand.
+5227	愛[310]	「そもそも、なんで明香はそのアパートに行ったの？」	Why'd you go to Mikatan's apartment, anyway?
+5228	明香[410]	「亡くなる直前の、おじいからの指示やってん」	It was what my grandpa told me to do right before he died.
+5229	明香[410]	「『そこに行って、ひとりの少女に会え』っちゅうのがな」	“Go there, and meet a little girl,” he said.
+5230	愛[310]	「うーん……いろいろと聞きたいことはあるけど、まあいいや」	Hmm... I've got a lot of questions, but whatever.
+5231	愛[310]	「で、そこに行ったら、アパートは黒焦げになってたと……」	So you arrived and the apartment was burned down?
+5232	明香[410]	「石形が……自爆したからや」	Ishigata blew himself up.
+5233	愛[310]	「自爆……！？」	Blew himself up?!
+5234	明香[410]	「石形と成木野は、とある研究所から逃げ出して来たんや」	He and Narugino had escaped from a certain lab.
+5235	明香[410]	「長野県の山奥にある『ユーバラボ』ってとこからな」	It was a place called Uber Labs, deep in the Nagano mountains.
+5236	明香[410]	「そのラボの研究テーマは――エピジェネティクス」	The lab was researching what's called epigenetics.
+5237	明香[410]	「簡単に言うと、遺伝子のスイッチをＯＮにしたり、ＯＦＦにした\n　りする仕組みについて、研究しとるところやったんや」	Put simply, they were looking for ways to turn certain gene switches on \nor off.
+5238	愛[310]	「全然簡単には聞こえないんだけど……」	That doesn't sound simple at all.
+5239	明香[410]	「まあとにかく、ふたりはその研究所の奴らに追われとってん」	Well, anyway, the two of them were being chased by people from that lab.
+5240	明香[410]	「それで、東京まで出て来て、１年間は見つからずに過ごすことが\n　できてんけど……」	So they came to Tokyo and managed to avoid being found for a year.
+5241	明香[410]	「８年前のあの日、ついに居場所を突き止められてな……」	On that day, they finally caught up to them.
+5242	明香[410]	「石形がまずやったことは、成木野を逃がすことやった」	The first thing Ishigata did was get Narugino out of the apartment.
+5243	明香[410]	「９歳のあいつを説得して、秘密の抜け道から外に出るよう指示し\n　たんや」	He managed to convince her to use a secret exit to go outside.
+5244	明香[410]	「その上で、事前に仕掛けておいた爆弾の起爆スイッチを押した」	And then he pressed the detonator switch on a bomb he'd planted in \nadvance.
+5245	明香[410]	「自分の身を犠牲にして、追っ手もろとも吹き飛ばしたんや」	He sacrificed himself and blew up his pursuers.
+5246	愛[310]	「詳しいことはよくわからないけど、いずれにせよ、その『ユーバ\n　ラボ』っていう研究所が、なにか関係してるんだね？」	I don't really understand the details, but basically, this Uber Labs place \nhas something to do with it, right?
+5247	愛[310]	「みかたんの、体のことと……」	I mean, with Mikatan's body.
+5248	明香[410]	「あいつはその研究所の実験体、モルモットやってん」	She was a test subject there.
+5249	明香[410]	「そこで『ハーキュリーウイルス』って名前の特殊なウイルスに―\n　―」	She was infected with a special virus called the Hercules Virus.
+5250	明香[410]	「って、あれ……？　ムヒはどこや……？」	Wait... Where's Muhi?
+5251	愛[310]	「ムヒなら、あそこに……」	He's over there.
+5252	明香[410]	「な――あいつ、なにしとんねん！」	Hey, what's he doing?
+5253	明香[410]	「勝手に包帯取ったらあかんやろが！」	Don't take off your bandage!
+5254	明香[410]	「え……？　なんでや……」	Huh? How...
+5255	愛[310]	「どうしたの？」	What's wrong?
+5256	明香[410]	「ムヒのケガが……治っとる……」	His injury's healed.
+5257	明香[410]	「トラバサミの歯、あんなに深く突き刺さっとったのに……」	The teeth on that bear trap had bitten into him really deep.
+5258	愛[310]	「トラバサミ……？」	Bear trap?
+5259	愛[310]	「あ、ちょっと待って……」	Oh, wait a second.
+5260	愛[310]	「メール……」	A message...
+5261	明香[410]	「どないしてん？」	What's wrong?
+5262	明香[410]	「なあ｛愛；いと｝、聞いとるんか？」	Hey, Ito, are you listening?
+5263	愛[310]	「（みんな……私のせいなんだ……）」	(It's all my fault.)
+5264	明香[410]	「え……？」	Huh?
+5265	愛[310]	「（私の……私の……）」	(It's my fault. My fault...)
+5266	明香[410]	「おい｛愛；いと｝、どこ行くねん！」	Hey, Ito! Where are you going?!
+5267	明香[410]	「ったく、なんやねんな、あいつ……」	Jeez, what's her problem?
+5268	【システム】[0]	人類滅亡マデ アト...２日	Time Until Humanity Is Destroyed... 2 Days.
+5269	遊太[110]	「チラ之助……チラ之助……」	Chiranosuke... Chiranosuke...
+5270	チラ之助[810]	「うん、知ってるのら……」	Yeah, I know.
+5271	遊太[110]	「もしかして、見てたのか！？」	Were you watching?
+5272	チラ之助[810]	「まさか……」	Of course not.
+5273	チラ之助[810]	「犯行がおこなわれたところは見てないよ」	I didn't see it happen.
+5274	チラ之助[810]	「おいらが行ったときにはもう……」	By the time I got there, she was already...
+5275	遊太[110]	「一体、なんでこんなことに……」	How did this happen?
+5276	チラ之助[810]	「ゆうべ、｛愛；いと｝のスマホにメールが送られて来たら？」	Ito got a message on her phone last night, right?
+5277	チラ之助[810]	「あのメールの指示に従って、｛愛；いと｝は｛石乃狩；いしのがり｝神社に行ってしまったの\n　ら」	She did what the message said and went to Ishinogari Shrine.
+5278	チラ之助[810]	「メールの送信者は、爆弾を仕掛けた犯人と同じ……」	The person who sent the message was the same as the one who set \nthe bomb.
+5279	チラ之助[810]	「つまり……」	In other words...
+5280	遊太[110]	「亀男か……」	Turtle Man, huh?
+5281	遊太[110]	「あいつが……｛愛；いと｝を……」	He killed Ito.
+5282	遊太[110]	「どうして……」	Why?
+5283	遊太[110]	「俺は｛愛；いと｝を守ってやることができなかった……」	I couldn't protect her.
+5284	遊太[110]	「助けてやることができなかった……」	I couldn't help her.
+5285	遊太[110]	「結局、霊力なんか持ってたって、なんの役にも……」	In the end, this spirit power doesn't do me any good.
+5286	チラ之助[810]	「遊たん、そんなことはないのら」	Yutan, that's not true.
+5287	チラ之助[810]	「キサマは｛愛；いと｝を守ることができる」	You can protect Ito.
+5288	チラ之助[810]	「過去に戻ればいいのらよ」	Just go back into the past.
+5289	チラ之助[810]	「｛愛；いと｝が殺される前の時間に……」	To before Ito is killed.
+5290	チラ之助[810]	「そうすれば、犯行を未然に防ぐことが……」	Then you can stop it.
+5291	チラ之助[810]	「今のキサマの霊力レベルなら、決して不可能ではない」	With your current spirit power level, it's not impossible.
+5292	チラ之助[810]	「時間的引力の弱いポイントにも、ジャンプすることができるはず\n　ら」	You should be able to jump to points with even weak temporal attraction.
+5293	チラ之助[810]	「ただしその場合、ひとつだけ必要なものが……」	But there's one thing you need for that.
+5294	チラ之助[810]	「｛愛；いと｝を救いたいと願う強い気持ち」	A strong desire to save Ito.
+5295	チラ之助[810]	「彼女を想う強力な思念ら」	You must think powerful thoughts about her.
+5296	チラ之助[810]	「それさえあれば――」	As long as you have those...
+5297	遊太[110]	「あるに決まってるだろ！」	Of course I do.
+5298	チラ之助[810]	「ならば遊たん、強く念じるのら」	Then Yutan, focus hard.
+5299	チラ之助[810]	「心の底から振りしぼるように、強く強く――」	As hard as you possibly can, like you're wringing every last out ounce of \nstrength from your mind.
+5300	チラ之助[810]	「その思念がキサマの力となり、運命を変える神気となる」	Those thoughts will become your strength, and give you the power to \nchange fate.
+5301	チラ之助[810]	「さあ、｛行；ゆ｝け、遊たん！」	Now go, Yutan!
+5302	チラ之助[810]	「過去へとさかのぼり、この忌まわしい歴史を変えるのら！」	Go back into the past and change this terrible history!
+5303	遊太[110]	「｛愛；いと｝……！」	Ito!
+5304	遊太[110]	「待ってろよ、｛愛；いと｝！」	Just wait, Ito!
+5305	遊太[110]	「俺が必ず、助けてやるからな！」	I'll save you!
+5306	遊太[110]	「｛愛；いと｝――！！！」	Ito!
+5307	遊太[110]	「戻った、のか……？」	I'm back?
+5308	遊太[110]	「亀男の指定した時刻は午後１１時」	The time Turtle Man gave was 11:00 PM.
+5309	遊太[110]	「その４０分前ってことは――」	If I'm 40 minutes before then, that means...
+5310	遊太[110]	「｛愛；いと｝……」	Ito...
+5311	チラ之助[810]	「とりあえず、時間をさかのぼることはできたみたいらね」	For now, looks like you succeeded in going back to the past.
+5312	遊太[110]	「あとはどうやって｛愛；いと｝を守るかだけど……」	Now, all that's left is figuring out how to protect Ito.
+5313	チラ之助[810]	「とにかく、｛愛；いと｝を神社に行かせちゃダメなのら」	You can't let her go to the shrine.
+5314	チラ之助[810]	「なんとしてでも外出を阻止しないと……！」	You need to stop her from getting outside somehow.
+5315	明香[410]	「あかん、集中でけへん……」	Dang it, I can't concentrate.
+5316	明香[410]	「いろんなことが気になってもうて……」	There's so much on my mind...
+5317	明香[410]	「まずは亀男のことや」	Starting with Turtle Man.
+5318	明香[410]	「あいつが爆弾を仕掛けたこと、成木野や｛愛；いと｝にも言うたほうがええ\n　んやろか？」	Should I tell Narugino and Ito about the bomb he set?
+5319	明香[410]	「余計な心配をかけたくないさかい、ふたりには黙っとんねんけど\n　……」	I'm keeping quiet about it because I don't want to worry the two of them, \nbut...
+5320	明香[410]	「それから、｛ＡＦＳｐａＣ；アフスパック｝のサーバのことも気がかりや」	There's also the matter of the AFSpaC server.
+5321	明香[410]	「結果的には何事もなかったからええねんけど、どうもな……」	I'm glad I didn't find anything when I looked, but still...
+5322	明香[410]	「なにかこう、釈然としないもんがあんねん」	Something just doesn't seem right.
+5323	明香[410]	「せやけど、そんなことよりもなによりも、一番心配なのは――」	But what's worrying me most...
+5324	明香[410]	「成木野のことや」	...is Narugino.
+5325	明香[410]	「あいつ、ほんま大丈夫なんやろか……？」	Is she really okay?
+5326	明香[410]	「倒れる間隔が、徐々に短くなってきとるような気がする」	It feels like she's collapsing more often.
+5327	明香[410]	「もう一度、精密検査したほうがええかもわからんな……」	I don't know if I should give her another thorough exam, either.
+5328	遊太[110]	「ラブラの奴、まだ帰って来てないのか……」	Rabura's not back yet?
+5329	遊太[110]	「あいつがいないと憑依はできないし、時間を止めずに物を動かす\n　ことも……」	If she's not here, I can't possess her, or move anything without stopping \ntime.
+5330	遊太[110]	「くそっ、弱ったな……」	Damn it. This is not good news.
+5331	遊太[110]	「チラ之助はいないみたいだ」	I guess Chiranosuke's not here.
+5332	みかたん[210]	「♪ウンベイジ～ニ、ニョプラサ～ラ～、君に魔法をかけてあげる」	Unbejini Nyprasarah! I'll put a spell on you!
+5333	みかたん[210]	「♪ウンベイジ～ニ、ニョプラク～ラ～、君の魔物を食べてあげる」	Unbejini Nyprakurah! I'll eat your demons for you.
+5334	みかたん[210]	「ねえ、私、どうすればいいのかな……？」	What am I supposed to do?
+5335	みかたん[210]	「ラブラさんは戻って来ないし……」	Rabura's not back.
+5336	みかたん[210]	「みんな、この前のケンカのこと、引きずってるみたいで……」	And it feels like everybody's still upset about the fight we had.
+5337	みかたん[210]	「きっとみんな、なにか誤解してるんだよ……」	I'm sure it's just a big misunderstanding.
+5338	みかたん[210]	「だから私、その誤解を解こうと思って……」	That's why I wanted to fix things.
+5339	みかたん[210]	「それで｛愛；いと｝ちゃんのこと、ゆうべヴィレヴァンに誘ったの」	And that's why I invited Ito to Village Vanguard last night.
+5340	みかたん[210]	「ハンバーガーはただの口実で……」	The hamburger was just an excuse.
+5341	みかたん[210]	「本当は｛愛；いと｝ちゃんから、話を聞くためだったんだ」	I just wanted to talk to Ito and hear what she had to say.
+5342	みかたん[210]	「ムヒのことや、例の動画のこと……」	About Muhi and that video...
+5343	みかたん[210]	「本当のことを聞けば、きっと仲直りできるって、思ったから……」	I was sure if I could learn the truth, we could make up.
+5344	みかたん[210]	「だけど結局、｛愛；いと｝ちゃんはなにも教えてくれなくて……」	But Ito didn't tell me anything.
+5345	みかたん[210]	「それでもしつこく聞き続けてたら、最後にはついに怒らせちゃっ\n　て……」	I kept asking her anyway, and eventually she got mad.
+5346	愛[310]	「あなたには関係ないでしょ！」	It's none of your business, is it?
+5347	愛[310]	「余計な詮索しないでくれる！？」	Would you stop asking questions?
+5348	みかたん[210]	「ねえ、ほんとにどうすればいいのかな……？」	Tell me, what am I supposed to do?
+5349	みかたん[210]	「なにか言ってよ……石形さん……」	Say something, Mr. Ishigata!
+5350	遊太[110]	●「俺は石形という名前を知っていた」	●I knew the name Ishigata.
+5351	遊太[110]	●「今、成木野が持っている写真、そこに写っている顔も……」	●And the face in the picture Narugino was holding.
+5352	遊太[110]	●「｛石形学；いしがた・まなぶ｝――ユーバラボの研究員……」	●Manabu Ishigata. A scientist at Uber Labs.
+5353	遊太[110]	●「だけど、なぜだ……」	●But why...
+5354	遊太[110]	●「どうして成木野があいつのことを知っている……」	●Why did Narugino know him?
+5355	遊太[110]	●「いや、どうしてもなにもない……」	●No, I knew why.
+5356	遊太[110]	●「ゆうべの明香の話によると、おそらく……」	●According to what Meika had said last night, she was probably...
+5357	遊太[110]	●「しかし今はそれよりもさらに重要なことがある」	●But there were more important things to worry about right now.
+5358	遊太[110]	●「もちろん――｛愛；いと｝を守ることだ」	●I had to save Ito.
+5359	遊太[110]	●「ひとまず今はそのことに集中しよう」	●For now, I needed to focus on that.
+5360	愛[310]	「けじめ、つけなきゃね……」	I need to take responsibility for this.
+5361	愛[310]	「全部、私のせいなんだから……」	It's all my fault.
+5362	愛[310]	「みんなには、言えないの……」	I can't tell anybody about it.
+5363	愛[310]	「これは私の問題だし、それに……」	This is my problem to deal with. And...
+5364	愛[310]	「大丈夫だよ、大丈夫……」	It's okay. It's okay.
+5365	愛[310]	「必ず、戻って来るから……」	I promise I'll come back.
+5366	愛[310]	「だから、心配しないで、ムヒ……」	So don't worry, Muhi.
+5367	遊太[110]	「まずい、まずいぞ……」	Not good. This is not good!
+5368	遊太[110]	「やっぱり｛愛；いと｝のやつ、神社に行くつもりなんだ」	Ito's really planning on going to the shrine.
+5369	遊太[110]	「どうにかして阻止しないと……」	I need to stop her somehow.
+5370	遊太[110]	「それにしても……なんでなんだ？」	But...
+5371	遊太[110]	「どうして亀男は｛愛；いと｝を……」	Why does Turtle Man want Ito dead?
+5372	遊太[110]	「ただの快楽殺人なのか……？」	Just for the fun of it?
+5373	遊太[110]	「亀男はサイコパスかなにかで、動画の通りに次々と人を殺してい\n　くことで快感を……？」	Is he just some psychopath who's getting off on killing the people on that \nlist in the video?
+5374	遊太[110]	「いや、だけど、明香の話によると、あの動画を作った犯人は｛愛；いと｝だ\n　ったらしい」	But no, according to what Meika said, it was Ito who made that video.
+5375	遊太[110]	「一体どういうことなんだ……？」	What's going on here?
+5376	遊太[110]	「なにがどうなってるのか、さっぱり……」	I don't understand.
+5377	遊太[110]	「さっぱりと言えば、あの爆弾についてもそうだ」	And then there's also that bomb. I don't understand that, either.
+5378	遊太[110]	「仕掛けたのが亀男だというのは、ほぼ間違いないと思うけど、そ\n　の理由がわからない」	I'm almost certain it's Turtle Man who set it, but I don't know why.
+5379	遊太[110]	「なんであいつは爆弾なんてもんを……」	Why would he set a bomb?
+5380	遊太[110]	「｛愛；いと｝を殺すためか……？」	To kill Ito?
+5381	遊太[110]	「だけど、もしもそうなら、収納の扉を開けた瞬間に起爆するよう\n　にしておけば済むことだ」	But then he should've just wired it to blow when the bottom cabinet was \nopened.
+5382	遊太[110]	「時限式になってたってことは、｛愛；いと｝に対する明確な殺意はなかった\n　ことになる」	If he made it a time bomb, that means the goal wasn't just to kill Ito.
+5383	遊太[110]	「それじゃあムヒを殺すために……？」	Was it to kill Muhi?
+5384	遊太[110]	「一緒にトラバサミを仕掛けておいたのはそのためで……」	Was that the reason he set a bear trap, too?
+5385	遊太[110]	「いや、それもおかしい」	No, that doesn't make sense.
+5386	遊太[110]	「もしも狙いがムヒだったとするなら、蜂蜜の中に毒薬でもなんで\n　も仕込んでおけばよかっただろう」	If he was just after Muhi, some poisoned honey would do the trick.
+5387	遊太[110]	「わざわざ時限爆弾とトラバサミなんていう大掛かりな仕掛けを施\n　す必要なんてなかったはずだ」	There would be no reason to set up a time bomb and a bear trap.
+5388	遊太[110]	「だったら、あの爆弾の本当の狙いはなんだったんだ……？」	So really, what was he after?
+5389	遊太[110]	「亀男の真意がまったく読めない……」	I just don't understand.
+5390	遊太[110]	「あいつは一体、なにをたくらんでる……」	What is he planning?
+5391	遊太[110]	●「結界は今日も健在だ」	●The barrier's still up.
+5392	遊太[110]	●「中に入ることはできない」	●I can't get inside.
+5393	遊太[110]	●「ところで、俺の体に取り憑いてるのは、本当に｛壺内Ｑ冥；つぼうち・きゅうめい｝なんだろ\n　うか……？」	●By the way, is it really Kyumei Tsubouchi who's possessing my body?
+5394	遊太[110]	●「昨日のチラ之助の反応からすると、なにか間違ってるような気も\n　するんだが……」	●From the way Chiranosuke was acting, that doesn't seem right.
+5395	チラ之助[810]	「遊たん、どうら？」	Yutan, how’s it going?
+5396	チラ之助[810]	「なにか、｛愛；いと｝の外出を阻止する方法は見つかったら？」	Find any way to stop Ito from getting outside?
+5397	遊太[110]	「いや……」	No.
+5398	遊太[110]	「ラブラは不在だから憑依はできないし、時間を止めずに物を動か\n　すことも……」	Rabura's not here, so I can't possess her, and I can't move anything without \nstopping time.
+5399	チラ之助[810]	「それじゃあ、いつもみたいに時間を止めて、霊力を使うしかない\n　ね」	Then you'll just have to stop time and use your spirit power like usual, \nthen.

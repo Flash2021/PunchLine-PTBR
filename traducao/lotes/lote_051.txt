@@ -1,0 +1,200 @@
+10200	明香[411]	「ほな、いこか」	Guess I'll drop in.
+10201	遊太[112]	「だめだ……やっぱり壁が邪魔で、鍵を部屋から持ち出せない」	No good. The wall's stopping me from taking the key out of the room.
+10202	遊太[112]	「とはいえ、今の俺の霊力ではドアを開けることは出来ないし……」	But with my current spirit power level, I can't open a door.
+10203	遊太[112]	「チラ之助が言ってたように、イタゴラってのを組み立てるしかな\n　いのか」	Do I just have to set up a Trick Chain, like Chiranosuke said?
+10204	明香[411]	「邪魔するで～、ラブラ」	Hey, Rabura!
+10205	ラブラ[511]	「げっ、明香！？　いきなり何よ？」	Meika?! Why are you just barging in here?
+10206	明香[411]	「おまえに用事があってな……って言うか、何しとんねん？　人形\n　と抱き合ったりして」	I needed to talk to you... Wait, what are you doing? Why are you hugging \nthat doll?
+10207	ラブラ[511]	「な、何でもないわよ……！　こ、これは霊媒の修行の一環で……」	I-It's nothing! This is part of my medium training.
+10208	ラブラ[511]	「そ、それより何よ？　伝言って」	A-Anyway, what do you want?
+10209	明香[411]	「ふーん……」	Hmm...
+10210	明香[411]	「ま、ええわ。預かった伝言ってのも、他でもない、霊媒について\n　や」	Well, whatever. I had a message. It was about your exorcism business.
+10211	ラブラ[511]	「ん？」	Hmm?
+10212	明香[411]	「ラブラに除霊の依頼や。おまえが留守の間に来客があってな。詳\n　しいことは、この手紙に書いてあるらしい」	You got a job. Someone came by while you were gone. It's all in this letter, \nthey said!
+10213	ラブラ[511]	「はいはい。えーと何々……」	Right, right. Let's see...
+10214	ラブラ[511]	「『助けてください！　この家、なにかいるみたいなんです！』」	“Please help! There's something in my house!”
+10215	ラブラ[511]	「『たぶんタニシの霊だと思います！　そのタニシが、夜な夜な、\n　私の耳もとでささやくんです！』」	“I think it's the ghost of a river snail! Every night, it whispers in my ear!”
+10216	ラブラ[511]	「『【死にたい、死にたい】って……』」	“It keeps muttering over and over about how it wants to die.”
+10217	ラブラ[511]	「『本当なんです！　信じてください！』」	“It's true! Believe me, please!”
+10218	ラブラ[511]	「はぁ……またこの手の相談か……憂鬱だわ……」	Sigh... Another one of these? How depressing.
+10219	明香[411]	「断るんか？」	You gonna turn it down?
+10220	ラブラ[511]	「いえ、請けるわ。仕方ないわよ、仕事なんだし……」	No, I'll take it. A job's a job.
+10221	ラブラ[511]	「（借金を返すためにも、選り好みなんてしてられないし……）」	(I can't be picky with that debt I have to pay back.)
+10222	明香[411]	「え？」	Huh?
+10223	ラブラ[511]	「あっ、な、なんでもないなんでもない……」	N-No, never mind.
+10224	ラブラ[511]	「ありがとう、助かったわ」	Thanks. This is a big help.
+10225	明香[411]	「ほな、ウチは行くで。なんや工具が壊れたみたいやから、修理パ\n　ーツを物置に取りにいかんと」	I'll be going, then. I think one of my machines is busted, so I'm going to \nthe storeroom to get some parts.
+10226	ラブラ[511]	「さて、と……。除霊の準備に取りかからないと」	Okay, I've gotta get ready now.
+10227	ラブラ[511]	「まずはお塩ね。確かまだキッチンにたくさんあったはずだけど…\n　…」	I'll start with salt. I'm sure there was a bunch in the kitchen, but...
+10228	ラブラ[511]	「え？　な、何よコレ？？　塩入れがシンクに落ちて台無しになっ\n　てる……！」	Huh? The salt container fell in the sink, and it's ruined!
+10229	ラブラ[511]	「まいったわ……買ってきてもいいけど、面倒なのよね……」	Oh dear. I could go buy some, but that's a pain.
+10230	ラブラ[511]	「あ、そうだ。みかたんに借りに行こう！」	I know. I'll borrow some from Mikatan!
+10231	ラブラ[511]	「あったあった――食卓塩！」	Here we go! Table salt!
+10232	ラブラ[511]	「お清めの塩って言っても、要は気持ちの問題よね」	It's supposed to be purifying salt, but it's basically all the same, right?
+10233	ラブラ[510]	「友だちが行く予定だったバーベキュー合コンが雨で中止になった\n　ぐらいにひとごとだわ」	It's got as little to do with me as the time my friend was going to a BBQ \nparty and it got canceled by rain.
+10234	ラブラ[510]	「ふぅ……わかったわ」	Fine.
+10235	ラブラ[511]	「それじゃ、私はキッチンの方を探すわね？」	Okay, I'll search the kitchen.
+10236	みかたん[211]	「お願いします」	Thanks.
+10237	ラブラ[511]	「ん？　何これ？」	Hmm? What's this?
+10238	ラブラ[511]	「ねえ、みかたーん？　こんな物が落ちてたんだけど？」	Hey, Mikatan, I found something on the ground.
+10239	みかたん[211]	「もしかして、鍵ありました？」	Did you find the key?
+10240	ラブラ[511]	「ううん、それは見つかってないんだけど……」	No, but...
+10241	ラブラ[511]	「キッチンの床に、こんなメモが落ちてたの」	There was a piece of paper on the kitchen floor.
+10242	みかたん[211]	「えーと何々……」	Let's see what it says.
+10243	みかたん[211]	「『今日中に先月の家賃を払うこと』」	“Pay last month's rent today.”
+10244	みかたん[211]	「って、いけなーい！　まだ明香に家賃払ってなかったんだった\n　！！」	Oh no! I forgot to pay Meika the rent!
+10245	ラブラ[511]	「先月分、まだ払ってなかったの？」	You didn't pay last month's rent yet?
+10246	ラブラ[511]	「（まあ、私は何ヶ月分も滞納してるけどさ……）」	(Well, to be fair, I'm several months late myself.)
+10247	みかたん[211]	「はい。仕事が忙しくて、つい後回しになって……」	Yes, I was so busy with work I kept putting it off.
+10248	みかたん[211]	「それで、今日は必ず払おうって、今朝メモに書いておいたんです\n　けど……」	So I wrote myself a note this morning so I'd remember.
+10249	ラブラ[511]	「でも、今の今まで忘れてたのね？」	But you forgot it, right?
+10250	ラブラ[511]	「早く払いに行った方がいいんじゃない？　ほら、明香って、お金\n　にはうるさいじゃない？」	Shouldn't you go pay it right now? You know how Meika is about money.
+10251	みかたん[211]	「そうですよね。私、すぐに払いに行ってきます！」	You're right. I'll go right now!
+10252	ラブラ[511]	「ないわね……」	It's not here, huh?
+10253	みかたん[211]	「ないですねぇ……」	Nope.
+10254	ラブラ[511]	「本当に鍵、こんなところにあるの～？」	Are you sure the key's around here?
+10255	みかたん[211]	「うぅ……こまったなあ……」	I dunno what to do.
+10256	遊太[111]	「どうやれば、成木野を明香の部屋に導けたんだ……？」	What could I have done to lure Narugino to Meika's room?
+10257	みかたん[216]	「おっかしいなあ……。本棚の上とかにあったりするんだべか…\n　…？」	That's right strange. Maybe it's up there on toppa th’ bookshelf.
+10258	チラ之助[811]	「さっきも言ったと思うけど、今回のイタゴラは、ラブラが除霊の\n　依頼を受けて、準備の済んだところで中断したよね？」	This Trick Chain failed when Rabura got her exorcism job and finished \npreparing, right?
+10259	チラ之助[811]	「だったらさ。除霊の準備を邪魔するイタズラをすれば、結果が\n　変わるんじゃない？」	Then if you do a trick to interrupt her preparations, wouldn't it be possible \nfor things to change?
+10260	遊太[111]	「ラブラの部屋に移動した理由は、やっぱり……？」	Is the reason we moved to Rabura's room...
+10261	チラ之助[811]	「そうそう。ここなら、たくさんのぶっ魂を集められる気がするの\n　ら」	That's right. I have a feeling you can get lots of Soul Fragments here.
+10262	遊太[111]	「はいはい」	Right, right.
+10263	チラ之助[811]	「ああ、そうそう。もう１つ注意点があったのら」	Oh, there's one more thing I need to tell you.
+10264	チラ之助[811]	「霊力レベルを上げたことで、キサマのイタズラで、すごくぶった\n　まげさせることもできるようになった」	By increasing your spirit power level, you've gained the ability to shock \nsomeone.
+10265	チラ之助[811]	「だがしかし、すごくぶったまげた住人は、リアクション芸人ばり\n　の大きな反応を見せる」	But when they get shocked, they'll get really shocked!
+10266	チラ之助[811]	「ひっくり返ったり、飛び上がったり……」	They might fall backwards or jump up.
+10267	チラ之助[811]	「すると、その反動でおパンツ様が見えてしまうというラッキース\n　ケベのリスクも伴うのら」	When that happens, there's a risk that you'll see their panties.
+10268	チラ之助[811]	「もしもイタズラしておパンツ様が見えた場合は、根性で目をそら\n　して心を落ち着かせるのらよ？」	If you do happen to see panties when doing a trick, force yourself to look \naway and calm down, okay?
+10269	【システム】[0]	※『パンツが見えるほど驚くイタズラは、【大当たりズラ】と呼ば\n　れ、たくさんのぶっ魂をはき出す、というメリットもあります』	※『Tricks that cause panties to be visible are called Lucky Tricks, and \n　will generate large numbers of Soul Fragments.』
+10270	【システム】[0]	※『しかし、たくさんのぶっ魂をゲットできるがパンツも見える、\n　というハイリスクハイリターンな側面があるわけです』	※『But you'll also see panties when you do them, making this a risky bet \n　with a big payoff.』
+10271	【システム】[0]	※『【大当たりズラ】では、【ぼっ発ゲージ】が上昇し始めると、カ\n　メラは少しずつパンツにズームしていきます』	※『When you do a Lucky Trick, the “Boom!” gauge will start to go up, and \n　little by little the camera will zoom in on the panties.』
+10272	【システム】[0]	※『あとは、通常の【ぼっ発ゲージ】上昇と同じルールです』	※『The rest of it is the same as a normal “Boom!” gauge increase.』
+10273	【システム】[0]	※『ということで、【大当たりズラ】を実行する時は【ぼっ発ゲー\n　ジ】の増加に要注意です』	※『So when you do a Lucky Trick, keep an eye on your “Boom!” gauge.』
+10274	【システム】[0]	※『【大当たりズラ】は、ターゲット名に【！】のアイコンが表示さ\n　れます』	※『Lucky Tricks will have a [!] next to the target name.』
+10275	チラ之助[811]	「ほれほれ、さっさと始めるのら！」	Now, get to work!
+10276	チラ之助[812]	「イタズラできる残り回数と、おパンツ様に気をつけて頑張るのら」	Keep an eye on the number of times you can play tricks, and watch out for \npanties!
+10277	ラブラ[511]	「霊媒が何よ、才能が何よ」	Who cares about mediums? Who cares about talent?
+10278	ラブラ[511]	「もう何もかも嫌になったわ」	I'm sick of all this.
+10279	ラブラ[511]	「こうなったら、ひたすら食べて全部忘れてやるわ」	I'm just gonna eat and forget it all.
+10280	ラブラ[511]	「大量に買っておいたバナナ、食べ尽くしてやるんだからね」	I bought this giant pile of bananas, and I'm going to eat every last one.
+10281	ラブラ[511]	「えっ！？　テレビが点いた！」	Huh?! The TV turned on!
+10282	ラブラ[511]	「呪いの現象とかじゃないわよね……」	This better not be some kind of curse.
+10283	ラブラ[511]	「うわっ！？　明かりが消えた！？」	The lights turned off!
+10284	ラブラ[511]	「故障？　やめてよ、もう……」	Did a fuse blow? Jeez, give me a break.
+10285	ラブラ[511]	「うわっ！　何よこれ！！」	What the heck?
+10286	ラブラ[511]	「あー、びっくりした……」	Man, that scared me.
+10287	遊太[111]	「くそっ、ラブラのやつ、気づいてくれないみたいだ」	Damn it. Rabura didn't notice.
+10288	遊太[112]	「そうか。時間が止まってる間に音を鳴らしても、ラブラには聞こ\n　えないんだ……」	Oh, right. If I make a sound when time's stopped, Rabura won't hear it.
+10289	ラブラ[511]	「ド、ドドドドド、ドクロが動いた！？」	Th-Th-Th-Th-The skull moved!
+10290	ラブラ[511]	「ききき……気のせいよね、きっと」	I-I-I-It's my imagination, right? It has to be.
+10291	ラブラ[511]	「それか、ねずみの仕業とか、地震の仕業とか、そんな感じの何か\n　で……」	Maybe it's a rat... or an earthquake... or something.
+10292	ラブラ[511]	「ふぅ、まったく……脅かさないでよ」	Whew... Don't scare me like that.
+10293	チラ之助[812]	「あ、そうそう、言い忘れてたけど、イタズラできる残り回数と、\n　おパンツ様に気をつけて頑張るのら」	Oh, right. I forgot to mention, but keep an eye on the number of times \nyou can do tricks, and watch out for panties.
+10294	チラ之助[811]	「うまくイタズラを連鎖させて、イタゴラを完成させるらよ」	Connect the tricks together to do a Trick Chain.
+10295	チラ之助[811]	「イタゴラの連鎖を最後まで完成させれば、このピンチを切り抜け\n　られるはずら」	If you can get the Trick Chain to go all the way to the end, you should \nbe able to find your way out of this mess.
+10296	遊太[111]	「はいはい……」	Right, right.
+10297	明香[410]	「テーブルの上に置いてあったさかい、つい手に取ってもうてんけ\n　ど」	It was sitting on the table, so I picked it up and read it,
+10298	明香[411]	「うわあっ！！！」	Uwah!
+10299	明香[411]	「な、なんや！？　何事や！？！？」	Wh-What? What happened?
+10300	明香[411]	「目覚まし！？　なんでこんな時間に鳴り出すんや？」	An alarm clock?! What's it doing going off at this hour?
+10301	愛[311]	「あれ？　今、明香の声がしたような……？」	Huh? Did I just hear Meika's voice?
+10302	愛[311]	「明香、みかたんの部屋にいるのか」	Is Meika in Mikatan's room?
+10303	愛[311]	「考えてみれば、この停電は明香のせいな気がしてきた」	Come to think of it, this power outage is probably her fault.
+10304	愛[311]	「大家の明香がしっかり管理してないから、停電になるんじゃない」	She's the landlady. If she was keeping the place repaired, the power \nwouldn't have turned off.
+10305	愛[311]	「達成寸前だった５０キル０デスがー……きぃぃ！　悔しいぃー！」	I was so close to 50 kills and 0 deaths... Gah! So frustrating!
+10306	愛[311]	「あー、腹が立ってきた！　明香に文句言ってきてやる！！」	Man, I'm pissed! I'm gonna go yell at Meika!
+10307	遊太[111]	「よっと」	Here we go.
+10308	愛[311]	「……？」	...?
+10309	愛[311]	「ちくしょー！　腹が立つーっ！！」	Gaah! I'm so mad!
+10310	愛[311]	「ばかー！　ばかー！　ばかーーっ！！！」	Dummy! Dummy! Dummy!
+10311	愛[311]	「明香ぁーー！！！」	Meika!
+10312	明香[411]	「な、なんや？　｛愛；いと｝か？　どないしたん？」	Wh-What? Ito? What's wrong?
+10313	愛[311]	「この停電、どういうこと！？」	Why's the power out?
+10314	明香[411]	「それはウチにもわからんねん」	I don't know myself.
+10315	愛[311]	「わからない？　大家のくせに？」	You don't? Even though you're the landlady?
+10316	明香[411]	「いや、そもそも、この古来館に設定してある電流の許容量は相当\n　なもんなんやで」	No, Korai House is built to handle some pretty high voltages.
+10317	明香[411]	「ちょっとやそっとのことでは、ブレーカーは落ちひんようになっ\n　とる」	It shouldn't be that easy to trip the breaker.
+10318	明香[411]	「だから、この停電はよっぽどのことで――」	So something big must've happened.
+10319	愛[311]	「言い訳なんか聞きたくない！　この停電のせいで私の５０キル０\n　デスが台無しになったんだから！」	I don't want to hear excuses! This power outage ruined my 50 kill 0 death \nstreak!
+10320	明香[411]	「な、なんやよおわからんけど、すまんかったな……」	I-I don't know what that is, but I'm sorry.
+10321	愛[311]	「謝って済むなら警察いらないの！　返して！　私の５０キル０デ\n　ス返して！！」	If apologies were enough, we wouldn't need the police! Give it back! Give \nme back my 50 kill 0 death streak!
+10322	明香[411]	「お、おい……言ってることメチャクチャやで？」	H-Hey... You're not making any sense, you know?
+10323	愛[311]	「きぃぃーーーっ！！！！」	Arrghh!
+10324	明香[411]	「いい加減にせいや！！　ちょっとは頭冷やせ！！」	Enough! Calm down!
+10325	愛[311]	「うわぁっ！！！」	Uwah!
+10326	愛[311]	「痛たたた……」	Ow...
+10327	明香[411]	「す、すまん……大丈夫か？　｛愛；いと｝？」	I-I'm sorry... You okay, Ito?
+10328	愛[311]	「……ううん。私こそ、ごめん……」	No, I'm sorry.
+10329	愛[311]	「停電で遊んでたゲームがダメになって、頭にきちゃって……」	The power outage ruined the game I was playing, and I got all mad.
+10330	明香[411]	「とにかく、停電はすぐに直すから、部屋で待っとき？」	Anyway, I'll fix it up quick, so wait in your room, okay?
+10331	愛[311]	「うん、わかった」	Yeah. Got it.
+10332	ラブラ[511]	「停電、直らないわね……」	The power's not coming back on, huh?
+10333	ラブラ[511]	「何かあったのかしら？　心配だわ……」	I wonder what happened. I'm worried.
+10334	ラブラ[511]	「うわっ！！」	Uwaah!
+10335	ラブラ[511]	「うーん……」	Ugh...
+10336	愛[311]	「ふぎゃーっ、私の大切なフィギュアが！！！」	Fgyah! My favorite figure!
+10337	愛[311]	「今の振動……ラブラね！　文句言いに行ってやる！」	That vibration... It was Rabura! I'll go yell at her!
+10338	ラブラ[511]	「このまま、ずっと電気が付かないのかしら……？」	What if the power never comes back on?
+10339	ラブラ[511]	「お先真っ暗……私の人生そのものね……」	Blackness, stretching on forever. Just like my life.
+10340	ラブラ[511]	「はぁ……憂鬱……」	Sigh... I'm so depressed.
+10341	愛[311]	「ちょっとラブラ、なにして――」	Hey, Rabura, what are you doing?
+10342	愛[311]	「うわっ！」	Uwah!
+10343	愛[311]	「うーん……」	Ow...
+10344	愛[311]	「ごほっごほっごほっ………！」	Cough, cough, cough...
+10345	愛[311]	「痛たた……なんでこんなところにバナナの皮が……」	Ouch... What's a banana peel doing here?
+10346	愛[311]	「これもみんな停電でよく見えないせいだ！」	This is all because I can't see anything in the darkness!
+10347	愛[311]	「もう！　いつまで暗いままなの！？　明香は何をしてるの！？」	Jeez, when's the power going to come back on? What's Meika doing?
+10348	愛[311]	「とっとと直せって、文句言いに行ってやる！！！」	I'm gonna go tell her to fix it right away!
+10349	愛[311]	「明香ぁ～！？　まだ停電なおらないのっ！？」	Meika, is the power back on yet?
+10350	愛[311]	「あれ？　いない……。まさか、まだみかたんの部屋にいるのか\n　な？」	Huh? She's not here. Is she still in Mikatan's room?
+10351	愛[310]	「うわっ！　なに！？」	Kyah! What?!
+10352	遊太[111]	「どうやれば、レンジの中の本に気づかせられたんだ……？」	How could I have made her notice there was a book inside the microwave?
+10353	遊太[111]	「あれから明香も、どこかへ行ってしまったし……」	Meika ran off somewhere, too.
+10354	ラブラ[511]	「明香ぁー？　ちょっといいー？」	Meika, you got a second?
+10355	遊太[111]	「お。ラブラ、良いところに！」	Oh, Rabura! Great timing!
+10356	ラブラ[511]	「明香ぁー？　いないのー？」	Meika? You're not here?
+10357	遊太[111]	「おい、ラブラ！　こっちだ！　レンジを見てくれ！　そっちじゃ\n　ない！」	Hey, Rabura! Over here! Look at the microwave! Not over there!
+10358	ラブラ[511]	「あれ？　どこに行ったのかしら？」	Huh? Where'd she go?
+10359	遊太[111]	「おい、ラブラっ！！」	Hey, Rabura! 
+10360	ラブラ[511]	「ん？　誰か呼んだ？」	Did someone just say my name?
+10361	遊太[111]	「え？」	Huh? 
+10362	ラブラ[511]	「いったーい……！」	Ow...
+10363	ラブラ[511]	「な、なんで、こんなところにコードがあるのよぉ！？」	What's a cord doing here?
+10364	遊太[111]	「どうやれば、ブレーカーが戻る前に誰かを連れてこれたんだ…\n　…？」	How could I have brought someone here before the breaker was reset?
+10365	ラブラ[511]	「明香ぁー？　停電まだ直らないのー？」	Meika, is the power back on yet?
+10366	チラ之助[811]	「今回のイタゴラは、｛愛；いと｝が素直に部屋に戻ってしまっ\n　て、そこから何も発展しなくなって中断したよね？」	This Trick Chain failed because Ito went right back to her room and nothing \nelse happened, right?
+10367	チラ之助[811]	「だったらさ。再び｛愛；いと｝が部屋を出てどこかに行くように\n　すると、結果が変わるんじゃない？」	So wouldn't things change if Ito left her room again?
+10368	チラ之助[811]	「たとえば、｛愛；いと｝の部屋の上は、ラブラの部屋らったね。\n　ラブラの部屋で騒動を起こしてみたら？」	For example, Rabura's room is above Ito's, right? What if you caused \na fuss in Rabura's room?
+10369	チラ之助[811]	「今回のイタゴラは、｛愛；いと｝がラブラの部屋で転んで気絶し\n　たところで中断したよね？」	This Trick Chain failed because Ito slipped in Rabura's room and passed \nout, right?
+10370	チラ之助[811]	「だったらさ。気絶しないように仕掛けをしたら、結果が変わるん\n　じゃない？」	So wouldn't things change if you did something so that Ito didn't pass out?
+10371	チラ之助[811]	「たとえば、｛愛；いと｝のフードにイタズラするとか……」	For example, do something with Ito's hood.
+10372	遊太[111]	「今回はこのまま｛愛；いと｝の部屋でか」	This time we're staying in Ito's room, huh?
+10373	チラ之助[811]	「そうそう。ここなら――」	That's right. I think here...
+10374	遊太[111]	「わかってるわかってる。たくさんのぶっ魂が集まるんだろ？」	I know, I know. I can gather lots of Soul Fragments, right?
+10375	チラ之助[811]	「わかってるなら、さっさと始めるのら！」	Then get to work!
+10376	愛[311]	「今日こそ、５０キル０デス達成してやるぞ～」	Today, I'm finally gonna get that 50 kills 0 deaths streak!
+10377	愛[311]	「昨夜は停電に邪魔されたけど、今夜は行ける気がする」	Last night, the power outage screwed me up, but I can feel it! Tonight's \nmy night!
+10378	愛[311]	「ふっふっふ、｛虎八郎；とらはちろう｝が新たな伝説を作る日がやってきたのだ」	Heheheh. The time's come for Torahachiro to create a new legend!
+10379	愛[311]	「んふふっ、ふふふふふっ、にひひひひひひ……」	Mwahaha, ohohohoho, nyeeheheheh!
+10380	ムヒ[911]	「ふぎゃ」	Hgyah!
+10381	愛[311]	「わぁっ！　なに、これ？」	Wah! What was that?
+10382	愛[311]	「驚いたー……」	That scared me.
+10383	愛[312]	「あーっ、私の大切なフィギュアが！」	My figure!
+10384	愛[312]	「ふぅ、無事で良かった」	Whew. I'm glad it's okay.
+10385	ムヒ[910]	「ふぎゃーふぎゃー！　ふぃー！」	Hgyah! Hgyah! Hweh!
+10386	愛[312]	「え！？　ど、どうしたの、ムヒ？」	Huh?! Wh-What's wrong, Muhi?
+10387	愛[312]	「ふぅ、やっと落ち着いてくれた……」	Whew. He finally calmed down.
+10388	遊太[111]	「くそっ、｛愛；いと｝のやつ、気づいてくれないみたいだ」	Damn it. Looks like Ito didn't notice.
+10389	愛[311]	「うわー、またかよー！」	Again?
+10390	愛[311]	「なんで、電源落ちるんだよー！　ふざけんなー！」	Why did the power go off? Damn it!
+10391	愛[311]	「今度こそ、今度こそ達成しかけてたのにぃぃぃ―――っ！」	I almost had it this time!
+10392	愛[311]	「うぅ……ぐすっ」	Waah... Sob...
+10393	愛[311]	「くそぅ、こうなったら意地でも達成してやる」	Damn it. This time, I'm getting it, no matter what.
+10394	チラ之助[812]	「では、イタズラできる残り回数と、おパンツ様に気をつけつつ、\n　イタゴラを完成させるのら」	Now, keep an eye on the number of times you can play tricks, and watch \nout for panties as you do the Trick Chain!
+10395	チラ之助[811]	「イタゴラの連鎖を最後まで完成させれば、必ずシレイは達成でき\n　るはずら」	If you can complete the Trick Chain, you'll be able to successfully complete \nthis order.
+10396	みかたん[211]	「♪素敵、素～敵、素～敵、地味に好～き～」	Wonderful! Wonderful! Wonderful! I really love you!
+10397	みかたん[211]	「♪う～ちわで扇ぐあなたの～姿が～」	The way you wave your fan!
+10398	みかたん[211]	「♪酢飯、酢～飯、ちらし寿～司～」	Sushi rice, sushi rice, chirashi sushi!
+10399	みかたん[211]	「♪な～しくずし的な～逃避～行～」	We find ourselves running away!

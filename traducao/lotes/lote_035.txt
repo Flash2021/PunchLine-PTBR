@@ -1,0 +1,200 @@
+7000	宮沢賢治[120]	「さてと、次はおまえの番だな……遊太」	All right, now it's your turn, Yuta.
+7001	遊太[110]	「どういうことなんだ！」	What do you mean?
+7002	宮沢賢治[120]	「なにが……？」	About what?
+7003	遊太[110]	「なにもかもがだよ！」	About everything!
+7004	遊太[110]	「なんでパインだなんて名乗った！」	Why did you call yourself Pine?
+7005	遊太[110]	「どうしてダムのことを知ってる！」	How'd you know about the dam?
+7006	遊太[110]	「それから、俺とこんなふうに会話できる理由もわからない！」	And I don't know how you can talk with me like this, either!
+7007	遊太[110]	「一体なにがどうなってるって言うんだ！」	What's going on here?!
+7008	宮沢賢治[120]	「遊太……空を見ろ」	Yuta, look up into the sky.
+7009	宮沢賢治[120]	「その、まさかだ」	Yup.
+7010	遊太[110]	「俺は今、興奮なんかしてないぞ！」	I didn't get excited!
+7011	宮沢賢治[120]	「十分してると思うが……」	You seem pretty excited to me.
+7012	遊太[110]	「そういう意味じゃない！」	That's not what I meant!
+7013	遊太[110]	「それに、明香は｛ＡＦＳｐａＣ；アフスパック｝のサーバにはウイルスなんてなかっ\n　たって言ってた！」	And Meika said there was no virus in the AFSpaC servers!
+7014	遊太[110]	「Ｑ－ｍａｙ会が作ろうとしてた｛Ｗ；ダブリュー｝だって、まだ完成してないはず\n　なのに……！」	And the Ws that the Qmay Group are trying to make aren't supposed to be \ncompleted yet!
+7015	遊太[110]	「なのに、どうして……」	So why?
+7016	宮沢賢治[120]	「遊太、時間がない」	Yuta, there's no time.
+7017	宮沢賢治[120]	「そこのソファを見ろ」	Look at that sofa.
+7018	遊太[110]	「ナンダーラガンダーラ……」	The Nandara Gandara...
+7019	遊太[110]	「俺の部屋から、持って来たのか……？」	You brought it from my room?
+7020	宮沢賢治[120]	「ああ」	Yup.
+7021	遊太[110]	「だけど、だからなんだって言うんだ！」	But so what?
+7022	遊太[110]	「今さら肉体を取り戻したところで、どうにもならない！」	Even if I get my body back now, it's not going to change a thing!
+7023	遊太[110]	「それに、だいいちあれには鍵がかかってて――！」	And that thing's locked, anyway!
+7024	宮沢賢治[120]	「鍵なら……ここにある」	The key's right here.
+7025	遊太[110]	「なんでおまえが……！」	Why do you...
+7026	宮沢賢治[120]	「いいからさっさと開くんだ」	Just open it. 
+7027	宮沢賢治[120]	「読んでみろ」	Read it.
+7028	遊太[110]	「おい、なんだよ、これ……」	Wh-What is this?
+7029	遊太[110]	「これだけ……」	This is all?
+7030	遊太[110]	「たったこれだけだって言うのか！」	This is all there is?
+7031	宮沢賢治[120]	「おまえはナンダーラガンダーラを見つけた」	You found the Nandara Gandara.
+7032	宮沢賢治[120]	「そのこと自体が、条件の達成を示していたんだ」	That fact alone shows you satisfied the conditions.
+7033	遊太[110]	「条件って、なんの条件だよ！」	The conditions for what?
+7034	宮沢賢治[120]	「決まってるだろう？　肉体を取り戻すための条件だよ」	For what else? For getting your body back.
+7035	宮沢賢治[120]	「おまえにはすでにその能力が備わっている」	You already have the ability.
+7036	宮沢賢治[120]	「やり方も知ってるはずだし、経験もある」	You know how to do it. In fact, you've done it already.
+7037	宮沢賢治[120]	「ナンダーラガンダーラにはなんて書いてあった？」	What did the Nandara Gandara say?
+7038	遊太[110]	「『U-turn』……」	“U-Turn.”
+7039	宮沢賢治[120]	「だから、そういうことだよ」	That's the answer.
+7040	遊太[110]	「それだけじゃわかんねえよ！」	That's not enough!
+7041	遊太[110]	「なにがなんだかさっぱり――！」	I don't understand what's going on here!
+7042	宮沢賢治[120]	「落ち着いて考えるんだ」	Calm down and think.
+7043	宮沢賢治[120]	「おまえならきっと、わかるはず……」	You know this.
+7044	遊太[110]	「もしかして、過去にさかのぼれってことか……？」	Does it mean to go back into the past?
+7045	遊太[110]	「１２月２１日――江戸川の河川敷で幽体離脱する前の時間に…\n　…！」	To when I left my body on the side of the Edo River, on December 21st?
+7046	宮沢賢治[120]	「ご名答」	That's right.
+7047	遊太[110]	「だけど、あれは１０日も前のことだぞ！」	But that's ten days ago!
+7048	遊太[110]	「いくらなんでも……！」	There's no way I can...
+7049	宮沢賢治[120]	「思い出してくれ」	Remember.
+7050	宮沢賢治[120]	「｛愛；いと｝が殺されたとき、チラ之助はなんて言ってた？」	When Ito was killed, what did Chiranosuke tell you?
+7051	宮沢賢治[120]	「それだけじゃないよな？」	That's not all, right?
+7052	宮沢賢治[120]	「もうひとつ必要なものがあると、やつは言ってたはず」	There's one other thing you need.
+7053	遊太[110]	「『｛愛；いと｝を救いたいと願う強い気持ち』……」	A strong desire to save Ito.
+7054	遊太[110]	「『彼女を想う強力な思念』……」	You must think powerful thoughts about her.
+7055	宮沢賢治[120]	「だが、今命の危険にさらされているのは｛愛；いと｝だけじゃない」	But it's not just Ito that's in danger now.
+7056	宮沢賢治[120]	「あとは、言わなくてもわかるだろ？」	You know what I'm trying to say, right?
+7057	宮沢賢治[120]	「さあ、そろそろ時間だ」	Now, come on. It's time.
+7058	宮沢賢治[120]	「おまえがこれからなすべきことはふたつある」	You have two things to do.
+7059	宮沢賢治[120]	「ひとつめは、１２月２１日、バスジャック事件が解決した直後の\n　時間へさかのぼること」	The first is to jump back in time to December 21st, directly after the bus \nhijacking.
+7060	宮沢賢治[120]	「そしてふたつめは、江戸川の河川敷に横たわった自分自身の体に\n　――取り憑くことだ」	The second is to possess your body as it lies next to the river.
+7061	宮沢賢治[120]	「そうすることで、おまえは肉体を取り戻し、みんなの命を救うこ\n　とができるようになる」	if you do that, you'll be able to get your body back and save everyone.
+7062	宮沢賢治[120]	「……はずだ」	...probably.
+7063	遊太[110]	「はず……？」	Probably?
+7064	宮沢賢治[120]	「遊太、これは間違った歴史だ」	Yuta, this history is a mistake.
+7065	宮沢賢治[120]	「あってはならない未来なんだ」	It's a future that can't be allowed to happen.
+7066	宮沢賢治[120]	「この歴史を変えてくれ」	Change this history.
+7067	宮沢賢治[120]	「残念ながら、俺は失敗した」	Unfortunately, I failed.
+7068	宮沢賢治[120]	「どうやらこれまでに何人もの俺が、同じ｛過；あやま｝ちを繰り返してきたら\n　しい」	It seems like many other iterations of me made the same mistake I did.
+7069	宮沢賢治[120]	「だが、頼む……おまえだけはどうか成功してくれ」	But you... you, at least, I hope, succeed.
+7070	宮沢賢治[120]	「俺の望みはおまえに託す」	I'm entrusting you with my hopes.
+7071	宮沢賢治[120]	「いや、これまでここに来てしまった『すべての俺たちの』だ」	No, with the hopes of all of us who came this far.
+7072	遊太[110]	「なに言ってんだよ！」	What are you talking about?
+7073	遊太[110]	「おまえは――おまえは一体……！」	Who... Who are you?
+7074	宮沢賢治[120]	「遊太、強く念じるんだ！」	Yuta, focus!
+7075	宮沢賢治[120]	「心の底から振りしぼるように、強く強く――！」	As hard as you possibly can, like you're wringing every last out ounce of \nstrength from your mind.
+7076	宮沢賢治[120]	「その思念がおまえの力となり、運命を変える神気となる！」	Those thoughts will become your strength, and give you the power to \nchange fate.
+7077	宮沢賢治[120]	「さあ、｛行；ゆ｝け、遊太！」	Now go, Yuta!
+7078	宮沢賢治[120]	「過去へとさかのぼり、この忌まわしい歴史を変えるんだ！」	Go back into the past and change this terrible history!
+7079	遊太[110]	「くそっ、意味わかんねえよ！」	Damn it! I don't understand!
+7080	遊太[110]	「ふざけんなよ！」	What the hell is going on?
+7081	遊太[110]	「なんでこんなことに……！」	Why is this happening!
+7082	遊太[110]	「でも、とにかく――」	But I guess I just have to...
+7083	遊太[110]	「やるしかないのか……」	I just have to do it?
+7084	遊太[110]	「そうだ、やるしかないんだ！！！」	That's right! I just have to do it!
+7085	遊太[110]	「明香のために……！！！」	For Meika!
+7086	遊太[110]	「ラブラのために……！！！」	For Rabura!
+7087	遊太[110]	「｛愛；いと｝のために……！！！」	For Ito!
+7088	遊太[110]	「それから――！！！」	And...
+7089	遊太[110]	「成木野のために……！！！」	For Narugino!
+7090	遊太[110]	「みんな、待っててくれ！！！」	Everyone, wait for me!
+7091	遊太[110]	「俺が必ず助けてやる！！！」	I'll save you all!
+7092	遊太[110]	「絶対に！！！　絶対に！！！」	I promise! I promise!
+7093	チラ之助[810]	「人類保存計画」	The Humanity Preservation Project.
+7094	遊太[110]	「間違いなく、俺だ……」	It's definitely me.
+7095	遊太[110]	「俺は肉体を、取り戻したんだ……」	I got my body back.
+7096	遊太[110]	●「俺は大晦日の夜から、今日――２１日の午後へと時間をさかのぼ\n　り、河原に横たわっていた自分の肉体へ飛び込んだ」	●I came back from New Year's Eve to today, the afternoon of the 21st, to \npossess my own body as it lay on the river bed.
+7097	遊太[110]	●「つまり、かつて俺の体を乗っ取っていたのは、他でもない――未\n　来からやって来た、俺自身だったってわけだ」	●In other words, the person who took over my body is none other than me, \nmyself.
+7098	遊太[110]	●「その結果、俺の幽体は弾き出されて、今……」	●As a result, my astral body was booted out of my body, and is now...
+7099	チラ之助[810]	「ご苦労さん」	Welcome back.
+7100	チラ之助[810]	「ずいぶん時間がかかったみたいらね、警察の事情聴取」	I guess the police questioning took a long time, huh?
+7101	遊太[110]	「おまえ、なんで……」	Why are you...
+7102	チラ之助[810]	「キサマには、まだたっぷりとしてもらわなきゃならないことがあ\n　るからね」	There are still a lot of things I need you to do.
+7103	遊太[110]	「まだ、見えるんだな……」	I can still see you, huh?
+7104	チラ之助[810]	「キサマは肉体を取り戻したが、幽体の霊力レベルは以前のまま」	You have your body back, but you've kept the spirit power level you had \nas an astral body.
+7105	チラ之助[810]	「要は、修行を積んで霊能者になったようなもんら」	Basically, you've trained to become a medium.
+7106	遊太[110]	「ってことは、今のおまえは、幽体だった頃の俺を知ってるのか？」	So you know what happened to me when I was an astral body?
+7107	チラ之助[810]	「キサマがこれまでの１１日間にしてきたことは全部把握してる」	I know everything that happened to you over the past eleven days.
+7108	チラ之助[810]	「いや、『これからの１１日間』と言うべきかな……」	Or should I say, the eleven days to come.
+7109	遊太[110]	「なあ、チラ之助、聞きたいことが山ほどある」	Chiranosuke, there's a lot of things I want to ask you.
+7110	遊太[110]	「まずは一番重要なことからだ」	First, the most important one.
+7111	遊太[110]	「どうして小惑星ＶＲ１は、地球に落ちて来ることになったんだ…\n　…？」	Why did VR-1 hit the Earth?
+7112	チラ之助[810]	「大晦日の夜、ミヤケンから聞かなかった？」	Didn't you hear it from Miyaken on New Year's Eve?
+7113	チラ之助[810]	「『俺は失敗した』って……」	It was because he failed, he said.
+7114	遊太[110]	「確かに……聞いたけど……」	Yeah, I heard it, but...
+7115	遊太[110]	「あいつは一体……」	What did he...
+7116	遊太[110]	「だから｛古；ふ｝りぃって」	I told you, that's really old.
+7117	チラ之助[810]	「この期に及んで、まだあいつが誰なのか気づいてないって言うの\n　ら？」	Are you telling me that even now, you still don't know who that is?
+7118	遊太[110]	「あいつは俺の顔をしてた……」	He had my face.
+7119	遊太[110]	「ってことは、あいつは未来の俺――」	Which means he was the future me.
+7120	遊太[110]	「この俺の１０日後の姿が、あいつってことなのか……？」	He's who I'll be in ten days?
+7121	チラ之助[810]	「それ以外にないでしょー」	Who else could he be?
+7122	遊太[110]	「だけどおまえは、肉体を取り戻したら、最高にハッピーでピース\n　フルな未来が待ってるって……」	But you said if I got my body back, there was the happiest and most \npeaceful future waiting for me.
+7123	チラ之助[810]	「確かに、待ってるよ、どこかでね」	It is waiting for you. Somewhere.
+7124	チラ之助[810]	「でもそれは向こうからやって来てくれるものじゃない」	But it's not going to come find you on its own.
+7125	チラ之助[810]	「キサマがそこへと至る道を切り｛拓；ひら｝き、｛自；みずか｝ら歩んで行かなければな\n　らないのら」	You need to open the path to it and go there yourself.
+7126	チラ之助[810]	「それに失敗すると……」	And if you fail...
+7127	チラ之助[810]	「キサマは同じ｛轍；てつ｝を踏んではならない」	You can't make the same mistake.
+7128	チラ之助[810]	「絶対に、確実に、今度こそは、なにがなんでも成功させなければ\n　ならないのら」	You need to make sure it succeeds this time, no matter what.
+7129	チラ之助[810]	「人類保存計画を……」	The Humanity Preservation Project...
+7130	遊太[110]	「人類……保存計画……？」	The Humanity Preservation Project?
+7131	チラ之助[810]	「本当は『保管』でもよかったんらけど、それだとほら、なんかあ\n　れじゃん？」	It was almost “The Human Instrumentation Project,” but that got shot \ndown.
+7132	遊太[110]	「で、何なんだよ、その計画は……？」	So, what is this project?
+7133	チラ之助[810]	「だから人類という生物種が、絶滅しないようにするための計画の\n　ことらよ」	It's a project to preserve humanity from going extinct.
+7134	チラ之助[810]	「簡単に言うと、小惑星ＶＲ１の衝突を阻止し、人類を守る計画の\n　こと」	Put simply, it's a plan to stop asteroid VR-1 from hitting the Earth and \nprotect humanity.
+7135	遊太[110]	「それを実行するのが、この俺だって言うのか……？」	And it's my job to carry that out?
+7136	チラ之助[810]	「大事なことだからもう一度言うけど、キサマは絶対に、確実に、\n　この計画を成功させなければならない」	This important, so I'll say it again. You absolutely must carry out this plan.
+7137	チラ之助[810]	「その｛遂行；すいこう｝は、なかば宿命づけられたこと――」	This is something destiny has tasked you to do.
+7138	チラ之助[810]	「キサマはそういう星のもとに生まれて来たのら」	This was your fate from the moment you were born.
+7139	チラ之助[810]	「キサマの幽体が２度続けて興奮すると、ＶＲ１が落ちて来ちゃう\n　のはそのため」	That's why VR-1 hits if your astral body gets excited twice.
+7140	遊太[110]	「え……？」	Huh?
+7141	チラ之助[810]	「キサマの幽体が連続的に興奮すると、なにが起こる？」	What happens if your astral body gets excited more than once?
+7142	遊太[110]	「魂の緒を伝わって、とんでもない量の興奮エナジーが、肉体へ…\n　…」	A huge amount of excitement energy travels through the Soul Cord...
+7143	チラ之助[810]	「するとどうなる？」	And then?
+7144	遊太[110]	「俺の体は……死ぬ」	My body dies.
+7145	チラ之助[810]	「その結果……？」	And as a result?
+7146	遊太[110]	「俺は人類保存計画を遂行することができなくなって、ＶＲ１は地\n　球に衝突……」	I can't carry out the Humanity Preservation Project, and VR-1 hits Earth.
+7147	遊太[110]	「なんでだよ！　どうして俺じゃなきゃいけないんだ！」	Why? Why does it have to be me?
+7148	チラ之助[810]	「だから宿命だって言ったら？」	I told you, it's destiny.
+7149	チラ之助[810]	「どうしてもキサマの力が必要なのらよ」	Your power is needed, no matter what.
+7150	チラ之助[810]	「高い霊力レベルを持ち、なおかつユーバ化の能力を備えているの\n　は、キサマしか、いないからね」	You're the only person with a high level of spirit power and the ability \nto Uberfy.
+7151	遊太[110]	「おまえが自分ですればいいだろうが！」	Why don't you do it?
+7152	チラ之助[810]	「できるものなら、そうしたいよ」	I would if I could.
+7153	チラ之助[810]	「でもね、おいらにはその権限がないのら」	I don't have that authority, though.
+7154	チラ之助[810]	「おいらはこう見えても上級霊」	Whether I look it or not, I'm a Higher Spirit.
+7155	チラ之助[810]	「『上級霊は、現実世界の出来事に直接干渉してはならない』」	Higher Spirits are not allowed to interfere with the goings-on of the real \nworld.
+7156	チラ之助[810]	「それが霊界のルールなのら」	That's the law of the spirit world.
+7157	チラ之助[810]	「おいらに許されてるのは、ただアドバイスを与えることだけ」	All I'm allowed to do is give you advice.
+7158	チラ之助[810]	「これまでおいらが直接手を貸さなかったのは、だからなのら」	That's why I haven't helped you directly so far.
+7159	遊太[110]	「どうして今まで黙ってたんだ！」	Why didn't you tell me earlier?!
+7160	チラ之助[810]	「その件については、前に答えたはずらけど？」	I've answered that question, haven't I?
+7161	チラ之助[810]	「なるべく歴史を変えたくなかったかららよ」	I wanted to avoid changing history as much as possible.
+7162	チラ之助[810]	「とはいえ、最終的には歴史を変えてもらわなきゃ困るんだけどね」	Of course, in the end, I'll need you to change history.
+7163	チラ之助[810]	「途中まではってこと」	So it's just until then.
+7164	チラ之助[810]	「これから行われる計画には、キサマだけではなく、住人たちの協\n　力が必要不可欠」	The project requires not just your help, but the help of the rest of \nthe residents of Korai House.
+7165	チラ之助[810]	「みんなの結束力が強くないと、この計画は成功しないのら」	Without a strong bond between them, this project will fail.
+7166	チラ之助[810]	「その結束力を高めてくれたのが――幽体だった頃のキサマ」	And it was your job, when you were an astral body, to bring them together.
+7167	チラ之助[810]	「キサマがみんなの生活に干渉することで、様々な出来事が生まれ\n　ていったのら」	All kinds of things happened in their lives because of you.
+7168	チラ之助[810]	「｛幸励術；こうれいじゅつ｝の一件……」	Cheeromancy...
+7169	チラ之助[810]	「｛愛；いと｝がムヒを隠そうとしたこと……」	Ito trying to hide Muhi...
+7170	チラ之助[810]	「ストレンジジュースの正体がバレたこと……」	Everyone finding out Strange Juice's identity...
+7171	チラ之助[810]	「数え上げたらキリがない」	Countless things, big and small.
+7172	チラ之助[810]	「それらの出来事のひとつひとつが、彼女たちの絆を深めていった」	Each one of those events brought them closer together.
+7173	チラ之助[810]	「いや、正確に言うと、これから……深めていくことになるのら」	No, more precisely, are going to bring them together.
+7174	チラ之助[810]	「だからおいらは黙ってたのら」	That's why I didn't say anything.
+7175	チラ之助[810]	「それらの歴史を、再現するためにね」	To help recreate that history.
+7176	遊太[110]	「だからって、大晦日まで引っぱることはないだろう……？」	But you didn't have to drag that out until New Year's Eve, did you?
+7177	遊太[110]	「もっと早く教えてくれりゃあ、あの悲劇が訪れる前に時間をさか\n　のぼることだって――」	If you'd told me earlier, I could've gone back to before that tragedy...
+7178	チラ之助[810]	「無理らよ、それはできなかったのら」	No. That's impossible.
+7179	チラ之助[810]	「キサマが肉体を取り戻したあの時刻は、時間的引力が極めて弱い\n　地点だったのら」	The time when you got your body back is one with an extremely weak \ntemporal attraction.
+7180	チラ之助[810]	「あそこへとジャンプするには、最低でも１２以上の霊力レベルが\n　必要らった」	A spirit power level of at least 12 is needed to jump there.
+7181	チラ之助[810]	「また同時に『みんなを救いたいと願う強い気持ち』も、キサマの\n　中になければならなかった」	And at the same time, you needed a strong desire to save them all.
+7182	チラ之助[810]	「キサマはあの数日間、古来館の住人たちの営みをずっと眺めてき\n　た」	For those few days, you saw every aspect of their lives.
+7183	チラ之助[810]	「そのことによって、自然とキサマの中には、みんなに対する愛情\n　が芽生えていった」	As a result, you naturally grew to love them.
+7184	チラ之助[810]	「それが最大値に達したのが大晦日」	That love reached its peak on New Year's Eve.
+7185	チラ之助[810]	「霊力レベルが１２になったのもあの日」	That's also the day when your spirit power level reached 12.
+7186	チラ之助[810]	「ジャンプの条件を満たすには、それまでの期間がどうしても必要\n　だったのら」	That's the absolute minimum amount of time required for the jump.
+7187	チラ之助[810]	「もしもその途中のどこかで、キサマに真相を告げていたらどうな\n　ってたと思う？」	If I had told you the truth somewhere before then, what would you have \ndone?
+7188	チラ之助[810]	「キサマはたぶん思いもよらぬ行動に出ただろう」	Probably something I couldn't predict.
+7189	チラ之助[810]	「それはおいらにとって都合の悪いことだった」	And I wanted to avoid that.
+7190	チラ之助[810]	「キサマを上手く誘導するには、おいらの想定の範囲内で動いても\n　らわなければならなかったのらよ」	If I wanted to guide you, I needed you to behave in ways I could predict.
+7191	遊太[110]	「なんか、｛癪；しゃく｝に｛障；さわ｝るな……」	That kind of pisses me off.
+7192	遊太[110]	「まるでおまえの手の中で、踊らされてたみたいで……」	It's like you were manipulating me the whole time.
+7193	みかたん[210]	「遊太くん、いる？」	Yuta, are you there?
+7194	みかたん[210]	「ちょっと、いいかな？」	Can I talk to you for a second?
+7195	遊太[110]	「この声は、成木野……？」	This voice... is that Narugino?
+7196	遊太[110]	「８時２０分――俺の幽体が意識を取り戻す前の時間だ」	It's 8:20. That was before my astral body woke up.
+7197	遊太[110]	「つまり、俺の知らない時間……」	In other words, I don't know what happened at this time.
+7198	みかたん[210]	「ねえ、いるんでしょ？」	Hey, you're here, right?
+7199	みかたん[210]	「さっき玄関を開く音、聞こえたから……」	I heard you come in.

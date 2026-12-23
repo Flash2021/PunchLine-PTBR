@@ -1,0 +1,200 @@
+1400	ラブラ[510]	「まあ、いいわ」	Well, that's fine.
+1401	ラブラ[510]	「ううん、ちっともよくないけど、とりあえずあなたが悪魔だって\n　いうのはわかった」	No, it's not fine at all, but at least I understand that you're a devil.
+1402	ラブラ[510]	「それじゃあ、次の質問」	Okay, on to my next question.
+1403	ラブラ[510]	「念のため、これが偶然じゃないかどうかを確かめておきたいの」	Just in case, I want to make sure this isn't a coincidence.
+1404	ラブラ[510]	「今、私が挙げてるのは左手？」	Am I raising my left hand?
+1405	ラブラ[510]	「もう一度、聞くわよ？」	I'll ask again, okay?
+1406	ラブラ[510]	「私は今、左手を挙げてる？」	Am I raising my left hand?
+1407	ラブラ[510]	「違うわよ！　どっからどう見ても右手じゃない！」	No! I am definitely raising my right hand!
+1408	ラブラ[510]	「間違いないわ……」	That settles it.
+1409	ラブラ[510]	「あの交霊術、本当だったんだ……！」	This necromancy is real!
+1410	ラブラ[510]	「こうしちゃいられない！」	I've gotta go!
+1411	ラブラ[510]	「みんなに知らせないと！」	I need to tell everyone!
+1412	【システム】[0]	＠バナナの皮＠パナマのおっさん	＠Banana Peel＠Panama Hat Guy
+1413	遊太[111]	「し、しまった……っ！！」	O-Oh no!
+1414	みかたん[210]	「もう、誰だよぅ、うるさいなぁ……」	Oh, come on! Who's making all that noise?
+1415	みかたん[210]	「はーい、今出まーす」	Okay! I'm coming!
+1416	みかたん[210]	「きゃぁぁぁ――――っ！」	Kyaaaah!
+1417	ラブラ[510]	「私よ、私、ラブラ」	It's me! It's me, Rabura!
+1418	みかたん[210]	「ハト？」	A pigeon?
+1419	ラブラ[510]	「ラブラ」	Rabura!
+1420	みかたん[210]	「ああ、ハトさんですか！」	A-Are you a pigeon?
+1421	ラブラ[510]	「だからラブラだって言ってんだろが！」	I told you, I'm Rabura!
+1422	みかたん[210]	「何なんですか、その格好……？」	Why are you dressed like that?
+1423	ラブラ[510]	「いいから、聞いて！」	Forget that! Just listen to me!
+1424	ラブラ[510]	「私ね、幽霊と交信できるようになっちゃったみたいなの！」	It looks like I can communicate with spirits now!
+1425	ラブラ[510]	「私ね、妖精さんと交信できるようになっちゃったみたいなの！」	It looks like I can communicate with fairies now!
+1426	ラブラ[510]	「私ね、天使さんと交信できるようになっちゃったみたいなの！」	It looks like I can communicate with angels now!
+1427	ラブラ[510]	「私ね、悪魔と交信できるようになっちゃったみたいなの！」	It looks like I can communicate with devils now!
+1428	ラブラ[510]	「私ね、霊的な存在と交信できるようになっちゃったみたいなの！」	It looks like I can communicate with some type of spiritual being now!
+1429	みかたん[210]	「おやすみなさい」	Good night...
+1430	ラブラ[510]	「ちょ、ちょっと待ってよ！」	W-Wait!
+1431	ラブラ[510]	「追い出すのは見てからにしてくれない？」	Can you wait until you see it before you kick me out?
+1432	みかたん[210]	「見る必要なんてないですよ」	There's no need for me to see it.
+1433	みかたん[210]	「だってそれって、ラブラさんの普段の仕事じゃないですか」	I mean, that's your job, and you do it all the time, right?
+1434	ラブラ[510]	「そうだけど、今まではできなかったの！」	Sure, but I've never actually been able to do it!
+1435	ラブラ[510]	「それが、明香から教えてもらった交霊術のおかげでできるように\n　なって……」	And thanks to the necromancy that Meika taught me, I can do it now.
+1436	ラブラ[510]	「とにかく、百聞は一見にしかずよ」	Anyway, it's much faster just to show you.
+1437	ラブラ[510]	「いい？　いくわよ？」	Are you ready? Here I go!
+1438	ラブラ[510]	「幽霊さん、幽霊さん……」	Mr. Ghost, Mr. Ghost...
+1439	ラブラ[510]	「妖精さん、妖精さん……」	Mr. Fairy, Mr. Fairy...
+1440	ラブラ[510]	「天使さん、天使さん……」	Mr. Angel, Mr. Angel...
+1441	ラブラ[510]	「悪魔さん、悪魔さん……」	Mr. Devil, Mr. Devil...
+1442	ラブラ[510]	「霊的な存在さん、霊的な存在さん……」	Mr. Some Type of Spiritual Being, Mr. Some Type of Spiritual Being...
+1443	ラブラ[510]	「お願いします」	Please,
+1444	ラブラ[510]	「さっきみたいに、なにか物を動かして見せてください」	move something like you did before.
+1445	遊太[110]	「ダメだ……さっきみたいにできないぞ……」	It's no good... I can't do it.
+1446	遊太[110]	「この部屋にはシナモンの粒子が充満してないからか……」	I guess it's because there's no cinnamon particles in the air here.
+1447	みかたん[210]	「お疲れ様でした～」	Thanks for trying.
+1448	ラブラ[510]	「待ってって！」	W-Wait!
+1449	ラブラ[510]	「もう、なんでかしら……？」	Jeez... What could it be?
+1450	ラブラ[510]	「さっきはちゃんと上手くいったのに……」	It worked before.
+1451	みかたん[210]	「ラブラさん、きっと疲れてるんですよ……」	Rabura, I'm sure you're just tired.
+1452	ラブラ[510]	「疲れてなんかないわ！」	I am not tired.
+1453	みかたん[210]	「じゃあ、私のほうが疲れてるので、引き取ってもらえますか？」	Well, I am, so can you please leave?
+1454	みかたん[210]	「舞台の稽古でへとへとで……」	I'm exhausted from practicing for my musical.
+1455	ラブラ[510]	「待ってよ！　もう一回だけ――！」	Wait! Just one more try!
+1456	みかたん[210]	「ふぅ……」	Whew...
+1457	みかたん[210]	「あれって、かなり重症だよね……」	She's gotta a pretty bad case of... whatever that is.
+1458	ラブラ[510]	「というわけで、私ね、そいつと交信できるようになっちゃったの\n　よ！」	And so now I can communicate with it!
+1459	ラブラ[510]	「あ、その目……さては全然信じてないなぁ～」	Oh, the way you're looking at me... I can tell you don't believe me, do you?
+1460	ラブラ[510]	「よーし、それじゃあお姉さん、本気出しちゃうからねー」	Okay, time to get serious and show you!
+1461	ラブラ[510]	「絶対信じさせてやるんだから！」	I'll make you believe it, whether you want to or not!
+1462	ラブラ[510]	「いい？　しっかりと見てなさいよ？」	Listen, you need to watch carefully!
+1463	ラブラ[510]	「さあ、お願いします、さっきの人！」	Now come out, person from before!
+1464	ラブラ[510]	「私の部屋でやったみたいに応えてください！」	Answer me like you did in my room!
+1465	ラブラ[510]	「あー、もう、なんでなのよ！」	Oh, jeez! Why isn't this working?
+1466	ラブラ[510]	「どうして出て来てくれないの！？」	Why won't you come out?
+1467	愛[310]	「出てって」	Leave.
+1468	ラブラ[510]	「明香、あんたの仕業ね！」	Meika, this is your doing, isn't it?
+1469	明香[410]	「……は？」	Huh?
+1470	ラブラ[510]	「あんたが得意の発明品で、バナナの皮やパナマのおっさんを遠隔\n　操作で動かしたんでしょう！」	You used one of your inventions to move the banana peel and the Panama \nhat guy, right?
+1471	ラブラ[510]	「きっとそうよ！　そうに決まってるわ！」	I know you did! It had to be you!
+1472	明香[410]	「えーと……なんやようわからんけど、ウチはなんもしとらんで？」	Um... I don't know what you're talking about, but I didn't do anything.
+1473	ラブラ[510]	「ほんとに……？」	Really?
+1474	明香[410]	「ああ」	Yup.
+1475	ラブラ[510]	「じゃあ、あの現象はやっぱり……」	Then that phenomenon was really...
+1476	明香[410]	「なあ、ちょっと待ちぃな」	Hey, hold up a second.
+1477	明香[410]	「最初から順番に説明してくれへん？」	Can you explain what you're talking about from the start?
+1478	明香[410]	「一体なにがあったって言うんや」	What the heck happened?
+1479	明香[410]	「なるほど、理解したわ」	I see. I understand now.
+1480	明香[410]	「ラブラの部屋で起こった不思議な現象については、さっぱりわか\n　らんけどな」	I have no idea what happened in your room, but...
+1481	明香[410]	「ただいずれにせよ、あの歌と踊りがまったく関係ないことだけは\n　確かや」	...whatever it was, it had nothing to do with that song and dance. I know \nthat much.
+1482	ラブラ[510]	「そんなことないわ！」	That's impossible!
+1483	ラブラ[510]	「間違いなくあの交霊術は効いたのよ！」	That necromancy worked! I know it.
+1484	明香[410]	「ありえへん」	Impossible.
+1485	ラブラ[510]	「なんでよ！」	Why?
+1486	明香[410]	「だって、あんときウチがやって見せたんは、霊と交わるための術\n　やないから」	What I showed you wasn't necromancy.
+1487	明香[410]	「幸せに｛励；はげ｝ますと書いて『｛幸励術；こうれいじゅつ｝』――」	It was cheeromancy. Spells to cheer you up.
+1488	明香[410]	「ウチがやったんは……それや」	That's what I did for you.
+1489	ラブラ[510]	「『つまり人を笑わせるのも、りっぱなはげましのひとつというこ\n　とです』」	“In other words, making people laugh is a great way to cheer them up.”
+1490	ラブラ[510]	「『この本には、そのやりかたが書いてあります』」	“And this book will tell you how.”
+1491	ラブラ[510]	「『人をしあわせな気ぶんにして、はげますほうほう【幸励術】の\n　すべてが……』」	“It will tell you all you need to know about Cheeromancy, the perfect way \nto make someone happy and cheer them up.”
+1492	ラブラ[510]	「そっか……そりゃそうよね……」	I see. That makes sense, yeah.
+1493	ラブラ[510]	「考えてみれば当然のことだったわ……」	I mean, thinking back, it's kind of obvious.
+1494	ラブラ[510]	「あんな方法で霊と交信できるはずがないし……」	There's no way you could use that to talk to a spirit.
+1495	ラブラ[510]	「あんな方法で妖精と交信できるはずがないし……」	There's no way you could use that to talk to a fairy.
+1496	ラブラ[510]	「あんな方法で天使と交信できるはずがないし……」	There's no way you could use that to talk to an angel.
+1497	ラブラ[510]	「あんな方法で悪魔と交信できるはずがないし……」	There's no way you could use that to talk to a devil.
+1498	ラブラ[510]	「そもそもこの世界にそんなもの、いるわけがないんだから……」	I mean, that stuff doesn’t exist, anyway.
+1499	明香[410]	「そうとは限らんで？」	You don't know that for sure, do you?
+1500	明香[410]	「ラブラの部屋で起こった現象、それが不可解であることに違いは\n　ないんやから」	Whatever happened in your room was definitely inexplicable.
+1501	ラブラ[510]	「あんなのただの偶然よ……」	It was just a coincidence.
+1502	明香[410]	「偶然でバナナの皮やパナマのおっさんが動いたりするか？」	Do coincidences make banana peels and Panama hat guys move?
+1503	ラブラ[510]	「明香は霊の存在、信じてるんだ？」	Do you believe in spirits, Meika?
+1504	明香[410]	「うーん、どうやろ……？」	Hmm... I'm not sure.
+1505	明香[410]	「魂という存在については、あってほしいと思うてるかもな……」	I do want there to be such a thing as a soul.
+1506	明香[410]	「ただの願望やけど……」	That's just a wish, though.
+1507	ラブラ[510]	「科学者らしからぬ発言ね」	That doesn't sound like something a scientist would say.
+1508	明香[410]	「科学者かて、夢は見るねんで？」	Even scientists dream, you know?
+1509	ラブラ[510]	「夢、か……」	Dream, huh?
+1510	ラブラ[510]	「私の小さい頃の夢はね、巫女になることだったの」	When I was a little girl, my dream was to be a shrine priestess.
+1511	ラブラ[510]	「お母さんや、おばあちゃんみたいな巫女に……」	Like my mom, or my grandmother...
+1512	ラブラ[510]	「｛憧；あこが｝れてたんだ」	I wanted to be just like them.
+1513	ラブラ[510]	「みんなに｛慕；した｝われたり、｛敬；うやま｝われたりする姿が、とてもキラキラと輝\n　いて見えて……」	The way everyone looked up to them and respected them... It seemed \nso wonderful to me.
+1514	ラブラ[510]	「だけど私には、霊媒の力はなかった」	But I didn't have any power as a medium.
+1515	ラブラ[510]	「そんな私のことを、お母さんやおばあちゃんは容赦なく｛罵；ののし｝ったわ」	My mom and my grandma were really mean to me about it.
+1516	ラブラ[510]	「能なしだって言ってね」	They said I had no talent.
+1517	ラブラ[510]	「おまえは秩父家の血筋を引かぬ、よその子だとも言われた」	They said I wasn't part of the Chichibu family, that I belonged to some \nother family.
+1518	ラブラ[510]	「それがとても悲しくて、悔しくて……」	It made me so sad, and it frustrated me so much.
+1519	ラブラ[510]	「だから私、一度演技をして見せたことがあるの」	So one time, I tried to trick them.
+1520	ラブラ[510]	「霊が降りてきたふりをして、適当にデタラメなことを言って……」	I pretended a spirit had come into me and made up some stuff.
+1521	ラブラ[510]	「でも、すぐに見抜かれちゃった」	But they saw through it right away.
+1522	ラブラ[510]	「お母さんや、おばあちゃんはこう言ったわ」	This is what they said to me.
+1523	ラブラ[510]	「おまえがやったのはサギだ、人を｛欺；あざむ｝く卑劣な行為だって……」	“What you did was fraud. You're a cheat who tricks other people.”
+1524	ラブラ[510]	「私には理解できなかった」	I couldn't understand it.
+1525	ラブラ[510]	「だったらどうすればいいのよって感じで……」	It felt like... What was I supposed to do, then?
+1526	ラブラ[510]	「たぶんその反動だったんだと思う、霊を一切信じなくなったのは\n　……」	I think that's how I ended up not believing in spirits at all.
+1527	ラブラ[510]	「自己防衛的なものね」	It was a form of self-defense.
+1528	ラブラ[510]	「悪いのは私じゃない、霊なんてそもそも存在しないんだから、霊\n　能力がないのは当然のことなんだって、思い込むことにしたのよ」	I decided to tell myself that it wasn't my fault. That there were no such \nthing as ghosts, so obviously I wouldn't have the power to summon them.
+1529	ラブラ[510]	「それからはずっと悪循環……」	And that was the start of a vicious cycle that never stopped.
+1530	ラブラ[510]	「お母さんやおばあちゃんだけじゃなく、一族全員に嫌われて……」	The whole clan, not just my mom and grandma, started to hate me.
+1531	ラブラ[510]	「｛呆；あき｝れられて、｛諦；あきら｝められて、｛終；しま｝いにはついに｛厭；あ｝きられた」	At first they were shocked, then they gave up on me all together. And then \nthey started to hate me.
+1532	ラブラ[510]	「巫女になる気がないなら家を出て行けって、｛最後通牒；さいごつうちょう｝を突きつけ\n　られたの」	They told me that if I wasn't going to become a shrine maiden, I should \njust leave.
+1533	ラブラ[510]	「それで私は東京に……」	And that's how I ended up in Tokyo.
+1534	ラブラ[510]	「だから、さっきはすごく嬉しかったんだ」	So I was really happy back there.
+1535	ラブラ[510]	「私の部屋で、あの不思議な現象が起こったときのこと」	I mean, when that happened in my room.
+1536	ラブラ[510]	「やっぱり私にも霊能力はあったんだ、これでお母さんやおばあち\n　ゃんにも認めてもらえるって、そう思って……」	I told myself that I really did have spiritual powers, and now my mom and \ngrandma would finally accept me.
+1537	ラブラ[510]	「ふたりの喜ぶ顔が、真っ先に脳裏に浮かんだわ」	The first thing I saw was their smiling faces.
+1538	ラブラ[510]	「なのに……」	But...
+1539	ラブラ[510]	「って、さっきからあんた一体なにやってんのよ！」	Wait, what the heck are you doing?
+1540	明香[410]	「♪ナチュラ～ルミネラル～、さあお～い～で～」	Natural mineral, come on!
+1541	ラブラ[510]	「明香、言っとくけどそれ、全然面白くないから！」	Meika, just so you know, that's not funny at all!
+1542	明香[410]	「せやけどラブラ、思いっきし｛笑；わろ｝うてるやん」	Sure, but you're laughing, aren't you?
+1543	ラブラ[510]	「あまりにもバカバカしすぎるからよ」	It's just so stupid!
+1544	明香[410]	「ああ、ウチはバカや」	Yeah, I'm stupid.
+1545	明香[410]	「頭悪いねん」	I'm not that smart.
+1546	明香[410]	「友だちが落ち込んどっても、こんなことぐらいしかしてやれへん\n　のやから」	I know I'm dumb because my friend's feeling down, and this is the only \nthing I can do for her.  
+1547	ラブラ[510]	「ありがとう、明香」	Thank you, Meika.
+1548	ラブラ[510]	「なんかちょっと、元気出てきたかも……」	I do think I feel a little better.
+1549	ラブラ[510]	「やっぱりその幸励術、よく効くみたいね」	I guess cheeromancy really works, after all.
+1550	明香[410]	「ははっ、せやろ？」	Haha! I know, right?
+1551	ラブラ[510]	「ふふっ……」	Hehe...
+1552	明香[410]	「くくっ……」	Heheh...
+1553	ＭＩＸ[1810]		Ahahahahahaha!
+1554	ラブラ[510]		Man, it really is stupid though.
+1555	明香[410]		Okay, Rabura, do an impression or something to make me laugh.
+1556	愛[310]	「うぜぇんだよ、このキルレ厨がぁぁぁ―――っ！」	Shut up! No one cares how good your KDR is!
+1557	愛[310]	「え……？　なに……？」	Huh? What?
+1558	愛[310]	「そんな……」	No...
+1559	愛[310]	「なんなのよ、これ……」	What is this?
+1560	愛[310]	「ムヒ……」	Muhi...
+1561	【システム】[0]	人類滅亡マデ アト...９日	Time Until Humanity is Destroyed... 9 Days.
+1562	ムヒ[910]	「ふぎゃー！　ふぃーふぃー！」	Hgyah! Hii! Hii!
+1563	明香[410]	「こら！　｛愛；いと｝！　開けんかい！」	Hey! Ito! Open the door!
+1564	明香[410]	「なんやねん、今の声は！」	What was that noise?
+1565	明香[410]	「くっ……マスターキーが入らん」	Tch... The master key isn't working.
+1566	明香[410]	「｛愛；いと｝の奴、勝手に鍵を替えよったんやな」	Ito must've changed the lock.
+1567	愛[310]	「うん、わかってる、わかってるよ、ムヒ」	Yeah, I know. I know, Muhi.
+1568	愛[310]	「お腹が空いてるんだよね？」	You're hungry, right?
+1569	愛[310]	「でも、ほんのちょっとだけガマンして？」	But just hang in there a little more, okay?
+1570	愛[310]	「すぐにご飯あげるから、それまで押し入れの中で待っててもらい\n　たいの」	I'll feed you soon, so just hang tight in the closet, all right?
+1571	ムヒ[910]	「ふぎゃ？」	Hgyah?
+1572	愛[310]	「大丈夫だって」	It's fine, okay?
+1573	愛[310]	「いい子だから……ね？」	Be a good boy... please?
+1574	明香[410]	「なあ！　聞こえとんのやろ！」	Hey! You can hear me, right?
+1575	明香[410]	「早よ、開けーや！」	Open the door!
+1576	愛[310]	「えーと、それが、その……」	Um, well... Uh...
+1577	愛[310]	「今、シャワー浴びてるから」	I'm taking a shower.
+1578	明香[410]	「ほんなら、さっきの声はなんやってん！」	Then what was that voice I just heard?!
+1579	愛[310]	「あれは……私の声」	That was... my voice.
+1580	明香[410]	「はあ～？」	What?
+1581	愛[310]	「私が声をあげたの」	It was me.
+1582	明香[410]	「ほんまか？　なんや動物の鳴き声に聞こえたで？」	Really? It sounded like some kind of animal to me.
+1583	明香[410]	「この古来館はペット禁止――知っとるやろ？」	There are no pets allowed in Korai House. You know that, right?
+1584	愛[310]	「うん、知ってる」	Yeah, I know.
+1585	愛[310]	「でも、なにも飼ってなんかいないし……」	But I don't have any pets, so...
+1586	ムヒ[910]	「ふぎゃぁぁぁ――――っ！」	Hgyaaaah!
+1587	明香[410]	「ほら、またや！　また聞こえてきた！」	See? There it is again! I heard it again!
+1588	明香[410]	「やっぱり中になんかおんのやろ！」	You've got something in there with you, don’t you?
+1589	愛[310]	「いないって！　私の声だって言ったでしょ！？」	I do not! I told you, it's my voice!
+1590	愛[310]	「ふぎゃーふぎゃー！　……ね？」	Fgyah! Fgyah! ... See?
+1591	明香[410]	「怪しいな……」	That sounds pretty suspicious...
+1592	愛[310]	「ほんとだって！　信じてよ！」	It's true! Believe me!
+1593	明香[410]	「なら、なんで突然そないな奇声をあげたんや？」	Then why are you making these weird noises all of a sudden?
+1594	愛[310]	「それは、その、なんというか、発作みたいなもので……」	It's because... Um... It's kind of like a fit, or a spasm.
+1595	ムヒ[910]	「ふぎゃーふぎゃー！」	Hgyah! Hgyah!
+1596	愛[310]	「ふぎゃーふぎゃー！」	Fgyah! Fgyah!
+1597	愛[310]	「熱い湯気を吸い込むとね、喉がイガイガして、どうしてもこんな\n　声が出ちゃうの」	When I breathe in the hot steam, my throat starts to sting, and I can't \nstop myself from making noises.
+1598	愛[310]	「ほら、お風呂に入ると、体中に赤いポチポチができちゃう人って\n　いるでしょう？」	You know how some people get red splotches on their body when they \nenter a hot bath, right?
+1599	愛[310]	「それみたいなもの」	It's like that.

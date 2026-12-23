@@ -1,0 +1,950 @@
+text.csv	id,text,memo	id,text,memo
+text.csv	int,str,comment	int,str,comment
+text.csv	0,落とす,ぬいぐるみ：みかたん部屋	0,Knock Off,ぬいぐるみ：みかたん部屋
+text.csv	1,倒す,写真立て：みかたん部屋	1,Knock Over,写真立て：みかたん部屋
+text.csv	2,揺らす,壁の写真：みかたん部屋	2,Shake,壁の写真：みかたん部屋
+text.csv	3,落とす,塩入れ：ラブラ部屋	3,Knock Off,塩入れ：ラブラ部屋
+text.csv	4,落とす,冷蔵庫メモ：ラブラ部屋	4,Knock Off,冷蔵庫メモ：ラブラ部屋
+text.csv	5,移動する,鍵：明香の部屋	5,Move,鍵：明香の部屋
+text.csv	6,電源を切る,電鋸：明香の部屋	6,Power Off,電鋸：明香の部屋
+text.csv	7,落とす,しゃれこうべ：ラブラ部屋	7,Knock Off,しゃれこうべ：ラブラ部屋
+text.csv	8,電源を入れる,テレビ：ラブラ部屋	8,Power On,テレビ：ラブラ部屋
+text.csv	9,消す,居間の照明：ラブラ部屋	9,Turn Off,居間の照明：ラブラ部屋
+text.csv	10,動かす,バナナ：ラブラ部屋	10,Move,バナナ：ラブラ部屋
+text.csv	11,ガタガタ揺らす,窓：ラブラ部屋	11,Shake Hard,窓：ラブラ部屋
+text.csv	12,外す,愛のフード：愛の部屋	12,Remove,愛のフード：愛の部屋
+text.csv	13,落とす,バナナ：ラブラ部屋	13,Knock Off,バナナ：ラブラ部屋
+text.csv	14,落とす,しゃれこうべ：ラブラ部屋	14,Knock Off,しゃれこうべ：ラブラ部屋
+text.csv	15,鳴らす,目覚まし時計：みかたん部屋	15,Activate,目覚まし時計：みかたん部屋
+text.csv	16,電源を切る,PCモニタ：愛の部屋	16,Power Off,PCモニタ：愛の部屋
+text.csv	17,開ける,カーテン：愛の部屋	17,Open,カーテン：愛の部屋
+text.csv	18,落とす,落とす：愛の部屋	18,Knock Off,落とす：愛の部屋
+text.csv	19,倒す,ペットボトル（牛乳パック）：愛の部屋	19,Knock Over,ペットボトル（牛乳パック）：愛の部屋
+text.csv	20,動かす,ゴミ袋：愛の部屋	20,Move,ゴミ袋：愛の部屋
+text.csv	21,止める,換気扇：みかたん部屋	21,Stop,換気扇：みかたん部屋
+text.csv	22,床に置く,ムヒの鮭：愛の部屋	22,Put on Floor,ムヒの鮭：愛の部屋
+text.csv	23,ページを破く,ラブラの読んでる本：ラブラ部屋	23,Tear Pages,ラブラの読んでる本：ラブラ部屋
+text.csv	24,落書きする,製図板　明香	24,Scribble,製図板　明香
+text.csv	25,開ける,居間のカーテン　明香	25,Open,居間のカーテン　明香
+text.csv	26,電源を入れる,電鋸　明香	26,Turn On,電鋸　明香
+text.csv	27,消す,居間の照明　明香	27,Turn Off,居間の照明　明香
+text.csv	28,揺らす,クレーン　明香	28,Shake,クレーン　明香
+text.csv	29,電源を入れる,作業台の上の電動ドリル　明香	29,Turn On,作業台の上の電動ドリル　明香
+text.csv	30,落とす,居間の椅子の膝掛け　明香	30,Knock Off,居間の椅子の膝掛け　明香
+text.csv	31,みかたんのポケットへ,キッチンにあるシナモン：みかたん部屋	31,Put in Mikatan's Pocket,キッチンにあるシナモン：みかたん部屋
+text.csv	32,床に仕掛ける,バナナの皮：愛の部屋	32,Put on Floor,バナナの皮：愛の部屋
+text.csv	33,落書きする,製図版：明香の部屋	33,Scribble,製図版：明香の部屋
+text.csv	34,倒す,薬の瓶：明香の部屋	34,Knock Over,薬の瓶：明香の部屋
+text.csv	35,ムヒの鼻に塗る,かゆみ止め：愛の部屋	35,Rub on Muhi's Nose,かゆみ止め：愛の部屋
+text.csv	36,鏡に落書きする,テーブルの上の口紅：ラブラ部屋	36,Scribble on Mirror,テーブルの上の口紅：ラブラ部屋
+text.csv	37,移動する,ゴン様人形：ラブラ部屋	37,Move,ゴン様人形：ラブラ部屋
+text.csv	38,水槽から出す,亀西くん：ラブラ部屋	38,Take out of Aquarium,亀西くん：ラブラ部屋
+text.csv	39,消す,居間の照明：ラブラ部屋	39,Turn Off,居間の照明：ラブラ部屋
+text.csv	40,水槽に入れる,しゃれこうべ：ラブラ部屋	40,Put in Aquarium,しゃれこうべ：ラブラ部屋
+text.csv	41,電源を入れる,洗濯機：ラブラ部屋	41,Power On,洗濯機：ラブラ部屋
+text.csv	42,消す,キッチンの照明：ラブラ部屋	42,Turn Off,キッチンの照明：ラブラ部屋
+text.csv	43,霊像交の下に隠す,キッチンに落ちているみかたんの携帯：明香の部屋	43,Hide beneath UGC,キッチンに落ちているみかたんの携帯：明香の部屋
+text.csv	44,ワサビを塗る,床に置いてある生鮭：愛の部屋	44,Coat with Wasabi,床に置いてある生鮭：愛の部屋
+text.csv	45,『事務所に電話』と書く,冷蔵庫のメモ：みかたん部屋	45,Write "Call Agency",冷蔵庫のメモ：みかたん部屋
+text.csv	46,鏡に落書きする,テーブルの上の口紅：ラブラ部屋	46,Scribble on Mirror,テーブルの上の口紅：ラブラ部屋
+text.csv	47,つける,テレビ：ラブラ部屋	47,Turn On,テレビ：ラブラ部屋
+text.csv	48,開ける,冷蔵庫：愛の部屋	48,Open,冷蔵庫：愛の部屋
+text.csv	49,着信音を鳴らす,こたつの上のスマホ：愛の部屋	49,Ring,こたつの上のスマホ：愛の部屋
+text.csv	50,落とす,ＰＣモニタ上のフィギュア：愛の部屋	50,Knock Off,ＰＣモニタ上のフィギュア：愛の部屋
+text.csv	51,倒す,居間の段ボールタワー：愛の部屋	51,Knock Over,居間の段ボールタワー：愛の部屋
+text.csv	52,動かす,キッチンのシンクの中の洗い物：愛の部屋	52,Move,キッチンのシンクの中の洗い物：愛の部屋
+text.csv	53,電源を入れる,換気扇：愛の部屋	53,Power On,換気扇：愛の部屋
+text.csv	54,倒す,居間の積み本：愛の部屋	54,Knock Over,居間の積み本：愛の部屋
+text.csv	55,イタズラ書きする,作業台の上のメモ用紙：明香の部屋	55,Scribble,作業台の上のメモ用紙：明香の部屋
+text.csv	56,移動する,キッチンのゴミ箱：ラブラ部屋	56,Move,キッチンのゴミ箱：ラブラ部屋
+text.csv	57,開ける,冷蔵庫：愛の部屋	57,Open,冷蔵庫：愛の部屋
+text.csv	58,電源を入れる,電鋸：明香の部屋	58,Power On,電鋸：明香の部屋
+text.csv	59,ひっくり返す,亀西くん：ラブラ部屋	59,Flip,亀西くん：ラブラ部屋
+text.csv	60,落とす,シンク上の棚にあるバニラエッセンス：みかたん部屋	60,Knock Off,シンク上の棚にあるバニラエッセンス：みかたん部屋
+text.csv	61,明香にかける,居間？キッチン？ミルクの入った皿：愛の部屋	61,Splash on Meika,居間？キッチン？ミルクの入った皿：愛の部屋
+text.csv	62,開ける,居間のカーテン：愛の部屋	62,Open,居間のカーテン：愛の部屋
+text.csv	63,動かす,居間のゴミ袋：愛の部屋	63,Move,居間のゴミ袋：愛の部屋
+text.csv	64,開ける,玄関ドア：愛の部屋	64,Open,玄関ドア：愛の部屋
+text.csv	65,落とす,ＰＣモニタ上のフィギュア：愛の部屋	65,Knock Off,ＰＣモニタ上のフィギュア：愛の部屋
+text.csv	66,電源を入れる,机にあるＰＣ：愛の部屋	66,Power On,机にあるＰＣ：愛の部屋
+text.csv	67,開ける,フィギュアの乗っている引き出し：愛の部屋	67,Open,フィギュアの乗っている引き出し：愛の部屋
+text.csv	68,火を点ける,コンロ：愛の部屋	68,Light,コンロ：愛の部屋
+text.csv	69,床に仕掛ける,シンクの上にあるバナナの皮２つ：愛の部屋	69,Set on Floor,シンクの上にあるバナナの皮２つ：愛の部屋
+text.csv	70,明香にかける,居間？キッチン？ミルクの入った皿：愛の部屋	70,Splash on Meika,居間？キッチン？ミルクの入った皿：愛の部屋
+text.csv	71,『プレゼント探せ』とメール,机にあるＰＣ：愛の部屋	71,Email "Find Present",机にあるＰＣ：愛の部屋
+text.csv	72,『プレゼント探せ』と書く,居間の段ボールタワー：愛の部屋	72,Write "Find Present",居間の段ボールタワー：愛の部屋
+text.csv	73,ドラマＣＤを再生する,コタツの上のノートＰＣ：愛の部屋	73,Play CD,コタツの上のノートＰＣ：愛の部屋
+text.csv	74,稼動させる,洗濯機：みかたん部屋	74,Turn On,洗濯機：みかたん部屋
+text.csv	75,電源を入れる,テレビ：みかたん部屋	75,Power On,テレビ：みかたん部屋
+text.csv	76,稼動させる,レンジ：みかたん部屋	76,Turn On,レンジ：みかたん部屋
+text.csv	77,開ける,冷蔵庫：みかたん部屋	77,Open,冷蔵庫：みかたん部屋
+text.csv	78,落とす,本棚の上のぬいぐるみ：みかたん部屋	78,Knock Off,本棚の上のぬいぐるみ：みかたん部屋
+text.csv	79,水を出す,蛇口：みかたん部屋	79,Turn On,蛇口：みかたん部屋
+text.csv	80,火を点ける,コンロ：みかたん部屋	80,Light,コンロ：みかたん部屋
+text.csv	81,電源を入れる,換気扇：みかたん部屋	81,Power On,換気扇：みかたん部屋
+text.csv	82,揺らす,机の前の壁にかけられた写真：みかたん部屋	82,Shake,机の前の壁にかけられた写真：みかたん部屋
+text.csv	83,『愛が危ない』とＦＡＸ,ＦＡＸ付き電話：ラブラ部屋	83,Fax "Ito's In Danger",ＦＡＸ付き電話：ラブラ部屋
+text.csv	84,メールでみかたんにＳＯＳ,こたつの上の携帯：愛の部屋	84,Send SOS text to Mikatan,こたつの上の携帯：愛の部屋
+text.csv	85,火を点ける,コンロ：みかたん部屋	85,Light,コンロ：みかたん部屋
+text.csv	86,電源を入れる,作業台の上の電動ドリル：明香の部屋	86,Power On,作業台の上の電動ドリル：明香の部屋
+text.csv	87,落とす,ＰＣモニタ上のフィギュア：愛の部屋	87,Knock Off,ＰＣモニタ上のフィギュア：愛の部屋
+text.csv	88,『行くな危険』と書く,居間の窓（カーテン）：愛の部屋	88,Write "Danger! Don't Go!",居間の窓（カーテン）：愛の部屋
+text.csv	89,開ける,居間のカーテン：明香の部屋	89,Open,居間のカーテン：明香の部屋
+text.csv	90,床に仕掛ける,シンク？近くにあるバナナの皮：明香の部屋	90,Put on Floor,シンク？近くにあるバナナの皮：明香の部屋
+text.csv	91,薬品を混ぜる,試験管：明香の部屋	91,Mix Chemicals,試験管：明香の部屋
+text.csv	92,ラブラの所に運ぶ,亀西くん：ラブラ部屋	92,Take to Rabura's Room,亀西くん：ラブラ部屋
+text.csv	93,霊像交経由で作戦を伝える,ＦＡＸつき電話：ラブラ部屋	93,Use UGC To Share Plan,ＦＡＸつき電話：ラブラ部屋
+text.csv	94,床に仕掛ける,居間の（ゴミ箱の中の？）バナナの皮	94,Put on Floor,居間の（ゴミ箱の中の？）バナナの皮
+text.csv	95,開ける,冷蔵庫：みかたん部屋	95,Open,冷蔵庫：みかたん部屋
+text.csv	96,稼動させる,レンジ：みかたん部屋	96,Turn On,レンジ：みかたん部屋
+text.csv	97,電源を入れる,テレビ：みかたん部屋	97,Power On,テレビ：みかたん部屋
+text.csv	98,開ける,居間のカーテン：みかたん部屋	98,Open,居間のカーテン：みかたん部屋
+text.csv	99,火を消す,コンロ：みかたん部屋	99,Turn Off,コンロ：みかたん部屋
+text.csv	100,止める,換気扇：みかたん部屋	100,Stop,換気扇：みかたん部屋
+text.csv	101,消す,居間の照明：みかたん部屋	101,Turn Off,居間の照明：みかたん部屋
+text.csv	102,『護符を剥がして』と電話,霊像交：明香の部屋	102,Tell Mikatan To Take Down Talismans,霊像交：明香の部屋
+text.csv	103,メールで愛に買い物の依頼,居間に置いてある携帯：みかたん部屋	103,Send Message To Buy More Things,居間に置いてある携帯：みかたん部屋
+text.csv	104,作業台へ運ぶ,居間の奥の机にあるマスターキーの束：明香の部屋	104,Carry to Work Table,居間の奥の机にあるマスターキーの束：明香の部屋
+text.csv	105,床に仕掛ける,居間の（ゴミ箱の中の？）バナナの皮：みかたん部屋	105,Put on Floor,居間の（ゴミ箱の中の？）バナナの皮：みかたん部屋
+text.csv	106,『護符を剥がして』と書く,冷蔵庫のメモ：みかたん部屋	106,Write "Take Down Talismans",冷蔵庫のメモ：みかたん部屋
+text.csv	107,中の生鮭を出す,冷蔵庫：愛の部屋	107,Take Out Salmon,冷蔵庫：愛の部屋
+text.csv	108,ラブラの所へ運ぶ,ゴン様人形：ラブラ部屋	108,Carry to Rabura,ゴン様人形：ラブラ部屋
+text.csv	109,ラブラの所へ運ぶ,亀西くん：ラブラ部屋	109,Carry to Rabura,亀西くん：ラブラ部屋
+text.csv	110,隠す,テーブルの上のある？おつまみ：ラブラ部屋	110,Hide,テーブルの上のある？おつまみ：ラブラ部屋
+text.csv	111,霊術師見習い,クラス	111,Apprentice Spiritualist,クラス
+text.csv	112,初級霊術師,クラス	112,Spirit Power Beginner,クラス
+text.csv	113,中級霊術師,クラス	113,Intermediate Spirit Power User,クラス
+text.csv	114,高級霊術師,クラス	114,Advanced Spirit Power User,クラス
+text.csv	115,超高校級霊術師,クラス	115,Teen Spirit Power User,クラス
+text.csv	116,霊騎士,クラス	116,Spirit Knight,クラス
+text.csv	117,霊騎士０７,クラス	117,Spirit Knight 07,クラス
+text.csv	118,霊妖波,クラス	118,Absolute Terror Spirit,クラス
+text.csv	119,霊安室,クラス	119,Ghost in the Shell,クラス
+text.csv	120,すごい霊,クラス	120,Awesome Spirit,クラス
+text.csv	121,小物くらいなら揺らしたり押したりできるぞ,タイトル	121,I can shake and push tiny things.,タイトル
+text.csv	122,調味料の瓶くらいなら押して動かせるぞ,タイトル	122,I can move something as small as a little spice bottle.,タイトル
+text.csv	123,スイッチをＯＮ／ＯＦＦできるぞ,タイトル	123,I can flip the switch on or off.,タイトル
+text.csv	124,軽い物なら別の位置に移動できるぞ,タイトル	124,I can move small objects.,タイトル
+text.csv	125,カーテンを開けることもできるぞ,タイトル	125,I can open the curtains.,タイトル
+text.csv	126,紙を引き裂いたりもできるぞ,タイトル	126,I can rip up paper.,タイトル
+text.csv	127,ヘロヘロな線なら書けるぞ,タイトル	127,I can write squiggly lines.,タイトル
+text.csv	128,軽い物なら誰かのポケットに入れられるぞ,タイトル	128,I can put something light in someone's pocket.,タイトル
+text.csv	129,軽い物なら投げてぶつけられるぞ,タイトル	129,I can throw something light.,タイトル
+text.csv	130,読めそうで読めない文字なら書けるぞ,タイトル	130,I can write barely legible letters.,タイトル
+text.csv	131,動かす,しゃれこうべ：ラブラ部屋	131,Move,しゃれこうべ：ラブラ部屋
+text.csv	132,ぶつける,ペットボトル：愛部屋	132,Fling,ペットボトル：愛部屋
+text.csv	133,めくる,明香のお腹：愛部屋	133,Lift,明香のお腹：愛部屋
+text.csv	134,壁にぶつける,シナモンの瓶：屋上	134,Slam Into Wall,シナモンの瓶：屋上
+text.csv	135,きちんとした文字が書けちゃうぞ,タイトル	135,I can write legible letters.,タイトル
+text.csv	136,スマホも少しだけなら操作できるぞ,タイトル	136,I can fiddle with smartphones a bit.,タイトル
+text.csv	137,もっと長い文章も書けちゃうぞ,タイトル	137,I can write longer things.,タイトル
+text.csv	138,色々なものを開けたり動かしたりできるぞ,タイトル	138,I can open and move all kinds of things.,タイトル
+text.csv	139,２つの物を連続で動かせるぞ,タイトル	139,I can move two things at once.,タイトル
+text.csv	140,物を入れ替えたりできるぞ,タイトル	140,I can swap things.,タイトル
+text.csv	141,色んな家電を扱うことができるぞ,タイトル	141,I can operate all kinds of appliances.,タイトル
+text.csv	142,ごいすー！　携帯電話でメールも送れるぞ,タイトル	142,Noice! I can send messages to cellphones.,タイトル
+text.csv	143,危険な薬品もそっと運んで混ぜたりできるぞ,タイトル	143,I can carefully carry and mix dangerous chemicals.,タイトル
+text.csv	144,遠くまで勢いよく物をぶん投げられるぞ,タイトル	144,I can throw objects hard a long way.,タイトル
+text.csv	145,もはや色んなことができてしまうぞ,タイトル	145,I can do all kinds of things.,タイトル
+text.csv	146,やべーよ！　留守電に声まで吹き込めるぞ！,タイトル	146,Oh man! I can leave messages on answering machines!,タイトル
+text.csv	147,貼ってある小さい紙なら落とせるぞ,タイトル	147,I can tear off small pieces of paper.,タイトル
+text.csv	148,タイマーをセットできるぞ,タイトル	148,I can set timers.,タイトル
+text.csv	149,被り物を外したりできるぞ,タイトル	149,I can remove things.,タイトル
+text.csv	150,引っ張るスイッチも操作できるぞ,タイトル	150,I can operate switches you have to pull.,タイトル
+text.csv	151,ちょっと重い魚だって動かせるぞ,タイトル	151,I can move fish even if they're a little heavy.,タイトル
+text.csv	152,ワサビをどこかに塗れちゃうぞ,タイトル	152,I can put wasabi on something.,タイトル
+text.csv	153,軽い物ならどこかに隠せるぞ,タイトル	153,I can hide something small.,タイトル
+text.csv	154,調味料の瓶を落とせるぞ,タイトル	154,I can drop a bottle of spices.,タイトル
+text.csv	155,冷蔵庫を開けることもできるぞ,タイトル	155,I can open a fridge.,タイトル
+text.csv	156,物を動かしてひっくり返すこともできるぞ,タイトル	156,I can move things and flip them over.,タイトル
+text.csv	157,コンロに火も点けられるぞ,タイトル	157,I can light a burner.,タイトル
+text.csv	158,紙に書いてＦＡＸで送れるぞ,タイトル	158,I can write on a paper in fax it.,タイトル
+text.csv	159,亀西くんやゴン様をイタズラできるぞ,タイトル	159,I can play tricks with Kaminishi or Gon.,タイトル
+text.csv	160,ムヒの好物を取り出せるぞ,タイトル	160,I can take out Muhi's favorite food.,タイトル
+text.csv	161,みかたんを驚かせて、ぶっ魂ゲージをあげろ,タイトル	161,Scare Mikatan to raise your Soul Fragment gauge.,タイトル
+text.csv	162,ラブラを驚かせて、ぶっ魂ゲージをあげろ,タイトル	162,Scare Rabura to raise your Soul Fragment gauge.,タイトル
+text.csv	163,愛を驚かせて、ぶっ魂ゲージをあげろ,タイトル	163,Scare Ito to raise your Soul Fragment gauge.,タイトル
+text.csv	164,明香を驚かせて、ぶっ魂ゲージをあげろ,タイトル	164,Scare Mikatan to raise your Soul Fragment gauge.,タイトル
+text.csv	165,みかたんを明香の部屋へ移動させろ,タイトル	165,Bring Mikatan to Meika's Room,タイトル
+text.csv	166,愛を明香の部屋へ移動させろ,タイトル	166,Bring Ito to Meika's Room.,タイトル
+text.csv	167,しゃれこうべを動かしてラブラに見せろ,タイトル	167,Move the Skull to Scare Rabura.,タイトル
+text.csv	168,愛をドアの前まで誘導しろ,タイトル	168,Guide Ito to the door.,タイトル
+text.csv	169,愛の部屋にシナモンの粉末をばら撒け,タイトル	169,Scatter the cinnamon in Ito's room.,タイトル
+text.csv	170,亀男に物をぶつけて撃退しろ,タイトル	170,Fight Turtle Man by flinging something at him.,タイトル
+text.csv	171,霊像交のＦＡＸ番号を調べろ,タイトル	171,Find the fax number for the UGC.,タイトル
+text.csv	172,ラブラの部屋にシナモンの粉末をばら撒け,タイトル	172,Scatter cinnamon in Rabura's room.,タイトル
+text.csv	173,愛に贈られたプレゼントを探せ,タイトル	173,Find the present Ito was sent.,タイトル
+text.csv	174,明香のパーツを交換しろ,タイトル	174,Swap out Meika's part.,タイトル
+text.csv	175,愛の外出を阻止しろ,タイトル	175,Stop Ito from leaving.,タイトル
+text.csv	176,明香とラブラに作戦内容を伝えろ,タイトル	176,Tell Meika and Rabura the plan.,タイトル
+text.csv	177,シナモンの瓶を壁にぶつけろ,タイトル	177,Strike the cinnamon against the wall.,タイトル
+text.csv	178,みかたんに１０３号室の護符を剥がさせろ,タイトル	178,Have Mikatan take down the talismans.,タイトル
+text_chapter.csv	id,text,memo	id,text,memo
+text_chapter.csv	int,str,comment	int,str,comment
+text_chapter.csv	0,バスジャック事件に巻き込まれたことをき,1=1	0,Yuta Iridatsu's soul is thrown out of his body after ,1=1
+text_chapter.csv	1,っかけに幽体離脱した｛伊里達遊太；いりだつゆうた｝。肉体を,1=1	1,his involvement in a bus hijacking. In order to get ,1=1
+text_chapter.csv	2,取り戻すため、人間の言葉を喋る猫の幽霊,1=1	2,his body back，he follows the orders of a talking ghost cat named ,1=1
+text_chapter.csv	3,チラ之助の導きに従って、古来館のどこか,1=1	3,Chiranosuke，and searches for a book called the Nandara Gandara ,1=1
+text_chapter.csv	4,にあるナンダーラガンダーラという書物を探す。チラ之助は忠告,1=1	4,that's supposed to be somewhere in Korai House. ,1=1
+text_chapter.csv	5,する。『くれぐれも、おパンツ様を見てはいけない』。なぜなら,1=1	5,Chiranosuke warns him，"Make sure you don't look at any panties!" ,1=1
+text_chapter.csv	6,ば、遊太が興奮すると人類を滅亡させてしまうから……。,1=1	6,Because if he does，humanity will be exterminated...,1=1
+text_chapter.csv	7,みかたんが所持する『本』を手に入れるに,1=2	7,Yuta had to raise his spirit power level in order to get ,1=2
+text_chapter.csv	8,は、遊太の霊力レベルを上げなければなら,1=2	8,the "book" that Mikatan possessed. ,1=2
+text_chapter.csv	9,なかった。遊太は古来館の住人にイタズラ,1=2	9,He would have to play tricks on the residents of Korai House and acquire ,1=2
+text_chapter.csv	10,を仕掛け、レベル上げに必要な『ぶっ｛魂；たま｝』,1=2	10,the "Soul Fragments" needed to raise his level...,1=2
+text_chapter.csv	11,を集めることに……。,1=2	11,,1=2
+text_chapter.csv	12,,1=2	12,,1=2
+text_chapter.csv	13,,1=2	13,,1=2
+text_chapter.csv	14,見事、霊力レベルを１に上げた遊太。みか,1=3	14,Yuta succeeded in raising his spirit power level to 1. ,1=3
+text_chapter.csv	15,たんの『本』を入手するため、チラ之助は,1=3	15,Chiranosuke ordered him to set up several tricks in chain ,1=3
+text_chapter.csv	16,複数の住人にイタズラを仕掛けて連鎖させ,1=3	16,called a "trick chain" to get Mikatan's books.,1=3
+text_chapter.csv	17,る『イタゴラ』を構築せよ、と指示する。,1=3	17,,1=3
+text_chapter.csv	18,,1=3	18,,1=3
+text_chapter.csv	19,,1=3	19,,1=3
+text_chapter.csv	20,,1=3	20,,1=3
+text_chapter.csv	21,イタゴラが完成し、みかたんはついに『ハ,1=4	21,The trick chain was successful，and Mikatan finally found ,1=4
+text_chapter.csv	22,ート型の鍵』の元にたどり着いた。ところ,1=4	22,the heart-shaped key.,1=4
+text_chapter.csv	23,が、机から出てきたのは……。,1=4	23,However，what she found in the book was...,1=4
+text_chapter.csv	24,,1=4	24,,1=4
+text_chapter.csv	25,,1=4	25,,1=4
+text_chapter.csv	26,,1=4	26,,1=4
+text_chapter.csv	27,,1=4	27,,1=4
+text_chapter.csv	28,除霊に失敗して落ち込む霊媒師のラブラ。,2=1	28,Rabura is a medium depressed after a failed exorcism. ,2=1
+text_chapter.csv	29,見かねた｛明香；めいか｝はラブラを励ますために、,2=1	29,In order to cheer her up，Meika starts to look for a book ,2=1
+text_chapter.csv	30,『よい子のためのこうれいじゅつ入門』と,2=1	30,called "A Good Kid's Introduction to Cheeromancy".,2=1
+text_chapter.csv	31,いう本を探し始める。交霊術？　それを使,2=1	31,Cheeromancy? Is that like necromancy?  ,2=1
+text_chapter.csv	32,えば、ラブラを通して誰かとコミュニケーションを取ることが出,2=1	32,Could Yuta use that to communicate with someone?,2=1
+text_chapter.csv	33,来るかも？　ところが、その本はトンデモないところで見つかっ,2=1	33,But the book was in a shocking place.,2=1
+text_chapter.csv	34,たのである。,2=1	34,,2=1
+text_chapter.csv	35,『よい子のためのこうれいじゅつ入門』を,2=2	35,To get "A Good Kid's Introduction To Cheeromancy" ,2=2
+text_chapter.csv	36,レンジの中から取り出すためには霊力レベ,2=2	36,out of the microwave，,2=2
+text_chapter.csv	37,ルを２にしなければならない。遊太は再び,2=2	37,Yuta needed to raise his spirit power level to 2.  ,2=2
+text_chapter.csv	38,ぶっ｛魂；たま｝集めを始めたのである。,2=2	38,Once again，he began to gather Soul Fragments.,2=2
+text_chapter.csv	39,,2=2	39,,2=2
+text_chapter.csv	40,,2=2	40,,2=2
+text_chapter.csv	41,,2=2	41,,2=2
+text_chapter.csv	42,霊力レベルが２になり、レンジのダイヤル,2=3	42,His spirit power level rose to 2，,2=3
+text_chapter.csv	43,を回すことが出来た遊太。ところが、どう,2=3	43,and Yuta was able to turn the dial on the microwave. ,2=3
+text_chapter.csv	44,いうわけか古来館のブレーカーが落ちてし,2=3	44,But for some reason，this tripped the Korai House breaker. ,2=3
+text_chapter.csv	45,まう。そして、これがトンデモナイ事態を,2=3	45,And then there was even more trouble... ,2=3
+text_chapter.csv	46,引き起こしてしまい……。この危機を回避するためにはイタゴラ,2=3	46,To avoid this impending disaster，Yuta had to come up with ,2=3
+text_chapter.csv	47,を組むしかない！,2=3	47,another trick chain!,2=3
+text_chapter.csv	48,,2=3	48,,2=3
+text_chapter.csv	49,間一髪、ブレーカーが戻される前に、｛愛；いと｝を,2=4	49,Just before the power came back online，,2=4
+text_chapter.csv	50,｛明香；めいか｝の部屋まで誘導できた。『こうれいじ,2=4	50,Yuta was able to lead Ito to Meika's room. ,2=4
+text_chapter.csv	51,ゅつ入門』は無事だろうか……？,2=4	51,Was the Cheeromancy book safe?,2=4
+text_chapter.csv	52,,2=4	52,,2=4
+text_chapter.csv	53,,2=4	53,,2=4
+text_chapter.csv	54,,2=4	54,,2=4
+text_chapter.csv	55,,2=4	55,,2=4
+text_chapter.csv	56,引きこもりの｛愛；いと｝の部屋から奇妙な鳴き声が,3=1	56,The others heard a strange noise coming from Ito's room. ,3=1
+text_chapter.csv	57,聞こえる。その声の主は、なんと小熊！！,3=1	57,It was a baby bear!,3=1
+text_chapter.csv	58,どういうわけか、｛愛；いと｝は大家の｛明香；めいか｝に内緒で,3=1	58,For some reason，Ito was keeping it a secret from Meika，the landlady. ,3=1
+text_chapter.csv	59,飼っているらしい。そんな｛愛；いと｝に、友田とい,3=1	59,And what's more，Ito gets a call from a man named Tomoda，,3=1
+text_chapter.csv	60,う男から『預かっていた本を返した』との電話が入る。その本は,3=1	60,who says that he's returned a book he borrowed. ,3=1
+text_chapter.csv	61,『古代インドの聖典』と聞こえた。今度こそ、ナンダーラガンダ,3=1	61,It sounded to Yuta like he said it was an "old Indian holy text"，,3=1
+text_chapter.csv	62,ーラではなかろうか？　遊太はそれを手に入れようと……。,3=1	62,the book that he needs.,3=1
+text_chapter.csv	63,返却された『古代インドの聖典』は｛愛；いと｝の玄,3=2	63,The book is hanging from Ito's front door，,3=2
+text_chapter.csv	64,関ドアの外にある。しかし、｛愛；いと｝はそのこと,3=2	64,but she forgets about it and starts to play with Muhi. ,3=2
+text_chapter.csv	65,を忘れてムヒと遊び始めた。こうなったら,3=2	65,Yuta's only chance now is to lead Muhi to the door so that she'll remember.,3=2
+text_chapter.csv	66,ムヒを誘導して気づかせるしかない。まず,3=2	66,And first，he needs to raise his spirit power level.,3=2
+text_chapter.csv	67,は霊力レベルをあげるため、ぶっ｛魂；たま｝を集め始める。,3=2	67,,3=2
+text_chapter.csv	68,,3=2	68,,3=2
+text_chapter.csv	69,,3=2	69,,3=2
+text_chapter.csv	70,霊力レベルが３になった遊太は、ムヒを玄,3=2	70,Now that his spirit power level is 3，,3=2
+text_chapter.csv	71,関ドアへ誘導するためにイタゴラを組み始,3=2	71,Yuta starts to come up with a Trick Chain to lead Muhi ,3=2
+text_chapter.csv	72,める……。,3=2	72,to the front door...,3=2
+text_chapter.csv	73,,3=2	73,,3=2
+text_chapter.csv	74,,3=2	74,,3=2
+text_chapter.csv	75,,3=2	75,,3=2
+text_chapter.csv	76,,3=2	76,,3=2
+text_chapter.csv	77,ムヒを玄関ドアに誘導し、｛愛；いと｝に返却された,3=4	77,Yuta succeeds in leading Muhi to the front door，,3=4
+text_chapter.csv	78,本のことを思い出させることに成功。｛愛；いと｝は,3=4	78,and reminding Ito about the book，which she removes ,3=4
+text_chapter.csv	79,カバンの中から本を取り出す。果たして、,3=4	79,from its case.,3=4
+text_chapter.csv	80,『古代インドの聖典』とは……？,3=4	80,Just what is this old Indian holy text?,3=4
+text_chapter.csv	81,,3=4	81,,3=4
+text_chapter.csv	82,,3=4	82,,3=4
+text_chapter.csv	83,,3=4	83,,3=4
+text_chapter.csv	84,『ストレンジジュースの正体＝みかたん』,4=	84,Ito starts to think that Strange Juice might actually ,4=
+text_chapter.csv	85,ではないかと感づき始めた｛愛；いと｝。その頃、,4=	85,be Mikatan. Meanwhile，Meika shows Mikatan her ,4=
+text_chapter.csv	86,｛明香；めいか｝はみかたんをサポートする新たな発明,4=	86,new invention，the Invisi-Maker，which will help her in her crime-fighting ,4=
+text_chapter.csv	87,品『透メイカー』を披露していた。一方、,4=	87,activities. Yuta tries to scattered cinnamon in Ito's room to ,4=
+text_chapter.csv	88,遊太は再びラブラとコンタクトを取るべく、霊力を高めるシナモ,4=	88,make contact with her again. ,4=
+text_chapter.csv	89,ンの粉を｛愛；いと｝の部屋にばら｛撒；ま｝こうとしていた。こうして、それぞれ,4=	89,All of these things come together in a complicated way to produce ,4=
+text_chapter.csv	90,の思惑が複雑に絡み合い、意外な結果を招くのであった。,4=	90,a surprising result.,4=
+text_chapter.csv	91,愛の部屋にシナモンの粉を｛撒；ま｝くには霊力レ,1=2	91,To spread the cinnamon in Ito's room，Yuta must raise ,1=2
+text_chapter.csv	92,ベルを上げなければならない。そこで遊太,1=2	92,his spirit power level again.  ,1=2
+text_chapter.csv	93,は｛四度；よたび｝、ぶっ｛魂；たま｝を集め始める。,1=2	93,And so for a forth time，he begins to gather Soul Fragments.,1=2
+text_chapter.csv	94,,1=2	94,,1=2
+text_chapter.csv	95,,1=2	95,,1=2
+text_chapter.csv	96,,1=2	96,,1=2
+text_chapter.csv	97,,1=2	97,,1=2
+text_chapter.csv	98,霊力レベルが４になった遊太は、みかたん,1=3	98,Now that his spirit power level is 4，Yuta starts ,1=3
+text_chapter.csv	99,の部屋にあるシナモンの粉を｛愛；いと｝の部屋に｛撒；ま｝,1=3	99,his Trick Chain to scatter Mikatan's cinnamon in Ito's room.,1=3
+text_chapter.csv	100,くべく、イタゴラを組み立て始める。,1=3	100,,1=3
+text_chapter.csv	101,,1=3	101,,1=3
+text_chapter.csv	102,,1=3	102,,1=3
+text_chapter.csv	103,,1=3	103,,1=3
+text_chapter.csv	104,,1=3	104,,1=3
+text_chapter.csv	105,なんとか愛の部屋にシナモンの粉を｛撒；ま｝くこ,1=4	105,Yuta succeeds in his plan to scatter the cinnamon! ,1=4
+text_chapter.csv	106,とに成功！　しかし、遊太の組んだイタゴ,1=4	106,But his Trick Chain turns Ito's suspicions into certainty.,1=4
+text_chapter.csv	107,ラは、｛愛；いと｝の疑惑を確信へと発展させてしま,1=4	107,She's now 100% sure that Mikatan is actually Strange Juice. ,1=4
+text_chapter.csv	108,う。ストレンジジュースの正体は、みかた,1=4	108,Can Mikatan talk her way out of this?,1=4
+text_chapter.csv	109,んで間違いない、と。みかたんは誤魔化す,1=4	109,,1=4
+text_chapter.csv	110,ことができるのか？,1=4	110,,1=4
+text_chapter.csv	111,,1=4	111,,1=4
+text_chapter.csv	112,突然現れた謎の｛侵入者；インベーダー｝『｛亀男；かめおとこ｝』！　人質に,5=	112,Korai House is attacked by a mysterious invader，,5=
+text_chapter.csv	113,とられたラブラを救うため、ストレンジジ,5=	113,Turtle Man! When he takes Rabura hostage，,5=
+text_chapter.csv	114,ュースと｛明香；めいか｝は連携して立ち向かう。｛亀男；かめおとこ｝,5=	114,Strange Juice and Meika have to work together to fight him. ,5=
+text_chapter.csv	115,を追い詰める。ところが……！　やがて、,5=	115,Just when it looks like they've got him beat...!  ,5=
+text_chapter.csv	116,一同の前に、怪しげな人物がもう１人やってくる。自称・謎のお,5=	116,And then another strange person appears.  He calls himself ,5=
+text_chapter.csv	117,助けマン『宮沢賢治』……？　この２人の侵入者は何者なのか？,5=	117,"The Super Helper-Man，Kenji Miyazawa...?" ,5=
+text_chapter.csv	118,,5=	118,Who are these two invaders?,5=
+text_chapter.csv	119,宮沢賢治のおかげで｛亀男；かめおとこ｝を撃退できた。し,2=2	119,With Kenji Miyazawa's help，Turtle Man is driven off. ,2=2
+text_chapter.csv	120,かし、｛亀男；かめおとこ｝とは何者だったのか？　その目,2=2	120,But who was he? What did he want?,2=2
+text_chapter.csv	121,的は……？　宮沢賢治の正体も気になる。,2=2	121,And who's Kenji Miyazawa，anyway?,2=2
+text_chapter.csv	122,背後で、何か大きな事件がうごめいている,2=2	122,Is there some grand conspiracy going on behind the scenes?,2=2
+text_chapter.csv	123,のだろうか？,2=2	123,,2=2
+text_chapter.csv	124,,2=2	124,,2=2
+text_chapter.csv	125,,2=2	125,,2=2
+text_chapter.csv	126,チャプター３,2=3	126,チャプター３,2=3
+text_chapter.csv	127,チャプター３,2=3	127,チャプター３,2=3
+text_chapter.csv	128,チャプター３,2=3	128,チャプター３,2=3
+text_chapter.csv	129,チャプター３,2=3	129,チャプター３,2=3
+text_chapter.csv	130,チャプター３,2=3	130,チャプター３,2=3
+text_chapter.csv	131,チャプター３,2=3	131,チャプター３,2=3
+text_chapter.csv	132,チャプター３,2=3	132,チャプター３,2=3
+text_chapter.csv	133,チャプター４,2=4	133,チャプター４,2=4
+text_chapter.csv	134,チャプター４,2=4	134,チャプター４,2=4
+text_chapter.csv	135,チャプター４,2=4	135,チャプター４,2=4
+text_chapter.csv	136,チャプター４,2=4	136,チャプター４,2=4
+text_chapter.csv	137,チャプター４,2=4	137,チャプター４,2=4
+text_chapter.csv	138,チャプター４,2=4	138,チャプター４,2=4
+text_chapter.csv	139,チャプター４,2=4	139,チャプター４,2=4
+text_chapter.csv	140,明らかになった｛明香；めいか｝の正体。彼女はロボッ,6=	140,Meika's true identity has been revealed. She is a robot. ,6=
+text_chapter.csv	141,トだった。交換したパーツの調子が悪く、,6=	141,Her new part she just swapped in isn't working well，,6=
+text_chapter.csv	142,｛明香；めいか｝はみかたんと会話しながら自分を修理,6=	142,and she talks with Mikatan while she does the repairs. In the next room，,6=
+text_chapter.csv	143,している。隣の部屋では｛愛；いと｝とラブラが聞き,6=	143,Ito and Rabura are listening. From the fragments of the conversation ,6=
+text_chapter.csv	144,耳を立てていた。断片的に聞こえる会話内容から、２人はトンデ,6=	144,that they hear，the two of them come to a huge misunderstanding... ,6=
+text_chapter.csv	145,モない誤解をして……。明香の部屋には『｛霊像交；れいぞうこう｝』という奇妙な,6=	145,Inside Meika's room is a strange fax machine called the Underworld Graphic ,6=
+text_chapter.csv	146,ＦＡＸがある。ナンダーラガンダーラ探しに使えないだろうか？,6=	146,Communicator.  Could this be used to search for the Nandara Gandara?,6=
+text_chapter.csv	147,｛霊像交；れいぞうこう｝を使って｛明香；めいか｝たちにナンダーラガン,3=2	147,Yuta wants to use the fax machine to tell Meika ,3=2
+text_chapter.csv	148,ダーラを探す指示を出したい遊太。そのた,3=2	148,to look for the Nandara Gandara.,3=2
+text_chapter.csv	149,めには、霊力レベルを上げる必要があるの,3=2	149,But for that to happen，he has to raise his spirit power level again. ,3=2
+text_chapter.csv	150,で、遊太はぶっ｛魂；たま｝集めを開始する。,3=2	150,Once again he begins to gather Soul Fragments.,3=2
+text_chapter.csv	151,,3=2	151,,3=2
+text_chapter.csv	152,,3=2	152,,3=2
+text_chapter.csv	153,,3=2	153,,3=2
+text_chapter.csv	154,ぶっ｛魂；たま｝が集まり、霊力レベルは６へ上がっ,3=2	154,After gathering soul fragments once more，,3=2
+text_chapter.csv	155,た。｛霊像交；れいぞうこう｝を使ってメッセージを伝えるべ,3=2	155,Yuta's new spirit power level is 6.,3=2
+text_chapter.csv	156,く、遊太はイタゴラの構築に挑む。,3=2	156,He creates a Trick Chain to send a message to the fax machine.,3=2
+text_chapter.csv	157,,3=2	157,,3=2
+text_chapter.csv	158,,3=2	158,,3=2
+text_chapter.csv	159,,3=2	159,,3=2
+text_chapter.csv	160,,3=2	160,,3=2
+text_chapter.csv	161,無事、霊像交宛てメッセージを送れること,3=4	161,Yuta successfully sends a message to ,3=4
+text_chapter.csv	162,に成功！　明香はメッセージを読むと、思,3=4	162,the Underworld Graphic Communicator! ,3=4
+text_chapter.csv	163,いもよらない発言をする。『この古来館の,3=4	163,Meika reads the message as planned，but Yuta didn't expect ,3=4
+text_chapter.csv	164,どこかで、ナンダーラガンダーラを見たこ,3=4	164,what she said next. ,3=4
+text_chapter.csv	165,とがある』と。その場所というのは……。,3=4	165,"I've seen the Nandara Gandara somewhere in Korai House"...,3=4
+text_chapter.csv	166,,3=4	166,but where?,3=4
+text_chapter.csv	167,,3=4	167,,3=4
+text_chapter.csv	168,ラブラのところに『グリーゼ』という名の,７=	168,Rabura is about to be visited by an alien (?) named Gliese. ,７=
+text_chapter.csv	169,宇宙人（？）が遊びに来るらしい。そのグ,７=	169,Rabura seems to be madly in love with him. ,７=
+text_chapter.csv	170,リーゼに惚れているらしいラブラ。一方、,７=	170,Meanwhile，Ito's classmates are dying one after another. ,７=
+text_chapter.csv	171,｛愛；いと｝のクラスメイトが不可解な死を遂げてい,７=	171,All of them were on that strange "This Year's Victims" video，,７=
+text_chapter.csv	172,た。例の不穏な動画『今月の犠牲者』に載っていた人物で、もし,７=	172,and it's possible that Ito is next. ,７=
+text_chapter.csv	173,かしたら次は｛愛；いと｝の番かもしれない。このことを伝えるため、遊太,７=	173,Yuta decides to enlist Rabura's help again in order to warn Ito of ,７=
+text_chapter.csv	174,は再びラブラに協力してもらおうとする。,７=	174,the danger.,７=
+text_chapter.csv	175,ラブラに憑依して、｛愛；いと｝の危機を伝えたい。,1=2	175,He wants to possess Rabura's body and warn her directly.,1=2
+text_chapter.csv	176,｛憑依；ひょうい｝をするためには、霊力レベルを７に上,1=2	176,To possess someone，he'll need a spirit power level of ,1=2
+text_chapter.csv	177,げなければならない。いつものように、ぶ,1=2	177,7 or greater.,1=2
+text_chapter.csv	178,っ｛魂；たま｝集めに取りかかる遊太であった。,1=2	178,Like always，it's time to gather soul fragments.,1=2
+text_chapter.csv	179,,1=2	179,,1=2
+text_chapter.csv	180,,1=2	180,,1=2
+text_chapter.csv	181,,1=2	181,,1=2
+text_chapter.csv	182,霊力レベルが７になった遊太は、｛憑依；ひょうい｝の準,1=3	182,Now that his spirit power level is 7，,1=3
+text_chapter.csv	183,備として、ラブラのところでシナモンの粉,1=3	183,Yuta tries to scattere cinnamon in front of Rabura ,1=3
+text_chapter.csv	184,を｛撒；ま｝こうとする。シナモンの粉は、みかた,1=3	184,in order to make the possession possible.,1=3
+text_chapter.csv	185,んの部屋にある。そのためには、例のごと,1=3	185,The cinnamon is in Mikatan's room. Once more，,1=3
+text_chapter.csv	186,くイタゴラを組むしかなかった。,1=3	186,he has to form a Trick Chain.,1=3
+text_chapter.csv	187,,1=3	187,,1=3
+text_chapter.csv	188,,1=3	188,,1=3
+text_chapter.csv	189,ラブラのところでシナモンの粉を｛撒；ま｝けた。,1=4	189,The cinnamon's been spread in Rabura's presence. ,1=4
+text_chapter.csv	190,すかさず遊太はラブラに｛憑依；ひょうい｝し、まずは側,1=4	190,Yuta immediately possesses Rabura，,1=4
+text_chapter.csv	191,にいた｛明香；めいか｝に、｛愛；いと｝の危機を伝えようとする,1=4	191,and tries to warn Meika about the danger that Ito is in...,1=4
+text_chapter.csv	192,が……。,1=4	192,,1=4
+text_chapter.csv	193,,1=4	193,,1=4
+text_chapter.csv	194,,1=4	194,,1=4
+text_chapter.csv	195,,1=4	195,,1=4
+text_chapter.csv	196,,1=4	196,,1=4
+text_chapter.csv	197,グリーゼの口から衝撃の事実が語られる。,８=	197,Gliese reveals who he really is，and what it is that he wants.,８=
+text_chapter.csv	198,彼の正体。それと目的。知らされたラブ,８=	198,Rabura is shocked and badly hurt by what she hears. ,８=
+text_chapter.csv	199,ラは、激しいショックを受ける。裏切ら,８=	199,She kicks him out of her room and starts to cry. ,８=
+text_chapter.csv	200,れた思いでラブラはグリーゼを追い出し、,８=	200,And then she hears an unexpected voice from outside.,８=
+text_chapter.csv	201,１人さめざめと泣き出す。すると、外から意外な人物の声が聞こ,８=	201,,８=
+text_chapter.csv	202,えてきた。,８=	202,,８=
+text_chapter.csv	203,,８=	203,,８=
+text_chapter.csv	204,グリーゼの前に、あの宮沢賢治が姿を現し,3=2	204,Kenji Miyazawa has once again appeared，,3=2
+text_chapter.csv	205,た。どういうわけか、グリーゼに因縁のあ,3=2	205,this time in front of Gliese. For whatever reason，,3=2
+text_chapter.csv	206,る口調で挑発する宮賢。２人はどういった,3=2	206,he seems to have it out for Gleise.,3=2
+text_chapter.csv	207,関係なのか？　宮賢の目的は何なのか？,3=2	207,What's going on between the two of them? ,3=2
+text_chapter.csv	208,,3=2	208,What does Miyaken want?,3=2
+text_chapter.csv	209,,3=2	209,,3=2
+text_chapter.csv	210,,3=2	210,,3=2
+text_chapter.csv	211,チャプター３,3=2	211,チャプター３,3=2
+text_chapter.csv	212,チャプター３,3=2	212,チャプター３,3=2
+text_chapter.csv	213,チャプター３,3=2	213,チャプター３,3=2
+text_chapter.csv	214,チャプター３,3=2	214,チャプター３,3=2
+text_chapter.csv	215,チャプター３,3=2	215,チャプター３,3=2
+text_chapter.csv	216,チャプター３,3=2	216,チャプター３,3=2
+text_chapter.csv	217,チャプター３,3=2	217,チャプター３,3=2
+text_chapter.csv	218,チャプター４,3=4	218,チャプター４,3=4
+text_chapter.csv	219,チャプター４,3=4	219,チャプター４,3=4
+text_chapter.csv	220,チャプター４,3=4	220,チャプター４,3=4
+text_chapter.csv	221,チャプター４,3=4	221,チャプター４,3=4
+text_chapter.csv	222,チャプター４,3=4	222,チャプター４,3=4
+text_chapter.csv	223,チャプター４,3=4	223,チャプター４,3=4
+text_chapter.csv	224,チャプター４,3=4	224,チャプター４,3=4
+text_chapter.csv	225,Ｘパーツを手に入れて帰宅した｛明香；めいか｝に、｛愛；いと｝,９＝	225,Meika returns home with Part X in hand when she gets ,９＝
+text_chapter.csv	226,から電話がかかってくる。『みかたんが倒,９＝	226,a call from Ito. ,９＝
+text_chapter.csv	227,れた。今、病院にいる』と。｛明香；めいか｝の指示で,９＝	227,"Mikatan collapsed. We're in the hospital right now." With Meika's help，,９＝
+text_chapter.csv	228,快復したみかたんは、｛愛；いと｝と食事をしてから,９＝	228,Mikatan makes a full recovery，and says she'll come home after ,９＝
+text_chapter.csv	229,帰る、と言う。そして明香はムヒの世話を押しつけられる。その,９＝	229,having dinner with Ito. She asks Meika to take care of Muhi. ,９＝
+text_chapter.csv	230,頃、遊太は数日前に｛霊像交；れいぞうこう｝宛てに届いたＦＡＸを思い出してい,９＝	230,Meanwhile，Yuta is thinking about the fax that was sent to ,９＝
+text_chapter.csv	231,た。そこには、なんとも意味深なメッセージが……。,９＝	231,the Underworld Graphic Communicator several days ago.,９＝
+text_chapter.csv	232,｛愛；いと｝の部屋のどこかに、何者かが贈った『プ,1=2	232,It had a very important-sounding message...,1=2
+text_chapter.csv	233,レゼント』が隠されているらしい。『プレ,1=2	233,Somewhere in Ito's room is a "present" that ,1=2
+text_chapter.csv	234,ゼント』は、もらって嬉しくないものと予,1=2	234,someone sent her. The "present" doesn't sound ,1=2
+text_chapter.csv	235,想される。嫌な予感のする遊太は『プレゼ,1=2	235,like something that Ito is going to want to receive. ,1=2
+text_chapter.csv	236,ント』を見つけ出すため、まずはぶっ｛魂；たま｝集めに取りかかる。,1=2	236,Yuta has a bad feeling，and so he starts to hunt for soul fragments again.,1=2
+text_chapter.csv	237,,1=2	237,,1=2
+text_chapter.csv	238,,1=2	238,,1=2
+text_chapter.csv	239,霊力レベルは９になった。遊太はイタゴラ,1=3	239,Yuta's spirit power level is now 9，and he tries ,1=3
+text_chapter.csv	240,を組むことで、明香に『プレゼント』を見,1=3	240,to put together a Trick Chain to help Meika find the present. ,1=3
+text_chapter.csv	241,つけさせようとする。果たして『プレゼン,1=3	241,What exactly is this present...?,1=3
+text_chapter.csv	242,ト』とは……？,1=3	242,,1=3
+text_chapter.csv	243,,1=3	243,,1=3
+text_chapter.csv	244,,1=3	244,,1=3
+text_chapter.csv	245,,1=3	245,,1=3
+text_chapter.csv	246,なんと『プレゼント』とは爆弾だった。時,1=4	246,The present was a bomb! It's got a timer on it too，,1=4
+text_chapter.csv	247,限式でタイマーも作動している。このまま,1=4	247,and the countdown has begun. If it's not stopped，,1=4
+text_chapter.csv	248,では、古来館が跡形もなく吹っ飛んでしま,1=4	248,Korai House will be blown away. ,1=4
+text_chapter.csv	249,う。解除するには５桁のパスナンバーが必,1=4	249,A five digit number is needed to disarm the bomb，,1=4
+text_chapter.csv	250,要だが、当然わかるわけもない。この大ピンチを遊太と｛明香；めいか｝は、,1=4	250,but of course，Meika has no idea what it is. ,1=4
+text_chapter.csv	251,どう切り抜けるのか？,1=4	251,Can she and Yuta survive this new threat?,1=4
+text_chapter.csv	252,,1=4	252,,1=4
+text_chapter.csv	253,例の動画の予告通り、とうとう｛愛；いと｝が殺され,１０＝	253,Just like the video predicted，Ito was killed.,１０＝
+text_chapter.csv	254,た。無力感にさいなまれ、打ちひしがれる,１０＝	254,Yuta is overcome with feelings of helplessness.,１０＝
+text_chapter.csv	255,遊太。チラ之助は『過去にさかのぼって｛愛；いと｝,１０＝	255,Chiranosuke tells him to go back into the past，and save Ito.,１０＝
+text_chapter.csv	256,を助けろ』と言う。今の遊太の霊力レベル,１０＝	256,At Yuta's current spirit power level，,１０＝
+text_chapter.csv	257,と『誰かを救いたいと願う強い気持ち』があれば、｛愛；いと｝が殺される,１０＝	257,as long as he has a strong desire to save someone，,１０＝
+text_chapter.csv	258,前の時間にも戻れるらしい。はたして遊太は歴史を変えることが,１０＝	258,he can go back in time before Ito is killed. ,１０＝
+text_chapter.csv	259,できるか！？,１０＝	259,Will Yuta be able to change history?!,１０＝
+text_chapter.csv	260,｛亀男；かめおとこ｝が指定する待ち合わせ時間まで、｛愛；いと｝を,2=2	260,He needs to delay Ito until the time that Turtle Man ,2=2
+text_chapter.csv	261,足止めする。｛愛；いと｝を救うには、それしか方法,2=2	261,gave her. That's the only way to save her life. ,2=2
+text_chapter.csv	262,がない。だが、それを行うには、まだ霊力,2=2	262,And for that to happen，his spirit power level needs to go up again. ,2=2
+text_chapter.csv	263,レベルが低い。遊太は大急ぎでぶっ｛魂；たま｝を集,2=2	263,Yuta quickly begins to gather Soul Fragments.,2=2
+text_chapter.csv	264,め始めた。,2=2	264,,2=2
+text_chapter.csv	265,,2=2	265,,2=2
+text_chapter.csv	266,,2=2	266,,2=2
+text_chapter.csv	267,霊力レベルが１０になった。遊太は｛愛；いと｝の外,2=3	267,His spirit power level is now 10.  ,2=3
+text_chapter.csv	268,出を阻止すべく、強力な霊力を駆使しての,2=3	268,Yuta starts to use his might spirit power to put together ,2=3
+text_chapter.csv	269,イタゴラを組み立て始める。,2=3	269,a trick chain that will stop Ito from leaving.,2=3
+text_chapter.csv	270,,2=3	270,,2=3
+text_chapter.csv	271,,2=3	271,,2=3
+text_chapter.csv	272,,2=3	272,,2=3
+text_chapter.csv	273,,2=3	273,,2=3
+text_chapter.csv	274,｛明香；めいか｝とみかたんを巻き込むことで、｛愛；いと｝の外,2=4	274,With the help of Meika and Mikatan，Yuta is able to stop ,2=4
+text_chapter.csv	275,出を阻止できた。しかし、｛愛；いと｝は逃げるよう,2=4	275,Ito from leaving. But Ito runs up to the roof. ,2=4
+text_chapter.csv	276,に屋上へと向かっていく。みかたんたちは,2=4	276,Will the other girls be able to protect her in time?,2=4
+text_chapter.csv	277,｛愛；いと｝を無事に保護できるだろうか？,2=4	277,,2=4
+text_chapter.csv	278,,2=4	278,,2=4
+text_chapter.csv	279,,2=4	279,,2=4
+text_chapter.csv	280,,2=4	280,,2=4
+text_chapter.csv	281,亀男の脅迫的な呼び出しに応じて、｛愛；いと｝が古,１１＝	281,Ito leaves Korai House in response to Turtle Man's threat. ,１１＝
+text_chapter.csv	282,来館を出て行ってしまう。それを追う、み,１１＝	282,Mikatan follows her.,１１＝
+text_chapter.csv	283,かたん。その頃、失踪していたラブラが帰,１１＝	283,At the same time，the missing Rabura returns to the house. ,１１＝
+text_chapter.csv	284,宅していた。｛愛；いと｝はどこにもいない。｛亀男；かめおとこ｝も,１１＝	284,Ito is nowhere to be seen. Nor is Turtle Man. ,１１＝
+text_chapter.csv	285,姿が見えない。こうなったら、｛亀男；かめおとこ｝をおびき寄せるしかない。古,１１＝	285,At this point，the only option is to lure out Turtle Man.,１１＝
+text_chapter.csv	286,来館にいるのは、｛明香；めいか｝とラブラ。役に立ちそうなのは、｛明香；めいか｝の発,１１＝	286,The only people in Korai House are Meika and Rabura.,１１＝
+text_chapter.csv	287,明品。何か策はないか……？　遊太は必死に知恵を絞る。,１１＝	287,The best tool they've got at hand is Meika's inventions.,１１＝
+text_chapter.csv	288,｛明香；めいか｝とラブラ、それと｛明香；めいか｝の発明品を使っ,3=2	288,Yuta tries his best to come up with a plan.,3=2
+text_chapter.csv	289,ての｛亀男；かめおとこ｝撃退作戦が考案された。残された,3=2	289,The final plan involves Meika and Rabura using ,3=2
+text_chapter.csv	290,問題は、｛明香；めいか｝とラブラが仲違いしているこ,3=2	290,the inventions to defeat Turtle Man.,3=2
+text_chapter.csv	291,と。遊太はイタゴラを用いて、強引に２人,3=2	291,The only problem is that Rabura and Meika are fighting right now. ,3=2
+text_chapter.csv	292,を作戦に参加させようとするが……。,3=2	292,Yuta tries to use a Trick Chain to get them to make up...,3=2
+text_chapter.csv	293,,3=2	293,,3=2
+text_chapter.csv	294,,3=2	294,,3=2
+text_chapter.csv	295,｛明香；めいか｝とラブラに作戦を伝え、協力させるこ,3=2	295,He succeeds in sharing the plan with Meika and Rabura and ,3=2
+text_chapter.csv	296,とに成功した。あとは、２人がうまく連携,3=2	296,getting them to help. Now if only they can work together... ,3=2
+text_chapter.csv	297,してくれれば……。まもなく｛亀男；かめおとこ｝が古来館,3=2	297,Turtle Man is coming to Korai House any minute. ,3=2
+text_chapter.csv	298,にやってくる。果たして、結果は？,3=2	298,Will this plan work?,3=2
+text_chapter.csv	299,,3=2	299,,3=2
+text_chapter.csv	300,,3=2	300,,3=2
+text_chapter.csv	301,,3=2	301,,3=2
+text_chapter.csv	302,チャプター４,3=4	302,チャプター４,3=4
+text_chapter.csv	303,チャプター４,3=4	303,チャプター４,3=4
+text_chapter.csv	304,チャプター４,3=4	304,チャプター４,3=4
+text_chapter.csv	305,チャプター４,3=4	305,チャプター４,3=4
+text_chapter.csv	306,チャプター４,3=4	306,チャプター４,3=4
+text_chapter.csv	307,チャプター４,3=4	307,チャプター４,3=4
+text_chapter.csv	308,チャプター４,3=4	308,チャプター４,3=4
+text_chapter.csv	309,遊太の活躍によって亀男は撃退。｛愛；いと｝は救わ,１２＝	309,With Yuta's help，Turtle Man is defeated. Ito is saved，,１２＝
+text_chapter.csv	310,れ、例の動画の謎も解けた。しかしラブラ,１２＝	310,and the mystery behind the video is solved. ,１２＝
+text_chapter.csv	311,はＶＲ１墜落のことが気がかりだった。そ,１２＝	311,But Rabura is still worried about VR-1 hitting Earth. ,１２＝
+text_chapter.csv	312,んなラブラを｛明香；めいか｝は励ます。やがて各々は,１２＝	312,Meika tries her best to make Rabura feel better，,１２＝
+text_chapter.csv	313,『大晦日だよ、｛明香；めいか｝えもんの会』に向けて準備を始める。一方、,１２＝	313,and everyone starts to get ready for the "It's New Year's Eve，Meikaemon" ,１２＝
+text_chapter.csv	314,遊太は自室の結界を破るための方法を思いついていた。,１２＝	314,party. Yuta，meanwhile，is trying to come up with a way to break ,１２＝
+text_chapter.csv	315,,１２＝	315,the barrier surrounding his room.,１２＝
+text_chapter.csv	316,ナンダーラガンダーラを手に入れるため、,1=2	316,Yuta comes up with a bold plan to get the Nandara Gandara. ,1=2
+text_chapter.csv	317,遊太は大胆な方法を思いつく。それは古,1=2	317,He'll use one of the residents of Korai House to take down ,1=2
+text_chapter.csv	318,来館の住人を使って、遊太の部屋に貼っ,1=2	318,the talismans in his room for him，which will cause the barrier to collapse. ,1=2
+text_chapter.csv	319,てある護符を剥がしてもらい、物理的に,1=2	319,Like always，he begins by gathering Soul Fragments.,1=2
+text_chapter.csv	320,結界を消失させる、というものだ。かくして、遊太はいつもの,1=2	320,,1=2
+text_chapter.csv	321,ぶっ｛魂；たま｝集めを開始する。,1=2	321,,1=2
+text_chapter.csv	322,,1=2	322,,1=2
+text_chapter.csv	323,ついに遊太の霊力レベルは１２にまで到達,1=3	323,At last，Yuta's spirit power level has reached 12. ,1=3
+text_chapter.csv	324,した。遊太は、みかたんに護符を剥がして,1=3	324,Yuta creates a Trick Chain to have Mikatan take down ,1=3
+text_chapter.csv	325,もらうため、イタゴラを構築していく。チ,1=3	325,the Talismans. ,1=3
+text_chapter.csv	326,ラ之助が言うには、これが最後のイタゴラ,1=3	326,According to Chiranosuke，this is the last Trick Chain...,1=3
+text_chapter.csv	327,になるらしいが……？,1=3	327,,1=3
+text_chapter.csv	328,,1=3	328,,1=3
+text_chapter.csv	329,,1=3	329,,1=3
+text_chapter.csv	330,ついに遊太はナンダーラガンダーラを手に,1=4	330,At last，Yuta has the Nandara Gandara.,1=4
+text_chapter.csv	331,入れた。だが、鍵がかかっていて内容を見,1=4	331,But it's locked，and he can't see what 's inside.,1=4
+text_chapter.csv	332,ることができなかった。チラ之助は、その,1=4	332,According to Chiranosuke，when he finds the key，all will be revealed.,1=4
+text_chapter.csv	333,鍵を手に入れたとき、すべての答えは明ら,1=4	333,Finally the "It's New Years Eve，Meikaemon" party begins.,1=4
+text_chapter.csv	334,かになる、と言う。やがて、『大晦日だよ、｛明香；めいか｝えもんの会』が,1=4	334,The residents of Korai House have not yet realized...,1=4
+text_chapter.csv	335,始まる。まだ住人は誰も気づいていない。人類滅亡まで、残り僅,1=4	335,...that the exinction of humanity is almost upon them.,1=4
+text_chapter.csv	336,かだということに。,1=4	336,,1=4
+text_chapter.csv	337,遊太は帰ってきた。全てが始まった、あの,１３＝	337,Yuta has come back to the time when everything began. ,１３＝
+text_chapter.csv	338,時間に。ついに肉体を取り戻した遊太は、,１３＝	338,Now that he's finally recovered his body，,１３＝
+text_chapter.csv	339,チラ之助から自分に課せられた使命を聞か,１３＝	339,Chiranosuke tells him what he must do.,１３＝
+text_chapter.csv	340,される。そして、人類滅亡とおパンツ様、,１３＝	340,He also tells him the connection between the extinction of humanity ,１３＝
+text_chapter.csv	341,その２つの因果関係を……。,１３＝	341,and panties...,１３＝
+text_chapter.csv	342,,１３＝	342,,１３＝
+text_chapter.csv	343,,１３＝	343,,１３＝
+text_chapter.csv	344,遊太は、かつて幽体として過ごした時間を,2=2	344,Yuta now has to live through the same time he spent as ,2=2
+text_chapter.csv	345,今度は実体で繰り返す。あの悲劇を食い止,2=2	345,a ghost once more，this time in a physical body. ,2=2
+text_chapter.csv	346,めるためには、歴史を変えていかなければ,2=2	346,In order to prevent the tragedy from occuring，,2=2
+text_chapter.csv	347,ならない。だがチラ之助は、指示する通り,2=2	347,he'll have to change history. ,2=2
+text_chapter.csv	348,に歴史を再現しろ、と言う。なぜ……？,2=2	348,But Chiranosuke tells him to recreate history exactly as he orders. Why...?,2=2
+text_chapter.csv	349,,2=2	349,,2=2
+text_chapter.csv	350,,2=2	350,,2=2
+text_chapter.csv	351,チャプター３,2=3	351,チャプター３,2=3
+text_chapter.csv	352,チャプター３,2=3	352,チャプター３,2=3
+text_chapter.csv	353,チャプター３,2=3	353,チャプター３,2=3
+text_chapter.csv	354,チャプター３,2=3	354,チャプター３,2=3
+text_chapter.csv	355,チャプター３,2=3	355,チャプター３,2=3
+text_chapter.csv	356,チャプター３,2=3	356,チャプター３,2=3
+text_chapter.csv	357,チャプター３,2=3	357,チャプター３,2=3
+text_chapter.csv	358,チャプター４,2=4	358,チャプター４,2=4
+text_chapter.csv	359,チャプター４,2=4	359,チャプター４,2=4
+text_chapter.csv	360,チャプター４,2=4	360,チャプター４,2=4
+text_chapter.csv	361,チャプター４,2=4	361,チャプター４,2=4
+text_chapter.csv	362,チャプター４,2=4	362,チャプター４,2=4
+text_chapter.csv	363,チャプター４,2=4	363,チャプター４,2=4
+text_chapter.csv	364,チャプター４,2=4	364,チャプター４,2=4
+text_chapter.csv	365,最高にハッピーでピースフルな未来を構築,１４＝	365,Yuta searches frantically for a way to stop the meteor strike， ,１４＝
+text_chapter.csv	366,するため、事件解決の手掛かりを求めて、,１４＝	366,hoping that somehow he can reach the happiest，,１４＝
+text_chapter.csv	367,奔走する遊太。結局なにも得ることができ,１４＝	367,most peaceful future. ,１４＝
+text_chapter.csv	368,ずに帰宅すると、そこに友田の姿が……！,１４＝	368,He comes home after failing to find anything，and finds Tomoda there! ,１４＝
+text_chapter.csv	369,そして、ついに遊太の秘められた過去が明らかになる。,１４＝	369,And at last，Yuta's hidden past is revealed.,１４＝
+text_chapter.csv	370,,１４＝	370,,１４＝
+text_chapter.csv	371,,１４＝	371,,１４＝
+text_chapter.csv	372,遊太は語る。８歳の頃の出来事を。幼かっ,3=2	372,Yuta talks about what happened when he was ,3=2
+text_chapter.csv	373,た遊太たち３人の境遇。それと、彼らの身,3=2	373,eight years old. How he and the other two girls ,3=2
+text_chapter.csv	374,に起こった、驚愕の現象を……。,3=2	374,were kept trapped in a lab. And the shocking things that happened ,3=2
+text_chapter.csv	375,,3=2	375,to them...,3=2
+text_chapter.csv	376,,3=2	376,,3=2
+text_chapter.csv	377,,3=2	377,,3=2
+text_chapter.csv	378,,3=2	378,,3=2
+text_chapter.csv	379,チャプター３,3=2	379,チャプター３,3=2
+text_chapter.csv	380,チャプター３,3=2	380,チャプター３,3=2
+text_chapter.csv	381,チャプター３,3=2	381,チャプター３,3=2
+text_chapter.csv	382,チャプター３,3=2	382,チャプター３,3=2
+text_chapter.csv	383,チャプター３,3=2	383,チャプター３,3=2
+text_chapter.csv	384,チャプター３,3=2	384,チャプター３,3=2
+text_chapter.csv	385,チャプター３,3=2	385,チャプター３,3=2
+text_chapter.csv	386,チャプター４,3=4	386,チャプター４,3=4
+text_chapter.csv	387,チャプター４,3=4	387,チャプター４,3=4
+text_chapter.csv	388,チャプター４,3=4	388,チャプター４,3=4
+text_chapter.csv	389,チャプター４,3=4	389,チャプター４,3=4
+text_chapter.csv	390,チャプター４,3=4	390,チャプター４,3=4
+text_chapter.csv	391,チャプター４,3=4	391,チャプター４,3=4
+text_chapter.csv	392,チャプター４,3=4	392,チャプター４,3=4
+text_chapter.csv	393,ＶＲ１が地球に落ちて来ることなんてあり,１５＝	393,There's no way VR-1 is going to hit Earth. ,１５＝
+text_chapter.csv	394,えない。インターセプト作戦も荒唐無稽の,１５＝	394,And Operation Intercept itself makes no sense.,１５＝
+text_chapter.csv	395,でまかせだ。すると、グリーゼが嘘をつい,１５＝	395,This means that Gliese was lying.,１５＝
+text_chapter.csv	396,ていたことになる。どうにか連絡先を聞い,１５＝	396,Yuta tries to find some way to contact him.,１５＝
+text_chapter.csv	397,て問い詰めたい遊太。そんな時、米国に留学中の姉・秋奈から宅,１５＝	397,And then，he gets a package from his sister，Akina，,１５＝
+text_chapter.csv	398,配便が届いた。その中には、なんと……！,１５＝	398,who is staying in America. Inside is...!,１５＝
+text_chapter.csv	399,,１５＝	399,,１５＝
+text_chapter.csv	400,遊太はグリーゼの目論みを探るべく、ラブ,1=2	400,Yuta watches Rabura's date with Gliese，,1=2
+text_chapter.csv	401,ラとのデートを監視する。そこで、ラブラ,1=2	401,hoping to find some idea of what he's up to.,1=2
+text_chapter.csv	402,が彼の弟・｛蘭堂；らんどう｝を救うために巨額の借金を,1=2	402,He learns that Rabura is in heavy debt due to ,1=2
+text_chapter.csv	403,抱えていたことを知る。｛蘭堂；らんどう｝はカルト教団,1=2	403,her trying to save her brother，Rando.  Rando ,1=2
+text_chapter.csv	404,の会員だった。そう、事件の手掛かりになりそうな重要人物がも,1=2	404,was a member of a cult. That's right. There's one more person who ,1=2
+text_chapter.csv	405,う１人いたのだ。,1=2	405,could know something about what's going on.,1=2
+text_chapter.csv	406,,1=2	406,,1=2
+text_chapter.csv	407,チャプター３,1=3	407,チャプター３,1=3
+text_chapter.csv	408,チャプター３,1=3	408,チャプター３,1=3
+text_chapter.csv	409,チャプター３,1=3	409,チャプター３,1=3
+text_chapter.csv	410,チャプター３,1=3	410,チャプター３,1=3
+text_chapter.csv	411,チャプター３,1=3	411,チャプター３,1=3
+text_chapter.csv	412,チャプター３,1=3	412,チャプター３,1=3
+text_chapter.csv	413,チャプター３,1=3	413,チャプター３,1=3
+text_chapter.csv	414,チャプター４,1=4	414,チャプター４,1=4
+text_chapter.csv	415,チャプター４,1=4	415,チャプター４,1=4
+text_chapter.csv	416,チャプター４,1=4	416,チャプター４,1=4
+text_chapter.csv	417,チャプター４,1=4	417,チャプター４,1=4
+text_chapter.csv	418,チャプター４,1=4	418,チャプター４,1=4
+text_chapter.csv	419,チャプター４,1=4	419,チャプター４,1=4
+text_chapter.csv	420,チャプター４,1=4	420,チャプター４,1=4
+text_chapter.csv	421,｛亀男；かめおとこ｝襲来！　前の歴史と同じ出来事が繰り,１６＝	421,Turtle Man attacks! History plays out just like it did ,１６＝
+text_chapter.csv	422,返される。遊太は友田と捕らえて尋問した,１６＝	422,last time. Yuta captures and questions Tomoda，,１６＝
+text_chapter.csv	423,いが、チラ之助の掟によって許可なく歴史,１６＝	423,but thanks to Chiranosuke's rules he can't change history. ,１６＝
+text_chapter.csv	424,を変えることができない。悩んだあげく、,１６＝	424,After a moment's indecision，Yuta decides to...,１６＝
+text_chapter.csv	425,遊太がとった行動は……。,１６＝	425,,１６＝
+text_chapter.csv	426,,１６＝	426,,１６＝
+text_chapter.csv	427,,１６＝	427,,１６＝
+text_chapter.csv	428,３人の犠牲者を出さないために、｛亀男；かめおとこ｝（友,2=2	428,Yuta breaks several of Turtle Man's bones in order to ,2=2
+text_chapter.csv	429,田）をやっつけ、病院送りにした遊太。と,2=2	429,send him to the hospital，and keep a third victim ,2=2
+text_chapter.csv	430,ころが、歴史を変えたことをチラ之助に非,2=2	430,from appearing. Chiranosuke criticizes him for changing history，,2=2
+text_chapter.csv	431,難され、やむなく以降の歴史は、なるべく,2=2	431,and Yuta is forced to agree to stick as close to the established history ,2=2
+text_chapter.csv	432,元通りに流れるよう、努力を始める。,2=2	432,as possible in the future.,2=2
+text_chapter.csv	433,,2=2	433,,2=2
+text_chapter.csv	434,,2=2	434,,2=2
+text_chapter.csv	435,チャプター３,2=3	435,チャプター３,2=3
+text_chapter.csv	436,チャプター３,2=3	436,チャプター３,2=3
+text_chapter.csv	437,チャプター３,2=3	437,チャプター３,2=3
+text_chapter.csv	438,チャプター３,2=3	438,チャプター３,2=3
+text_chapter.csv	439,チャプター３,2=3	439,チャプター３,2=3
+text_chapter.csv	440,チャプター３,2=3	440,チャプター３,2=3
+text_chapter.csv	441,チャプター３,2=3	441,チャプター３,2=3
+text_chapter.csv	442,チャプター４,2=4	442,チャプター４,2=4
+text_chapter.csv	443,チャプター４,2=4	443,チャプター４,2=4
+text_chapter.csv	444,チャプター４,2=4	444,チャプター４,2=4
+text_chapter.csv	445,チャプター４,2=4	445,チャプター４,2=4
+text_chapter.csv	446,チャプター４,2=4	446,チャプター４,2=4
+text_chapter.csv	447,チャプター４,2=4	447,チャプター４,2=4
+text_chapter.csv	448,チャプター４,2=4	448,チャプター４,2=4
+text_chapter.csv	449,遊太は、ラブラの弟・｛蘭堂；らんどう｝にユーバラボに,１７＝	449,Yuta talks to Rabura's brother，Rando，about Uber Labs. ,１７＝
+text_chapter.csv	450,ついての話を聞く。ムヒは｛壺内；つぼうち｝の計画のキ,１７＝	450,Muhi was a key part of Tsubouchi's plans. ,１７＝
+text_chapter.csv	451,ーパーソンだった。夜になり、住人たち全,１７＝	451,At night，all the residents of Korai House get together ,１７＝
+text_chapter.csv	452,員参加のクリスマスパーティが開かれる。,１７＝	452,for a Christmas party.,１７＝
+text_chapter.csv	453,そこで大晦日にみんなで花火をしようと約束を交わす。,１７＝	453,They all agree to have fireworks on New Year's Eve.,１７＝
+text_chapter.csv	454,,１７＝	454,,１７＝
+text_chapter.csv	455,,１７＝	455,,１７＝
+text_chapter.csv	456,パーティがお開きになると、みかたんは遊,3=2	456,After the party，Mikatan asks Yuta to come to the roof. ,3=2
+text_chapter.csv	457,太を屋上に呼び出した。そこで、みかたん,3=2	457,She thanks him for saving her (Strange Juice) ,3=2
+text_chapter.csv	458,は遊太にお礼を言う。バスジャック事件の,3=2	458,during the Bus Hijacking incident. ,3=2
+text_chapter.csv	459,とき、みかたん（ＳＪ）を助けてくれたこ,3=2	459,She also says that she feels a strange sort of closeness towards Yuta.,3=2
+text_chapter.csv	460,と。それと、遊太に対して不思議な親近感を感じている、とも,3=2	460,As she goes to leave the roof，Mikatan collapses...!,3=2
+text_chapter.csv	461,言った。部屋に戻ろうとした矢先、みかたんが倒れる……！,3=2	461,,3=2
+text_chapter.csv	462,,3=2	462,,3=2
+text_chapter.csv	463,チャプター３,3=2	463,チャプター３,3=2
+text_chapter.csv	464,チャプター３,3=2	464,チャプター３,3=2
+text_chapter.csv	465,チャプター３,3=2	465,チャプター３,3=2
+text_chapter.csv	466,チャプター３,3=2	466,チャプター３,3=2
+text_chapter.csv	467,チャプター３,3=2	467,チャプター３,3=2
+text_chapter.csv	468,チャプター３,3=2	468,チャプター３,3=2
+text_chapter.csv	469,チャプター３,3=2	469,チャプター３,3=2
+text_chapter.csv	470,チャプター４,3=4	470,チャプター４,3=4
+text_chapter.csv	471,チャプター４,3=4	471,チャプター４,3=4
+text_chapter.csv	472,チャプター４,3=4	472,チャプター４,3=4
+text_chapter.csv	473,チャプター４,3=4	473,チャプター４,3=4
+text_chapter.csv	474,チャプター４,3=4	474,チャプター４,3=4
+text_chapter.csv	475,チャプター４,3=4	475,チャプター４,3=4
+text_chapter.csv	476,チャプター４,3=4	476,チャプター４,3=4
+text_chapter.csv	477,グリーゼがラブラの部屋を訪れる日。遊太,１８＝	477,Today is the day that Gliese visits Rabuar's room.,１８＝
+text_chapter.csv	478,はグリーゼを捕まえて、全部白状させよう,１８＝	478,Yuta wants to capture Gliese and force him to ,１８＝
+text_chapter.csv	479,と企む。ところが、チラ之助はそれを制止,１８＝	479,reveal everything he knows. But Chiranosuke stops him. ,１８＝
+text_chapter.csv	480,する。歴史を変えてはいけない。宮賢とし,１８＝	480,He isn't allowed to change history. ,１８＝
+text_chapter.csv	481,て叩きのめしても良いが、前の歴史の通りに最後はグリーゼを逃,１８＝	481,He's allowed to become Miyaken and beat him up，but just like ,１８＝
+text_chapter.csv	482,がせ、と。遊太は悩む。チラ之助の指示に従うべきか、それと,１８＝	482,last time Gliese needs to escape. Yuta isn't sure what to do. Should ,１８＝
+text_chapter.csv	483,も、自分の意志で歴史を変えるか……。,１８＝	483,he follow Chiranosuke's orders，or change history the way he wants to?,１８＝
+text_chapter.csv	484,グリーゼの正体と企みが明らかになった。,1=2	484,Gliese's identity is revealed.,1=2
+text_chapter.csv	485,しかし、それと同時に取り返しのつかない,1=2	485,But at the same time，Yuta makes a fatal error.,1=2
+text_chapter.csv	486,失敗も犯してしまう。遊太は｛明香；めいか｝を問いた,1=2	486,Yuta rushes to question Meika.,1=2
+text_chapter.csv	487,だす。｛ＡＦＳｐａＣ；アフスパック｝のサーバをハッキング,1=2	487,Did she hack the AFSpaC server last night?,1=2
+text_chapter.csv	488,したかどうか。その答えは……。,1=2	488,The answer is...,1=2
+text_chapter.csv	489,,1=2	489,,1=2
+text_chapter.csv	490,,1=2	490,,1=2
+text_chapter.csv	491,チャプター３,1=3	491,チャプター３,1=3
+text_chapter.csv	492,チャプター３,1=3	492,チャプター３,1=3
+text_chapter.csv	493,チャプター３,1=3	493,チャプター３,1=3
+text_chapter.csv	494,チャプター３,1=3	494,チャプター３,1=3
+text_chapter.csv	495,チャプター３,1=3	495,チャプター３,1=3
+text_chapter.csv	496,チャプター３,1=3	496,チャプター３,1=3
+text_chapter.csv	497,チャプター３,1=3	497,チャプター３,1=3
+text_chapter.csv	498,チャプター４,1=4	498,チャプター４,1=4
+text_chapter.csv	499,チャプター４,1=4	499,チャプター４,1=4
+text_chapter.csv	500,チャプター４,1=4	500,チャプター４,1=4
+text_chapter.csv	501,チャプター４,1=4	501,チャプター４,1=4
+text_chapter.csv	502,チャプター４,1=4	502,チャプター４,1=4
+text_chapter.csv	503,チャプター４,1=4	503,チャプター４,1=4
+text_chapter.csv	504,チャプター４,1=4	504,チャプター４,1=4
+text_chapter.csv	505,人類保存計画は失敗に終わった。遊太は絶,１９＝	505,The Humanity Preservation Project has failed.,１９＝
+text_chapter.csv	506,望感にさいなまれる。夜、みかたんと｛愛；いと｝の,１９＝	506,Yuta is gripped by despair. That night he is invited ,１９＝
+text_chapter.csv	507,食事会に遊太も参加することに。そこで、,１９＝	507,to join Ito and Mikatan in making dinner.,１９＝
+text_chapter.csv	508,歴史通りにみかたんが倒れるが、遊太が薬,１９＝	508,Just like last time，Mikatan collapses，but now that Yuta knows about ,１９＝
+text_chapter.csv	509,のことを知っていたおかげで事なきを得る。ところが別の騒動が,１９＝	509,her medicine he's able to help her.,１９＝
+text_chapter.csv	510,起こり、遊太とみかたんは神社に呼び出される。ついに、全ての,１９＝	510,But then something else happens: Yuta and Mikatan are summoned to ,１９＝
+text_chapter.csv	511,真実が明らかになる。,１９＝	511,the shrine. At last，the entire truth is revealed.,１９＝
+text_chapter.csv	512,遊太とみかたんを呼び出した寺岡は、２人,2=2	512,Teraoka，the man who summoned them，wants ,2=2
+text_chapter.csv	513,に｛Ｗ；ダブリュー｝になってほしいと頼む。そして、その,2=2	513,the two of them to become Ws. He tells them the plan，,2=2
+text_chapter.csv	514,思惑と、事件の真相のすべてを語りだす。,2=2	514,and the truth about everything that has happened so far. ,2=2
+text_chapter.csv	515,この世を呪う激しい怒りと、底知れない深,2=2	515,As he speaks，they can see his anger towards humanity，,2=2
+text_chapter.csv	516,い悲しみを露わにしながら……。,2=2	516,and the deep sadness within him...,2=2
+text_chapter.csv	517,,2=2	517,,2=2
+text_chapter.csv	518,,2=2	518,,2=2
+text_chapter.csv	519,チャプター３,2=3	519,チャプター３,2=3
+text_chapter.csv	520,チャプター３,2=3	520,チャプター３,2=3
+text_chapter.csv	521,チャプター３,2=3	521,チャプター３,2=3
+text_chapter.csv	522,チャプター３,2=3	522,チャプター３,2=3
+text_chapter.csv	523,チャプター３,2=3	523,チャプター３,2=3
+text_chapter.csv	524,チャプター３,2=3	524,チャプター３,2=3
+text_chapter.csv	525,チャプター３,2=3	525,チャプター３,2=3
+text_chapter.csv	526,チャプター４,2=4	526,チャプター４,2=4
+text_chapter.csv	527,チャプター４,2=4	527,チャプター４,2=4
+text_chapter.csv	528,チャプター４,2=4	528,チャプター４,2=4
+text_chapter.csv	529,チャプター４,2=4	529,チャプター４,2=4
+text_chapter.csv	530,チャプター４,2=4	530,チャプター４,2=4
+text_chapter.csv	531,チャプター４,2=4	531,チャプター４,2=4
+text_chapter.csv	532,チャプター４,2=4	532,チャプター４,2=4
+text_chapter.csv	533,遊太は｛明香；めいか｝に全てを打ち明け、協力を仰ぐ,２０＝	533,Yuta decides to reveal the truth and ask Meika for help. ,２０＝
+text_chapter.csv	534,ことにした。｛明香；めいか｝は祖父の遺言に従って、,２０＝	534,Meika follows her grandfather's last words，,２０＝
+text_chapter.csv	535,話を信じる。そして２人は『ピースメイカ,２０＝	535,and believes him. And the two of them create ,２０＝
+text_chapter.csv	536,ー作戦』という人類を救う作戦を立てる。,２０＝	536,"Operation Peace-Maker"，a new plan to save humanity. ,２０＝
+text_chapter.csv	537,しかし、この作戦では遊太が１人で古来館を守らなければならな,２０＝	537,But this plan requires Yuta to protect Korai House all by himself.,２０＝
+text_chapter.csv	538,かった。,２０＝	538,,２０＝
+text_chapter.csv	539,,２０＝	539,,２０＝
+text_chapter.csv	540,１日前倒しして『小晦日だよ、｛明香；めいか｝えもん,3=2	540,The "It's New Year's Eve，Meikaemon" party is held ,3=2
+text_chapter.csv	541,の会』が開催される。最後の打ち上げ花火,3=2	541,one day early. When the last firework goes up into the sky，,3=2
+text_chapter.csv	542,をあげるとき、みかたんたちから、意外な,3=2	542,the other girls tell Yuta something he never expected to hear...,3=2
+text_chapter.csv	543,言葉を聞く。それは……。,3=2	543,,3=2
+text_chapter.csv	544,,3=2	544,,3=2
+text_chapter.csv	545,,3=2	545,,3=2
+text_chapter.csv	546,,3=2	546,,3=2
+text_chapter.csv	547,チャプター３,3=2	547,チャプター３,3=2
+text_chapter.csv	548,チャプター３,3=2	548,チャプター３,3=2
+text_chapter.csv	549,チャプター３,3=2	549,チャプター３,3=2
+text_chapter.csv	550,チャプター３,3=2	550,チャプター３,3=2
+text_chapter.csv	551,チャプター３,3=2	551,チャプター３,3=2
+text_chapter.csv	552,チャプター３,3=2	552,チャプター３,3=2
+text_chapter.csv	553,チャプター３,3=2	553,チャプター３,3=2
+text_chapter.csv	554,チャプター４,3=4	554,チャプター４,3=4
+text_chapter.csv	555,チャプター４,3=4	555,チャプター４,3=4
+text_chapter.csv	556,チャプター４,3=4	556,チャプター４,3=4
+text_chapter.csv	557,チャプター４,3=4	557,チャプター４,3=4
+text_chapter.csv	558,チャプター４,3=4	558,チャプター４,3=4
+text_chapter.csv	559,チャプター４,3=4	559,チャプター４,3=4
+text_chapter.csv	560,チャプター４,3=4	560,チャプター４,3=4
+text_chapter.csv	561,最後のブリーフィングを終え、ついに『ピ,２１＝	561,After one final briefing，Operation Peace-Maker,２１＝
+text_chapter.csv	562,ースメイカー作戦』が実行される。古来館,２１＝	562,is put into effect. Korai House is surrounded,２１＝
+text_chapter.csv	563,に迫る無数の敵。それに立ち向かう遊太、,２１＝	563,by countless foes. Yuta，Mikatan，Ito，Rabura，and Meika，,２１＝
+text_chapter.csv	564,みかたん、｛愛；いと｝、ラブラ、｛明香；めいか｝、そしてもう,２１＝	564,along with the other Yuta，must fight. ,２１＝
+text_chapter.csv	565,１人の遊太。人類滅亡のタイムリミットまで残りわずか……。,２１＝	565,There's only a little time left before Humanity goes extinct once more...,２１＝
+text_chapter.csv	566,,２１＝	566,,２１＝
+text_chapter.csv	567,,２１＝	567,,２１＝
+text_chapter.csv	568,米軍の放った大量のミサイルや砲弾が古来,1=2	568,The US army fires a huge number of missiles ,1=2
+text_chapter.csv	569,館めがけて降り注ぐ。古来館の運命は？　,1=2	569,and artillery shells at Korai House. ,1=2
+text_chapter.csv	570,遊太たちは、新たな未来を切り拓くことが,1=2	570,Will it survive? Can Yuta and the girls open the path to a new future?,1=2
+text_chapter.csv	571,できるのか？,1=2	571,,1=2
+text_chapter.csv	572,,1=2	572,,1=2
+text_chapter.csv	573,,1=2	573,,1=2
+text_chapter.csv	574,,1=2	574,,1=2
+text_chapter.csv	575,チャプター３,1=3	575,チャプター３,1=3
+text_chapter.csv	576,チャプター３,1=3	576,チャプター３,1=3
+text_chapter.csv	577,チャプター３,1=3	577,チャプター３,1=3
+text_chapter.csv	578,チャプター３,1=3	578,チャプター３,1=3
+text_chapter.csv	579,チャプター３,1=3	579,チャプター３,1=3
+text_chapter.csv	580,チャプター３,1=3	580,チャプター３,1=3
+text_chapter.csv	581,チャプター３,1=3	581,チャプター３,1=3
+text_chapter.csv	582,チャプター４,1=4	582,チャプター４,1=4
+text_chapter.csv	583,チャプター４,1=4	583,チャプター４,1=4
+text_chapter.csv	584,チャプター４,1=4	584,チャプター４,1=4
+text_chapter.csv	585,チャプター４,1=4	585,チャプター４,1=4
+text_chapter.csv	586,チャプター４,1=4	586,チャプター４,1=4
+text_chapter.csv	587,チャプター４,1=4	587,チャプター４,1=4
+text_chapter.csv	588,チャプター４,1=4	588,チャプター４,1=4
+text_chapter.csv	589,かくして、最高にハッピーでピースフルな,２２＝	589,And now，it was time to move towards the happiest，,２２＝
+text_chapter.csv	590,世界へ……。,２２＝	590,most peaceful future...,２２＝
+text_chapter.csv	591,,２２＝	591,,２２＝
+text_chapter.csv	592,,２２＝	592,,２２＝
+text_chapter.csv	593,,２２＝	593,,２２＝
+text_chapter.csv	594,,２２＝	594,,２２＝
+text_chapter.csv	595,,２２＝	595,,２２＝
+text_chapter.csv	596,チャプター２,2=2	596,チャプター２,2=2
+text_chapter.csv	597,チャプター２,2=2	597,チャプター２,2=2
+text_chapter.csv	598,チャプター２,2=2	598,チャプター２,2=2
+text_chapter.csv	599,チャプター２,2=2	599,チャプター２,2=2
+text_chapter.csv	600,チャプター２,2=2	600,チャプター２,2=2
+text_chapter.csv	601,チャプター２,2=2	601,チャプター２,2=2
+text_chapter.csv	602,チャプター２,2=2	602,チャプター２,2=2
+text_chapter.csv	603,チャプター３,2=3	603,チャプター３,2=3
+text_chapter.csv	604,チャプター３,2=3	604,チャプター３,2=3
+text_chapter.csv	605,チャプター３,2=3	605,チャプター３,2=3
+text_chapter.csv	606,チャプター３,2=3	606,チャプター３,2=3
+text_chapter.csv	607,チャプター３,2=3	607,チャプター３,2=3
+text_chapter.csv	608,チャプター３,2=3	608,チャプター３,2=3
+text_chapter.csv	609,チャプター３,2=3	609,チャプター３,2=3
+text_chapter.csv	610,チャプター４,2=4	610,チャプター４,2=4
+text_chapter.csv	611,チャプター４,2=4	611,チャプター４,2=4
+text_chapter.csv	612,チャプター４,2=4	612,チャプター４,2=4
+text_chapter.csv	613,チャプター４,2=4	613,チャプター４,2=4
+text_chapter.csv	614,チャプター４,2=4	614,チャプター４,2=4
+text_chapter.csv	615,チャプター４,2=4	615,チャプター４,2=4
+text_chapter.csv	616,チャプター４,2=4	616,チャプター４,2=4
+text_name.csv	charaID,name,charaTag	charaID,name,charaTag
+text_name.csv	int,str,comment	int,str,comment
+text_name.csv	0,【システム】,	0,【System】,
+text_name.csv	1,【選択肢】,	1,【Options】,
+text_name.csv	110,遊太,YUU	110,Yuta,YUU
+text_name.csv	111,遊太,YUU_A	111,Yuta,YUU_A
+text_name.csv	112,遊太,YUU_C	112,Yuta,YUU_C
+text_name.csv	120,宮沢賢治,MIY	120,Kenji Miyazawa,MIY
+text_name.csv	121,宮沢賢治,MIY_A	121,Kenji Miyazawa,MIY_A
+text_name.csv	130,みかたん,MIS	130,Mikatan,MIS
+text_name.csv	131,みかたん,MIS_C	131,Mikatan,MIS_C
+text_name.csv	210,みかたん,MIK	210,Mikatan,MIK
+text_name.csv	211,みかたん,MIK_C	211,Mikatan,MIK_A
+text_name.csv	211,みかたん,MIK_C	211,Mikatan,MIK_C
+text_name.csv	215,みかたん,MIT	215,Mikatan,MIT
+text_name.csv	216,みかたん,MIT_A	216,Mikatan,MIT_A
+text_name.csv	217,みかたん,MIT_C	217,Mikatan,MIT_C
+text_name.csv	220,ストレンジジュース,STJ	220,Strange Juice,STJ
+text_name.csv	225,ストレンジジュース,SJT	225,Strange Juice,SJT
+text_name.csv	310,愛,ITO	310,Ito,ITO
+text_name.csv	311,愛,ITO_A	311,Ito,ITO_A
+text_name.csv	312,愛,ITO_C	312,Ito,ITO_C
+text_name.csv	410,明香,MEI	410,Meika,MEI
+text_name.csv	411,明香,MEI_A	411,Meika,MEI_A
+text_name.csv	412,明香,MEI_C	412,Meika,MEI_C
+text_name.csv	510,ラブラ,LOV	510,Rabura,LOV
+text_name.csv	511,ラブラ,LOV_A	511,Rabura,LOV_A
+text_name.csv	512,ラブラ,LOV_C	512,Rabura,LOV_C
+text_name.csv	610,寺岡,TER	610,Teraoka,TER
+text_name.csv	611,寺岡,TER_C	611,Teraoka,TER_C
+text_name.csv	620,遊太,YUS	620,Yuta,YUS
+text_name.csv	621,遊太,YUS_C	621,Yuta,YUS_C
+text_name.csv	710,グリーゼ,GUR	710,Gliese,GUR
+text_name.csv	810,チラ之助,TIR	810,Chiranosuke,TIR
+text_name.csv	811,チラ之助,TIR_A	811,Chiranosuke,TIR_A
+text_name.csv	812,チラ之助,TIR_C	812,Chiranosuke,TIR_C
+text_name.csv	910,ムヒ,MUH	910,Muhi,MUH
+text_name.csv	911,ムヒ,MUH_A	911,Muhi,MUH_A
+text_name.csv	1010,友田,TOM	1010,Tomoda,TOM
+text_name.csv	1020,亀男,KAM	1020,Turtle Man,KAM
+text_name.csv	1110,ちよ子,TYK	1110,Chiyoko,TYK
+text_name.csv	1120,ぐり子,GRK	1120,Guriko,GRK
+text_name.csv	1130,パイン,PIN	1130,Pine,PIN
+text_name.csv	1210,秋奈,AKN	1210,Akina,AKN
+text_name.csv	1211,秋奈,AKN_C	1211,Akina,AKN_C
+text_name.csv	1310,天華博士,TNG	1310,Dr. Tenga,TNG
+text_name.csv	1410,アオイ,AOI	1410,Aoi,AOI
+text_name.csv	1510,蘭堂,RND	1510,Rando,RND
+text_name.csv	1520,莉菜,RIN	1520,Rina,RIN
+text_name.csv	1530,芽子,MEK	1530,Meiko,MEK
+text_name.csv	1540,留美,RUM	1540,Rumi,RUM
+text_name.csv	1550,萌南,MEN	1550,Moena,MEN
+text_name.csv	1560,瑠珈,RUK	1560,Ruka,RUK
+text_name.csv	1570,真翔,MSY	1570,Mashiyo,MSY
+text_name.csv	1610,石形,ISG	1610,Ishigata,ISG
+text_name.csv	1710,壺内Ｑ冥,TBU	1710,Kyumei Tsubouchi,TBU
+text_name.csv	1810,ＭＩＸ,GOS	1810,MIX,GOS
+text_name.csv	2310,テロ犯Ｆ,E05	2310,Terrorist F,E05
+text_name.csv	2510,記者Ａ,E07	2510,Reporter A,E07
+text_name.csv	2610,記者Ｂ,E08	2610,Reporter B,E08
+text_name.csv	2710,記者Ｃ,E09	2710,Reporter C,E09
+text_name.csv	2810,記者Ｄ,E10	2810,Reporter D,E10
+text_name.csv	3110,隣人Ａ,E13	3110,Neighbor A,E13
+text_name.csv	3210,隣人Ｂ,E14	3210,Neighbor B,E14
+text_name.csv	3310,不良Ａ,E15	3310,Delinquent A,E15
+text_name.csv	3410,不良Ｂ,E16	3410,Delinquent B,E16
+text_name.csv	3510,不良Ｃ,E17	3510,Delinquent C,E17
+text_name.csv	3610,科学者Ａ,E18	3610,Scientist A,E18
+text_name.csv	3710,科学者Ｂ,E19	3710,Scientist B,E19
+text_name.csv	3810,研究員Ａ,E20	3810,Researcher A,E20
+text_name.csv	3910,研究員Ｂ,E21	3910,Researcher B,E21
+text_name.csv	4010,研究員Ｃ,E22	4010,Researcher C,E22
+text_name.csv	4110,レポーター,E23	4110,Reporter,E23
+text_name.csv	4210,報道アナ,E24	4210,Announcer,E24
+text_name.csv	4211,報道アナ,E24_A	4211,Announcer,E24_A
+text_name.csv	4310,実況アナ,E25	4310,Commentator,E25
+text_name.csv	4410,評論家,E26	4410,Critic,E26
+text_name.csv	4610,留守電,E28	4610,Answering Machine,E28
+text_name.csv	4611,留守電,E28_A	4611,Answering Machine,E28_A
+text_name.csv	4710,依頼主,E29	4710,Client,E29
+text_name.csv	4810,愛の父親,E30	4810,Ito's Dad,E30
+text_name.csv	4910,愛の母親,E31	4910,Ito's Mom,E31
+text_name.csv	5010,少年Ａ,E32	5010,Boy A,E32
+text_name.csv	5110,ゾンビ長,E33	5110,Zombie Boss,E33
+text_name.csv	5210,ミネヤマ,E34	5210,Mineyama,E34
+text_name.csv	5310,虎八郎,E35	5310,Torahachiro,E35
+text_name.csv	5410,龍之進,E36	5410,Ryunoshin,E36
+text_name.csv	6510,ミケ,E47	6510,Callie,E47
+text_name.csv	6611,お天気おねえさん,E48_A	6611,Weathergirl,E48_A
+text_name.csv	6711,ゴン,E49_A	6711,Gon,E49_A
+text_name.csv	6811,タレント,E50_A	6811,Celebrity,E50_A
+text_name.csv	6911,女優,E51_A	6911,Actor,E51_A
+text_name.csv	7011,宅配便,E52_A	7011,Delivery Person,E52_A
+text_name.csv	7111,料理研究家,E53_A	7111,Food Researcher,E53_A
+text_notice.csv	id,text,memo	id,text,memo
+text_notice.csv	int,str,comment	int,str,comment
+text_notice.csv	0,トロフィーをチェックしています。,起動時にトロフィーをチェック	0,Checking Trophy Data.,起動時にトロフィーをチェック
+text_notice.csv	1,本体の電源を切らないで下さい。,※	1,Do not turn off the machine.,※
+text_notice.csv	2,システムデータをチェックしています。,起動時にシステムデータチェック	2,Checking System Data.,起動時にシステムデータチェック
+text_notice.csv	3,システムデータが見つかりませんでした。,起動時にシステムデータが見つからない	3,No system data found.,起動時にシステムデータが見つからない
+text_notice.csv	4,システムデータを作成します。,※	4,Creating system data.,※
+text_notice.csv	5,システムデータを作成しています。,起動時にシステムデータ作成	5,Creating system data.,起動時にシステムデータ作成
+text_notice.csv	6,本体の電源を切らないで下さい。,※	6,Do not turn off the machine.,※
+text_notice.csv	7,システムデータをロードしています。,起動時にシステムデータをロード	7,Loading system data.,起動時にシステムデータをロード
+text_notice.csv	8,ここまでのプレイデータをセーブしますか？,各話終了時、イタズラパート終了時、イタゴラパート終了時にセーブするか確認	8,Save your current play data?,各話終了時、イタズラパート終了時、イタゴラパート終了時にセーブするか確認
+text_notice.csv	9,クイックセーブデータを読み込みますか？,クイックロードを実行した時	9,Load quicksave data?,クイックロードを実行した時
+text_notice.csv	10,現在のプレイデータは失われます。,※	10,Unsaved play data will be lost.,※
+text_notice.csv	11,セーブされていない現在のプレイデータは失われます。,ＡＤＶメニューで「TITLE」が選択された時	11,Unsaved play data will be lost.,ＡＤＶメニューで「TITLE」が選択された時
+text_notice.csv	12,タイトル画面へ戻りますか？,※	12,Return to title screen?,※
+text_notice.csv	13,システムデータが破損しています,※	13,System data is corrupted.,※
+text_notice.csv	14,既存のデータを削除し、新しいデータを作成しますか？,※	14,Delete data and create new data?,※
+text_notice.csv		15,Checking Trophy Data. ,起動時にトロフィーをチェック
+text_notice.csv		16,Creating system data. ,起動時にシステムデータ作成
+text_notice.csv		17,Do not turn off the PlayStation®4 computer entertainment system.,※
+text_notice.csv		18,Do not turn off the PlayStation®Vita handheld entertainment system.,※
+text_result.csv	epi,type,if,SD,image,text,memo	epi,type,if,SD,image,text,memo
+text_result.csv	int,int,int,int,int,str,comment	int,int,int,int,int,str,comment
+text_result.csv	1,1,0,1,367,それにしても、誰が鍵をかけたんだろう？,１話ゴラ	1,0,0,1,367,A lot of stuff's falling over today...,１話ズラ
+text_result.csv	1,1,0,1,367,それにしても、誰が鍵をかけたんだろう？,１話ゴラ	1,1,0,1,367,Who locked the drawer，though?,１話ゴラ
+text_result.csv	2,1,0,20,368,今日は踏んだり蹴ったりで、もう散々……！,２話ゴラ	2,0,0,4,369,Do I feel something strange in my room...?,２話ズラ
+text_result.csv	2,1,0,20,368,今日は踏んだり蹴ったりで、もう散々……！,２話ゴラ	2,0,1,40,369,T-There's no such thing as ghosts... right?,２話ズラ
+text_result.csv	2,1,0,20,368,今日は踏んだり蹴ったりで、もう散々……！,２話ゴラ	2,1,0,20,368,Today is one of the worst days of my life!,２話ゴラ
+text_result.csv	3,1,0,2,370,ますますムヒが落ち着かない。どうしたの？,３話ゴラ	3,0,0,2,370,Muhi seems upset today.,３話ズラ
+text_result.csv	3,1,0,2,370,ますますムヒが落ち着かない。どうしたの？,３話ゴラ	3,0,1,20,370,I lost my chance to set a record again! Argh!,３話ズラ
+text_result.csv	3,1,0,2,370,ますますムヒが落ち着かない。どうしたの？,３話ゴラ	3,1,0,2,370,Muhi's even more aggravated. What's gotten into him?,３話ゴラ
+text_result.csv	4,1,0,2,370,今のみかたん……やっぱり怪しい……！,４話ゴラ	4,0,1,30,366,An intruder in Korai House? No way...,４話ズラ
+text_result.csv	4,1,0,2,370,今のみかたん……やっぱり怪しい……！,４話ゴラ	4,1,0,2,370,The way Mikatan's acting... It's suspicious!,４話ゴラ
+text_result.csv	6,1,0,3,366,霊像交の返事、まだやろか……？,６話ゴラ	6,0,0,4,369,It's the temperature or humidity or something，right?,６話ズラ
+text_result.csv	6,1,0,3,366,霊像交の返事、まだやろか……？,６話ゴラ	6,0,1,40,369,This is bad... Maybe there really is something in here.,６話ズラ
+text_result.csv	6,1,0,3,366,霊像交の返事、まだやろか……？,６話ゴラ	6,1,0,3,366,Is that fax here yet，I wonder?,６話ゴラ
+text_result.csv	7,1,0,40,369,ひぃ！　これから大事な時だって言うのに！,７話ゴラ	7,0,0,2,370,Too much weird stuff's going on lately...,７話ズラ
+text_result.csv	7,1,0,40,369,ひぃ！　これから大事な時だって言うのに！,７話ゴラ	7,0,1,20,370,What's happening? What is wrong with this room?,７話ズラ
+text_result.csv	7,1,0,40,369,ひぃ！　これから大事な時だって言うのに！,７話ゴラ	7,1,0,40,369,No! Not now! This is too important!,７話ゴラ
+text_result.csv	9,1,0,3,370,この期に及んで、まだなんか起きるんか！？,９話ゴラ	9,0,1,30,370,Man，what is going on today?,９話ズラ
+text_result.csv	9,1,0,3,370,この期に及んで、まだなんか起きるんか！？,９話ゴラ	9,1,0,3,370,There's still more stuff happening?,９話ゴラ
+text_result.csv	10,1,0,2,370,みんな……邪魔しないで……！,１０話ゴラ	10,0,10,1,367,That scared me! Is this room haunted or something?,１０話ズラ
+text_result.csv	10,1,0,2,370,みんな……邪魔しないで……！,１０話ゴラ	10,0,20,10,367,I don't know why，but I felt scared for a second.,１０話ズラ
+text_result.csv	10,1,0,2,370,みんな……邪魔しないで……！,１０話ゴラ	10,1,0,2,370,Guys，don't try and stop me...!,１０話ゴラ
+text_result.csv	11,1,0,4,369,痛た……！　と、とにかく準備完了ね！,１１話ゴラ	11,1,0,4,369,Oww...! A-Anyway，I'm all ready!,１１話ゴラ
+text_result.csv	12,1,0,1,367,遊太くん、なんで私にあんなお願いを……？,１２話ゴラ	12,0,10,1,367,Waah! Now I'm slipping on bananas too?,１２話ズラ
+text_result.csv	12,1,0,1,367,遊太くん、なんで私にあんなお願いを……？,１２話ゴラ	12,0,20,10,367,It's strange... My heart's beating so fast.,１２話ズラ
+text_result.csv	12,1,0,1,367,遊太くん、なんで私にあんなお願いを……？,１２話ゴラ	12,1,0,1,367,Why did Yuta ask me to do that?,１２話ゴラ
+text_room.csv	id,text,memo	id,text,memo
+text_room.csv	int,str,comment	int,str,comment
+text_room.csv	0,２０３号室：チラ之助の部屋,1=1	0,Room 203 : Chiranosuke's Room,1=1
+text_room.csv	1,２０２号室：｛秩父；ちちぶ｝　ラブラの部屋,1=1	1,Room 202 : Rabura Chichibu's Room,1=1
+text_room.csv	2,２０１号室：｛台初　明香；だいはつ　めいか｝の部屋,1=1	2,Room 201 : Meika Daihatsu's Room,1=1
+text_room.csv	3,１０３号室：｛伊里達　遊太；いりだつ　ゆうた｝の部屋,1=1	3,Room 103 : Yuta Iridatsu's Room,1=1
+text_room.csv	4,１０２号室：｛曳尾谷　愛；ひきおたに　いと｝の部屋,1=1	4,Room 102 : Ito Hikiotani's Room,1=1
+text_room.csv	5,１０１号室：｛成木野；なるぎの｝　みかたんの部屋,1=1	5,Room 101 : Mikatan Narugino's Room,1=1

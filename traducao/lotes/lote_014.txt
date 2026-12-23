@@ -1,0 +1,200 @@
+2800	宮沢賢治[120]	「ちょ、ちょ、ちょ、ちょ、ちょっとタンマ！」	W-W-W-W-Wait! Hold it! Time-out!
+2801	ラブラ[510]	「なんなのよ、あいつ……」	What's with him?
+2802	ラブラ[510]	「めちゃくちゃ弱いじゃない……」	He's so weak.
+2803	宮沢賢治[120]	「いやぁ～、今日は調子出ねえわぁ～」	Man, I'm having an off day today.
+2804	宮沢賢治[120]	「靴の中に小石が入ってるからかなぁ～」	It's 'cause of this pebble I've got in my shoe.
+2805	宮沢賢治[120]	「この小石さえ取れば、おまえなんてボッコボコにしてやれるんだ\n　けどなぁ～」	If I could just take it out, I would beat the crap out of you, y’know.
+2806	亀男[1020]	「ふっ、だったらその小石とやらを取るがいい」	Heh. Then take it out.
+2807	宮沢賢治[120]	「え？　いいの？」	Huh? Really?
+2808	亀男[1020]	「ああ、３０秒だけ待ってやる」	Yeah. I'll wait thirty seconds for you.
+2809	宮沢賢治[120]	「３０秒……３０秒か……」	Thirty seconds... thirty seconds, huh?
+2810	亀男[1020]	「２９……２８……」	Twenty-nine, twenty-eight...
+2811	宮沢賢治[120]	「あー、わかったわかった！」	F-Fine! Fine!
+2812	宮沢賢治[120]	「それじゃあ、すぐに戻るから、ここで待っててくれ！」	I'll be right back, then! Just wait here!
+2813	亀男[1020]	「あ？　どこに行くつもりだ？」	Huh? Where are you going?
+2814	宮沢賢治[120]	「いいから頼むよ！　な！」	Just hang on a second! Please!
+2815	宮沢賢治[120]	「うぉぉぉぉおおおぉぉぉぉおおおおぉぉぉおぉおおぉぉぉ―――\n　―っ！！！！」	Whhoooaaaaa!
+2816	亀男[1020]	「小石は取れたのか？」	Did you get the pebble out?
+2817	宮沢賢治[120]	「ああ、おかげさまでな」	Yeah. Thanks a lot.
+2818	亀男[1020]	「では私のことをボッコボコにしてくれるんだろうな？」	So now you're going to beat the crap out of me, right?
+2819	宮沢賢治[120]	「お望みとあらば」	If that's what you want.
+2820	亀男[1020]	「ふんっ、おもしろい、やってもらおうではないか」	Heh. Interesting. Try it.
+2821	宮沢賢治[120]	「じゃあ……」	Okay...
+2822	宮沢賢治[120]	「はぁぁぁぁああああぁぁぁああぁぁあぁぁあぁああぁぁぁ―――\n　―っ！！！！」	HaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaAAAAAAAhhhhh!
+2823	亀男[1020]	「な、なんだ……！？」	Wh-What the hell?!
+2824	ラブラ[510]	「なによ、あれ……」	What is that?
+2825	宮沢賢治[120]	「いくぞ！」	Here I go!
+2826	ラブラ[510]	「で、さっきの黒ずくめの男は何者なのよ？」	So who was that guy in black back there?
+2827	ラブラ[510]	「誰か、心当たりがある人は……？」	Anybody got any idea?
+2828	ラブラ[510]	「なんで黙ってるの？」	Why isn't anybody saying anything?
+2829	明香[410]	「心当たりが、ないからちゃうかな……？」	Probably because nobody has any idea.
+2830	ストレンジジュース[220]	「そう言うラブラはどうなんだ？」	What about you, Rabura?
+2831	ストレンジジュース[220]	「あの男――『｛亀男；かめおとこ｝』と最初に接触したのはラブラだ」	You were the first one to make contact with the Turtle Man.
+2832	ストレンジジュース[220]	「奴からなにか聞かなかったか？」	Did he say anything?
+2833	ラブラ[510]	「いいえ、なにも……」	No, nothing.
+2834	ラブラ[510]	「っていうか、亀男ってなによ？」	And wait, why is he “Turtle Man”?
+2835	ストレンジジュース[220]	「ああ、えーと……」	Oh, um...
+2836	ストレンジジュース[220]	「まあ、なんとなく……」	No reason... I guess.
+2837	ラブラ[510]	「はぁ……まあいいわ」	Sigh... Whatever.
+2838	ラブラ[510]	「とにかくその、亀男だっけ？　あいつとは会話なんてしてる時間\n　はなかったし」	Anyway, Turtle Man, was it? I didn't spend any time talking to him.
+2839	ラブラ[510]	「｛愛；いと｝の部屋に入ったら、すぐにあいつの姿が目に飛び込んできて…\n　…」	He was right there when I went into Ito's room.
+2840	愛[310]	「私の部屋に来たのはなぜ？」	Why did you come to my room?
+2841	ラブラ[510]	「パーティ、やってるって思ってたから……」	I thought there was going to be a party.
+2842	愛[310]	「パーティ……？」	A party?
+2843	ラブラ[510]	「ああ、えーと、その件についてはあとで説明するわ」	Yeah. Um, we'll talk about that later.
+2844	ラブラ[510]	「っていうか……」	And wait...
+2845	ラブラ[510]	「あなた、さっきから普通に溶け込んでるけど……誰なの？」	You're acting like it's normal for you to be here, but... who are you?
+2846	宮沢賢治[120]	「さっきの口上、聞いてなかったのか？」	Didn't you hear my introduction?
+2847	宮沢賢治[120]	「俺は正義のスーパーお助けマン――『宮沢賢治』だ」	I'm the super-helper man of justice, Kenji Miyazawa!
+2848	ラブラ[510]	「そっかそっか、宮沢賢治かぁ～」	I see, I see. You're Kenji Miyazawa, huh?
+2849	ラブラ[510]	「って知らねえよ！　一体何者なのよ！」	Wait, I don't know who the hell that is! Who is that?
+2850	宮沢賢治[120]	「え、知らないのか？　宮沢賢治」	Huh? You haven’t heard of Kenji Miyazawa?!
+2851	ラブラ[510]	「知ってるわよ！」	I’ve heard of him! He was a poet who wrote books for kids!
+2852	ラブラ[510]	「だけどあの宮沢賢治なわけないでしょ！」	But you can't be him!
+2853	明香[410]	「あの賢治やったら１９３３年に亡くなっとるしな」	He died in 1933, after all.
+2854	ラブラ[510]	「そういう問題じゃなく！」	That's not the problem here!
+2855	愛[310]	「ストレンジジュースの知り合いなんじゃ……」	You're not a friend of Strange Juice’s?
+2856	ストレンジジュース[220]	「私はこんな奴のことはまったく知らん」	I don't know this guy at all.
+2857	ストレンジジュース[220]	「仲間だと思われるなんて心外だ」	I don't want you thinking he's buddies with me.
+2858	宮沢賢治[120]	「ほぅ～、言ってくれるじゃねえか」	Huh, listen to you.
+2859	宮沢賢治[120]	「おまえがやられた亀男を、完膚なきまでに叩きのめしたのは誰だ\n　と思ってるんだ？」	Who do you think it was that beat the stuffing out of Turtle Man after \nyou got whupped by him?
+2860	ストレンジジュース[220]	「おまえがいなくても私は勝てた」	I would've won without you.
+2861	宮沢賢治[120]	「ははっ、よく言うぜ」	Haha, yeah right.
+2862	宮沢賢治[120]	「メッタメタのギッタギタのボッコボコのズッタズタにやられてた\n　だろうが！」	You got the ever-loving crap beaten out of you!
+2863	ストレンジジュース[220]	「あれはただの……演技だ」	That was... just an act.
+2864	宮沢賢治[120]	「嘘つけ！」	Liar!
+2865	ストレンジジュース[220]	「それに、私だったらあの男を逃しはしなかった」	And I wouldn't have let him go, either.
+2866	ストレンジジュース[220]	「詰めがあまいんじゃないのか？」	You screwed up at the last second, didn't you?
+2867	宮沢賢治[120]	「仕方ないだろう！　ムヒを助けるためだ！」	I didn't have a choice! I had to save Muhi!
+2868	明香[410]	「まあまあ、ふたりとも落ち着きぃや」	Now, now. Calm down, you two.
+2869	明香[410]	「こんなところで、いがみあっとってもしゃーないやろ」	There's no point in arguing now.
+2870	明香[410]	「それより｛石川啄木；いしかわ・たくぼく｝」	Anyway, Takuboku Ishikawa...
+2871	宮沢賢治[120]	「宮沢賢治だ」	Kenji Miyazawa.
+2872	明香[410]	「あんたは、亀男についてなにか知らんのか？」	You know anything about Turtle Man?
+2873	宮沢賢治[120]	「いや、なにも……」	No, nothing.
+2874	明香[410]	「ほんまか？」	Really?
+2875	宮沢賢治[120]	「ああ……」	Yeah.
+2876	愛[310]	「だったらどうしてここに来たの？」	Then what are you doing here?
+2877	宮沢賢治[120]	「ふっ、星に導かれて、とだけ言っておこう」	Heh. Let's just say the stars guided me here.
+2878	明香[410]	「かっこつけてる場合か」	Is now a time to try to sound cool?
+2879	明香[410]	「本当のことを教えてくれへんか？」	Can you tell us the truth?
+2880	宮沢賢治[120]	「たまたま通りがかっただけだよ」	I was just passing by.
+2881	宮沢賢治[120]	「公園を散歩してたら、悲鳴が聞こえて来て……」	I was walking through the park, and I heard a scream.
+2882	ラブラ[510]	「とにかく、この男のことは後でもいいわ」	Anyway, we can worry about this guy later.
+2883	ラブラ[510]	「そんなことよりも、早く警察に通報しないと……」	What's more important is calling the police.
+2884	明香[410]	「ダメや！　それはあかん！」	No! You can't do that!
+2885	明香[410]	「警察がやって来たら、この｛館；やかた｝の中をくまなく調べられることにな\n　るかもわからん」	If the police come, they might decide to do a thorough search of Korai \nHouse.
+2886	明香[410]	「それは……マズいんや」	That... wouldn’t be good.
+2887	明香[410]	「どうしてって、それは、その……」	Why? Because, um...
+2888	ストレンジジュース[220]	「明香の部屋には、いろいろとヤバい代物がありそうだからな」	I bet there's all kinds of dangerous things in Meika's room.
+2889	ストレンジジュース[220]	「きっと明香は、それらが見つかるのを恐れているのだろう」	She probably doesn't want the police to find them.
+2890	明香[410]	「そう、そうなんや！」	Th-That's right!
+2891	明香[410]	「ウチの部屋は、世界の軍事バランスを崩壊させてまうぐらいのと\n　んでもない発明品であふれとる」	My room's filled with inventions that could upset the world's military \npower balance.
+2892	明香[410]	「（たとえば、暴力主義的｛革；かく｝メイカーの部品とか……）」	(The parts for the Revol-Maker, for instance. That thing's incredibly \ndangerous.)
+2893	明香[410]	「そんなもんが警察に押収されでもしてみ？　｛大事；おおごと｝やで」	If the cops got their hands on that stuff, it would be a really big deal.
+2894	ラブラ[510]	「あ、あなた一体、なに作ってんの……？」	Wh-What the heck are you making?
+2895	明香[410]	「大丈夫や、安全管理はしっかりしとるさかい」	Don't worry. It's all kept very secure.
+2896	ラブラ[510]	「いや、そういう問題じゃなく……」	No, that's not the issue.
+2897	愛[310]	「私も反対……」	I'm opposed, too.
+2898	愛[310]	「警察には言わないほうがいいと思う」	I don't think we should tell the police.
+2899	明香[410]	「ああ、せや、ムヒのことがあるからな」	Oh, yeah. Because of Muhi.
+2900	明香[410]	「ラブラかて嫌やろ？　ムヒが保健所に連れてかれたら……」	You don't want Muhi being taken by animal control either, do you, Rabura?
+2901	ラブラ[510]	「あなたはそれが望みだったんじゃないの？」	Isn't that what you wanted?
+2902	明香[410]	「除夜の鐘まではＯＫって約束や」	I said he could stay until New Year's.
+2903	ラブラ[510]	「そうやって都合のいいときだけ……」	You only stay stuff like that when it's convenient for you.
+2904	ストレンジジュース[220]	「ところで、亀男はどうしてムヒを連れ去ろうとしたのだろう？」	By the way, why was Turtle Man trying to kidnap Muhi?
+2905	ラブラ[510]	「理由はわからないけど、奴の狙いはムヒだったみたいね」	I don't know why, but it looks like he was after Muhi, right?
+2906	明香[410]	「そうか、そういうことか……」	I see... So that's it.
+2907	明香[410]	「すべての元凶はムヒにあったんやな！」	This is all Muhi's fault!
+2908	明香[410]	「ほんならやっぱり、ムヒをここには置いてはおけん！」	That means he definitely can't stay here!
+2909	ラブラ[510]	「ちょ、ちょっと、さっきと言ってることが真逆じゃない」	W-Wait! That's the opposite of what you just said a minute ago!
+2910	明香[410]	「さっきはさっき、今は今や！」	Well, I changed my mind!
+2911	明香[410]	「ウチが保健所に連れてったる！」	I'm taking him to the pound right now!
+2912	明香[410]	「せやから――！」	So....
+2913	ストレンジジュース[220]	「明香――大丈夫か！」	Meika, are you okay?
+2914	明香[410]	「あかん……」	No...
+2915	明香[410]	「動けなくなってたこと、すっかり忘れとったわ……」	I forgot that I can't move.
+2916	ラブラ[510]	「救急車――！」	Call an ambulance!
+2917	明香[410]	「大丈夫や」	I'm fine. 
+2918	明香[410]	「ちょっと休めば、すぐになおる」	I just need a bit of rest, and I'll be better.
+2919	宮沢賢治[120]	「わかった、手を貸そう」	All right. I'll give you a hand.
+2920	明香[410]	「おおきに、｛中原中也；なかはら・ちゅうや｝……」	Thanks, Chuya Nakahara.
+2921	明香[410]	「な、なんや、これ……」	Wh-What is this?
+2922	宮沢賢治[120]	「お姫様抱っこだ」	I'm carrying you in my arms.
+2923	明香[410]	「こ、こ、こ、こんなことまでしてくれんでも……！」	Y-You don't have to do that!
+2924	宮沢賢治[120]	「いいから、気にするな」	Don't worry about it.
+2925	宮沢賢治[120]	「というわけで、俺はこいつを部屋まで運んで来る」	So yeah, I'll take her to her room.
+2926	宮沢賢治[120]	「ストレンジジュース、あとは頼んだぞ」	Strange Juice, you take care of the rest.
+2927	宮沢賢治[120]	「亀男がいつ舞い戻って来ないとも限らないからな、気を抜くな\n　よ？」	We don't know when Turtle Man will come back, so stay sharp.
+2928	ストレンジジュース[220]	「おまえに言われるまでもない」	You don't need to tell me.
+2929	ストレンジジュース[220]	「それにしても、犯人はどうしてムヒを……」	But why was he after Muhi?
+2930	ストレンジジュース[220]	「｛愛；いと｝くん、なにか思い当たることは？」	Ito, any idea?
+2931	愛[310]	「特になにも……」	None, really.
+2932	愛[310]	「それより、犯人の狙いは本当にムヒだったのかな……？」	Are you sure he was actually after Muhi?
+2933	ストレンジジュース[220]	「というと……？」	What do you mean?
+2934	愛[310]	「ただなんとなく、そう思っただけ……」	It was just a thought I had.
+2935	ラブラ[510]	「あなた、なにか隠してることがあるんじゃない？」	You're hiding something, aren't you?
+2936	愛[310]	「ないよ、そんなの……」	I am not.
+2937	ラブラ[510]	「そう、だったらいいんだけど……」	I see. I hope you're telling the truth.
+2938	愛[310]	「じゃあ、私も帰るね……」	Anyway, I'm heading back.
+2939	ラブラ[510]	「はあ～？　帰るってどこに？」	Huh? Back where?
+2940	愛[310]	「自分の部屋に決まってるでしょ？」	To my room. Where else?
+2941	ラブラ[510]	「帰ってどうするのよ？」	What will you do there?
+2942	愛[310]	「寝るんだけど……」	I'll go to sleep.
+2943	ラブラ[510]	「あのメチャクチャになった部屋で？」	In that messed-up room?
+2944	ラブラ[510]	「ダメよ、今日はここで寝なさい」	No. Sleep here tonight.
+2945	ラブラ[510]	「危険だし、みんなで固まってたほうがいいわ」	It's dangerous. We should all stay together.
+2946	ラブラ[510]	「ストレンジジュースも、いてくれるんでしょう？」	You'll stay here too, right, Strange Juice?
+2947	ストレンジジュース[220]	「あ、ああ、そうだな……」	Y-Yeah... I guess so.
+2948	愛[310]	「でも、寝る場所なんてないじゃん」	But there's no place to sleep, is there?
+2949	愛[310]	「ベッドはみかたんが占領してるし……」	Mikatan's taken over the bed.
+2950	ラブラ[510]	「ああ、そう言えば、さっき話してたわね」	Oh, you were just telling me about that, right?
+2951	ラブラ[510]	「ストレンジジュースがトイレに入ってるあいだに、突然ベッドに\n　潜り込んで寝始めたとかなんとか……」	When Strange Juice was in the bathroom, she suddenly got in bed and went \nto sleep or something.
+2952	ラブラ[510]	「だけど、なんか変じゃない？」	But isn't that kind of weird?
+2953	ラブラ[510]	「だって、隣の部屋であれだけの騒ぎがあったのよ？」	I mean, there was all that noise in the room next door.
+2954	ラブラ[510]	「いくらなんでも、まともな神経をしてたら普通は起きると思うん\n　だけど……」	I can't imagine how you'd sleep through all that.
+2955	愛[310]	「確かに、それもそうだね」	Yeah, you're right.
+2956	ラブラ[510]	「もしかして、死んでたりして……」	Maybe she's dead.
+2957	愛[310]	「まさか……」	No way.
+2958	ラブラ[510]	「調べてみましょう」	Let's look.
+2959	ストレンジジュース[220]	「ちょっと待ったぁーっ！」	Hold it!
+2960	ストレンジジュース[220]	「みかたんは、きっとものすごーく疲れているのだよ」	Mikatan must be REALLY tired.
+2961	ストレンジジュース[220]	「このままにしてやりなさい」	Let her sleep.
+2962	愛[310]	「でも――」	But...
+2963	ストレンジジュース[220]	「デモも｛小暮；こぐれ｝もないのだ！」	No buts!
+2964	ストレンジジュース[220]	「私はみかたんの友人として、みかたんの安眠を妨害するすべての\n　存在に対して宣戦を布告する！」	As her friend, I will declare war on anyone who interferes with her peaceful \nsleep!
+2965	ラブラ[510]	「そ、そんな大げさな……」	Th-That's going a bit far.
+2966	ストレンジジュース[220]	「ん？　ちょっと待ってくれ」	Hmm? Wait a second.
+2967	ストレンジジュース[220]	「今なにか聞こえなかったか？」	Did you just hear something?
+2968	ラブラ[510]	「なにも聞こえなかったけど？」	I didn't hear anything.
+2969	ストレンジジュース[220]	「いいや、そんなはずはない」	No, that's impossible.
+2970	ストレンジジュース[220]	「確かに物音が聞こえてきた」	I'm sure I heard something.
+2971	ストレンジジュース[220]	「廊下のほうからだ」	It was from the hallway.
+2972	ストレンジジュース[220]	「ちょっと様子を見てくる」	I'll go look.
+2973	ストレンジジュース[220]	「きみたちはここにいてくれ」	You guys stay here.
+2974	ストレンジジュース[220]	「ただし――決してみかたんを起こさぬように！　いいね！」	But make sure you don't wake up Mikatan! Make absolutely sure!
+2975	明香[410]	「警察がやって来たら、この｛館；やかた｝の中をくまなく調べら\n　れることになるかもわからん」	If the police come, they might decide to do a thorough search of Korai \nHouse.
+2976	ストレンジジュース[225]	「わいはー！　大変だ大変だ大変だぁー！」	Oh no! Oh no! Oh no! Shoot!
+2977	ストレンジジュース[225]	「このままだばバレる！　｛絶対；ぜって｝にバレる！」	They're gonna find out! They're all a-gonna find out!
+2978	ストレンジジュース[225]	「早ぐみかたんさ戻って、ベッドの｛中；なが｝さ潜り込まねば！」	I gotta get back inside and sneak under them covers!
+2979	ストレンジジュース[225]	「わいは、透メイカー、べごの｛乳；ちち｝まみれさなってら……」	Th’ Invisi-Maker's covered in milk...
+2980	ストレンジジュース[225]	「なんが拭ぐものは……」	Is there somethin’ I can wipe it down with?
+2981	ストレンジジュース[225]	「あっだ！」	There sure is!
+2982	ストレンジジュース[225]	「うん、これでよしと！」	Yeah, this here does it!
+2983	ストレンジジュース[225]	「あどはストレンジジュースのコスば脱いで、こいつを着れば……」	Now, I jus’ gotta take off my Strange Juice outfit and put this on.
+2984	みかたん[210]	「よし、準備完了！」	Okay, done!
+2985	みかたん[210]	「……じゃない！」	...or not!
+2986	みかたん[210]	「スイッチを入れないとね！」	I gotta flip that switch first, don't I?
+2987	みかたん[210]	「危ない危ない、うっかり忘れるところだったよ」	That was close. I almost forgot.
+2988	みかたん[210]	「さあ、急いで戻ろう！！」	Now, to hurry on back!
+2989	明香[410]	「なあ、そろそろ教えてくれてもええんちゃう？」	Hey, you can tell me now, right?
+2990	明香[410]	「なんであんたが知っとんねん、ウチの秘密……」	How did you know my secret?
+2991	宮沢賢治[120]	「星が教えてくれたから」	The stars told me.
+2992	明香[410]	「｛寒；さ｝むっ！」	That's stupid!
+2993	明香[410]	「かっこつけんなって言うたやろ？」	I told you not to try and act cool, right?
+2994	宮沢賢治[120]	「だが事実なんだからしょうがない」	But it's the truth. I can't help it.
+2995	宮沢賢治[120]	「運命みたいなもんだよ」	It's like fate.
+2996	宮沢賢治[120]	「明香、おまえに言っておかなければならないことがある」	Meika, there's something I have to tell you.
+2997	宮沢賢治[120]	「とても大事な話だ、聞いてくれ」	It's very important, so listen to me.
+2998	宮沢賢治[120]	「実は……」	You see...
+2999	みかたん[210]	「というわけで、本当は｛愛；いと｝ちゃんの部屋で、クリスマスパーティを\n　するつもりだったの」	So we were actually planning on having a Christmas party in your room, \nIto.

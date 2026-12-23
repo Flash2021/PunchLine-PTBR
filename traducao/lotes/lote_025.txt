@@ -1,0 +1,200 @@
+5000	明香[410]	「爆薬の量から考えて、この古来館は跡形もなく吹っ飛ばされるこ\n　とになるやろう」	There's enough in here to blow all of Korai House sky high.
+5001	明香[410]	「それからもうひとつ、起爆装置と連動しとるもんがある」	And there's one more thing that's linked with the detonator.
+5002	明香[410]	「このタイマーや……」	This timer...
+5003	明香[410]	「たぶん収納の扉を開いた瞬間からカウントダウンが始まったんや\n　ろう」	The counter probably started when I opened the door.
+5004	明香[410]	「いずれにせよ、この表示盤に｛０；ゼロ｝が並べば、なにもかも終わりや」	And when it hits zero, it's over.
+5005	明香[410]	「解除する方法はただひとつ――」	There's only one way to disarm it.
+5006	明香[410]	「ここに５桁のパスナンバーを入力すること」	Enter a five-digit number here.
+5007	明香[410]	「せやけど、番号がわからん限り、どうすることも……」	But unless you know the number, there's nothing you can do.
+5008	明香[410]	「くそっ、一体誰がこんなもんを……！」	Damn it... Who did this?
+5009	明香[410]	「そうか、亀男か……！」	I know! It was Turtle Man!
+5010	明香[410]	「あいつはきっと、ラブラがやって来る前にこの爆弾を……！」	He probably put this here before Rabura came.
+5011	明香[410]	「くっそ、あのボケ……！」	Damn it, that idiot!
+5012	明香[410]	「とにかく、早くこいつをなんとかせんと……」	Anyway, I need to do something about this, quick.
+5013	明香[410]	「残り時間はあと――」	I've got...
+5014	明香[410]	「８分……」	...eight minutes.
+5015	明香[410]	「せやけど、一体どないしたらええねん」	But what can I do?
+5016	明香[410]	「動かすことも、ふたを開くこともでけへんっちゅうのに……」	I can't move it or open it.
+5017	明香[410]	「な――まさか……！」	Wait, no way!
+5018	明香[410]	「嘘やろ……」	No way.
+5019	明香[410]	「よりによって、こんなときに……」	Now, of all times...
+5020	明香[410]	「ムヒ、ここにおったらあかん！」	Muhi, get away!
+5021	明香[410]	「逃げるんや！」	Run!
+5022	明香[410]	「なにしとんねん、ボケ！！！　早よ行け！！！」	What are you doing, you fool! Go!
+5023	明香[410]	「ここにおったら、おまえまで巻き込まれてまうやんけ！！！」	If you stay here, you'll get caught up in it, too!
+5024	明香[410]	「くっ……アホ……」	Tch... Stupid bear.
+5025	明香[410]	「どうなっても知らんからな……」	Don't blame me for what happens.
+5026	明香[410]	「ああー、くそっ、どうしたらええねん！」	Damn it! What do I do?
+5027	明香[410]	「体が動かんから電話もかけられへんし！」	I can't move, so I can't even call anyone, anyway!
+5028	明香[410]	「あかん、もうダメや……」	I'm done for.
+5029	明香[410]	「Ｘパーツをはめんことにはどうにもならへん」	If I can't get Part X swapped in, I can't do anything.
+5030	明香[410]	「体を動かすには、あのパーツがどうしても必要なんや」	I need that part to move!
+5031	明香[410]	「せやけど、あのパーツ、２階のウチの部屋に置いて来てもうたか\n　らな……」	But that part's in my room on the second floor.
+5032	明香[410]	「万事休すや……」	I'm done for.
+5033	明香[410]	「もう……あきらめるしか……」	I'll just have to give up.
+5034	明香[410]	「ふっ、ムヒのやつ、逃げよったか……」	Heh. I guess Muhi ran away.
+5035	明香[410]	「なかなか賢いやんけ」	Pretty smart.
+5036	明香[410]	「動物的な勘ってやつかもわからんな」	Maybe it's animal intuition.
+5037	明香[410]	「沈没しそうな船からは、ネズミが真っ先に逃げ出すっちゅうし…\n　…」	Like how rats leave a sinking ship.
+5038	明香[410]	「ま、ええわ……」	Well, whatever.
+5039	明香[410]	「これでええねん、これで……」	This is for the best.
+5040	明香[410]	「この館と運命をともにするんは、ウチだけで……十分や」	I'm the only one who needs to share their fate with this house.
+5041	明香[410]	「おじい……ごめんな……」	Grandpa, I'm sorry.
+5042	明香[410]	「おじいとの約束……果たせんかった……」	I couldn't keep my promise to you.
+5043	明香[410]	「この古来館のことも、成木野のことも、最後まで、守れんかった\n　……」	I couldn't protect Korai House or Narugino.
+5044	明香[410]	「ほんま、情けないわ……」	I'm really pathetic.
+5045	明香[410]	「許してな、おじい……」	Forgive me, Grandpa.
+5046	ムヒ[910]	「はぁはぁはぁ……」	Hahh hahh hahh...
+5047	明香[410]	「ムヒ……」	Muhi...
+5048	明香[410]	「おまえ、なにさらしとんじゃ、ボケ！」	What the hell are you doing, you dumb animal?
+5049	明香[410]	「これはなぁ！」	Th-This is...!
+5050	明香[410]	「最新式のＧＥエレメント・モジュール――Ｘパーツっちゅうて、\n　めちゃめちゃ高くて、ごっつ大事なもんなんや！」	The latest GE Element Module, Part X! It's really important and expensive!
+5051	明香[410]	「ムヒ、ほんまアホやな、おまえ……」	Muhi, you're really stupid.
+5052	明香[410]	「正真正銘の救いようのないアホんだらや……」	You're unbelievably stupid.
+5053	明香[410]	「ウチはなぁ、おまえをここから追い出そうとしたんやで！？」	I tried to kick you out of here!
+5054	明香[410]	「おまえのことが、嫌いで嫌いでしゃーないんやで！？」	I hate you, y'know!
+5055	明香[410]	「なのに……なんでや？」	So... Why?
+5056	明香[410]	「なんでこないなこと……」	Why are you doing this?
+5057	明香[410]	「せやけどな、ムヒ、ダメやねんて……」	But Muhi... It's no good.
+5058	明香[410]	「体が動かんのや……」	I can't move.
+5059	明香[410]	「せっかく持って来てくれたのにな……」	And after you brought me this, too.
+5060	明香[410]	「このままやったら、どうすることも……」	At this rate, there's nothing I can do.
+5061	明香[410]	「早よ行け、ムヒ！」	Go, Muhi!
+5062	明香[410]	「もう十分や！　もうわかったから！」	You've done enough! I get it!
+5063	明香[410]	「おまえがしてくれたことは忘れへん！」	I won't forget what you did!
+5064	チラ之助[810]	「早く霊力を使って明香を助けるのら！」	Use your spirit power to save Meika!
+5065	遊太[110]	「だけど、この部屋にはシナモンが……」	But there's no cinnamon here.
+5066	チラ之助[810]	「シナモンなんて関係ないのら！」	The cinnamon doesn't matter!
+5067	チラ之助[810]	「いつもぶっ魂集めのときにやってるみたいに、時間を止めちゃえ\n　ばいいのらよ！」	Stop time, like you do when you're gathering Soul Fragments!
+5068	遊太[110]	「そうか、そうすれば霊力が……！」	Right! Then my spirit power will...
+5069	チラ之助[810]	「さあ、わかったらさっさと行動開始ら！」	Now get to work!
+5070	チラ之助[810]	「明香の体から壊れたＣパーツを取り除き、新たにＸパーツをはめ\n　るのら！」	Take the broken Part C out of Meika's body and swap in Part X!
+5071	明香[410]	「って、残り時間、３分を切っとるやないけ！」	Wait, there's just 3 minutes left!
+5072	明香[410]	「考えるのはあとまわしや！」	I'll think about it later!
+5073	明香[410]	「行くで、ムヒ！」	Go, Muhi!
+5074	明香[410]	「こら！　なにしとんねん！」	Come on, what are you doing?
+5075	明香[410]	「早よ逃げるんや！」	Run away!
+5076	ムヒ[910]	「ふぎゃぁぁぁ――――っ！！！」	Hgyah!
+5077	明香[410]	「嘘や、ありえへん……」	This is impossible.
+5078	明香[410]	「なんでこんなところにトラバサミがあんねん！」	What the heck is a bear trap doing here?
+5079	明香[410]	「そうか、亀男の仕業か……！」	It must be Turtle Man!
+5080	明香[410]	「きっと爆弾と一緒にこのトラップも……」	He probably set this trap along with the bomb.
+5081	明香[410]	「せやけど、なんでや……？」	But why?
+5082	明香[410]	「いや、なんでとか考えてる場合やあらへん！」	No, there's no time to think about why!
+5083	明香[410]	「とにかく、早ようムヒを助けてやらんと！」	I need to save Muhi!
+5084	明香[410]	「うぅぅぅっ……！」	Ugh!
+5085	明香[410]	「くぅぅぅっ……！」	Khh...
+5086	明香[410]	「あかん、ダメや、びくともせえへん……」	Damn it. It's not budging.
+5087	明香[410]	「ふんっ、やってくれるやないけ……」	Hmph. Smart.
+5088	明香[410]	「抱えて逃げることもでけへんっちゅうわけか……」	I guess I can't pick him up and run either, huh?
+5089	明香[410]	「ムヒ……堪忍な……」	Muhi... Sorry.
+5090	明香[410]	「ウチにはまだ、やらなあかんことがあんねん」	There's something I still have to do.
+5091	明香[410]	「許してくれ、ムヒ！」	Forgive me, Muhi!
+5092	明香[410]	「はぁはぁ……」	Hahh... Hahh...
+5093	明香[410]	「勘違い、すんなや」	Don't get the wrong idea.
+5094	明香[410]	「おまえのためや、ないからな」	It's not for your sake.
+5095	明香[410]	「ウチが戻って来たんは、この古来館を、守るためや！」	I came back to protect Korai House!
+5096	ムヒ[910]	「ふぎゅ……？」	Hgyuh?
+5097	明香[410]	「あと１分と少し……」	I've got about a minute and a little extra left.
+5098	明香[410]	「こうなったらもう勝負するしかない」	I'll just have to chance it.
+5099	明香[410]	「ここに番号を入力していくんや」	I can put the number in here.
+5100	明香[410]	「手当たりしだいに片っ端から……」	I'll just try everything I can think of.
+5101	明香[410]	「入力すべき番号は５桁……」	It's a five-digit number.
+5102	明香[410]	「組み合わせで言うと１０万通り……」	There are a hundred thousand possible combinations.
+5103	明香[410]	「いけるか……？」	Can I do it?
+5104	明香[410]	「いや、やるしかないんや！」	No, I just have to!
+5105	明香[410]	「それ以外に……方法は……」	There's no other way!
+5106	チラ之助[810]	「適当に番号を入力したところで、当たるわけがないのら！」	She can't stumble upon the right number just by putting them in randomly!
+5107	遊太[110]	「じゃあ、どうすりゃいいんだよ！」	Then what should we do?
+5108	チラ之助[810]	「きっとなにか、手がかりがあるはずなのら！」	There's gotta be a clue somewhere!
+5109	遊太[110]	「手がかり……？」	A clue...
+5110	チラ之助[810]	「あ、ちょ、どこに行くのら、遊たん！」	Hey, where are you going, Yutan?
+5111	チラ之助[810]	「なにしてるのら！」	What are you doing?
+5112	遊太[110]	「書くものを探してるんだよ！」	Looking for something to write with!
+5113	チラ之助[810]	「どうして……！」	Why?
+5114	遊太[110]	「わかったからだ！」	I figured it out!
+5115	チラ之助[810]	「なにが……！」	Figured what out?
+5116	遊太[110]	「パスナンバーに決まってんだろ！」	The code number, obviously!
+5117	遊太[110]	「あった……」	Here it is.
+5118	遊太[110]	「チラ之助、時間は！」	Chiranosuke, how much time do we have left?
+5119	チラ之助[810]	「残り３０秒なのら！」	Thirty seconds!
+5120	遊太[110]	「間に合え！　間に合ってくれ！」	Make it! Make it in time!
+5121	遊太[110]	●「俺は霊力を使い、ペンを手に取った」	●I used my spirit power to pick up the pen.
+5122	遊太[110]	●「パスナンバーはもうわかっている」	●I knew what the code was.
+5123	遊太[110]	●「｛愛；いと｝のスマホに届いたあのメール――」	●The message that was on Ito's phone...
+5124	遊太[110]	●「答えはその中に記されていたのだ」	●The answer was written in there.
+5125	遊太[110]	●「その答えとは……」	●The answer was...
+5126	【システム】[0]	＠64792＠96472＠29674	＠64792＠96472＠29674
+5127	チラ之助[811]	「ふむ、戻ってきたようらな」	Hmm. Looks like you're back.
+5128	チラ之助[811]	「次こそは絶対に間違えないように気をつけてほしいのら」	Make sure you don't get it wrong this time, please.
+5129	遊太[110]	●「俺は紙に向かって素早くその番号を書き記すと、それを持って明\n　香のもとへと向かい、そして……」	●I quickly scribbled the number onto the paper, then took it over to Meika.
+5130	明香[410]	「５桁の数字……」	A five-digit number...
+5131	明香[410]	「まさか――！」	No way!
+5132	明香[410]	「えーい、なんやようわからんけど、一か八かや！」	Argh! I don't know what it is, but I guess I'll chance it!
+5133	明香[410]	「もうこの数字に懸けるしかない！」	This number is my only hope!
+5134	明香[410]	「当たってくれ！！！　頼む！！！」	Work! Please!
+5135	明香[410]	「そんな……アホな……」	No... No way...
+5136	遊太[111]	「チラ之助……これは一体……」	Chiranosuke... What happened?
+5137	チラ之助[811]	「全部キサマのせいなのら！」	It's all your fault!
+5138	遊太[111]	「待て！　どうして爆弾の解除に失敗すると小惑星が落ちてくるん\n　だ？」	Wait! How come failing to disarm the bomb makes an asteroid hit Earth?
+5139	遊太[111]	「今回は誰のパンツも見てないぞ？」	I didn't see anybody's panties this time!
+5140	チラ之助[811]	「ったく、面倒な奴らなぁ……」	Sheesh... You're a pain to deal with.
+5141	チラ之助[811]	「要するに、キサマが気絶することと、今の古来館が失われること\n　は同じ意味なのらよ」	Basically, you passing out is the same as Korai House being destroyed right \nnow.
+5142	遊太[111]	「はあ？」	Huh?
+5143	チラ之助[811]	「とにかく――やりなおすのら」	Anyway, it's time to start over.
+5144	チラ之助[811]	「過去にさかのぼって、正しいパスナンバーを明香に教えてあげる\n　のら」	Go back in time, and tell Meika the right number.
+5145	遊太[111]	「だけど、正しいパスナンバーが……」	But the right number is...
+5146	チラ之助[811]	「よーく思い出すのら。｛愛；いと｝のスマホに届いたメールを」	Remember the message on Ito's smartphone.
+5147	チラ之助[811]	「メールの文面を正しく読むには、数字を何に置き換えればいいら\n　か？」	If you want to read the message properly, what do you replace the numbers \nwith?
+5148	チラ之助[811]	「数字と【わがいのち】の関係はなんら？」	What's the relationship between the numbers and “death”?
+5149	遊太[111]	「……あ！　そういうことか！！」	Oh! So that's it!
+5150	チラ之助[811]	「さあ｛征；ゆ｝け、伊里達遊たんよ！」	Now go, Yutan Iridatsu!
+5151	明香[410]	「止まっ……た……」	It... stopped.
+5152	ムヒ[910]	「ふぎゃ！」	Hgyah!
+5153	愛[310]	「はぁ……こんなところにいたんだ」	There you are.
+5154	愛[310]	「探したんだからね」	I've been looking for you.
+5155	明香[410]	「成木野とケンカしたんやて……？」	You had a fight with Narugino?
+5156	明香[410]	「さっき聞いたわ」	I just heard.
+5157	明香[410]	「詳しいことは、教えてくれへんかったけど……」	She won't tell me the details, though.
+5158	明香[410]	「なにがあってん？」	What happened?
+5159	明香[410]	「別に、か……」	Nothing, huh?
+5160	愛[310]	「っていうか、ムヒ！　どうしたの、その足！」	Muhi! What happened to your leg?
+5161	明香[410]	「心配すな、命にかかわるようなケガやない」	Don't worry. He'll survive.
+5162	愛[310]	「まさか、明香がやったわけじゃ……！」	You didn't do it, did you?!
+5163	愛[310]	「って、そういうわけじゃなさそうだね」	No, probably not.
+5164	愛[310]	「だったらムヒが、こんな近くにいるわけないし……」	If you did, Muhi wouldn't be this close to you.
+5165	愛[310]	「私がいないあいだに、なにかあったの？」	What happened while I was gone?
+5166	明香[410]	「まあ、いろいろとな……」	A bunch of stuff. You know how it is.
+5167	愛[310]	「毛の生えた動物、苦手なんじゃなかったっけ？」	I thought you didn't like hairy animals?
+5168	明香[410]	「人間も……生えとるけどな」	Humans have hair too, though.
+5169	明香[410]	「昔な、犬に噛まれたことがあんねん」	A long time ago I got bit by a dog.
+5170	明香[410]	「まだ生まれたばかりの頃やった」	It was right after I was born.
+5171	明香[410]	「言葉も｛拙；つたな｝くて、世の中に存在するすべてのことはウィキペディア\n　に載っとるって信じ込んでたときのことや」	That was back before I could really talk, and when I believed that everything \nin the world was written on Wikipedia.
+5172	明香[410]	「砂場で遊んどったらな、１匹の犬が近づいて来てん」	I was playing in the sandbox when a dog came up to me.
+5173	明香[410]	「チワワやったかな？　おしゃれな洋服着て、耳にピアスはめとっ\n　た」	A chihuahua, maybe? It was wearing a fancy outfit and had a pierced ear.
+5174	明香[410]	「その頃のウチは好奇心の塊、なんでもかんでも触りたい時期や」	I was really curious back then, and wanted to touch everything I could.
+5175	明香[410]	「それで、手ぇ近づけたら、ガブッって……」	So I reached out my hand, and it went CHOMP.
+5176	明香[410]	「それからやねん、毛の生えた動物が苦手になったんは……」	That was when I started to hate hairy animals.
+5177	明香[410]	「しょーもない理由やろ？」	Stupid, huh?
+5178	明香[410]	「そのことをおじいに話したら、こんなこと言うとったわ」	When I told Grandpa, this is what he said to me.
+5179	天華博士[1310]	「明香、なにかを嫌いになるっちゅーことは、悪いことやない」	Meika, it's not bad to hate something.
+5180	天華博士[1310]	「いや、悪いことなんやけども、必要なことなんや」	No, it's bad, but it's necessary.
+5181	天華博士[1310]	「嫌いがなければ……好きもないからな」	If you don't hate, you can't love, either.
+5182	明香[410]	「で、なにしに来たんや？」	So what are you doing here?
+5183	愛[310]	「だから、探しに来たんだって」	I was looking.
+5184	明香[410]	「誰を？」	For who?
+5185	愛[310]	「もちろんムヒを……」	For Muhi, of course.
+5186	愛[310]	「でも、明香にも、実は用があって……」	But I wanted to talk to you, too.
+5187	明香[410]	「なんや？」	About what?
+5188	愛[310]	「さっき電話で言ってたこと、詳しく聞かせてほしいの」	I want to know more about what you said on the phone.
+5189	明香[410]	「気になるんか？　成木野のこと……」	You're curious about Narugino?
+5190	明香[410]	「まあええわ」	Well, whatever.
+5191	明香[410]	「今さら隠すようなことでもないさかい、教えたる」	It's not worth hiding at this point. I'll tell you.
+5192	明香[410]	「ウチが成木野に出会ったんは、今から８年前の夏のことやった」	I met Narugino eight years ago, during the summer.
+5193	明香[410]	「成木野はまだ９歳でな」	She was nine years old at the time.
+5194	明香[410]	「ここの隣の市の、住宅街のはずれにあるボロい安アパートに住ん\n　どった」	She lived in a cheap, run-down apartment in the next city over.
+5195	明香[410]	「父親代わりの男とふたりきりで……」	Along with a guy who was kind of her father.
+5196	愛[310]	「父親……代わり？」	Kind of her father?
+5197	明香[410]	「そう、その男は実の父親ではなかったんや」	Yeah. He wasn't her real dad.
+5198	明香[410]	「男の名前は『｛石形学；いしがた・まなぶ｝』――とあるラボの研究員やったんや」	His name was Manabu Ishigata. He was a scientist at a certain lab.
+5199	遊太[110]	「ま――まさか、そんな……」	Th-That can't be right.

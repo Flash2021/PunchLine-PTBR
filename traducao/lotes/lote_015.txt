@@ -1,0 +1,200 @@
+3000	愛[310]	「なるほど……」	I see.
+3001	愛[310]	「それでラブラは私の部屋に……」	So that's what Rabura was doing there.
+3002	ラブラ[510]	「で、どうするのよ、パーティ」	So what are we doing about the party?
+3003	ラブラ[510]	「これからする？」	Are we going to have it now?
+3004	みかたん[210]	「もちろん！」	Of course!
+3005	みかたん[210]	「と言いたいところだけど、今からはさすがに……」	...is what I'd like to say, but I don't know if now's a good time.
+3006	ラブラ[510]	「そうよね……」	That's right.
+3007	ラブラ[510]	「あんなことがあった後だもの、仕方がないわ……」	After what happened, I don't know if we can help it.
+3008	愛[310]	「それに、明香も具合、悪そうだったし……」	And Meika didn't seem like she was doing well.
+3009	ラブラ[510]	「あ、もしかして、｛愛；いと｝も乗り気だったりする？」	Oh, maybe you want to have the party, Ito?
+3010	愛[310]	「の、乗り気とか、そういうんじゃなくて……」	I-I don't want to, it's just...
+3011	愛[310]	「もったいないでしょ？　これ……」	This is kind of a waste, right?
+3012	みかたん[210]	「じゃあ、明日やろうよ！　明日の夜！」	Then let's do it tomorrow! Tomorrow night!
+3013	みかたん[210]	「明日っていうか、もう午前０時をまわってるから、今日のことに\n　なるけど……」	Well, it's already past midnight, so I guess it would be tonight.
+3014	みかたん[210]	「……ダメ？」	Is that not a good idea?
+3015	ラブラ[510]	「いいわ、やりましょう」	No, let's do it.
+3016	ラブラ[510]	「そもそも本当のクリスマスは今日――１２月２５日だしね」	The real Christmas is today, December 25th, anyway.
+3017	みかたん[210]	「｛愛；いと｝ちゃんも、いい？」	You okay with that too, Ito?
+3018	みかたん[210]	「それじゃあ決まり！」	Then it's settled!
+3019	みかたん[210]	「明香には、あとで私から伝えておくね」	I'll tell Meika later.
+3020	みかたん[210]	「ラブラさんは……」	Rabura, you can...
+3021	ラブラ[510]	「遊太でしょ？　わかってるわよ」	Tell Yuta, right? I know.
+3022	愛[310]	「え、遊太って、あの……？」	Huh? By Yuta, you mean...
+3023	ラブラ[510]	「そう、みかたんがどうしても呼べって言うから……」	Yeah. Mikatan insists on bringing him.
+3024	ラブラ[510]	「なんか、気があるみたいで……」	I guess she's has a crush on him.
+3025	みかたん[210]	「そ、そ、そ、そんなんじゃないですよ！」	Th-That's not it!
+3026	みかたん[210]	「私はただ――！」	I just...
+3027	ラブラ[510]	「ほらね？　ムキになって否定するところがますます怪しい」	See? Look at the way she freaks out.
+3028	みかたん[210]	「だから違いますって！」	It's not like that.
+3029	愛[310]	「ところで場所は？　どうするの？」	By the way, where are we having it?
+3030	みかたん[210]	「予定通り、｛愛；いと｝ちゃんの部屋で！」	In Ito's room, just like we planned.
+3031	ラブラ[510]	「でも――」	But—
+3032	みかたん[210]	「大丈夫ですよ」	It's fine.
+3033	みかたん[210]	「さっきの一件で、部屋の中がメチャクチャになっちゃってるって\n　言いたいんでしょう？」	You're worried that it got messed up back there, right?
+3034	みかたん[210]	「でも、だったらみんなで片づければいいんですよ！」	But then we can all just clean it up!
+3035	みかたん[210]	「みんなで協力すれば、あっというまに――」	If we all work together, it won't take long at all.
+3036	ラブラ[510]	「あれ～？　あれれれれれ～？」	Huh? Huuuuuh?
+3037	愛[310]	「みかたん、ずっとこの部屋で寝てたんだよね？」	Mikatan, you were asleep in this room the whole time, right?
+3038	ラブラ[510]	「なのに、なんで知ってるのかなぁ～？」	So how did you know about that?
+3039	愛[310]	「私の部屋が……」	That my room...
+3040	ラブラ[510]	「メチャクチャになってるって……」	...is a mess.
+3041	みかたん[210]	「え、えーと、それは……その……」	Um, well... That's... because...
+3042	ラブラ[510]	「ふふふっ、大丈夫よ、もうとぼけなくてもいいの」	Heheheh. It's okay. You don't have to lie about it anymore.
+3043	愛[310]	「私たち、もう知ってるから……」	We know already.
+3044	ラブラ[510]	「あなたが……」	That you're...
+3045	愛[310]	「ストレンジジュースだってこと」	That you're Strange Juice.
+3046	みかたん[210]	「あは……あは……」	Ahah... Ahaha...
+3047	みかたん[210]	「あはははははははは……」	Ahahahahaha...
+3048	みかたん[210]	「明香えもぉ――――ん！」	MEIKAEMON!
+3049	みかたん[210]	「たーいへーんだぁ――――っ！」	I'M IN BIG TROUBLE!
+3050	報道アナ[4210]	「今月２２日、東京湾の海上で男性の遺体が発見されましたが」	A man's body was found floating in Tokyo Bay on the 22nd of this month,
+3051	報道アナ[4210]	「この遺体は、当初の警察の発表とは異なり、寺岡龍都容疑者のも\n　のではないことがわかりました」	but it was discovered that the body does not belong to the suspect, Ryuto \nTeraoka. This contradicts the police's original reports.
+3052	報道アナ[4210]	「今回の誤認について、警察は『遺体の顔が判別困難な状態にあっ\n　たこと』『指紋や歯型に関する記録が一切なかったこと』」	The police explained their mistake by saying that the body's face was in \nunidentifiable condition, that no fingerprints or dental records were available,
+3053	報道アナ[4210]	「『発見された遺体の服装が、寺岡容疑者の着用していたものと同\n　じだったこと』などを理由に挙げて説明しています」	and that the clothes the body was wearing matched Teraoka’s description.
+3054	報道アナ[4210]	「寺岡容疑者は、Ｑ－ｍａｙ会による一連の人質事件の首謀者とみ\n　られる人物で」	The suspect, Teraoka, is believed to be the man responsible for the Qmay \nGroup's recent hostage-takings,
+3055	報道アナ[4210]	「警察では、寺岡容疑者が依然逃亡を続けている可能性があるとみ\n　て、全国に指名手配をして行方を追っています」	and the police have put out a nationwide warrant for his arrest. They \nbelieve that he's still on the run.
+3056	【システム】[0]	人類滅亡マデ アト...６日	Time Until Humanity is Destroyed... 6 Days.
+3057	みかたん[210]	「ねえ明香、なにしてるの？」	Hey, Meika, whatcha doing?
+3058	明香[410]	「見てわからんか？　修理や、修理！」	Can't you tell? I'm doing repairs.
+3059	明香[410]	「｛一昨日；おととい｝、｛亀男；かめおとこ｝に、腹、殴られたやろ？」	Turtle Man punched me in the stomach two days ago, right?
+3060	明香[410]	「あんときフュージョン・リアクターのガンマレイ・ジェネレイタ\n　ーがコンク・アウトしてもうてな」	When he hit me, the gamma ray generator in my fusion reactor conked out.
+3061	明香[410]	「んで、ＦＡとしてサブスティテュートのＧＥエレメントをコンバ\n　ージョン・モジュールにリプレイスしたんやけど」	So I ended up replacing it with a substitute GE element in the conversion \nmodule.
+3062	明香[410]	「どうもウチのコーポラリティ・システムとはインコンパティブル\n　やったみたいで……」	But it looks like it was incompatible with my corporeality system.
+3063	みかたん[210]	「ふぇ～、美味しそう……」	Oh, sounds yummy...
+3064	明香[410]	「食べもんの話やない！」	I'm not talking about food!
+3065	明香[410]	「要するに、ＡパーツがイカれてもうたからＢパーツに交換したん\n　やけど」	Basically, Part A broke, so I swapped it out with Part B.
+3066	明香[410]	「そのＢパーツの調子が悪いさかい、今Ｃパーツに取り替えてるっ\n　てことや」	But Part B isn't working well, so now I'm changing it out for Part C!
+3067	みかたん[210]	「でも、ゆうべのパーティのときには、調子良さそうに見えたけど\n　……」	But you looked fine at the party last night.
+3068	明香[410]	「この手のトラブルは突然来る」	Problems like this tend to appear suddenly.
+3069	明香[410]	「特にＢパーツは急場しのぎのジャンク品やったから、挙動を予測\n　するのが難しかってん」	Part B was a piece of junk I just used to get me through a pinch,  so it \nwas hard to predict how it would behave.
+3070	みかたん[210]	「ふーん……」	Hmm.
+3071	みかたん[210]	「それで、直りそうなの？」	So can you fix it?
+3072	明香[410]	「いや、直らん、完全にはな」	No, not perfectly.
+3073	明香[410]	「今交換しとるＣパーツも、応急処置的な｛代替品；だいたいひん｝でしかないんや」	The Part C I'm swapping it out with is just a stopgap measure, too.
+3074	明香[410]	「めちゃめちゃ旧式のやつやから、性能も悪いし、耐久度も低い」	It's really old, so it doesn't work well, and it's not very sturdy.
+3075	明香[410]	「持って……５日ってとこやろな」	It's gonna last... five days at most.
+3076	みかたん[210]	「５日……」	Five days...
+3077	みかたん[210]	「５日経ったら、どうなっちゃうの？」	What happens after five days?
+3078	明香[410]	「｛一昨日；おととい｝と同じや」	What happened yesterday.
+3079	明香[410]	「ウチの体が動かんくなる」	My body will stop moving.
+3080	みかたん[210]	「そんな……」	But then...
+3081	明香[410]	「大丈夫や、そないに心配するようなこってもない」	Don't worry. It's not that big a deal.
+3082	明香[410]	「３日後には、最新式のＧＥエレメント・モジュール――」	Three days from now, the latest GE element module...
+3083	明香[410]	「Ｘパーツが、軍の横流し品を扱うジャンクショップに入荷される\n　ことになっとる」	Part X, will be arriving at a junk shop that sells stolen military goods.
+3084	みかたん[210]	「そのＸパーツを取り付ければ……」	So if you can install Part X...
+3085	明香[410]	「ああ、すべてもと通りや」	Yup, everything will be fine.
+3086	みかたん[210]	「そっか、ならいいんだけど……」	I see... That's okay, then.
+3087	みかたん[210]	「ちょ、ちょっと、大丈夫！？」	W-Wait, are you okay?!
+3088	明香[410]	「ふぅーっ、びっくりしたぁ……」	You scared me.
+3089	明香[410]	「絶縁リングはめるの、うっかりと忘れとったわ」	I forgot to put on the insulator ring!
+3090	みかたん[210]	「それって、このゴムのこと？」	You mean this rubber?
+3091	明香[410]	「せや、そのゴムをつけんとＣパーツを設置しようとしたさかい、\n　感電してもうてん」	That's right. I tried to put Part C in without putting on the rubber, so \nI got shocked.
+3092	明香[410]	「あー、くそっ、腹立つわぁ……」	This is ticking me off.
+3093	明香[410]	「また最初からやり直しやんけ」	Now I've gotta start all over.
+3094	愛[310]	「はい、これ……」	Here you go.
+3095	ラブラ[510]	「これって、ゆうべのパーティのときに話してた……」	This is what I was talking about yesterday at the party.
+3096	愛[310]	「『性転換だよ、弥生ちゃん』……貸してあげる」	It's Sex Change Time, Yayoi. You can borrow it.
+3097	ラブラ[510]	「悪いわね、わざわざ持って来てくれたんだ」	Thanks for bringing it all the way over here.
+3098	愛[310]	「ところで、さっき隣の部屋から音が聞こえてこなかった？」	By the way, did you just hear a noise from the room next door?
+3099	愛[310]	「ビリビリビリって、電流が走るみたいな音が……」	A buzzing sound, like an electric shock?
+3100	ラブラ[510]	「ええ、だけどまあ、いつものことだし……」	Yes, but... Well, that's nothing new.
+3101	愛[310]	「明香って、みかたんの――ストレンジジュースの補佐役なんだよ\n　ね？」	Meika is Mikatan's, that is, Strange Juice's, assistant, right?
+3102	愛[310]	「エンジニア担当っていうか……」	She's in charge of engineering or something.
+3103	ラブラ[510]	「ゆうべのパーティで、そう言ってたわね」	At least, that's what she said at the party last night.
+3104	ラブラ[510]	「コードネームは『パンプキンチェア』だとかなんとか……」	That her code name was “Pumpkin Chair” and such.
+3105	愛[310]	「じゃあ、ストレンジジュースが使う武器みたいなものを作ってる\n　のかな？」	Then she makes those weapons that Strange Juice uses?
+3106	ラブラ[510]	「興味あるの？」	Are you curious about her?
+3107	愛[310]	「ないって言ったら嘘になる」	I'd be lying if I said I wasn't.
+3108	愛[310]	「だって、あの世間で話題のストレンジジュースがこんなにも近く\n　にいるんだよ？」	I mean, the famous Strange Juice is living right next to us, right?
+3109	愛[310]	「気になるでしょ、普通……」	Anyone would be curious, right?
+3110	ラブラ[510]	「意外とミーハーなのね？」	I didn't think you'd be such a trend-follower.
+3111	愛[310]	「単なる好奇心だよ」	I'm just curious.
+3112	ラブラ[510]	「ちょ、ちょっとなにやってるの？」	W-Wait, what are you doing?
+3113	愛[310]	「さっきみかたんが明香の部屋に入ってくとこ、見たの」	I just saw Mikatan go into Meika's room.
+3114	愛[310]	「だから、ふたりでなに話してるのかなぁと思って……」	So I was curious what they were talking about.
+3115	ラブラ[510]	「やめなさいよ、｛無粋；ぶすい｝な真似は」	Stop it! You know better than that!
+3116	愛[310]	「いいじゃんいいじゃん、少しだけ」	It's fine! It's only for a little while.
+3117	ラブラ[510]	「もう……」	Jeez...
+3118	愛[310]	「うーん……でもみかたんの声は、ほとんど聞こえないなぁ」	Hmm... I can only barely hear Mikatan's voice, though.
+3119	愛[310]	「明香がなにを言ってるのかだけは、なんとなくわかるけど……」	I can kind of hear what Meika's saying.
+3120	ラブラ[510]	「な、なんて言ってるのよ……？」	Wh-What is she saying?
+3121	愛[310]	「えーと、ちょっと待ってね」	Um, just give me a second.
+3122	みかたん[210]	「ねえ、さっきからなんでそんなにイライラしてるの？」	Hey, why are you so annoyed?
+3123	明香[410]	「イライラなんてしとらんわ」	I'm not annoyed.
+3124	みかたん[210]	「してるよ、絶対してる」	You are. Definitely.
+3125	明香[410]	「そうか？　ほんなら、あれが来ないせいかもわからんな」	Yeah? Maybe it's because it's not here yet.
+3126	みかたん[210]	「あれ……？」	It...?
+3127	明香[410]	「知っとるやろ？　月に一度来るやつや」	You know? That thing that comes once a month.
+3128	愛[310]	「ラブラ、大変……」	Rabura, big trouble!
+3129	ラブラ[510]	「どうしたの……？」	What's wrong?
+3130	愛[310]	「明香、あれが来ないんだって……」	Meika says it hasn't come yet.
+3131	愛[310]	「月に一度、来るやつが……」	That thing that comes once a month.
+3132	ラブラ[510]	「な、なんですって……？」	Wh-What?!
+3133	みかたん[210]	「『月刊｛逆立；さかだ｝ち入門』……これのことか」	“Handstand Beginner's Monthly...” You mean this thing?
+3134	みかたん[210]	「確か、定期購読してるんだったよね？」	You've got a subscription to it, right?
+3135	明香[410]	「せや、それが来ぉへんねん」	Yeah, but it's not here yet.
+3136	みかたん[210]	「なになに……『月刊逆立ち入門は、逆立ちがまったくできない人\n　のための指南書です』」	Let me see... “Handstand Beginner's Monthly. A guide for people who can't \ndo handstands at all.”
+3137	みかたん[210]	「『レッスンは全１２回、毎月１レッスンずつ、ゆるやかなペース\n　で進行していきます』」	“Twelve lessons in all, each one delivered to you every month, so you can \ngo at your own place.”
+3138	みかたん[210]	「えーと、これは先月号で｛ｖｏｌ．；ボリューム｝１１ってなってるから、あと１\n　回分残ってるんだね？」	Um, this is volume eleven, so you've just got one left, right?
+3139	みかたん[210]	「それじゃあ、まだ逆立ちは……」	Then you still can't do handstands?
+3140	明香[410]	「それがな……」	Well, actually...
+3141	明香[410]	「できてもうてん」	See? Positive result.
+3142	ラブラ[510]	「嘘……！」	No way!
+3143	愛[310]	「やっぱり、できちゃったんだ！」	She really is expecting!
+3144	みかたん[210]	「すごいすごーい、おめでとう……！」	Wow! Congratulations!
+3145	明香[410]	「お、おおきに」	Th-Thanks.
+3146	みかたん[210]	「でも、だったら今月号はもう必要ないんじゃないの？」	But doesn't that mean you don't need this month's issue?
+3147	明香[410]	「いや、必要なんや、自立のために……」	No, I need it to be able to stand on my own.
+3148	愛[310]	「自立……？」	On your own?
+3149	ラブラ[510]	「なんだか複雑な事情がありそうね……」	Sounds like there's some complicated backstory here.
+3150	みかたん[210]	「『最終号となるｖｏｌ．１２では、壁や人の支えに頼ることな\n　く、自分の腕力だけで自立することを目指します』か……」	The last volume, volume twelve, will tell you how to stand on your own, \nwithout the benefit of support from walls or other people.
+3151	みかたん[210]	「なるほどね」	I see.
+3152	みかたん[210]	「ちょ、ちょっと、また！？」	W-Wait. Again?!
+3153	みかたん[210]	「もういい加減にしてよ！」	Enough!
+3154	明香[410]	「あ、ああ、すまん……」	Y-Yeah. Sorry.
+3155	みかたん[210]	「どうせまたゴムつけるの忘れたんでしょ！」	You forgot to use protection, didn't you?
+3156	みかたん[210]	「ったくぅ、なんで学習しないかなぁ～！？」	Jeez, how come you never learn?
+3157	みかたん[210]	「ゴムつけないで設置なんかしたら、そうなるのは当然じゃない！」	If you don't use protection, of course that's what's going to happen!
+3158	ラブラ[510]	「ゴムつけないで……」	She didn't use protection.
+3159	愛[310]	「エッチ……」	How naughty.
+3160	パイン[1130]	「ちよ子……」	Chiyoko...
+3161	ぐり子[1120]	「なに、その歌……？」	What's that song?
+3162	ちよ子[1110]	「おまじないの歌、石形さんに教えてもらったの」	It's a magic spell. Mr. Ishigata taught it to me.
+3163	ちよ子[1110]	「寂しいときや、つらいときに歌うと、元気が出るんだって」	He says if you sing it when you're lonely or in pain, you'll feel better.
+3164	遊太[110]	「おいおい、いくらなんでもひどすぎるだろう！」	Come on, this just isn't fair!
+3165	遊太[110]	「俺が最後に意識を失ってから４３時間以上も経ってる！」	It's been over 43 hours since the last time I passed out!
+3166	チラ之助[810]	「だから、何度も言わせないでほしいのら」	I wish you'd stop making me repeat myself.
+3167	チラ之助[810]	「肉体を離れたばかりの幽体は――」	An astral body that's newly separated from its body is...
+3168	遊太[110]	「生まれたての赤ん坊みたいなもの」	...like a newborn baby.
+3169	遊太[110]	「いつ目覚めて、いつ眠りに就くのかは誰にもわからない」	Nobody knows when it will go to sleep or when it will wake up.
+3170	遊太[110]	「そんなことはわかってる、わかってるけど……」	I know that. I know it, but...
+3171	チラ之助[810]	「もしかして、クリスマスパーティに参加したかったのら？」	Did you maybe want to participate in the Christmas party?
+3172	チラ之助[810]	「だとしたら、残念だったね」	If so, too bad.
+3173	チラ之助[810]	「パーティはゆうべ終わっちゃったのら」	The party ended last night.
+3174	遊太[110]	「知ってる……」	I'm aware.
+3175	チラ之助[810]	「でも、そんなに惜しむようなことかな？」	But is it really that bad?
+3176	チラ之助[810]	「キサマはパーティの場に同席することはできても、みんなの輪に\n　加わることはできない」	Even if you were able to attend the party, you wouldn't be able to join in \nthe fun.
+3177	チラ之助[810]	「キサマにできることはただ……見るだけ」	All you could do... is watch.
+3178	チラ之助[810]	「誰もキサマの話を聞いてはくれない」	Nobody would listen to what you had to say.
+3179	チラ之助[810]	「誰もキサマのことを見てはくれない」	Nobody would see you.
+3180	チラ之助[810]	「それどころか、その場にキサマがいることさえ、誰も気づきはし\n　ないだろう」	Nobody would even know you were there.
+3181	チラ之助[810]	「キサマは空気のような存在……」	You're like the air itself.
+3182	チラ之助[810]	「みんなが楽しそうにはしゃいでいる姿を、ただ黙って傍観するこ\n　としかできないのら」	All you could do is watch and observe as everyone else has fun.
+3183	チラ之助[810]	「それでも、よかったって言うのら？」	Would you still have wanted to go?
+3184	チラ之助[810]	「おいらは、いなくて正解らったと思うけどね」	I think it's better that you weren't there, honestly.
+3185	チラ之助[810]	「もしあの場にいても、｛虚；むな｝しい思いをするだけらったと思うから…\n　…」	If you were, it would've just made you sad.
+3186	チラ之助[810]	「さてと、そんなことよりも、もっと大事なことがあるんじゃな\n　い？」	Anyway, don't you have something more important to think about?
+3187	遊太[110]	「ああ、明香がロボットだったっていう最高にぶっ飛んだ衝撃的事\n　実の件と、それからもうひとつ……」	Yeah, the fact that Meika is a robot was incredibly shocking and \nunbelievable, but there's also...
+3188	遊太[110]	「寺岡のことだな？」	Teraoka?
+3189	チラ之助[810]	「ひとまず明香の件については置いとくとして、まずは寺岡のほう\n　から……」	Let's put Meika aside and focus on Teraoka first.
+3190	チラ之助[810]	「キサマが眠ってるあいだに、いろいろと調べてみたのら」	I did some research while you were asleep.
+3191	チラ之助[810]	「東京湾で発見された男の遺体は、どうやら江戸川の河川敷で暮ら\n　していたホームレスのものらったみたいなのら」	The body found in Tokyo Bay seems to have belonged to a homeless man \nwho lived next to the Edo River.
+3192	チラ之助[810]	「江戸川……知ってるよね？」	The Edo River... You know that name, right?
+3193	遊太[110]	「ああ、俺と寺岡が飛び込んだ川だろ？」	Yeah. It's the river that Teraoka and I fell into, right?
+3194	チラ之助[810]	「あのあと寺岡は、自力で岸まで泳ぎ着いて、橋の下にいたホーム\n　レスを殺害」	After what happened, Teraoka swam on his own to the edge of the river, \nand killed one of the homeless men under the bridge.
+3195	チラ之助[810]	「なんでも、首根っこをつかんで川面に押しつけたとか……」	Supposedly, he grabbed the man by the neck and held his face underwater.
+3196	遊太[110]	「ひどいな、｛溺殺；できさつ｝したってことか……」	That's awful. So he drowned the guy?
+3197	チラ之助[810]	「うむ……」	Indeed.
+3198	遊太[110]	「で、その男に自分の服を着せて、川に流したと……」	And then he put his own clothes on the man and sent him floating down \nthe river.
+3199	チラ之助[810]	「遺体が発見されたのは２２日の夜」	The body was found on the night of the 22nd.

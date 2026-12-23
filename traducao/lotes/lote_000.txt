@@ -1,0 +1,200 @@
+0	ちよ子[1110]	「♪ウンベイジ～ニ、ニョプラサ～ラ～、君に魔法をかけてあげる」	Unbejini Nyprasarah! I'll put a spell on you.
+1	ちよ子[1110]	「♪ウンベイジ～ニ、ニョプラク～ラ～、君の魔物を食べてあげる」	Unbejini Nyprakurah! I'll eat your demons for you.
+2	ちよ子[1110]	「ねえ、人間って、死んだらどうなるのかなぁ？」	Hey, where do people go when they die?
+3	ぐり子[1120]	「体から魂が抜け出して、しばらくのあいだは、その場にとどまり\n　続けるんだって」	They say their souls leave their bodies, and stay where they died for a while.
+4	ぐり子[1120]	「それからお迎えがやって来て、暗いトンネルを抜けると、きれい\n　なお花畑が……」	And then somebody comes to get them, and they go through a dark tunnel \nbefore they see a pretty field of flowers.
+5	ちよ子[1110]	「それって天国？」	Is that heaven?
+6	ぐり子[1120]	「だと思う」	I think so.
+7	ちよ子[1110]	「でも悪いことしたら、地獄に行っちゃうんでしょ？」	But if you do bad things, you go to hell, right?
+8	ぐり子[1120]	「たぶんね」	Probably, yeah.
+9	ちよ子[1110]	「私は……お星様になりたいな」	I... I want to be a star.
+10	ちよ子[1110]	「｛石形；いしがた｝さんが言ってたの」	That's what Mr. Ishigata said.
+11	ちよ子[1110]	「人は死んだらお星様になるんだって……」	People turn into stars when they die.
+12	ぐり子[1120]	「星になんかなって、どうするの？」	What do they do when they turn into stars?
+13	ちよ子[1110]	「流れ星になるの」	They become shooting stars.
+14	ぐり子[1120]	「流れ星は星じゃない」	Shooting stars aren't stars, though.
+15	ぐり子[1120]	「宇宙を漂う岩の塊」	They're lumps of rock in space.
+16	ぐり子[1120]	「それが地球の大気圏に突入すると、プラズマとかいうやつになっ\n　て、光り輝くんだって」	And when they hit the Earth's atmosphere, they turn into something called \n“plasma” and shine.
+17	ちよ子[1110]	「それから、どうなるの？」	And what happens then?
+18	ぐり子[1120]	「ほとんどは燃え尽きて、空の中に溶けていく」	They mostly burn up and disappear into the air.
+19	ちよ子[1110]	「その後は？」	And then what?
+20	ぐり子[1120]	「さあ～、よくわからないけど、いつかは地上に降って来るんじゃ\n　ない？」	I don't know. Maybe eventually they fall to Earth?
+21	ぐり子[1120]	「土になって、植物に吸収されて、それを食べた動物たちを、最後\n　は人間が……」	They turn into dirt, and get absorbed by plants, and then the animals eat \nthe plants, and then finally humans...
+22	ちよ子[1110]	「ふーん……」	Hmm...
+23	ちよ子[1110]	「だったら私は流れ星になりたいな」	Then I want to be a shooting star.
+24	ちよ子[1110]	「流れ星になって、プラズマとかいうやつになって……」	I want to be a shooting star, and then turn into that plasma stuff.
+25	ちよ子[1110]	「それから、えーと……いろいろあって、最後は別の人間に生まれ\n　変わるの」	And then, um... a lot of stuff happens, and finally I'm reborn as a different \nperson.
+26	ぐり子[1120]	「別の人間？」	A different person?
+27	ちよ子[1110]	「そう」	Yup.
+28	ちよ子[1110]	「今とは違う……普通の子どもに……」	A different person than the one I am now. A normal child.
+29	パイン[1130]	「人は死んでも星になんかならないよ」	People don't turn into stars when they die.
+30	パイン[1130]	「お花畑に行くわけでも、地獄に放り込まれるわけでもない」	They don't go to fields of flowers, and they don't get sent to hell, either.
+31	パイン[1130]	「お化けとか、幽霊とか、そんなの全部嘘なんだ」	There's no such thing as monsters or ghosts.
+32	ぐり子[1120]	「じゃあ、人は死んだらどうなるの？」	Then what happens to people when they die?
+33	パイン[1130]	「無になるだけだ」	They become nothing.
+34	ちよ子[1110]	「ム……？」	Nothing?
+35	パイン[1130]	「消えてなくなるってこと」	It means they just disappear.
+36	チラ之助[810]	「というわけで『｛伊里達遊；いりだつ・ゆう｝たん』キサマは幽体離脱したのら」	So you see, Yutan Iridatsu, you're having an out-of-body experience.
+37	遊太[110]	「ほぅ～、なるほど、幽体離脱ねぇ……」	Huh... I see. An out-of-body experience, huh?
+38	遊太[110]	「って納得できるわけねーだろ！」	Wait, no way am I gonna be able to just accept that!
+39	遊太[110]	「一体どういうことなのか説明しろ！」	Tell me what the heck's going on here!
+40	遊太[110]	「そもそもおまえは何者だ！」	Who are you, anyway?
+41	遊太[110]	「なんでこんなところにいる！」	What are you doing here?
+42	遊太[110]	「どうして人間の言葉がしゃべれる！」	How come you can talk like a human?
+43	チラ之助[810]	「んー、質問が多いのら」	Hmm, you've got a lot of questions.
+44	チラ之助[810]	「全部答えるのはめんどくさいから、とりあえずひとつだけ教えて\n　やるのら」	I'm too lazy to answer them all, so for now, I'll just answer one of them.
+45	チラ之助[810]	「おいらの名前は『チラ之助』」	My name is Chiranosuke.
+46	チラ之助[810]	「キサマと同じ、幽霊なのら」	I'm a ghost, just like you.
+47	遊太[110]	「幽霊って……」	A ghost?
+48	遊太[110]	「それじゃあ俺は死んだって言うのか！？」	Does that mean I'm dead?!
+49	チラ之助[810]	「安心するのら」	Don't worry.
+50	チラ之助[810]	「まだ死んではいないのら」	You're not dead yet.
+51	チラ之助[810]	「だから厳密に言うと、キサマの場合は『幽霊』ではなく『幽体』\n　ということになるのら」	So technically speaking, you're not a ghost, but an astral body.
+52	チラ之助[810]	「自分のおへそのところを見てみるのら」	Look down at your belly button.
+53	チラ之助[810]	「銀色のひもみたいなものが伸びてるら？」	See that thing that looks like a silver cord?
+54	チラ之助[810]	「それは『魂の緒』といって、幽体を肉体につなぎとめているもの\n　なのら」	That's called the Soul Cord. It connects your spirit to your body.
+55	遊太[110]	「おい、ひもの先端が床の中に｛潜；もぐ｝り込んでるぞ」	Hey, the cord's going down into the floor.
+56	チラ之助[810]	「その先にキサマの肉体があるってことなのら」	That's where your body is.
+57	遊太[110]	「ここは２０３号室……」	This is Room 203...
+58	遊太[110]	「下の階は１０３号室だから俺の部屋か！」	So Room 103's below us! That's my room!
+59	遊太[110]	「なんでだよ……」	Why?
+60	遊太[110]	「１０３号室は俺の部屋だぞ！」	Room 103 is my room!
+61	遊太[110]	「誰が勝手に護符なんか……」	Who put up these talismans?!
+62	チラ之助[810]	「キサマの体を奪った人物だろうね」	The person who stole your body, probably.
+63	遊太[110]	「う……奪った？」	S-Stole my body?
+64	チラ之助[810]	「覚えてないのら？」	You don't remember?
+65	チラ之助[810]	「あの河原で、気を失ったキサマの体になにかが落ちてきたの」	Something fell on top of your body after you passed out next to the river.
+66	チラ之助[810]	「あれは魂なのら。どっかの誰かの別の魂……」	That was a soul. Someone else's soul.
+67	チラ之助[810]	「それがキサマの肉体に飛び込んできたことによって、キサマの魂\n　――幽体は弾き出されてしまったのら」	That soul entered your body, and knocked your own soul, or astral body, \nout.
+68	チラ之助[810]	「別の言い方をするなら、憑依された、ボディジャックされたとも\n　言えるのら」	If you want another word for it, you could call it being possessed, or \nbody-jacked.
+69	チラ之助[810]	「その憑依霊に、キサマの肉体は乗っ取られてしまったのらよ」	That possessing spirit took over your body.
+70	遊太[110]	「嘘だ……」	You're lying.
+71	チラ之助[810]	「嘘じゃないのら」	I am not lying.
+72	遊太[110]	「デタラメに決まってる」	That has to be some kind of joke.
+73	チラ之助[810]	「じゃあ証拠を見せてあげるのら」	I'll show you proof, then.
+74	遊太[110]	「証拠……？」	Proof?
+75	チラ之助[810]	「それは現在のキサマの部屋――１０３号室の様子なのら」	This is what's happening in your room, Room 103, right now.
+76	チラ之助[810]	「なにが見える？」	What do you see?
+77	遊太[110]	「俺だ……」	Me.
+78	遊太[110]	「俺が……映ってる……」	I see... me.
+79	チラ之助[810]	「ふむ……」	Yup.
+80	遊太[110]	「ありえない……」	Impossible.
+81	チラ之助[810]	「録画だとでも？」	You think it's a recording or something?
+82	遊太[110]	「ああ、そうだ……」	Yeah, that's right.
+83	チラ之助[810]	「だけどそれはニコ生――ニコニコ生放送の映像らよ？」	But that's a Nico Nico Livestream you're watching, isn't it?
+84	チラ之助[810]	「リアルタイムのものであることは間違いないのら」	It has to be real time, right?
+85	チラ之助[810]	「それに……映像の奥、テレビが点いてるのが見えるら？」	And... you can see that TV on in the background, can't you?
+86	遊太[110]	「ああ、ニュース番組が映ってるな」	Yeah, it's showing the news.
+87	チラ之助[810]	「それじゃあ次はこっちを見るのら」	Now, look here.
+88	記者Ａ[2510]	「はい、こちら警視庁前です」	Yes, I'm here in front of police headquarters.
+89	記者Ａ[2510]	「バスを占拠した犯行グループへの取り調べは、現在も引き続き行\n　われています」	The investigation of the group of criminals who hijacked the bus is still \nunderway.
+90	記者Ａ[2510]	「今回の犯行の動機について、容疑者たちは『バスを乗っ取れば、\n　世間の注目を集められると思った』」	The suspects stated that their motive was “to attract the world's attention \nby hijacking the bus.”
+91	記者Ａ[2510]	「『報道機関を通じて、政府が隠蔽している事実について広く一般\n　に知らしめることが目的だった』」	Their goal, they said, was to use the media to spread awareness of a truth \nthat the government was hiding.
+92	記者Ａ[2510]	「などと供述しているとのことです」	This is according to the testimony they gave.
+93	遊太[110]	「同じだ……」	It's the same.
+94	遊太[110]	「この部屋のテレビと、俺の部屋のテレビの映像が……」	The same thing's playing on this TV and the one in my room.
+95	チラ之助[810]	「これでわかったら？　録画じゃないって……」	You understand now? It's not a recording.
+96	遊太[110]	「だけど……だとしたら……」	But... then...
+97	遊太[110]	「誰が一体……俺の体を……」	Who... Who has my body?
+98	遊太[110]	●「俺は激しく混乱していた」	●I felt so confused.
+99	遊太[110]	●「わけのわからないことだらけで頭が破裂してしまいそうだった」	●So much was going on that my head felt like it was going to explode.
+100	遊太[110]	●「もっとも今の俺に『頭』という器官があればの話だけど……」	●That is, of course, if I even still had a head.
+101	遊太[110]	●「俺はあの河原で、横たわった自分自身の体を目撃し、意識を失っ\n　た」	●I'd seen my own body lying next to that riverbed, and then passed out.
+102	遊太[110]	●「その後のことはなにもわからない」	●I didn't know anything about what happened after that.
+103	遊太[110]	●「気がつくと俺はこのアパート――『｛古来館；こらいかん｝』の２０３号室にいて\n　……」	●The next thing I knew, I woke up in this apartment in Korai House, \nRoom 203.
+104	遊太[110]	●「人語を解する謎の猫――自称、幽霊の『チラ之助』と出会ったの\n　だった」	●And I met a strange ghost cat who could talk like a person, who called \nhimself Chiranosuke.
+105	遊太[110]	●「チラ之助は言った」	●Chiranosuke told me...
+106	遊太[110]	●「俺の体は何者かに乗っ取られてしまった……」	●that my body had been taken over by someone.
+107	遊太[110]	●「その結果、俺の魂は弾き出されて肉体から離れてしまったのだと\n　……」	●And that as a result, my own soul had been separated from it.
+108	遊太[110]	●「突然そんなことを告げられて、はいそうですかとすぐさま納得で\n　きるはずがなかった」	●Of course, there was no way I could believe all this.
+109	遊太[110]	●「だがその一方で、こんなにもぶっ飛んだ状況を素直に受け入れて\n　いる自分もいた」	●But at the same time, a part of me found myself accepting all the insane \nthings that were going on.
+110	遊太[110]	●「初めてでは……なかったからだ……」	●Because... this wasn't the first time this had happened to me.
+111	遊太[110]	●「前にも似たようなことを……」	●Something similar had happened before.
+112	チラ之助[810]	「とにかく、今は自分の体の奪還を最優先に考えるべきだと思うの\n　ら」	Anyway, your top priority for now should be to get your body back.
+113	遊太[110]	「知ってるのか？　その方法を……」	Do you know how to do it?
+114	チラ之助[810]	「ふむ」	Hmm...
+115	遊太[110]	「どうすれば取り戻せる！」	How do I get my body back?!
+116	チラ之助[810]	「このアパート――『古来館』の住人の誰かが、とある書物を持っ\n　ているのら」	One of the occupants of this apartment building, Korai House, has a certain \nbook.
+117	チラ之助[810]	「古代インドの聖典『ナンダーラガンダーラ』という書物を……」	It's an ancient Indian holy text called the Nandara Gandara.
+118	遊太[110]	「もしかしてその中に、肉体を取り戻す方法が……？」	Will it tell me how to get my body back?
+119	遊太[110]	「だけど、どうしてそんな書物を住人が……」	But why would someone who lived here have a book like that?
+120	チラ之助[810]	「ただの偶然……じゃないことだけは間違いないのら」	The one thing I can tell you... is that it's not a coincidence.
+121	チラ之助[810]	「ちゃんとした理由があって、その人物はナンダーラガンダーラを\n　所持しているのら」	There's a reason why they possess the Nandara Gandara.
+122	遊太[110]	「その人物って誰だよ？」	Who has the book?
+123	チラ之助[810]	「さあ～、そこまでは……」	That I couldn't tell you.
+124	遊太[110]	「おいおい、とぼけるなよ」	Come on, tell me!
+125	遊太[110]	「おまえはなにもかも知ってるんだろ？」	You know everything, don't you?
+126	遊太[110]	「俺の名前も知ってたし、それ以外のことも――」	You knew my name and a bunch of other stuff.
+127	チラ之助[810]	「ぐーぐー……」	Zzz... Zzz....
+128	遊太[110]	「寝るなぁぁぁ！」	Don't go to sleep!
+129	チラ之助[810]	「いいからちゃっちゃとナンダーラガンダーラを探しちゃってよ」	Just stop whining and go find the Nandara Gandara.
+130	チラ之助[810]	「それを見つければ、もとの体に戻れるって言ってるんだからさ」	Once you do, you can get your body back, okay?
+131	遊太[110]	「なんか口調変わってないか……？」	Did the way you talk just change?
+132	チラ之助[810]	「多重人格なのら」	I have multiple personalities.
+133	遊太[110]	●「それにしても、本当にこいつは何者なんだ……？」	●Still, who is this guy, anyway?
+134	遊太[110]	●「人語を解する猫の幽霊――」	●A ghost cat who can talk like a human...
+135	遊太[110]	●「それだけでも十分不可解だというのに、あらゆることを知ってい\n　るかのようなくちぶり……」	●That's weird enough on its own, but he talks like he knows everything.
+136	遊太[110]	●「信じていいのか……？」	●Is it okay to believe him?
+137	遊太[110]	●「いや、信じざるをえないのか、この状況では……」	●Well, I guess I don't have a choice now.
+138	遊太[110]	「わかったよ、おまえの言葉に従おう」	Fine. I'll do as you say.
+139	チラ之助[810]	「ふむ、正しい選択なのら」	Yup, you made the right choice.
+140	遊太[110]	「で、どうすればいい？」	So what do I do?
+141	チラ之助[810]	「住人の部屋の捜索――まずはそこから始めてみるといいのら」	Start by searching the occupants’ rooms.
+142	遊太[110]	「了解だ」	Roger.
+143	チラ之助[810]	「あ、いちいちドアを通る必要はないのら」	Oh, there's no need to go through the doors.
+144	チラ之助[810]	「キサマは幽体なのらから、壁や天井を自由にすり抜けることがで\n　きるのら」	You're an astral body, so you can go right through walls and ceilings.
+145	チラ之助[810]	「それからもうひとつ、最後に忠告を……」	Oh, and one last warning.
+146	チラ之助[810]	「くれぐれも――２度続けて興奮しないように」	Make certain that you do not get excited twice in a row.
+147	遊太[110]	「２度続けて？」	Twice in a row?
+148	遊太[110]	「そうすると、どうなるんだ？」	What happens if I do?
+149	チラ之助[810]	「人類が……」	Humanity...
+150	遊太[110]	「人類が……？」	Humanity?
+151	チラ之助[810]	「滅亡してしまうのら」	Humanity will go extinct.
+152	遊太[110]	「……は？」	Huh?
+153	チラ之助[810]	「とにかくナンダーラガンダーラを探すのら！」	Just go find the Nandara Gandara!
+154	チラ之助[810]	「キサマが肉体を取り戻せば、なにもかもが平穏無事に解決する！」	Once you get your body back, everything will be okay!
+155	チラ之助[810]	「以上――健闘を祈る。さらばら！」	That's all! Good luck! And farewell!
+156	遊太[110]	「おい、なんだよ、それ……」	Wait... What are you talking about?
+157	チラ之助[810]	「ナンダーラガンダーラを探すのら！」	Find the Nandara Gandara!
+158	遊太[110]	●「ここは２０１号室――『｛台初明香；だいはつ・めいか｝』の部屋だ」	●This is Room 201. Meika Daihatsu lives here.
+159	遊太[110]	●「明香の年齢は聞いていない」	●She's never told me how old she is.
+160	遊太[110]	●「おそらく高校生ぐらいだとは思うのだが、学校には行っていない\n　ようだ」	●She's probably in college, but it doesn't feel like she actually ever goes to \nclass.
+161	遊太[110]	●「いつもこの部屋で、なにか機械類をいじったり、研究らしきこと\n　をしている」	●She always sits in her room, messing around with machines or doing some \nkind of research.
+162	遊太[110]	●「今もなにかを作っているようだが……」	●It looks like she's making something right now, too.
+163	明香[410]	「♪ぼくは｛inventor；インベンター｝。きみは｛invite her；インバイト・ハー｝」	♪I'm an inventor, and you’re gonna invite her!
+164	明香[410]	「♪きみは｛invader；インベーダー｝。これは｛inverter；インバーター｝」	♪You're an invader, and this is an inverter!
+165	遊太[110]	●「明香は頭がいいのか悪いのか、知識があるのか無知なのか、たま\n　にわからなくなることがある」	●Sometimes, I can't tell if Meika is really smart or really dumb, or if she \nactually knows anything at all.
+166	遊太[110]	●「たとえば……」	●For instance...
+167	遊太[110]	●「ここは２０２号室――『｛秩父；ちちぶ｝ラブラ』の部屋だ」	●This is Room 202. Rabura Chichibu lives here.
+168	遊太[110]	「誰もいないな……」	Nobody's here.
+169	遊太[110]	「ラブラはまだ帰ってきてないのか……」	I guess maybe Rabura isn't back yet?
+170	ラブラ[510]	「♪ひとつ積んでは父のため～　ふたつ積んでは母のため～」	♪Stack up one for Dad! ♪ Stack up one for Mom!
+171	ラブラ[510]	「はい、こちら『霊のお悩みなんでも解決、霊媒本舗、おばあちゃ\n　んといっしょ』です」	Hello, this is the spirit medium service Together With Granny, where we \nsolve all spirit-related problems.
+172	ラブラ[510]	「大変申し訳ありませんが、ただ今外出中のため、電話に出ること\n　ができません」	Sorry, but I'm currently unavailable and can't come to the phone.
+173	ラブラ[510]	「ピーッという発信音の後に、お名前、お電話番号と、ご相談の内\n　容をお話しください」	Please leave your name, phone number, and a brief description of your \nproblem after the beep.
+174	遊太[110]	●「ここは２０３号室――さっきチラ之助と話した部屋だ」	●This is Room 203. I was just talking to Chiranosuke here.
+175	遊太[110]	●「今はもうチラ之助の姿はない」	●Chiranosuke's gone now.
+176	遊太[110]	●「閑散とした部屋……」	●This room feels so empty.
+177	遊太[110]	●「それもそのはず、もともとこの２０３号室は空き部屋だったのだ\n　から」	●It makes sense. Nobody lives in Room 203.
+178	遊太[110]	●「大家の話によると、もう長いことこの部屋には誰も住んでいない\n　と言う」	●According to the landlady, nobody's lived here for a long time.
+179	遊太[110]	●「そんな部屋に、なぜ人語を解する猫の幽霊がいたのか、理由はま\n　ったくもってわからない」	●Who knows what a talking ghost cat was doing in a room like this?
+180	遊太[110]	●「そもそもあいつの存在自体が謎めいているので、推測のしようが\n　なかった」	●I know so little about him, it's impossible to even guess.
+181	遊太[110]	●「ここは１０１号室――『｛成木野；なるぎの｝みかたん』の部屋だ」	●This is Room 101.  Mikatan Narugino lives here.
+182	遊太[110]	●「『みかたん』の『たん』は接尾語ではない」	●That's Mikatan, not “Mika-tan,” by the way.
+183	遊太[110]	●「つまり『みかちゃん』を幼児語化して『みかたん』と称している\n　わけではないということ」	●In other words, it's not that thing people sometimes do where they end \nsomeone's name with “-tan” to sound cute.
+184	遊太[110]	●「『成木野みかたん』は『たん』を含めて彼女の本名らしいのだ」\n　	●Supposedly, Mikatan Narugino is her real name.
+185	遊太[110]	●「だが、そうは言っても彼女のことを『みかたん』と呼ぶのは抵抗\n　がある」	●But still, it feels really weird to just call her “Mikatan”.
+186	遊太[110]	●「そこで俺は苗字の方――『成木野』という姓で彼女のことを呼ん\n　でいる」	●That's why I just call her Narugino.
+187	みかたん[210]	「うーん、おっかしいなぁ……」	Hmm... That's strange.
+188	みかたん[210]	「どこにしまったんだっけ……」	Where did I put it?
+189	遊太[110]	「おい、成木野！　成木野！」	Hey, Narugino! Narugino!
+190	遊太[110]	「こっちを向いてくれ！」	Look over here!
+191	みかたん[210]	「困ったなぁ……」	This sucks.
+192	みかたん[210]	「あれがないと、大変なことになっちゃうんだけど……」	Something really bad will happen if I can't find it.
+193	遊太[110]	●「やっぱりダメか……」	●No luck, huh?
+194	遊太[110]	●「俺の姿は見えないらしい」	●She can't see me, I guess.
+195	遊太[110]	●「おまけに声も聞こえないようだ」	●And she can't hear me, either.
+196	遊太[110]	●「ある程度予想していたことではあったが」	●I'd kind of expected that, but...
+197	遊太[110]	●「こうして目の前に現実を突きつけられると、あらためて愕然とせ\n　ずにはいられなかった」	●Being confronted with the reality of it was still a big shock for me.
+198	遊太[110]	●「早くなんとかしないと……」	●I need to do something, fast.
+199	みかたん[210]	「あ～ん、もう、出て来てよぅ！」	Oh, come on! Where are you?

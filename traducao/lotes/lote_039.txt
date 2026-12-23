@@ -1,0 +1,200 @@
+7800	秋奈[1210]	「例のあれ、もう届いたよね？」	Did you get what I sent you?
+7801	秋奈[1210]	「胸のところに『雨ニモマケズ』って書かれたあのコスチュームの\n　こと」	The costume that said “Not Losing to the Rain” on the chest.
+7802	秋奈[1210]	「遊太が着てるとこ、見てみたいなぁ～」	I really want to see you wearing it!
+7803	秋奈[1210]	「画像撮って、メールで送ってよ！」	Take a photo and send it to me!
+7804	秋奈[1210]	「ところでさ、雨ニモマケズって、どんな詩だったか覚えてる？」	By the way, do you remember what kind of poem “Not Losing to the Rain” \nis?
+7805	秋奈[1210]	「私はすっかりと忘れちゃってた」	I'd totally forgotten.
+7806	秋奈[1210]	「中学の頃、教科書に載ってたのを読んだきりで……」	The last time I read it was in middle school.
+7807	秋奈[1210]	「それで『どんな内容だったっけ？』と思って、ネットで検索して\n　みたの」	So I searched online to find out what kind of poem it was.
+7808	秋奈[1210]	「で、あらためて読み直してみたら、なんか感動しちゃってさぁ～」	And when I read it again, I was kind of moved.
+7809	秋奈[1210]	「この感動を、ぜひとも遊太と分かち合いたい！　共有したい！」	I want to share this feeling of being moved with you!
+7810	秋奈[1210]	「なぁんてことを思って、このたびメールを送らせて頂いたしだい\n　なの」	And that's why I'm sending you this message.
+7811	秋奈[1210]	「コピペするから、読んでみて？」	I've copy-pasted it, so read it, okay?
+7812	遊太[110]	「『雨ニモマケズ、風ニモマケズ』」	Not losing to the rain, not losing to the wind...
+7813	遊太[110]	「『雪ニモ、夏ノ暑サニモマケヌ、丈夫ナカラダヲモチ』……」	Not losing to the snow, nor the summer’s heat, with a strong body.
+7814	遊太[110]	「『ミンナニデクノボートヨバレ』」	“Called a nobody by everyone,”
+7815	遊太[110]	「『ホメラレモセズ、クニモサレズ』」	“Without being praised, without being blamed,”
+7816	遊太[110]	「『サウイフモノニ、ワタシハナリタイ』」	“Such a person, I wish to become.”
+7817	遊太[110]	「『ホメラレモセズ、クニモサレズ』か……」	“Without being praised, without being blamed,” huh?
+7818	遊太[110]	●「なんだか、自分のことが書かれているようだった」	●It sounded just like me.
+7819	遊太[110]	●「幽体だった頃の自分も、肉体を取り戻した今の自分も、誰にも褒\n　められることはなく、苦にもされていない」	●When I was an astral body, and even now that I've got my body back, \nnobody praises me, and nobody blames me.
+7820	遊太[110]	●「まるで空気のように……」	●It's like I'm not even there.
+7821	遊太[110]	●「もちろん俺には欲がある」	●Of course, I am “fettered by desire.”
+7822	遊太[110]	●「すぐに怒るし、上手に笑みを浮かべるのも苦手だ」	●I get mad, and I have trouble smiling right.
+7823	遊太[110]	●「それでも、いや、だからこそ、ここには俺のあるべき姿が示され\n　ているような気がした」	●But even so, it feels like this is showing me who I need to be.
+7824	遊太[110]	「『雨ニモマケズ』……」	Not losing to the rain...
+7825	遊太[110]	「よし、気に入った！」	Okay, I like it!
+7826	遊太[110]	「なってやろうじゃねえか、宮沢賢治に！」	I'll be Kenji Miyazawa, then!
+7827	亀男[1020]	「こんなところで、あの有名なストレンジジュースに会えるとは……」	I didn't expect to run into the famous Strange Juice here.
+7828	遊太[110]	●「ラブラの悲鳴が聞こえてきたのは、つい今しがたのことだった」	●I just heard Rabura's scream a moment ago.
+7829	遊太[110]	●「すでにミヤケンコスを着用していた俺は、素早く窓から外へと飛\n　び出し、｛愛；いと｝の部屋の前に張りついた」	●I'd already changed into the costume, so I quickly leapt out the window \nand slid up outside Ito's room.
+7830	遊太[110]	●「今夜、なんとしてでも友田を捕まえなければならない」	●I needed to catch Tomoda tonight, no matter what.
+7831	遊太[110]	●「あいつの体を乗っ取っている壺内から真相を聞き出すためだ」	●I needed to hear the truth from Tsubouchi, who was possessing his body.
+7832	遊太[110]	●「それからもうひとつ、理由があった」	●There was another reason, too.
+7833	遊太[110]	●「このままあいつを野放しにしておけば、｛愛；いと｝の同級生が３人殺され\n　てしまうことになる」	●If he escapes here, three of Ito's classmates will be killed.
+7834	遊太[110]	●「最初の犠牲者は｛井路芽子；しょうろ・めいこ｝――」	●The first victim was Meiko Shoro...
+7835	遊太[110]	●「遺体が発見されたのは２６日の未明のことだったから、２５日の\n　夜からその時刻にかけて犯行が行われたものと推測される」	●Her body was found on the morning of the 26th, which means she was \nprobably killed on the night of the 25th.
+7836	遊太[110]	●「今の日付は、午前０時をまわって、すでに２５日……」	●It was past midnight, so it was already the 25th...
+7837	遊太[110]	●「したがって、今日中に必ず友田を捕獲しなければならないのだ」	●Which meant that I needed to catch Tomoda today.
+7838	遊太[110]	●「だからといって、今すぐ飛びかかっていくわけにはいかない」	●But that didn't mean I could just leap out now.
+7839	遊太[110]	●「友田が明香の腹を殴らないとＸパーツが壊れず」	●If Tomoda didn't punch Meika's stomach, he wouldn't break her Part X.
+7840	遊太[110]	●「Ｘパーツが壊れないと、その後の展開が大きく変わってしまうこ\n　とになるからだ」	●And if he didn't, it would change a lot of what happened next.
+7841	遊太[110]	●「俺はしばらく様子をうかがうことにした」	●I decided to watch for a moment.
+7842	遊太[110]	●「このまま歴史通りに事が進めば、俺の幽体が友田を撃退し、友田\n　はきっとこの窓から外へと飛び出して来るはず」	●If history played out like it had before, my astral body would attack \nTomoda, and Tomoda would come leaping out this window.
+7843	遊太[110]	●「そうしたら俺は、前のミヤケンと同じように――」	●And then I would do just what the last me did.
+7844	遊太[110]	●「いや、待てよ……」	●No, wait.
+7845	遊太[110]	●「声は……？　声はどうするんだ……？」	●What about my voice?
+7846	遊太[110]	●「いくらマスクをかぶっているとは言え、この声のままでは俺の正\n　体が……」	●Even with a mask on, if my voice was the same, they'd find out who I was.
+7847	遊太[110]	「そうか、ボイスメイカーを使えば……！」	That's right. If I use the Voice-Maker...
+7848	?[12]	「戦え、宮沢賢治！」	Fight, Kenji Miyazawa!
+7849	宮沢賢治[120]	「欲ハナク……」	Unfettered by desire...
+7850	宮沢賢治[120]	「えーと、なんだっけ……？」	Um... what came next?
+7851	亀男[1020]	「……？」	...?
+7852	宮沢賢治[120]	「ああ、思い出した！」	Oh, I remember!
+7853	亀男[1020]	「どうした、かかって来ないのか？」	What's wrong? Aren't you going to fight me?
+7854	宮沢賢治[120]	「（痛いの、怖い……）」	(I don't want to get hurt.)
+7855	亀男[1020]	「あ？」	Huh?
+7856	宮沢賢治[120]	「（やられんの、わかってるし……）」	(I know he's going to kick my ass.)
+7857	亀男[1020]	「おまえ……何なんだ、一体……」	What the hell are you?
+7858	亀男[1020]	「まあいい」	Well, it doesn't matter.
+7859	亀男[1020]	「おまえが来ないなら、こちらから行くまで」	If you won't come to me, I'll go to you.
+7860	宮沢賢治[120]	「いや、ちょっと待ってくれ！　心の準備が――！」	No, wait a second! I'm not quite ready!
+7861	亀男[1020]	「うるさい、問答無用！」	Shut up and fight!
+7862	亀男[1020]	「（雄叫び：うらぁぁぁぁあああぁぁあああぁあぁぁあああぁああぁぁ――――っ！！！）」	UWRAAAAAAARGGGHHH!
+7863	宮沢賢治[120]	「だから待てって言ってんだろが！」	I said wait!
+7864	亀男[1020]	「待てと言われて待つバカがいるか！」	What kind of idiots waits when someone tells him to?
+7865	宮沢賢治[120]	「今、待ってんじゃねえかよ！」	You're waiting right now!
+7866	亀男[1020]	「では待たん」	Then I won't wait.
+7867	宮沢賢治[120]	「嘘！　ごめん！　ごめんなさい！」	Just kidding! Sorry! Sorry!
+7868	宮沢賢治[120]	「待ってくださいお願いします……」	Wait, please!
+7869	宮沢賢治[120]	「えーと、確か靴の中に、小石かなにかが……」	Um, I think there's a pebble or something inside my shoe.
+7870	亀男[1020]	「おまえ、さっきからなにを言ってるんだ……？」	What are you going on about?
+7871	宮沢賢治[120]	「とにかく、３０秒だけ待ってくれないか？」	Anyway, can you wait just thirty seconds?
+7872	亀男[1020]	「待ったらどうなる？」	What happens if I do?
+7873	宮沢賢治[120]	「俺の本気を見せてやる」	I'll show you my true power.
+7874	亀男[1020]	「ふっ、面白い、よかろう」	Heh. Interesting. Very well.
+7875	宮沢賢治[120]	「逃がすかぁぁぁ―――っ！」	You aren't getting away!
+7876	遊太[110]	●「俺は走りながら考えた」	●As I ran, I thought to myself.
+7877	遊太[110]	●「本当にこのまま友田を捕まえてしまっていいのだろうかと……」	●Is it okay to catch Tomoda like this?
+7878	遊太[110]	●「しかし、壺内から真相を聞き出すには絶好のチャンス！」	●But this is the perfect chance to learn the truth from Tsubouchi!
+7879	遊太[110]	●「この機会を逃すわけには……！」	●I can't let this chance slip away!
+7880	宮沢賢治[120]	「ああ、くそっ……！」	Ah, damn it!
+7881	宮沢賢治[120]	「一体どうすればいいんだ……！」	What do I do?
+7882	遊太[110]	●「歴史を守るべきなのか……」	●Should I keep history the same?
+7883	遊太[110]	●「それとも――」	●Or...
+7884	【システム】[0]	＠友田を逃がす＠友田を捕まえる	＠Let Tomoda go.＠Catch Tomoda.
+7885	遊太[110]	●「いつしか俺の足は止まっていた」	●At some point, I stopped running.
+7886	遊太[110]	●「俺はチラ之助の言いつけを守ることにしたのだ」	●I decided to do what Chiranosuke told me to.
+7887	遊太[110]	●「このまま友田を野放しにすれば、３人の犠牲者が出ることになる\n　だろう」	●If I let Tomoda go, three of Ito's classmates would die.
+7888	遊太[110]	●「だが……だからなんだって言うんだ」	●But... But so what?
+7889	遊太[110]	●「そんなのは、俺の知ったことじゃない」	●That wasn't my problem.
+7890	遊太[110]	●「７０億の人間を救うためだ」	●I needed to save the lives of seven billion people.
+7891	遊太[110]	●「多少の犠牲はやむをえないだろう」	●Maybe I'd have to make a few sacrifices to do that.
+7892	遊太[110]	●「友田の姿は闇の中に呑み込まれて消えていった」	●Tomoda vanished into the darkness.
+7893	遊太[110]	●「俺はなにかを断ち切るように素早く振り返ると、急いで古来館へ\n　と引き返した」	●I quickly turned around, as if to make sure I didn't change my mind, and \nheaded back to Korai House.
+7894	遊太[110]	●「その後……俺は歴史を忠実に再現していった」	●And after that, I followed history as best as I could.
+7895	遊太[110]	●「かつての俺が行なったであろうことを行ない、やらなかったであ\n　ろうことは一切やらなかった」	●I did what the old me did, and didn't do what the old me didn't.
+7896	遊太[110]	●「宮沢賢治になったときには、覚えている範囲内で、できる限りあ\n　いつの言動を模倣した」	●I copied the role of Kenji Miyazawa as best as I could remember.
+7897	宮沢賢治[120]	「いや、なにを考えてるんだ、俺は……！」	No, what am I thinking?
+7898	宮沢賢治[120]	「そんなこと、迷うまでもないだろ！」	There's no need to even think about this!
+7899	遊太[110]	●「このまま友田を野放しにすれば、３人の犠牲者が出てしまうこと\n　になる」	●If I let Tomoda go, three people will die.
+7900	遊太[110]	●「もちろん、｛愛；いと｝に｛酷；ひど｝いことをした連中だというのはわかっている」	●Of course, I know they did terrible things to Ito.
+7901	遊太[110]	●「だが、だからと言って、命まで奪っていいということにはならな\n　い！」	●But that doesn't mean it's okay to kill them!
+7902	遊太[110]	●「たとえどんな奴であろうと、誰かが殺されるのを黙って見過ごす\n　わけにはいかないんだ！」	●No matter what they're like, I can't just watch them die!
+7903	宮沢賢治[120]	「待てぇぇぇ――――っ！！！　友田ぁぁぁ――――っ！！！」	Hold it! Tomoda!
+7904	亀男[1020]	「おい、よせ……」	Hey, no...
+7905	亀男[1020]	「やめろ……」	Stop...
+7906	友田[1010]	「やってくれたな……」	That wasn't very nice.
+7907	友田[1010]	「両手両足の骨を折るとは……」	You broke both my arms and legs.
+7908	宮沢賢治[120]	「別にかまわないだろう？」	You don't care, do you?
+7909	宮沢賢治[120]	「おまえの体じゃないんだからな、壺内Ｑ冥……」	It's not even your body, Kyumei Tsubouchi.
+7910	友田[1010]	「なぜ私のことを……」	How do you know about me?
+7911	宮沢賢治[120]	「おまえのことならなんでも知っている」	I know all about you.
+7912	宮沢賢治[120]	「生前、おまえの体がハーキュリーウイルスに感染していたことも」	I know that you were infected with the Hercules Virus in life.
+7913	宮沢賢治[120]	「｛Ｗ；ダブリュー｝のみを残して、人類を滅亡させようとしてるってことも……」	I know that you're trying to destroy humanity so that only the Ws survive.
+7914	友田[1010]	「何者なんだ、キサマ……？」	Who the hell are you?
+7915	宮沢賢治[120]	「俺のことはどうでもいい」	It doesn't matter who I am.
+7916	宮沢賢治[120]	「答えるのはおまえのほうだ」	You're the one who's going to be answering questions here.
+7917	友田[1010]	「そこまで知っている人間に、なにを今さら答える必要がある…\n　…？」	If you know all that, then what do you even need me to tell you?
+7918	宮沢賢治[120]	「端的に聞かせてもらおう」	I'll make it quick.
+7919	宮沢賢治[120]	「小惑星ＶＲ１が地球に衝突するのはなぜだ……？」	Why does VR-1 hit the Earth?
+7920	友田[1010]	「ふんっ、まだそうなると決まったわけではない」	Hmph. We don't know for sure that it will yet.
+7921	友田[1010]	「我がＱ－ｍａｙ会は、世界の各地に堅牢なシェルターを用意して\n　いる」	The Qmay Group has built sturdy shelters all around the globe.
+7922	友田[1010]	「そこに｛Ｗ；ダブリュー｝となった者たちを避難させ、今後の世界を支配させる」	We'll put the people who become Ws inside, so that they can rule over \nthe Earth to come.
+7923	友田[1010]	「確かにそれが、私の描いているヴィジョンだ」	That's my vision, yes.
+7924	友田[1010]	「しかし、Ｗはいまだ完成の日の目は見ていない」	But there's no clear date for them to be ready yet.
+7925	友田[1010]	「その状態で人類を滅ぼしても意味がないのだよ」	There's no point in destroying humanity now.
+7926	宮沢賢治[120]	「だが、実際に……」	But the fact is...
+7927	友田[1010]	「実際に……？」	The fact is?
+7928	宮沢賢治[120]	「とにかく、ＶＲ１は地球に落ちて来ることになるはずだ」	VR-1 does crash into the Earth.
+7929	友田[1010]	「それはありえない、今のところは……」	That's impossible, for now.
+7930	宮沢賢治[120]	「なんでだよ……！」	Why?
+7931	友田[1010]	「ふっ、なにを寝ぼけたことを……」	Hmph. You know exactly why.
+7932	友田[1010]	「キサマが邪魔をしたからではないか」	Because you interfered.
+7933	友田[1010]	「Ｗとは、常にユーバ化した状態でいられる者たちのこと」	The Ws are people who can remain Uberfied for an indefinite period.
+7934	友田[1010]	「その完成には、あの子熊の再生能力が必要不可欠なのだ」	And to make them possible, we need the regenerative abilities of that baby \nbear.
+7935	友田[1010]	「だが、キサマが……」	But you...
+7936	友田[1010]	「とはいえ、私はなにもあきらめたわけではない」	But that doesn't mean I've given up.
+7937	友田[1010]	「いずれあの子熊を奪還し、計画を｛完遂；かんすい｝してみせる」	Someday, I'll steal that baby bear back and finish our plan.
+7938	宮沢賢治[120]	「奪還……？」	Steal it back?
+7939	友田[1010]	「もともとあれは我々のものだからな」	That was ours to begin with.
+7940	友田[1010]	「返してもらうということだ」	I'm just taking it back.
+7941	宮沢賢治[120]	「なにを言ってる……？」	What are you talking about?
+7942	友田[1010]	「なんだ、子熊のことについては知らんのか」	What, you don't know about that bear?
+7943	友田[1010]	「あれは我々が生み出したものなのだよ、ユーバラボで……」	We created it at Uber Labs.
+7944	宮沢賢治[120]	「ユーバラボ……！？」	At Uber Labs?!
+7945	宮沢賢治[120]	「いや、だが、あのラボは……」	But that lab...
+7946	友田[1010]	「そのとおり、あの施設を閉鎖したのは事実だ」	That's true. We closed the facility.
+7947	友田[1010]	「今から９年前のことになる」	That was nine years ago.
+7948	友田[1010]	「ある研究員が｛謀反；むほん｝を起こし、３名の実験体を連れて逃亡をはかっ\n　た」	One of the scientists betrayed us and fled with three of the test subjects.
+7949	友田[1010]	「当時、警察は我々の手中にあった」	At the time, the police were under our control.
+7950	友田[1010]	「だがマスコミにリークされれば、組織の存続が危ぶまれる」	But if it was leaked to the media, it would be difficult for our organization \nto continue.
+7951	友田[1010]	「そこで我々は施設を移転し、地下に潜って研究を続けることにし\n　たのだ」	So we decided to move our facility underground.
+7952	友田[1010]	「その研究の成果が――」	And the result of that research...
+7953	宮沢賢治[120]	「待て……」	Wait...
+7954	宮沢賢治[120]	「まさかおまえ、あのラボの関係者なのか……？」	Don't tell me you had something to do with that lab!
+7955	友田[1010]	「その言い方からすると、キサマも……？」	From the way you said that, do you, too?
+7956	宮沢賢治[120]	「俺のことはどうでもいいと言ってるだろ！」	We're not talking about me here!
+7957	宮沢賢治[120]	「おまえのことを聞いてるんだ！」	I'm asking about you!
+7958	友田[1010]	「確かに、私はユーバラボの研究員だった」	It's true that I was a scientist at Uber Labs.
+7959	友田[1010]	「そもそもユーバ化の予想を立てたのも、その予想に基づいてハー\n　キュリーウイルスを設計したのも、この私なのだ」	I was the one to come up with the basic theory behind Uberfication, and \nI developed the Hercules Virus.
+7960	宮沢賢治[120]	「だったら、あのウイルスの危険性についても熟知してたはず」	Then you should've known exactly how dangerous that virus was.
+7961	宮沢賢治[120]	「なのに、どうして自分の体に……」	How could you use it on your own body?
+7962	友田[1010]	「３名の実験体に逃げられてしまったからだよ」	Because my three test subjects escaped.
+7963	友田[1010]	「人間を対象とした臨床データはまだまだ足りなかった」	We didn't have enough trial data on humans.
+7964	友田[1010]	「そこで私が｛自；みずか｝ら実験台に……」	And so I used myself as a test subject.
+7965	宮沢賢治[120]	「なんで、そこまでして……」	Why would you go that far?
+7966	友田[1010]	「キサマにはわからんだろう」	You wouldn't understand.
+7967	友田[1010]	「ある日突然、肉親を奪われた者の苦しみが……」	You wouldn't know the pain of someone who lost their family out of \nthe blue one day.
+7968	友田[1010]	「私の両親は、貧困地域や紛争地帯を中心に活動していた医師だっ\n　た」	My parents were doctors who worked in war zones in the poorest parts of \nthe world.
+7969	友田[1010]	「その両親に連れられて、私と幼い妹も世界各地を転々と渡り歩い\n　た」	They took me and my little sister all around the globe with them in their \ntravels.
+7970	友田[1010]	「事件は、内戦状態にあったアフリカの小国に滞在していたときに\n　起こった」	It happened when we were staying in a tiny African country in the middle \nof a civil war.
+7971	友田[1010]	「外から帰って来ると、両親と妹が血の海の中で倒れていた」	I came home one day to find my parents and little sister lying in a sea of \nblood.
+7972	友田[1010]	「どうやら両親の助けたある人物が、戦闘を指揮していた組織の幹\n　部だったらしい」	I found out later that one of the people whose lives my parents had saved \nwas a leader of one of the warring groups.
+7973	友田[1010]	「その組織と敵対関係にあったグループが、報復のために殺したの\n　だ」	One of his group's enemies had killed them in retaliation.
+7974	友田[1010]	「だが私は、犯行を行なった者たちを恨むことはなかった」	But I never hated the people who did it.
+7975	友田[1010]	「私の憎しみの矛先は、そのような環境を生み出し、それを平然と\n　看過している人類全体へと向けられた」	I turned my hate toward all of humanity, for creating that environment \nand allowing it to exist.
+7976	友田[1010]	「人間とは不完全な生き物だ」	Humans are imperfect creatures.
+7977	友田[1010]	「欠けたところがあるからこそ、それを埋め合わせるために搾取\n　し、争い、血を流す」	They fight, pillage, and shed blood to fill the holes in themselves.
+7978	友田[1010]	「人類は完全体へと進化しなければならない」	Humanity must evolve into perfect beings.
+7979	友田[1010]	「そうして進化した完全体のみで世界を支配する――」	And only those perfect beings shall be allowed to rule.
+7980	友田[1010]	「それこそが世界平和を実現するための唯一の方法であり、人類全\n　体に課せられた義務でもあるのだ」	That is the one way to ensure world peace, and it is all of humanity's duty.
+7981	友田[1010]	「Ｑ－ｍａｙ会を起ち上げたのもそのため」	That is why I created the Qmay Group.
+7982	友田[1010]	「ひとりでも多くの賛同者を得るために、私は顔を変え、名前を変\n　えて、あの組織を作った」	In order to win as many converts as possible, I changed my name, changed \nmy face, and created that organization.
+7983	友田[1010]	「そのときすでに、私はユーバ化の力を手に入れていた」	By that time, I already had the power of Uberfication.
+7984	友田[1010]	「私が力を駆使して奇跡を見せると、愚かな民衆どもは目を爛々と\n　輝かせて私のもとに従った」	I used my power to perform miracles, and the fools gladly followed me with \nstars in their eyes.
+7985	友田[1010]	「組織を急速に拡大できたのは、だからだ」	That's why the organization was able to grow so fast.
+7986	友田[1010]	「すべては偉大なるあの力のおかげ……」	It's all because of that incredible power.
+7987	友田[1010]	「その力を恒常的に出すことのできるＷという存在は、適者生存の\n　法則に則った、生命進化の必然的な帰結なのだよ」	And the Ws, with their ability to use that power constantly, are the natural \nend of evolution, in accordance with the law of natural selection.
+7988	友田[1010]	「さあ、私のことはもういいだろう」	Enough about me.
+7989	友田[1010]	「そろそろおまえのことを聞かせてもらおうか」	Let's hear about you.
+7990	宮沢賢治[120]	「いや、まだだ」	No, not yet.
+7991	宮沢賢治[120]	「まだ大事なことを聞いていない」	You still haven't told me the most important thing.
+7992	宮沢賢治[120]	「ＶＲ１は一体どうして――」	Why does VR-1...
+7993	友田[1010]	「そうか……」	I see.
+7994	友田[1010]	「話すつもりがないなら、もはやここにとどまっていても意味がな\n　い」	If you're not going to talk, there's no point in remaining here.
+7995	友田[1010]	「ではな」	Goodbye.
+7996	宮沢賢治[120]	「おい、待て！」	Hey, wait!
+7997	チラ之助[810]	「なんであんなことをしたのら！」	Why did you do that?!
+7998	チラ之助[810]	「おいらがいいって言うまで、歴史を変えちゃダメって言ったら\n　！？」	I told you not to change history until I said you could!
+7999	宮沢賢治[120]	「だったら警察にでも引き渡せばよかったって言うのか！？」	Then was I just supposed to turn him over to the police?

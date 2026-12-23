@@ -1,0 +1,200 @@
+200	みかたん[210]	「あの本！　あの本はどこ！？」	That book! Where is that book?
+201	遊太[110]	「『本』……？」	“Book”?
+202	遊太[110]	「今、確かに『本』って言ったよな……」	I think I just heard her say “book.”
+203	遊太[110]	●「ここは１０２号室――『｛曳尾谷愛；ひきおたに・いと｝』の部屋だ」	●This is Room 102. Ito Hikiotani lives here.
+204	遊太[110]	●「｛愛；いと｝は――」	●Ito is...
+205	遊太[110]	●「寝てるみたいだな……」	●Asleep, I guess.
+206	遊太[110]	「くそっ、やっぱりダメか……」	Damn it... I thought so.
+207	遊太[110]	「中に入ることはできないみたいだ」	I can't get inside.
+208	遊太[110]	●「それにしても、俺の体を乗っ取った奴は一体なにを｛企；たくら｝んでるんだ\n　……？」	●What's the guy who took my body from me planning, anyway?
+209	遊太[110]	●「肉体を奪われただけでも十分腹立たしかったが」	●Just having my body stolen was bad enough,
+210	遊太[110]	●「どこの誰かもわからない奴に自分の部屋を占拠されているという\n　事実も不愉快きわまりなかった」	●But knowing that they were taking over my room was pissing me off as well.
+211	遊太[110]	●「姉貴だって、きっと怒るだろう」	●I'm sure Sis would be mad, too.
+212	遊太[110]	●「なにしろこの部屋には、まだ姉貴の私物がたんまりと残っている\n　のだから……」	●This room was still filled with her stuff, after all.
+213	遊太[110]	●「俺が越して来るまで、この１０３号室には俺の姉――\n　『｛伊里達秋奈；いりだつ・あきな｝』が住んでいた」	●Until I moved in, Room 103 belonged to my sister, Akina Iridatsu.
+214	遊太[110]	●「年齢は２３――院生で、ちょっと変態的なところのある変わった\n　姉だ」	●She's twenty-three and a grad student. She's also weird and a bit of \na pervert.
+215	遊太[110]	●「その姉がアメリカの大学に留学することになり、古来館を離れる\n　ことになった」	●She ended up leaving Korai House after going to an American university \nin an exchange program.
+216	遊太[110]	●「姉はこの部屋に愛着を持っていた」	●Sis really liked this room.
+217	遊太[110]	●「留学を終えたら、またここに住みたいと姉は言った」	●Once her exchange is over, she said she wants to come back.
+218	遊太[110]	●「そこで俺が彼女の部屋を譲り受け、代わりに住むことになったの\n　だ」	●So it was decided that I would move in while she was gone.
+219	遊太[110]	●「俺は１７歳の高校生――」	●Now I'm a college student myself.
+220	遊太[110]	●「だが俺がひとり暮らしをすることについて、両親は反対などしな\n　かった」	●But my parents didn't say anything about me living alone.
+221	遊太[110]	●「なぜなら俺には両親なんて……いないからだ」	●The reason is... I don't have any parents.
+222	遊太[110]	●「俺と姉は信州の山奥で、じっちゃんに育てられた」	●Me and my sister were raised by my grandpa in the mountains of Shinshu.
+223	遊太[110]	●「そのじっちゃんもすでに他界し、今、俺にとって身内と呼べるの\n　は、悲しいかな変態の姉だけしかいない」	●But Grandpa's already passed away, and sadly, the only relative I have now \nis my pervert of a sister.
+224	遊太[110]	●「まあ、とにかくそんなわけで、この部屋にある家具や電化製品の\n　｛類；たぐい｝はすべて姉貴のお下がりだ」	●Anyway, all the furniture and appliances in this room belonged to my sister.
+225	遊太[110]	●「机も、布団も、テレビも、ＰＣも……」	●The desk, the futon, the TV, the PC...
+226	遊太[110]	●「もちろん、だからと言って、見知らぬ何者かに部屋を漁られても\n　いいということにはならない」	●Of course, that doesn't make me feel any better about some random person \ngoing through my stuff.
+227	遊太[110]	●「一刻も早くナンダーラガンダーラを見つけ出し、肉体を取り戻さ\n　なければ……！」	●I need to find the Nandara Gandara and get my body back as soon as I can!
+228	チラ之助[810]	「わぁぁぁぁ――――っ！！！」	Waaaah!
+229	遊太[110]	「うぁぁぁーーー！！！」	Uwaaaah!
+230	チラ之助[810]	「びっくりした？」	Did I scare you?
+231	遊太[110]	「な、なんだよ、突然……」	Wh-What was that for?
+232	チラ之助[810]	「気になったから、戻ってきてやったのら」	I was curious, so I came to see how you were doing.
+233	遊太[110]	「それはそれは……」	Thanks, I guess.
+234	チラ之助[810]	「で、ナンダーラガンダーラは見つかったのら？」	So did you find the Nandara Gandara yet?
+235	遊太[110]	「いや、まだひと通り部屋をまわっただけだし……」	No, I just finished visiting all the rooms.
+236	チラ之助[810]	「手がかりは？」	Any clues?
+237	遊太[110]	「えーと……」	Ummm...
+238	遊太[110]	「ああ、そう言えば成木野が、なにか『本』を探してるみたいだっ\n　たけど……」	Oh, from the look of it, Narugino was searching for some kind of book.
+239	チラ之助[810]	「それらぁぁぁ――――っ！」	THAT'S IT!
+240	チラ之助[810]	「きっとその『本』こそが、我らが探し求めている古代インドの聖\n　典――ナンダーラガンダーラに違いないのら！」	I'm sure that book is the Nandara Gandara, the ancient Indian holy text that \nwe're looking for!
+241	遊太[110]	「本当だろうな？」	You're sure, right?
+242	チラ之助[810]	「たぶん……」	Probably...
+243	遊太[110]	「たぶんかよ……」	Probably?
+244	みかたん[210]	「あ、思い出した！」	Oh, I remember!
+245	みかたん[210]	「そう言えば、机の引き出しにしまったんだった」	I put it in my desk drawer!
+246	みかたん[210]	「あれ？　鍵がかかってる……」	Huh? It's locked.
+247	みかたん[210]	「なんで……？」	Why?
+248	みかたん[210]	「私、鍵なんて締めたっけ……？」	Did I lock it? I don't remember.
+249	みかたん[210]	「うぇ～ん、どうしよう……」	Waaah... What do I do?
+250	みかたん[210]	「これじゃあ取り出せないよ……」	I can't get to it now!
+251	みかたん[210]	「大事な大事な本なのにぃ……」	That book's really important!
+252	チラ之助[810]	「とりあえず本のありかはわかったのら」	Well, we know where the book is, at least.
+253	遊太[110]	「あとは『引き出しの鍵』を見つければ……」	Now, if we can just find the key...
+254	チラ之助[810]	「見つけるだけじゃダメなのら」	Finding it won’t be good enough.
+255	チラ之助[810]	「ちゃんとみかたん自身がその『鍵』を手に入れないと……」	Mikatan herself needs to pick up the key.
+256	遊太[110]	「どうして……？」	Why?
+257	チラ之助[810]	「わけは後で説明してやるのら」	I'll explain later.
+258	チラ之助[810]	「というわけで伊里達遊たん――キサマにシレイを下す」	For now, Yutan Iridatsu, I'm giving you an order.
+259	チラ之助[810]	「引き出しの鍵を見つけて、みかたんにゲットさせるのら！」	Find the key to the drawer, and help Mikatan get it!
+260	みかたん[210]	「とにかく『鍵』を見つけないと……」	I've gotta find that key.
+261	みかたん[210]	「確かハートの形をしてたと思ったけど……」	I think it was shaped like a heart.
+262	遊太[110]	「『ハート型の鍵』か……」	A key shaped like a heart, huh?
+263	遊太[110]	「あった――『ハート型の鍵』」	I found it! The heart-shaped key!
+264	遊太[110]	「これだな？」	This is it, right?
+265	遊太[110]	「だけど、どうして明香の部屋に……」	But what's it doing in Meika's room?
+266	遊太[110]	「まあいい」	Well, whatever.
+267	遊太[110]	「とにかくこいつを成木野のところに持って行けば……」	Anyway, I just need to get this to Narugino.
+268	遊太[110]	「あれ？　つかめない……」	Huh? I can’t pick it up?
+269	チラ之助[810]	「そりゃそうなのら」	Of course not.
+270	チラ之助[810]	「キサマは幽体――」	You're an astral body.
+271	チラ之助[810]	「壁や天井をすり抜けられるってことは、鍵や天丼もすり抜けてし\n　まうってことになるのら」	If your body goes through walls and ceilings, that means it also goes through \nkeys and bowls of tempura.
+272	遊太[110]	「天丼？」	Bowls of tempura?
+273	チラ之助[810]	「ただのたとえなのら」	Just an example.
+274	チラ之助[810]	「だから当然のごとく、人体にも触れることはできない」	Which means, of course, that you can't touch anyone, either.
+275	遊太[110]	「だったらどうすればいいんだ……」	Then what do I do?
+276	チラ之助[810]	「方法は、あるのら」	There is a way.
+277	遊太[110]	「なんだよ、その方法って……？」	Then what's the way?
+278	チラ之助[810]	「ズバリ――『｛霊力；れいりょく｝』を使えばいいのら」	Just use your spirit power!
+279	遊太[110]	「『霊力』……？」	Spirit power?
+280	チラ之助[810]	「説明しよう！」	Allow me to explain!
+281	チラ之助[810]	「『霊力』とは、すべての幽霊や幽体に備わった特殊な能力のこと\n　なのら！」	Spirit power is a special ability possessed by all ghosts and astral bodies.
+282	遊太[110]	「ほぅ……」	Huh...
+283	遊太[110]	「つーか、どこなんだよ、ここは？」	Wait, where are we, anyway?
+284	チラ之助[810]	「おいらのイリュージョンワールド」	My illusionary world.
+285	チラ之助[810]	「おいらの霊力を使って、キサマに幻影を見せているのら」	I'm using my spirit power to show you something that doesn't exist.
+286	チラ之助[810]	「こういう演出って大事じゃん？」	Special effects like this are really important, aren't they?
+287	遊太[110]	「で、その特殊な能力っていうのは……？」	So what's this special power?
+288	チラ之助[810]	「簡単に言うと、超能力みたいなものらね」	Think of it like a superpower.
+289	チラ之助[810]	「物理的に干渉することなく物体を動かしたり、遠隔透視したり、\n　思念波を送ったり……」	You can move objects without physically touching them, see things far \naway, or send telepathic messages.
+290	チラ之助[810]	「そういうことが普通にできちゃう便利で楽しい不思議な能力のこ\n　と」	It's a special, fun, and very convenient power that lets you do all that easily!
+291	遊太[110]	「この俺にも、その能力が……？」	I have this spirit power, too?
+292	チラ之助[810]	「もちろん」	Of course.
+293	遊太[110]	「なんだ、だったら簡単じゃないか」	Huh. So it's easy then, right?
+294	遊太[110]	「その霊力とやらを使って『鍵』を移動させれば――」	I can use this spirit power to move the key.
+295	チラ之助[810]	「あまぁぁぁ――――い！！！」	IT AIN'T THAT EASY!
+296	チラ之助[810]	「夏休みに帰省したとき、親戚のおばちゃんちで出されがちな麦茶\n　よりもあまい！」	If it was that easy, I just would've told you to do it already, right?
+297	チラ之助[810]	「キサマの『霊力レベル』はまだ『｛０；ゼロ｝』」	Your “spirit power level” is still zero!
+298	チラ之助[810]	「称号で言うと『｛霊術師；れいじゅつし｝見習い』クラスのひよっ子にすぎないのら」	Title-wise, your rank is still Apprentice Spiritualist!
+299	チラ之助[810]	「そのレベルで『鍵』を移動させるなど笑止！」	There's no way you can move a key at that level! The very idea is ridiculous!
+300	遊太[110]	「だけど、俺にも力はあるって……」	But you said I had the power.
+301	チラ之助[810]	「確かに力はある」	You do have the power.
+302	チラ之助[810]	「でもその力はまだまだ微弱なものにすぎないのらよ」	But it's very weak right now.
+303	遊太[110]	「つまり『鍵』を動かすには『霊力レベル』を上げる必要があると\n　……」	In other words, to move the key, I need to raise my spirit power level?
+304	チラ之助[810]	「そのとおり」	Indeed.
+305	遊太[110]	「どうすればレベルアップできる？」	How can I do that?
+306	チラ之助[810]	「ふむ、その前にひとつ質問……」	Mmm... First, a question.
+307	チラ之助[810]	「幽霊はなんで人間を怖がらせると思う？」	Why do you think ghosts try to scare people?
+308	遊太[110]	「さあ～」	No clue.
+309	遊太[110]	「っていうか、幽霊は別に人間を怖がらせようと思って怖がらせて\n　るわけじゃないだろ」	It's not like ghosts are really trying to scare people, right?
+310	遊太[110]	「人が勝手に幽霊を見て怖がるだけで……」	People just see them and get scared on their own.
+311	チラ之助[810]	「それは違うのら」	That's not correct.
+312	チラ之助[810]	「だったらどうして幽霊は、明るい場所や騒がしい場所には滅多に\n　出現しないのら？」	If that's the case, then how come ghosts never show up in bright places, or \nnoisy ones?
+313	チラ之助[810]	「幽霊が出るところといったら、たいていは薄暗い場所や、静かな\n　場所、ひと気のないところと決まってる」	They always pop up in dark, quiet places, when there's nobody around.
+314	チラ之助[810]	「言い換えると幽霊は、人間が本能的に恐怖を感じそうなところを\n　狙って、出没していると言えるのら」	Which means that ghosts deliberately only show up in places that humans \ninstinctively fear.
+315	チラ之助[810]	「なぜか？」	And why is that?
+316	チラ之助[810]	「幽霊の目的は、人間を怖がらせたり、驚かせたりすることにある\n　からなのら」	It's because the goal of a ghost is to scare or surprise people.
+317	遊太[110]	「そんなことして一体なんの得が……」	But what do they get out of it?
+318	チラ之助[810]	「『ぶっ｛魂；たま｝』をゲットできるのら」	Soul Fragments!
+319	遊太[110]	「『ぶっ魂』……？」	Soul Fragments?
+320	チラ之助[810]	「人間が恐怖を感じたり、驚いたりしたときに、飛び出る｛魂；たましい｝のカケ\n　ラのこと」	Fragments of the soul that pop out of people when they're scared or \nsurprised.
+321	チラ之助[810]	「めちゃめちゃビビったときにはたくさんのぶっ魂が、ちょっとし\n　かビビらなかったときには少しだけぶっ魂が出る」	When you get really surprised, you emit a lot of Soul Fragments, and when \nyou're only a little surprised, you only emit a few.
+322	チラ之助[810]	「幽霊たちはみんなそれを集めてるのら」	All ghosts want to gather those Soul Fragments.
+323	遊太[110]	「集めるとどうなるんだ？」	What happens when you do that?
+324	チラ之助[810]	「貯めたぶっ魂の値が規定値に達すると、次の霊力レベルにステッ\n　プアップできるのら」	Once you have a certain number of Soul Fragments, your spirit power level \ngoes up!
+325	チラ之助[810]	「それにあわせて称号のランクも上がる」	And then your title goes up, too.
+326	遊太[110]	「ランクが上がると、なにかいいことが……？」	Does something good happen if your level goes up?
+327	チラ之助[810]	「まあ、いろいろと……」	A bunch of stuff, sure.
+328	チラ之助[810]	「最終的には霊界にも行けるようになるし……」	In the end, it's what lets you go to the spirit world.
+329	チラ之助[810]	「霊界がどんなところなのかは知ってるのら？」	Do you know what the spirit world's like?
+330	チラ之助[810]	「最高にハッピーでピースフルな酒池肉林の楽園なのら」	It's the ultimate happy and peaceful place, where all your lusts are sated.
+331	遊太[110]	「だからその楽園を目指して、幽霊たちはみんな、ぶっ魂の回収に\n　｛勤；いそ｝しんでるってわけか」	So all the ghosts work hard at gathering Soul Fragments, so they can go \nthere?
+332	チラ之助[810]	「そういうこと」	Yup.
+333	遊太[110]	「わかった」	Got it.
+334	遊太[110]	「とにかく霊力レベルを上げるには『ぶっ魂』とかいうやつを集め\n　ればいいんだな」	Then, I guess I just need to gather Soul Fragments to raise my spirit power \nlevel, right?
+335	遊太[110]	「ところでチラ之助……」	By the way, Chiranosuke...
+336	チラ之助[810]	「ん？」	Hmm?
+337	遊太[110]	「『鍵』の件だけど、おまえが霊力を使えば済む話なんじゃないの\n　か？」	Couldn't you just use your own spirit power to move the key?
+338	遊太[110]	「俺なんかよりも、おまえの霊力レベルのほうがはるかに高そうだ\n　し……」	Your spirit power level is probably a heck of a lot higher than mine.
+339	遊太[110]	「はぁ……都合が悪くなると寝るのか」	Sigh... He goes to sleep when he doesn't want to answer questions, huh?
+340	チラ之助[810]	「さあ、とにかく誰かを『ぶったまげ』させるのら！」	Now get out there, and go shock someone!
+341	チラ之助[810]	「人類の未来はキサマの双肩にかかっている！」	The future of humanity rests on your shoulders!
+342	遊太[110]	「はいはい……」	Right, right...
+343	チラ之助[810]	「やったのら！」	You did it!
+344	チラ之助[810]	「見事『ぶっ魂』をゲットしたのら！」	Way to gather up those Soul Fragments!
+345	遊太[110]	「…………」	...
+346	チラ之助[810]	「どうしたのら？　嬉しくないのら？」	What's wrong? Aren't you happy?
+347	遊太[110]	「あんまり……」	Not really.
+348	チラ之助[810]	「どうして？」	Why?
+349	遊太[110]	「『ぶっ魂』って、魂のカケラなんだろ？」	Soul Fragments are... well, fragments of a soul, right?
+350	遊太[110]	「いいのかよ、そんな大事なもんもらっちゃって……」	Is it okay to just take something that important?
+351	チラ之助[810]	「ああ、そんなことを気にしてたのら」	Oh, you were worried about that, huh?
+352	チラ之助[810]	「大丈夫なのら」	It's fine.
+353	チラ之助[810]	「今ぐらいの量の『ぶっ魂』だったら、５、６０個もらったところで死にはしないのら」	You could take the amount you gathered another fifty or sixty times before \nthey died.
+354	チラ之助[810]	「たとえるなら、大木の枝から葉っぱを１枚拝借するようなもので……」	Think of it as taking a single leaf from a great big tree.
+355	遊太[110]	「そうか……」	I see.
+356	チラ之助[810]	「それに、欠けた魂はひと晩も寝れば完璧に回復しちゃうしね」	And the soul will regenerate the missing pieces after a night's rest, too.
+357	チラ之助[810]	「だから気にせずガンガン『ぶっ魂』を集めていくといいのら」	So don't worry about a thing, and keep gathering up those Soul Fragments.
+358	チラ之助[810]	「おめでとうなのら！」	Congratulations!
+359	チラ之助[810]	「『霊力レベル』がアップして『１』になったのら！」	Your spirit power level went up! It is now 1.
+360	チラ之助[810]	「称号のランクも１段階上がって『初級霊術師』に！」	Your title went up a rank, too! It is now “Spirit Power Beginner”!
+361	遊太[110]	「よし！」	Yes!
+362	遊太[110]	「これでようやく『ハート型の鍵』が動かせるぞ」	Now I can finally move the heart-shaped key!
+363	遊太[110]	「さてと……」	All right.
+364	遊太[110]	「それじゃあ、この『ハート型の鍵』を――」	Time to move the heart-shaped key.
+365	チラ之助[810]	「タンマ」	Hold it.
+366	チラ之助[810]	「それ、みかたんの部屋に持って行くつもりなのら？」	Are you planning on taking that to Mikatan's room?
+367	遊太[110]	「ああ、そうだけど……？」	Yeah, why?
+368	チラ之助[810]	「だとしたら、無理なのら」	You won't be able to do that.
+369	遊太[110]	「どうして？」	Why?
+370	チラ之助[810]	「キサマは幽体らから、部屋から部屋へと自由に行き来することが\n　できる」	You're an astral body, so you can freely move from room to room.
+371	チラ之助[810]	「だが『鍵』は物質で出来ているから、壁や床や天井をすり抜ける\n　ことはできないのら」	But that key is a physical object, which means it can't go through walls, \nfloors, or ceilings.
+372	遊太[110]	「そんな……」	Aw...
+373	チラ之助[810]	「だから言ったのら」	That's why I told you before,
+374	チラ之助[810]	「みかたん自身が『鍵』を手に入れる必要があるって……」	Mikatan needs to get the key herself.
+375	遊太[110]	「じゃあ、どうすればいいんだよ！」	Then what do I do?!
+376	チラ之助[810]	「簡単なことら」	It's simple.
+377	チラ之助[810]	「『鍵』をみかたんのところへ持って行けないなら、みかたんのほ\n　うを『鍵』のあるところまで連れて来ればいい」	If you can't take the key to Mikatan, then you need to bring Mikatan to \nthe key.
+378	遊太[110]	「つまり成木野をこの部屋へ導けばいいと……？」	In other words, I need to lead Narugino to this room?
+379	遊太[110]	「だけど、どうやって……」	But how?
+380	ラブラ[510]	「ただいま～」	I'm back.
+381	ラブラ[510]	「『おかえり、ラブラ』」	“Welcome back, Rabura.”
+382	ラブラ[510]	「いやぁ～ん、ゴン様ぁ～ん♪」	“Oh, Gon, you're so naughty!”
+383	遊太[110]	「なんだ……？」	What?
+384	チラ之助[810]	「隣の部屋から聞こえてきたみたいらね」	Seems like it's coming from the next room.
+385	遊太[110]	「ラブラが帰ってきたのか！」	Rabura's back?!
+386	ラブラ[510]	「あ～ん、ゴン様ぁ～ん、ゴン様ぁ～ん♪」	Oh, Gon! Oh Gon!
+387	遊太[110]	「な、なにしてんだよ、こいつ……」	Wh-What the heck is she doing?
+388	チラ之助[810]	「さあ……」	No idea.
+389	ラブラ[510]	「今日もお肌すべすべですのね、ゴン様♪」	Your skin's always so smooth, isn't it, Gon?
+390	遊太[110]	●「彼女の名前は『秩父ラブラ』――」	●Her name is Rabura Chichibu.
+391	遊太[110]	●「職業は霊媒師」	●She's a spirit medium.
+392	遊太[110]	●「彼女は俺の姉――伊里達秋奈の親友でもある」	●She's also a good friend of my sister, Akina Iridatsu.
+393	遊太[110]	●「ふたりはニコニコ生放送――いわゆるニコ生を通じて知り合った\n　らしい」	●The two of them got to know each other via Nico Nico Livestreaming, \nsupposedly.
+394	遊太[110]	●「ラブラと俺の姉は、ともに生主だったようなのだ」	●Rabura and my sister were both streamers.
+395	遊太[110]	●「俺の部屋の様子を、２０３号室のノートパソコンで見ることがで\n　きたのはこのため」	●That's why I was able to see what was going on in my room from the laptop \nin Room 203.
+396	遊太[110]	●「俺の姉は、他人に私生活を見られることで無上の悦びを感じると\n　いう奇特な性癖を持っている」	●My sister has this really weird fetish where she gets off on other people \nseeing her private life.
+397	遊太[110]	●「この倒錯した欲望を満たすため、姉は室内に複数のカメラを設置\n　し」	●She put up lots of cameras in her room in order to satisfy this weird kink,
+398	遊太[110]	●「２４時間休むことなく、そのカメラで撮られた映像をライブでニ\n　コ生に配信していた」	●and streamed everything that was going on in there to the outside world, \ntwenty-four hours a day.
+399	遊太[110]	●「だから言ったのだ、あいつは変態だと……」	●That's why I said she was a pervert.

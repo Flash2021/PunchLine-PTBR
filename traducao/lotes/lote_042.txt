@@ -1,0 +1,200 @@
+8400	明香[410]	「たぶん、そうなんちゃう？」	It's probably the same, right?
+8401	明香[410]	「なあ伊里達、おまえもそう思うやろ？」	You think so too, right, Iridatsu?
+8402	遊太[110]	「っ……そうだな……」	Hmm... yeah.
+8403	みかたん[210]	「♪素敵、素～敵、素～敵、地味に好～き～」　　　　	Wonderful! Wonderful! Wonderful! I really love you!
+8404	みかたん[210]	「♪う～ちわで扇ぐあなたの～姿が～」　　　　　　　	The way you wave your fan!
+8405	愛[310]	「ねえ、『パンチパーマとちらし寿司』って、どんな舞台なの？」	Hey, what kind of story is Punch Perms and Chirashi Sushi, anyway?
+8406	みかたん[210]	「純愛をテーマにしたミュージカルだよ」	It's a musical about pure love.
+8407	みかたん[210]	「あるときパンチパーマをかけたトラックの運転手に、ＯＬのミチ\n　コが恋をしちゃうの」	One day, a truck driver with a punch perm hairdo falls in love with Michiko, \nan office worker.
+8408	みかたん[210]	「だけどふたりのあいだは、突如攻めて来た地底人によって引き裂\n　かれちゃうんだ」	But they're torn apart when mole people suddenly attack.
+8409	愛[310]	「そ、そうなんだ……」	I... I see.
+8410	愛[310]	「なんか、壮大だね、スペクタクルって言うか……」	That sounds... like it's pretty big, scale-wise.
+8411	みかたん[210]	「そうそう、レ・ミゼラブルみたいな感じなんだよ！」	That's right. It's like Les Misérables!
+8412	愛[310]	「うん、きっと全然違うと思うけどね……」	Yeah, I'm sure it's totally different, though.
+8413	明香[410]	「さてと、次は誰や？」	So, who's next?
+8414	みかたん[210]	「残ってるのは、ふたりだけだよね」	There's only two people left.
+8415	愛[310]	「はい、これ」	Here you go.
+8416	遊太[110]	「いいよ、俺は……」	No, I'll pass.
+8417	愛[310]	「いいよとかないから……」	You don't get to pass.
+8418	愛[310]	「順番だから……国民の義務だから……」	We all take turns. It's your duty as a citizen.
+8419	遊太[110]	「だったらラブラから先に――！」	Then you go first, Rabura!
+8420	ラブラ[510]	「オホンッ……私、喉の調子が悪くて……」	Ahem... my throat kind of hurts.
+8421	愛[310]	「だってさ」	You heard her.
+8422	遊太[110]	「ほんとにいいって！」	Really, I'll pass!
+8423	愛[310]	「いいからいいから」	Just do it!
+8424	遊太[110]	「よくないから！　ダメだから！」	No! I don't want to!
+8425	遊太[110]	「俺は絶対に歌わないぞ！」	I'm not singing!
+8426	遊太[110]	「絶対に！　絶対に！」	Ever! Ever!
+8427	遊太[110]	「♪あ～あ～　きみのパン積みたい～」　　　　	I wanna stack your buns! I wanna stack your buns!
+8428	ＭＩＸ[1810]	「♪積みたい～」	I wanna stack 'em!
+8429	遊太[110]	「♪白くて～　やわらかで～　もちもちしている～」　　　　	So white, soft, and springy!
+8430	ＭＩＸ[1810]	「♪もちもちしている～」	So springy!
+8431	遊太[110]	「♪それは～　破壊的なんだ～　きみのパン積み上げ～」　　　　　	I wanna stack your awesome buns!
+8432	ＭＩＸ[1810]	「♪積み上げ～」	I wanna stack 'em!
+8433	遊太[110]	「♪ブルジュ～　ハリファーを～　超えるのさ～」　　　　　　　	Higher than the Burj Khalifa!
+8434	愛[310]	「上手いじゃん、遊太」	Not bad, Yuta!
+8435	みかたん[210]	「もう、シーズメイの歌、歌ってくれるなんて感激だよー！」	I'm so happy you sang a She's May song!
+8436	明香[410]	「歌詞も見ないで歌うなんて、よっぽど聴き込んどるんやな」	If you can sing without looking at the lyrics, you must really have listened \nto it a lot.
+8437	遊太[110]	「あ、ああ、想い出の、歌だからな……」	Y-Yeah. It's a song that's special to me.
+8438	愛[310]	「想い出の歌……？」	Special?
+8439	遊太[110]	「さあ、俺はもういいだろ？」	Okay, I'm done, right?
+8440	遊太[110]	「残ってるのは――」	All that's left is...
+8441	遊太[110]	「ラブラ、おまえだけだ」	Rabura, you.
+8442	ラブラ[510]	「だから言ってるじゃない！　私は喉の調子が――！」	I told you, my throat hurts!
+8443	遊太[110]	「というわけで、２番はおまえに任せる」	Okay, you're up!
+8444	ラブラ[510]	「やだやだやだ！　無理無理無理！」	No, no, no! No way! No way!
+8445	ラブラ[510]	「私、この歌、歌ったことないし！　歌詞も知らないし！　それに\n　――！」	I've never sung this song before! I don't know the lyrics! And—!
+8446	ラブラ[510]	「♪ああ　きみの案読みたい～」　　	Oh, I wanna hear your proposal!
+8447	ＭＩＸ[1810]	「♪読みたい～」　　	I wanna hear it!
+8448	ラブラ[510]	「♪柔和で　面白くて　モチベがあがるし～」　　	I bet it's really interesting and motivating!
+8449	ＭＩＸ[1810]	「♪モチベがあがるし～」　　	Really motivating!
+8450	ラブラ[510]	「♪それは　神秘的なんだ～　きみの案読み上げ～」　　	It's so empowering! I can't wait to read it!
+8451	ＭＩＸ[1810]	「♪読み上げ～～」　　	Can't wait to read it!
+8452	ラブラ[510]	「♪キックスタート～」　　　　　　　	Let's kickstart it!
+8453	ＭＩＸ[1810]	「♪決めるのさ～」　　	Let's start to synergize!
+8454	ラブラ[510]	「ふぅーっ……なんか熱唱したら、あつくなっちゃったわ」	Whew... After all that singing, I feel hot.
+8455	愛[310]	「窓、開けよっか」	Should I open a window?
+8456	ラブラ[510]	「風が気持ちいいわね……」	The wind feels good.
+8457	みかたん[210]	「ねえ、今度みんなで海行こうよ！」	Hey, why don't we all go to the beach next?
+8458	愛[310]	「海？　なにしに？」	The beach? To do what?
+8459	みかたん[210]	「もちろん泳ぎに！」	To swim, of course!
+8460	明香[410]	「なに言うとんねん、これからますます寒くなるっちゅうのに……」	What are you talking about? It's only gonna get colder.
+8461	みかたん[210]	「それじゃあ、夏になったら！」	Then in summer!
+8462	みかたん[210]	「みんなで海行って、スイカ割りして、花火するの！」	We can all swim, and chop watermelons, and shoot fireworks!
+8463	ラブラ[510]	「いいけど……だいぶ先の話よね」	Sure, but that's pretty far off.
+8464	愛[310]	「早くても半年後かぁ……」	Six months at a minimum, right?
+8465	明香[410]	「まあ、花火やったら、すぐにできないこともないけどな」	Well, we could shoot fireworks now if we wanted to.
+8466	明香[410]	「あ、すぐっちゅうても、今すぐって意味やないで？」	Oh, I don't mean now as in like, right this minute.
+8467	ラブラ[510]	「でも、この時期に売ってるかしら、花火なんて……」	But is there a place that sells fireworks this time of year?
+8468	明香[410]	「買うんやない、作るんや」	We don't buy them. We make them.
+8469	愛[310]	「作る……？」	Make them?
+8470	明香[410]	「ウチはストレンジジュースのメカニックやで？」	I'm Strange Juice's mechanic, remember?
+8471	明香[410]	「たかが花火ごとき、百本でも二百本でもこしらえたるわ」	I can make a hundred or even two hundred fireworks if I want to.
+8472	みかたん[210]	「じゃあ、決まりだね！」	Then it's settled!
+8473	みかたん[210]	「みんなで一緒に花火しよう！　大晦日に！」	Let's all shoot fireworks on New Year's Eve!
+8474	みかたん[210]	「ラブラさんと｛愛；いと｝ちゃん、寝ちゃったね……」	Rabura and Ito went to sleep, huh?
+8475	みかたん[210]	「明香、きっと帰って来たら怒るだろうなぁ……」	Meika's gonna be mad when she comes back, I bet.
+8476	みかたん[210]	「『牛丼が食べたぁーい！』って突然言い出したの、ラブラさんな\n　んだから……」	Rabura was the one who talked about wanting to eat beef bowls all of \na sudden.
+8477	遊太[110]	「それで、なんだよ、話って……」	So what did you want to talk about?
+8478	みかたん[210]	「うん、あのね……」	Um, well...
+8479	みかたん[210]	「２１日に私、遊太くんの部屋、行ったじゃない？」	Remember when I went to your room on the 21st?
+8480	遊太[110]	「ああ、濡らした本をもと通りにする方法、聞きに来てたな」	Yeah. You asked me how to fix a book that got wet, right?
+8481	みかたん[210]	「あのとき言いかけたこと、今言おうと思って……」	I wanted to say what I didn't get to say then.
+8482	みかたん[210]	「お礼だよ」	Thanks.
+8483	みかたん[210]	「バスジャック事件のとき、助けてくれたでしょ？」	You saved me during the bus hijacking, right?
+8484	遊太[110]	「別にお礼なんて……」	You don't need to thank me.
+8485	みかたん[210]	「ほんとに、ありがとう」	Really, thank you.
+8486	遊太[110]	「だからいいって……」	I told you, you don't need to...
+8487	みかたん[210]	「それから、もうひとつ……」	And one more thing.
+8488	みかたん[210]	「私、最初に遊太くんに会ったときから、感じてたことがあるの」	There's something I felt the first time I met you.
+8489	みかたん[210]	「親近感……」	A sense of closeness.
+8490	みかたん[210]	「なんか、すごく似てるなぁって……」	Like, we're really similar.
+8491	みかたん[210]	「あ、誤解しないでね？」	Oh, don't get the wrong idea, okay?
+8492	みかたん[210]	「そういうのじゃ、ないから……」	It's not like that...
+8493	遊太[110]	「そういうのって、なんだよ……」	It's not like what?
+8494	みかたん[210]	「そういうのは、そういうのだよ……」	You know... that.
+8495	みかたん[210]	「言いたかったことは、それだけ」	That's all I wanted to say.
+8496	みかたん[210]	「じゃあ、戻ろっか」	Okay, let's head back.
+8497	みかたん[210]	「明香、牛丼買って帰って来てるかもしれないし」	Meika might be back with those beef bowls.
+8498	遊太[110]	「成木野……？」	Narugino?
+8499	遊太[110]	「成木野――！」	Narugino!
+8500	遊太[110]	「成木野！　成木野！　しっかりしろ！」	Narugino! Narugino! Hang in there!
+8501	遊太[110]	「例の発作か……！」	Another collapse?
+8502	遊太[110]	「っ……！　なんで入ってないんだ！」	Why isn't there anything in here?
+8503	遊太[110]	「おい、成木野！　薬はどこだ！」	Hey, Narugino, where's your medicine?
+8504	遊太[110]	「頼む！　答えてくれ、成木野！」	Please! Answer me, Narugino!
+8505	遊太[110]	「くそっ……！　どうすりゃいいんだ！」	Damn it! What do I do?
+8506	遊太[110]	●「とにかく、薬を……！」	●I need that medicine.
+8507	遊太[110]	●「薬を探さないと……！」	●I have to find it!
+8508	遊太[110]	●「だが、どこに……！？」	●But where is it?
+8509	遊太[110]	●「どこにあるんだ、薬は……！」	●Where's the medicine?
+8510	遊太[110]	●「そうか、わかったぞ！」	●I know! I've got it!
+8511	遊太[110]	●「明香の部屋だ！」	●Meika's room!
+8512	遊太[110]	「待ってろ、成木野！　すぐ戻る！」	Just wait, Narugino! I'll be right back!
+8513	遊太[110]	「はぁはぁ……あった……」	Found it!
+8514	遊太[110]	「これだ……！」	This is it!
+8515	遊太[110]	「大丈夫か……？」	You okay?
+8516	みかたん[210]	「薬の場所、よくわかったね……？」	You knew where the medicine was, huh?
+8517	みかたん[210]	「明香から、聞いてたの……？」	Did Meika tell you?
+8518	遊太[110]	「まあ、そんなようなもんだ……」	Something like that.
+8519	みかたん[210]	「じゃあ、私の……体のことも？」	Then you know about my body, too?
+8520	遊太[110]	「なあ、成木野……」	Hey, Narugino...
+8521	遊太[110]	「もう、やめてもらえないか……？」	Do you think you can just stop?
+8522	みかたん[210]	「なにを……？」	Stop what?
+8523	遊太[110]	「ヒーローだよ……」	Being a hero.
+8524	遊太[110]	「ストレンジジュースになるの、やめてもらいたいんだ……」	I want you to stop being Strange Juice.
+8525	遊太[110]	「決まってるだろ！　おまえの体が持たないからだよ！」	Because you're not going to survive!
+8526	みかたん[210]	「大丈夫だよ……」	I'm fine.
+8527	みかたん[210]	「明香だって、しばらくは持つって言ってたし……」	Meika says I've got a while left.
+8528	遊太[110]	「それは半年前の話だろ！」	That was six months ago!
+8529	遊太[110]	「今のおまえの体は、もう……」	Your body is already...
+8530	みかたん[210]	「無理だよ……」	I can't.
+8531	みかたん[210]	「やめるわけにはいかない……」	I can't stop.
+8532	遊太[110]	「どうして！」	Why?
+8533	みかたん[210]	「私のこと、待ってる人たちがいるから！」	There are people waiting for my help.
+8534	遊太[110]	「だからって、死んじまったら元も子もないだろ！」	But what does that matter if you die?
+8535	みかたん[210]	「それに……」	And...
+8536	みかたん[210]	「あの人の｛仇；かたき｝も、討たなきゃいけないし……」	I need to avenge him.
+8537	遊太[110]	「石形さんの、ことか……？」	You mean Mr. Ishigata?
+8538	みかたん[210]	「どうして、知ってるの……？」	How did you know about him?
+8539	みかたん[210]	「まさか、明香がそこまで――」	Meika can't have told you.
+8540	遊太[110]	「明香から聞いたわけじゃ、ないんだ……」	Meika didn't tell me.
+8541	みかたん[210]	「じゃあ、どうして……？」	Then how?
+8542	遊太[110]	「俺は……俺は……」	I... I...
+8543	【システム】[0]	＠あの歌を歌う＠『なんでもない』	＠Sing that song.＠“Never mind.”
+8544	遊太[110]	「ごめん、なんでもないんだ、忘れてくれ……」	Sorry. It's nothing. Forget it.
+8545	みかたん[210]	「忘れられるわけないじゃない！」	I can't forget it!
+8546	みかたん[210]	「どういうことなの！？」	What's going on?!
+8547	みかたん[210]	「なんで石形さんのこと――！」	How did you know about Mr. Ishigata?!
+8548	遊太[110]	「とにかく――！」	Just...
+8549	遊太[110]	「とにかく、なにも聞かずに言うことをきいてくれ！」	Just do what I tell you, and don't ask any questions!
+8550	遊太[110]	「もう、ストレンジジュースには、なるな……」	Don't be Strange Juice anymore.
+8551	みかたん[210]	「悪いけど、どうしてもできない、それだけは……」	I'm sorry, but I can't do that.
+8552	みかたん[210]	「理由はもう言ったはず……」	I told you why.
+8553	みかたん[210]	「それに、なにも教えてくれないなら、あなたのこと、信用できな\n　いし……」	And if you're not going to tell me anything, I can't trust you.
+8554	みかたん[210]	「それじゃあ……」	Goodbye...
+8555	遊太[110]	「おい、待てよ、成木野！」	Hey, wait! Narugino!
+8556	遊太[110]	「成木野！」	Narugino!
+8557	遊太[110]	●「それから数日間、成木野が俺たちの前に姿を見せることはなかっ\n　た」	●For the next few days, none of us saw Narugino.
+8558	遊太[110]	●「その結果、俺とチラ之助が知っている歴史は完全に崩壊し……」	●As a result, the history that Chiranosuke and I knew completely collapsed.
+8559	遊太[110]	「♪ウンベイジ～ニ、ニョプラサ～ラ～、君に魔法をかけてあげる」	Unbejini Nyprasarah! I'll put a spell on you.
+8560	遊太[110]	「♪ウンベイジ～ニ、ニョプラク～ラ～、君の魔物を食べてあげる」	Unbejini Nyprakurah! I'll eat your demons for you.
+8561	みかたん[210]	「嘘……」	No...
+8562	みかたん[210]	「嘘でしょ……」	No, that's impossible.
+8563	遊太[110]	「本当だ……」	It's true.
+8564	遊太[110]	「俺はどんぐり姫の……家来だよ」	I'm Princess Acorn's servant.
+8565	遊太[110]	「昔おまえ、森の中でノコを見つけてきたこと、あったよな？」	You remember when you found that beetle in the forest, right?
+8566	遊太[110]	「ノコギリクワガタ――」	A prosopocoilus inclinatus.
+8567	遊太[110]	「あんときはほんと、痛かった」	That really hurt.
+8568	遊太[110]	「おかげで１週間も、鼻の腫れが引かなかったんだぜ？」	My nose didn't stop swelling for a week.
+8569	遊太[110]	「キャッチボールは上手くなったか？」	Did you get any better at catch?
+8570	遊太[110]	「って、聞くまでもないな……」	I guess I don't even need to ask.
+8571	遊太[110]	「ストレンジジュースの立ちまわりを見りゃあ、一目瞭然だ」	I can tell by looking at how Strange Juice moves.
+8572	遊太[110]	「ミケのことは覚えてるか？」	Do you remember Callie?
+8573	遊太[110]	「おまえが石形さんからもらってきた、あの黒猫のことだ」	That black cat you got from Mr. Ishigata.
+8574	遊太[110]	「そういや、ぐり子が言ってたっけ」	Remember what Guriko said?
+8575	遊太[110]	「猫には９つの命があるって……」	Cats have nine lives.
+8576	遊太[110]	「だとしたら、今頃どっかで生まれ変わってるのかもしれないな」	Maybe he's been reborn somewhere.
+8577	みかたん[210]	「パイン……」	Pine...
+8578	みかたん[210]	「パインなんだね……？」	You're Pine, right?
+8579	遊太[110]	「ああ、俺は、パインだ」	Yeah. I'm Pine.
+8580	遊太[110]	「だけど同時にちよ子、おまえであるとも言える」	But Chiyoko, you could say I'm you, too.
+8581	遊太[110]	「この体はもともと、おまえのものだからな」	This body was yours to begin with.
+8582	みかたん[210]	「やっぱり、そうだったんだ……」	I knew it.
+8583	みかたん[210]	「私たち３人、入れ替わったんだね……？」	The three of us swapped bodies, didn't we?
+8584	みかたん[210]	「パイン……パイン……」	Pine... Pine...
+8585	みかたん[210]	「会いたかったよ、パイン！」	I missed you, Pine!
+8586	遊太[110]	「そうか、石形さんに助けてもらったのか……」	I see. So Mr. Ishigata saved you, huh?
+8587	遊太[110]	「あのダムに、落ちたとき……」	When you fell into the dam...
+8588	みかたん[210]	「うん、抱きかかえられるようにして、岸まで……」	Yeah. He held me in his arms until we got to the water's edge.
+8589	みかたん[210]	「パインとぐりちゃんのことも、探したんだけど……」	We looked for you and Guri, but...
+8590	遊太[110]	「あの雨の中じゃな……」	Yeah, it was raining really hard.
+8591	みかたん[210]	「もちろんそのときは、ぐりちゃんの体をしてるなんて思いもよら\n　なかった」	Of course, at the time I had no idea I was in Guri's body.
+8592	みかたん[210]	「気づいたのは次の日のこと……」	I only realized the next day.
+8593	みかたん[210]	「私、ぐりちゃんの体を奪っちゃったんだって思って、すごく申し\n　訳ない気持ちになって……」	I felt really bad for stealing her body.
+8594	みかたん[210]	「自分の体がなくなっちゃったことも、とても悲しくて……」	And really sad about losing my own.
+8595	みかたん[210]	「だから、それから３日間ぐらいは、ずっと泣き続けてたんだ」	So I cried for three straight days.
+8596	みかたん[210]	「その現象のこと、石形さんはいろいろと説明してくれた」	Mr. Ishigata gave me a long explanation about what happened.
+8597	みかたん[210]	「でも、中身はほとんど覚えてない……」	But I don’t really remember any of it.
+8598	みかたん[210]	「私たち、あのときまだ８歳だったでしょ？」	We were still eight, right?
+8599	みかたん[210]	「難しい話されても、よくわからなくて……」	I didn't understand all that complicated stuff.

@@ -65,7 +65,7 @@ Nomes em **ordem japonesa** (sobrenome primeiro) quando o nome completo aparece.
 | ボラえもん / アマドン / ニュークランド | Boraemon / Amadon / Nukeland |
 | 中級霊術師 | Espiritualista Intermediário |
 | 霊力レベル | nível de poder espiritual |
-| おパンツ様 | Senhora Calcinha (おパンツ様) |
+| おパンツ様 | Santa Calcinha (おパンツ様) |
 | イタズラ | travessura |
 | ユーバ化 | uberização (ユーバ = Uber); ユーバラボ = Uber Labs |
 | Ｑ－ｍａｙ会 | Sociedade Q-may |
@@ -77,12 +77,12 @@ Nomes em **ordem japonesa** (sobrenome primeiro) quando o nome completo aparece.
 | 石乃狩 | Ishinogari |
 
 ## Adições (tradução completa, 22/12/2026)
-- Pessoas/lugares: Shoro Meiko, Kurueda Moena, Tomoda Chihaya (= Kameo), Tsubouchi Kyumei, Chichibu Rando ("Rando-niichan"), Ishigata Manabu, Teraoka Tatsuto (= Guriko), Akina (irmã do Yuta), Iridatsu Yu, Santuário Ishinogari, Kamenishi-kun (tartaruga da Rabura), Gon-sama, Torahachiro (Ito no jogo), revista "Passeio por Tóquio".
+- Pessoas/lugares: Shoro Meiko, Kurueda Moena, Tomoda Chihaya (= Kameo), Tsubouchi Kyumei, Chichibu Rando ("Rando-niichan"), Ishigata Manabu, Teraoka Ryuto (= Guriko), Akina (irmã do Yuta), Iridatsu Yu, Santuário Ishinogari, Kamenishi-kun (tartaruga da Rabura), Gon-sama, Torahachiro (Ito no jogo), revista "Passeio por Tóquio".
 - Planos/termos: Operação Intercept, Operação Pacificadora (ピースメイカー作戦), AFSpaC, uberização/uberizar, W, vírus Hércules, Plano de Preservação da Humanidade, peça X, corda de piano (ピアノ線).
 - Títulos/contadores: "Até a Extinção da Humanidade... Faltam N Dias"; "Até a Batalha Final... Faltam N Dias / Falta 1 Dia"; "Até a Destruição da Terra... Faltam 3 Bilhões de Anos".
 - Festas: "É Véspera de Ano-Novo! Festa da Meikaemon" / "É Antevéspera de Ano-Novo! Festa da Meikaemon".
 - Invenções novas: Travameika (足止メイカー), Finalmeika (打ち止メイカー). Rostomeika/Vozmeika/Amormeika/Invisimeika são masculinos ("o").
-- Tropa Secreta Justice Punch ("Here we go!"); patentes do teatrinho: Cabo Miyazawa, Coronel Pumpkin Chair; "MiyaKen".
+- Tropa Secreta Justice Punch ("Here we go!"); patentes do teatrinho: Cabo Miyazawa, Coronel Pumpkin Chair; "Miyaken".
 - Jogo: Travessugora, Travessura Correta/de Partida/Premiada, travessura certeira/furada, Medidor de Excitação, Medidor de Sustalma, Nível de Poder Espiritual, efeito vento-balde, Santa Calcinha, Mundo de Ilusões.
 
 ## Revisão dos sotaques (22/12/2026)
@@ -90,3 +90,9 @@ Nomes em **ordem japonesa** (sobrenome primeiro) quando o nome completo aparece.
 - "cê/cês" só antes do verbo; depois de "foi", "deixar", "como", "melhor" ou antes de "mesma" usar "você/vocês".
 - Respostas curtas repetidas (ああ, うん, ええ...) dividem uma unidade nos lotes: a tradução por cena fica em `traducao/ajustes_cena.tsv` (o monta.py aplica no fim).
 - Amormeika é masculino ("o Amormeika").
+
+## Termos fechados na releitura de 25/12
+- 寺岡龍都 = **Teraoka Ryuto** (leitura りゅうと no próprio jogo); 幽体離脱 = projeção astral / sair do corpo; おパンツ様 = **Santa Calcinha**; ミヤケン = Miyaken; soba sem acento; gato tem **sete** vidas; peça = "Permanente e Chirashi-zushi".
+- Musiquinha: "♪Unbeiji~ni, nyopurasa~ra~, vou lançar em você um feitiço~" / "♪Unbeiji~ni, nyopurakura~ra~, vou comer o seu monstro~" (igual em todas as cenas).
+- Poema do Miyazawa: "sem perder para a neve nem para o calor do verão, com um corpo forte" / "sem cobiça" / "Uma pessoa assim é o que eu quero ser."
+- Mikatan chama a Rabura-san de "você" (não "a senhora").

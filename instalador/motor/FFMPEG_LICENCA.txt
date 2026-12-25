@@ -1,0 +1,18 @@
+Este instalador usa o FFmpeg (https://ffmpeg.org), versão 9.0.2-essentials_build-www.gyan.dev, sem modificações,
+para remontar os vídeos do jogo no seu computador. O FFmpeg não é obra do Flash21.
+Código-fonte: https://ffmpeg.org/download.html e https://www.gyan.dev/ffmpeg/builds/
+
+ffmpeg is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 3 of the License, or
+(at your option) any later version.
+
+ffmpeg is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with ffmpeg.  If not, see <http://www.gnu.org/licenses/>.
+
+Texto completo da licença: https://www.gnu.org/licenses/gpl-3.0.html

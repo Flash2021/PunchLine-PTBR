@@ -50,6 +50,15 @@ def texto_mask(A, box):
     x0, y0, x1, y1 = box; L = A[y0:y1, x0:x1, :3].astype(np.float32).mean(-1)
     bg = ndimage.median_filter(L, size=25); return (L - bg) > 38
 
+def cor_texto(reg, m, B):
+    """cor do texto em cada ponto, tirada só do miolo das letras (as bordas suavizadas são mais escuras)"""
+    L = reg.astype(np.float32).mean(-1); Lm = np.where(m, L, 0); mx = ndimage.maximum_filter(Lm, size=(3, 7)); mg = ndimage.maximum_filter(Lm, size=(9, 31))
+    core = m & (L >= 0.93 * mx) & (L >= 0.80 * mg)
+    num = cv2.GaussianBlur(reg.astype(np.float32) * core[..., None], (0, 0), sigmaX=6, sigmaY=1.2); den = cv2.GaussianBlur(core.astype(np.float32), (0, 0), sigmaX=6, sigmaY=1.2)
+    T = num / np.maximum(den, 1e-4)[..., None]
+    if (den < 0.004).any(): T = np.where((den < 0.004)[..., None], cv2.inpaint(np.clip(T, 0, 255).astype(np.uint8), (den < 0.004).astype(np.uint8), 7, cv2.INPAINT_TELEA).astype(np.float32), T)
+    return T
+
 def barra(img, orig, box, pt, al, fix=None):
     x0, y0, x1, y1 = box; m = texto_mask(orig, box)
     if fix:                                   # medidas da captura limpa (222); só apaga dentro da faixa do texto
@@ -66,7 +75,7 @@ def barra(img, orig, box, pt, al, fix=None):
     full = ndimage.binary_dilation(m, iterations=3)
     B = cv2.inpaint(np.ascontiguousarray(reg), full.astype(np.uint8), 5, cv2.INPAINT_TELEA).astype(np.float32)
     Tsrc = np.where(m[..., None], reg, 0).astype(np.uint8)
-    T = cv2.inpaint(np.ascontiguousarray(Tsrc), (~m).astype(np.uint8), 7, cv2.INPAINT_TELEA).astype(np.float32)
+    T = cor_texto(reg, m, B)
     if pt is None: return
     M, mb, mh = render(pt); s = cap / mh
     W = max(1, int(round(M.shape[1] * s))); Hh = max(1, int(round(M.shape[0] * s)))
@@ -94,7 +103,7 @@ def barra_fixa(img, orig, nome, pt, cena):
     m = texto_mask(orig, box)
     reg = img[y0:y1, x0:x1, :3].copy(); full = ndimage.binary_dilation(m, iterations=2)
     B = cv2.inpaint(np.ascontiguousarray(reg), full.astype(np.uint8), 5, cv2.INPAINT_TELEA).astype(np.float32)
-    T = cv2.inpaint(np.ascontiguousarray(np.where(m[..., None], reg, 0).astype(np.uint8)), (~m).astype(np.uint8), 7, cv2.INPAINT_TELEA).astype(np.float32)
+    T = cor_texto(reg, m, B)
     forte = m & (reg.astype(np.float32).mean(-1) > np.percentile(reg.astype(np.float32).mean(-1)[m], 60)) if m.any() else m
     Tc = np.median(reg[forte].astype(np.float32), 0) if forte.any() else np.array([235, 235, 235], np.float32)
     Bc = np.median(B[~full], 0)
@@ -121,7 +130,10 @@ def caixa(nome, cena):
 def faz(n, log=print):
     p = os.path.join(R, f'extraido/png/image/pcl2dimage{n}__pcl2dimage{n}.png')
     orig = np.array(Image.open(p).convert('RGBA')); im = orig.copy()
-    H.aplica(im, log=log, pular=('mapa',) if n in ('222', '223', '224') else ())
+    if n == '224':      # mesma captura da 223, com balão por cima: copia as peças PT só onde nada cobre
+        o3, i3 = faz('223', log=lambda *a: None); ig = ndimage.binary_erosion(np.abs(orig[..., :3].astype(int) - o3[..., :3]).max(-1) < 30, iterations=1)
+        z = np.zeros(ig.shape, bool); z[380:880, 280:560] = True; z[:, 1400:] = True; ig &= z & (np.abs(i3[..., :3].astype(int) - o3[..., :3]).max(-1) > 0); im[ig] = i3[ig]
+    else: H.aplica(im, log=log, pular=('mapa',) if n in ('222', '223', '224') else ())
     cena, itens = CENA[n]; orig2 = im.copy()
     if n in ('222', '223', '224'): log('  (sem Mapa nesta captura)')
     for it_ in itens:

@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; MSYS_NO_PATHCONV=1 /c/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe /nologo /codepage:65001 /platform:x64 /target:winexe /optimize+ /r:Microsoft.VisualBasic.dll /win32icon:'..\imagens\icone.ico' /out:MontaVideos.exe MontaVideos.cs

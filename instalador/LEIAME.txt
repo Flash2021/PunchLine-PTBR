@@ -12,6 +12,7 @@ O QUE É TRADUZIDO
 - Todos os diálogos da história.
 - Menus, opções, avisos, tutoriais, manual e tela de ajuda do teclado.
 - Imagens com texto: jornais, cartas, celulares, cartões de episódio e outras.
+- Legendas dos vídeos (cerca de mil falas em 34 vídeos).
 
 A dublagem continua em japonês. Artes em japonês que a versão em inglês
 também não traduz ficaram como no original.
@@ -23,14 +24,21 @@ COMO INSTALAR
    pasta do jogo) e clique em Avançar.
 3. Abra o jogo pela Steam. A tradução ocupa o lugar do inglês.
 
-São necessários cerca de 800 MB livres durante a instalação.
+São necessários cerca de 6 GB livres durante a instalação.
+
+Os vídeos do jogo têm a legenda em inglês gravada na imagem. O instalador
+não traz vídeos prontos: ele remonta os trechos com legenda no seu
+computador, a partir dos arquivos do próprio jogo. Leva alguns minutos.
+Para isso usa o FFmpeg (veja FFMPEG_LICENCA.txt).
+
 O instalador confere se o arquivo do jogo é da versão esperada antes
 de mexer em qualquer coisa.
 
 COMO DESINSTALAR
 Painel de Controle > Programas > "Punch Line - Tradução PT-BR".
-O arquivo do jogo volta a ser exatamente o original.
-(Também funciona usar "Verificar integridade dos arquivos" na Steam.)
+Os textos e menus voltam a ser exatamente os originais. As legendas dos
+vídeos continuam em português; para voltar também os vídeos, use
+"Verificar integridade dos arquivos" na Steam.
 
 SE A STEAM ATUALIZAR O JOGO
 Se a Steam restaurar os arquivos, o jogo volta para o inglês: basta

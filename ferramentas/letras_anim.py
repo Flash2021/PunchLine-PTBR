@@ -184,7 +184,7 @@ def compoe(b, S, palavra, texto, img, cap, cores, aperto, lim=900, _fit=None, ca
         xs.append((s['box'][0] + cs.min() * sc, s['box'][0] + (cs.max() + 1) * sc))
     Yb = float(np.median(bases)); gaps = [xs[i + 1][0] - xs[i][1] for i in range(len(xs) - 1)]
     gap = float(np.median(gaps)) / sc if gaps else 4.0
-    larg_orig = xs[-1][1] - xs[0][0]; cx = (xs[0][0] + xs[-1][1]) / 2
+    larg_orig = xs[-1][1] - xs[0][0]; cx = (xs[0][0] + xs[-1][1]) / 2 + {'Travessura': -40}.get(texto, 0)      # o olhinho fica por cima, à direita
     letras = texto.replace(' ', ''); esp_antes = set()
     n = 0
     for c in texto:

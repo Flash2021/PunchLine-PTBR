@@ -10,7 +10,9 @@
 2. Execute o instalador. Ele encontra o jogo sozinho (ou selecione o executável na pasta do jogo).
 3. Abra o jogo pela Steam.
 
-Se a Steam restaurar os arquivos do jogo, é só executar o instalador de novo. Para remover, desinstale pelo Windows (Configurações > Aplicativos). Mais detalhes no [LEIAME](instalador/LEIAME.txt).
+A instalação leva alguns minutos, porque as legendas dos vídeos são montadas no seu computador, e precisa de cerca de 6 GB livres. **Já tinha a tradução instalada?** Execute o instalador novo por cima, sem desinstalar.
+
+Se a Steam restaurar os arquivos do jogo, é só executar o instalador de novo. Para remover, desinstale pelo Windows (Configurações > Aplicativos); os vídeos continuam em português até você usar "Verificar integridade dos arquivos" na Steam. Mais detalhes no [LEIAME](instalador/LEIAME.txt).
 
 ## Sobre a tradução
 
@@ -19,6 +21,7 @@ Tradução completa para português do Brasil, feita a partir do **texto japonê
 - Todos os diálogos da história (mais de 13 mil falas), com um jeito de falar para cada personagem
 - Menus, opções, avisos, tutoriais, manual e tela de ajuda do teclado
 - Imagens com texto (jornais, cartas, celulares, títulos dos episódios e outras)
+- Legendas dos 34 vídeos que tinham texto em inglês gravado na imagem
 
 O português ocupa o lugar do **inglês**, e a dublagem continua em japonês. As artes em japonês que a versão em inglês também não traduz ficaram como no original.
 
@@ -34,12 +37,12 @@ A tradução é **gratuita**. Se ela te ajudou e você quiser apoiar o trabalho 
 
 | Pasta | Conteúdo |
 |---|---|
-| `traducao/` | Tradução: `pt/lote_NNN.tsv` (ID ⇥ texto em PT), `lotes/` (texto original JP + EN de cada lote), `cenas/` (falas por cena), `ajustes_cena.tsv` (respostas curtas por cena) e `csv/` (menus e avisos) |
+| `traducao/` | Tradução: `pt/lote_NNN.tsv` (ID ⇥ texto em PT), `lotes/` (texto original JP + EN de cada lote), `cenas/` (falas por cena), `ajustes_cena.tsv` (respostas curtas por cena), `csv/` (menus e avisos) e `videos/` (legendas dos vídeos: quadro inicial ⇥ final ⇥ posição ⇥ texto) |
 | `dados/` | Falas JP/EN extraídas do jogo (`falas.tsv`) e textos das tabelas (`csv.tsv`) |
 | `docs/` | Vozes dos personagens, glossário e decisões de tradução |
 | `texturas/` | Imagens com texto: `original_en/` e `pt/` (PNG, para comparar) |
 | `ferramentas/` | Scripts Python (leitura/gravação de `.l7c`, `.txp`, `.anm` e fontes, geração das imagens, validação) |
-| `instalador/` | Script do Inno Setup, LEIAME e imagens do instalador |
+| `instalador/` | Script do Inno Setup, LEIAME, imagens e `motor/` (programa que monta os vídeos no computador do jogador) |
 
 Os arquivos `.tsv` são texto puro (UTF-8): uma linha por texto, `\n` marca quebra de linha.
 Encontrou um erro? Abra uma *issue* dizendo onde aparece e como está.
@@ -52,6 +55,8 @@ Requer Python 3.12 e o jogo instalado.
 2. `python ferramentas/csv_pt.py` e os `ferramentas/tex_*.py` — geram as tabelas e as imagens (precisam de Pillow e numpy).
 3. `python ferramentas/grava_l7c.py aplica <data.l7c> saida` — grava tudo no pacote do jogo (`desfaz` volta ao original).
 4. `python ferramentas/build_instalador.py` e compile `instalador/PunchLine_PTBR.iss` no Inno Setup 6.
+
+Vídeos: `ferramentas/video_*.py` refazem os trechos com legenda, e `instalador/motor/compila.sh` compila o `MontaVideos.exe`. O [FFmpeg](https://ffmpeg.org) (GPL v3) não está no repositório: coloque o `ffmpeg.exe` em `instalador/motor/`.
 
 ## Aviso
 

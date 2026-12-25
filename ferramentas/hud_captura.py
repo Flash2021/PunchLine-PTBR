@@ -61,6 +61,10 @@ def troca(img, nome, achado):
     reg[ambos] += (cp[..., :3] * ap[..., None] - co[..., :3] * ao[..., None])[ambos]
     so = dif & ~ambos & (ao > 0.05)
     if nome == 'usos' or s <= 0.95: so = ndimage.binary_dilation(so, iterations=1)
+    # captura escurecida (tutorial): as letras novas seguem o brilho das originais naquele ponto
+    lum = co[..., :3].min(-1); let = (ao > 0.93) & (lum > 215) & dif
+    if s <= 0.95 and let.sum() > 8:
+        gan = float(np.clip(np.percentile(reg.min(-1)[let] / lum[let], 80), 0.4, 1.0)); cp = cp.copy(); cp[..., :3] *= gan
     if so.any():
         u8 = np.clip(reg, 0, 255).astype(np.uint8)
         reg = cv2.inpaint(np.ascontiguousarray(u8), ndimage.binary_dilation(so, iterations=1).astype(np.uint8), 3, cv2.INPAINT_TELEA).astype(np.float32)

@@ -15,7 +15,7 @@ def tem(c): return c in '●※' or F.rec(ord(c)) is not None   # ● e ※ sao 
 def quebra(t):
     """quebra automatica (guloso) em ate 2 linhas; respeita \\n escritos a mao"""
     if NL in t or px(t) <= LIM: return t
-    ind = '\u3000' if t.startswith('※') else ''
+    ind = ''   # o ※ não aparece na tela (só pinta de amarelo): 2ª linha sem recuo
     pal = t.split(' '); lin = ''
     for k, w in enumerate(pal):
         cand = (lin + ' ' + w) if lin else w

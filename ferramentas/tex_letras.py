@@ -13,6 +13,7 @@ TEXTOS = {('ui_ita_start', 0, 'TrickChain'): 'Travessugora', ('ui_ita_start', 0,
           ('ui_ita_start', 1, 'Trick'): 'Travessura', ('ui_ita_start', 1, 'Start!'): 'Valendo!',
           ('ui_achieved_lv', 0, 'LevelUp'): 'Subiu de Nível', ('ui_achieved_lv', 0, 'OrderComplete'): 'Missão Cumprida'}
 
+APERTO = {'Missão Cumprida': (1.0, 0), 'Travessugora': (1.0, 0), 'Travessura': (1.0, 545), 'Valendo!': (1.0, 0)}      # cabe na nuvem, sem passar da borda nem cobrir os enfeites
 def cor(img, s):
     u0, v0, u1, v1 = s['uv']; A = img[v0:v1, u0:u1]; m = A[..., 3] > 250
     return tuple(int(c) for c in np.median(A[..., :3][m], 0))
@@ -44,12 +45,12 @@ def main(prev=None, grava=False):
         cr = {}; cores_pt = {}
         for p in D['pal']:
             en = ''.join(S[k]['ch'] for k in p); pt = TEXTOS[(nome, S[p[0]]['anim'], en)]
-            o, fit = LA.compoe(b, S, p, pt, orig, D['caps'][p[0]], [cor(orig, S[k]) for k in p], 1.2)
+            o, fit = LA.compoe(b, S, p, pt, orig, D['caps'][p[0]], [cor(orig, S[k]) for k in p], *APERTO.get(pt, (1.2, 900)))
             cr[pt] = min(cr.get(pt, 1e9), D['caps'][p[0]] * fit)
         for p in D['pal']:
             en = ''.join(S[k]['ch'] for k in p); pt = TEXTOS[(nome, S[p[0]]['anim'], en)]
             cores = cores_pt.setdefault(pt, [cor(orig, S[k]) for k in p])
-            o, fit = LA.compoe(b, S, p, pt, orig, D['caps'][p[0]], cores, 1.2, cap_r=cr[pt] * ATLAS.get(nome, 1.0))
+            o, fit = LA.compoe(b, S, p, pt, orig, D['caps'][p[0]], cores, *APERTO.get(pt, (1.2, 900)), cap_r=cr[pt] * ATLAS.get(nome, 1.0))
             print(nome, en, '->', pt, 'escala %.2f' % fit); novos.update(o)
         letras_uv = [S[k]['uv'] for k in S]
         d = D['d']; import anm

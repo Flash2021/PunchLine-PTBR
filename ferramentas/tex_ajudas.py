@@ -15,10 +15,10 @@ def banco():
     return b
 
 # txp, tga, caixa, textos PT, ícones forçados
-JOBS = [('ui_autosave', 'autosave_001.tga', (0, 40, 640, 120), ['Salva rápida feita.'], [(58, 94)]),
+JOBS = [('ui_autosave', 'autosave_001.tga', (0, 40, 640, 120), ['Salvamento rápido feito.'], [(58, 94)]),
         ('ui_title_help', 'Title_Help.tga', (0, 0, 272, 72), ['Ajuda'], None),
         ('ui_manual', 'manual_001.tga', (0, 0, 624, 64), ['Virar Página', 'Voltar'], [(142, 182)]),
-        ('ui_gallery', 'gallery_001.tga', (100, 400, 870, 464), ['Mudar Página', 'Trocar Exibição', 'Voltar'], None)]
+        ('ui_gallery', 'gallery_001.tga', (100, 400, 870, 464), ['Mudar Página', 'Alternar', 'Voltar'], None)]
 
 def aplica(nome, tga, box, pts, forc, b, log, im=None):
     orig_txp = os.path.join(R, 'extraido/steam/_data/ui', nome + '.txp')

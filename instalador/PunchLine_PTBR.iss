@@ -42,15 +42,15 @@ OutputBaseFilename=teste
 #else
 OutputBaseFilename=PunchLine_Traducao_PTBR_v{#AppVer}
 #endif
-; o arquivo temporário e o pacote maior precisam de cerca de 360 MB cada
-ExtraDiskSpaceRequired=360000000
+; pacote maior (360 MB) + arquivos de trabalho enquanto os vídeos são remontados (até 4 ao mesmo tempo)
+ExtraDiskSpaceRequired=6000000000
 ShowLanguageDialog=no
 
 [Languages]
 Name: "ptbr"; MessagesFile: "compiler:Languages\BrazilianPortuguese.isl"
 
 [Messages]
-WelcomeLabel2=Este assistente vai instalar a tradução para português do Brasil de Punch Line (versão Steam): textos, menus e imagens com texto.%n%nA tradução ocupa o lugar do inglês; a dublagem continua em japonês.%n%nFeche o jogo antes de continuar.
+WelcomeLabel2=Este assistente vai instalar a tradução para português do Brasil de Punch Line (versão Steam): textos, menus, imagens com texto e legendas dos vídeos.%n%nA tradução ocupa o lugar do inglês; a dublagem continua em japonês.%n%nOs vídeos são remontados no seu computador, a partir dos arquivos do próprio jogo: essa parte leva alguns minutos.%n%nFeche o jogo antes de continuar.
 FinishedHeadingLabel=Tradução instalada!
 FinishedLabel=A tradução PT-BR de Punch Line foi aplicada. É só abrir o jogo pela Steam.%n%nSe a Steam restaurar os arquivos do jogo, basta executar este instalador de novo.
 FinishedLabelNoIcons=A tradução PT-BR de Punch Line foi aplicada. É só abrir o jogo pela Steam.%n%nSe a Steam restaurar os arquivos do jogo, basta executar este instalador de novo.
@@ -61,6 +61,10 @@ Source: "arquivos\ptbr.bin"; DestDir: "{tmp}"; Flags: dontcopy
 Source: "arquivos\cabecalho_ptbr.bin"; DestDir: "{tmp}"; Flags: dontcopy
 Source: "arquivos\cabecalho_original.bin"; DestDir: "{app}\PTBR_Traducao"; Flags: ignoreversion
 Source: "imagens\creditos.bmp"; DestDir: "{tmp}"; Flags: dontcopy
+Source: "motor\MontaVideos.exe"; DestDir: "{tmp}\motor"; Flags: deleteafterinstall
+Source: "motor\ffmpeg.exe"; DestDir: "{tmp}\motor"; Flags: deleteafterinstall
+Source: "motor\FFMPEG_LICENCA.txt"; DestDir: "{app}\PTBR_Traducao"; Flags: ignoreversion
+Source: "arquivos\videos\*"; DestDir: "{tmp}\videos"; Flags: deleteafterinstall nocompression
 Source: "LEIAME.txt"; DestDir: "{app}\PTBR_Traducao"; Flags: ignoreversion isreadme
 
 [UninstallDelete]
@@ -443,6 +447,27 @@ begin
   end;
 end;
 
+// remonta os vídeos com as legendas em português (só lê e grava dentro da pasta do jogo)
+procedure CurStepChanged(CurStep: TSetupStep);
+var
+  R: Integer;
+  Ok: Boolean;
+begin
+  if CurStep <> ssPostInstall then exit;
+  WizardForm.StatusLabel.Caption := 'Montando os vídeos com legendas em português...';
+  WizardForm.FilenameLabel.Caption := '';
+  repeat
+    Ok := Exec(ExpandConstant('{tmp}\motor\MontaVideos.exe'),
+               AddQuotes(ExpandConstant('{app}\app\_data\movie')) + ' ' + AddQuotes(ExpandConstant('{tmp}\videos')),
+               '', SW_SHOW, ewWaitUntilTerminated, R) and (R = 0);
+    CopyFile(ExpandConstant('{tmp}\videos\videos_log.txt'), ExpandConstant('{app}\PTBR_Traducao\videos_log.txt'), False);
+    if Ok then break;
+  until SuppressibleMsgBox('Os textos do jogo já estão em português, mas não consegui montar todos os vídeos.' + #13#10#13#10 +
+          'Confira se o jogo está fechado e se há uns 6 GB livres no disco, e clique em Repetir. ' +
+          'Se continuar, use "Verificar integridade dos arquivos" na Steam e execute este instalador de novo.' + #13#10#13#10 +
+          'Se cancelar, os vídeos que faltaram ficam com a legenda em inglês.', mbError, MB_RETRYCANCEL, IDCANCEL) <> IDRETRY;
+end;
+
 procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
 var
   F, Cab: String;
@@ -458,4 +483,7 @@ begin
     if SuppressibleMsgBox('Não foi possível restaurar o arquivo do jogo (talvez ele esteja aberto).' + #13#10#13#10 +
               'Feche o jogo e clique em OK para tentar de novo.', mbError, MB_OKCANCEL, IDCANCEL) <> IDOK then break;
   end;
+  SuppressibleMsgBox('Os textos e menus voltaram ao original.' + #13#10#13#10 +
+    'As legendas dos vídeos continuam em português. Para voltar também os vídeos, use na Steam: ' +
+    'botão direito no jogo > Propriedades > Arquivos instalados > Verificar integridade dos arquivos.', mbInformation, MB_OK, IDOK);
 end;

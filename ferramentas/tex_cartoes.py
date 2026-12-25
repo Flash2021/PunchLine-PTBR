@@ -180,6 +180,37 @@ def escreve(A, b, pt, box, cap, base):
     G.pinta(A, ct, 0, x0, y0, (0, 0, 0)); G.pinta(A, Mp, 0, x0, y0, (255, 255, 255))
     return M.shape[1]
 
+def fundo_vita(A, n, mk):
+    """fundo limpo: a mesma arte na versão japonesa (sem legenda, 960x544, paleta), com cor e grão acertados pela da Steam;
+    só entra debaixo das letras inglesas"""
+    import cv2
+    _, o = txp.abre(os.path.join(R, 'saida_teste/vita', f'{n}.txp')); d = np.frombuffer(bytes(o[128:]), np.uint8)
+    pal = d[:1024].reshape(256, 4)[:, :3]; v = pal[d[1024:1024 + 960 * 544].reshape(544, 960)].astype(np.float32)
+    a = A[..., :3].astype(np.float32); ok = ~mk; ok[1076:] &= True; melhor = None
+    g = ndimage.binary_dilation(mk, iterations=60) & ok
+    for bgr in (0, 1):
+        w = v[..., ::-1] if bgr else v
+        for h in (1080, 1088):
+            for dy in range(-10, 5):
+                M = np.float32([[2, 0, 0.5], [0, h / 544, dy + 0.5]]); u = cv2.warpAffine(w, M, (1920, 1080), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+                e = np.abs(u - a)[g].mean()
+                if melhor is None or e < melhor[0]: melhor = (e, u, bgr, h, dy)
+    e, u, *info = melhor
+    pes = cv2.GaussianBlur(ok.astype(np.float32), (0, 0), 12) + 1e-4
+    u = u + cv2.GaussianBlur((a - u) * ok[..., None], (0, 0), 12) / pes[..., None]
+    # grão da Steam que a imagem menor não tem: copiado da faixa vizinha de cima
+    res = a - cv2.GaussianBlur(a, (0, 0), 1.6); ur = u - cv2.GaussianBlur(u, (0, 0), 1.6)
+    liso = ndimage.uniform_filter(np.abs(ur).max(-1), 9) < np.percentile(np.abs(ur).max(-1)[g], 90) + 1
+    ys = np.where(mk.any(1))[0]; H = ys.max() - ys.min() + 1; grao = np.zeros_like(a); y0 = ys.min() - H - 4
+    grao[ys.min():ys.max() + 1] = res[y0:y0 + H]
+    lim = np.percentile(np.abs(res[g]), 97); falta = max(0.0, float(res[g].std()) ** 2 - float(ur[mk].std()) ** 2) ** 0.5 / (float(res[g].std()) + 1e-3)
+    if n in (122, 123, 127): falta = 0.0                       # arte de traço liso, sem grão
+    ag = ndimage.uniform_filter(np.abs(grao).max(-1), 11); med = np.median(ag[mk]); liso &= ~ndimage.binary_dilation(ag > 1.7 * med + 0.3, iterations=4)
+    u = u + np.clip(grao, -lim, lim) * falta * cv2.GaussianBlur(liso.astype(np.float32), (0, 0), 2)[..., None]
+    s = cv2.GaussianBlur(mk.astype(np.float32), (0, 0), 1.0); s = np.maximum(s, mk)[..., None]
+    A[..., :3] = np.clip(a * (1 - s) + u * s + 0.5, 0, 255).astype(np.uint8)
+    print('   fundo', n, 'dif %.1f' % e, info, 'grão %.2f' % falta)
+
 def main(prev=None, grava=False, so=None):
     b = banco(); faltam = sorted({c for t in PT.values() for c in t if c != ' ' and c not in b.g})
     if faltam: raise SystemExit(f'faltam letras: {faltam}')
@@ -200,7 +231,8 @@ def main(prev=None, grava=False, so=None):
         if not cap_orig or not 40 <= cap_orig <= 50 or not 1050 <= base <= 1062:   # fundo claro confunde a medida
             cap_orig, base = 45, 1058
         mk = mascara_texto(A, box)
-        G.inpinta(A, (0, 0, A.shape[1], A.shape[0]), mk, raio=6)
+        mk = ndimage.binary_dilation(mk, iterations=3); mk[:box[1] - 20] = False
+        fundo_vita(A, n, mk)
         W = escreve(A, b, pt, box, cap_orig or cap, base)
         print(n, EN[n], '->', pt, '| cap', cap_orig, 'larg', W)
         if grava:

@@ -6,7 +6,7 @@ from PIL import Image
 F = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(F); sys.path.insert(0, F)
 import botoes as B, txp
 ORIG = os.path.join(R, 'extraido/steam/_data/ui/ui_advmenu.txp'); SAI = os.path.join(R, 'saida/_data/ui/ui_advmenu.txp')
-PT = ['VOLTAR', 'TÍTULO', 'OPÇÕES', 'HISTÓRICO', 'CARGA RÁPIDA', 'SALVA RÁPIDA', 'CARREGAR', 'SALVAR']
+PT = ['VOLTAR', 'TÍTULO', 'OPÇÕES', 'HISTÓRICO', 'CARREGAR RÁPIDO', 'SALVAR RÁPIDO', 'CARREGAR', 'SALVAR']
 
 def main(prev=None):
     _, o = txp.abre(ORIG); tx = {t['nome']: t for t in txp.texturas(o)}

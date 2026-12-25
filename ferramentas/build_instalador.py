@@ -9,7 +9,7 @@ from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from l7c import L7C
 P = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JOGO = r'C:\Program Files (x86)\Steam\steamapps\common\PunchLine\app\data.l7c'
+JOGO = os.environ.get('PL_PACOTE') or r'C:\Program Files (x86)\Steam\steamapps\common\PunchLine\app\data.l7c'
 I = os.path.join(P, 'instalador'); A = os.path.join(I, 'arquivos'); G = os.path.join(I, 'imagens')
 os.makedirs(A, exist_ok=True); os.makedirs(G, exist_ok=True)
 

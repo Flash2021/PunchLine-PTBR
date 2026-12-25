@@ -24,7 +24,7 @@ ITENS = [
     ((1693, 545, 1788, 579), 'MENU', ['MENU'], 'e', 200),
     ((526, 928, 688, 994), 'DECISION / MOVE SKIP', ['CONFIRMAR /', 'PULAR VÍDEO'], ('c', 600), 180),
     ((711, 969, 840, 1003), 'CANCEL', ['CANCELAR'], ('c', 790), 150),
-    ((1031, 904, 1215, 938), 'QUICK SAVE', ['SALVA RÁPIDA'], 'e', 400),
+    ((1031, 904, 1215, 938), 'QUICK SAVE', ['SALVAR RÁPIDO'], 'e', 400),
     ((1478, 935, 1602, 969), 'SELECT', ['SELECIONAR'], 'c', 260),
 ]
 

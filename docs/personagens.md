@@ -96,3 +96,9 @@ Nomes em **ordem japonesa** (sobrenome primeiro) quando o nome completo aparece.
 - Musiquinha: "♪Unbeiji~ni, nyopurasa~ra~, vou lançar em você um feitiço~" / "♪Unbeiji~ni, nyopurakura~ra~, vou comer o seu monstro~" (igual em todas as cenas).
 - Poema do Miyazawa: "sem perder para a neve nem para o calor do verão, com um corpo forte" / "sem cobiça" / "Uma pessoa assim é o que eu quero ser."
 - Mikatan chama a Rabura-san de "você" (não "a senhora").
+
+## Teraoka / Guriko (regra do usuário, 25/12/2026)
+- Antes da revelação, ou quando a fala é sobre o Teraoka (líder da Q-may): **ele**.
+- **Ela** só quando o foco é claramente a menina Guriko (alma/identidade, passado antes da troca de corpos). O nome fica "a Guriko".
+- Xingamento/tratamento para a Guriko no corpo do Teraoka: preferir forma neutra ("Você me paga!", "IDIOTAAA!").
+- Mesma lógica: Yuta (alma do Pine no corpo da Chiyoko) é sempre **ele**.

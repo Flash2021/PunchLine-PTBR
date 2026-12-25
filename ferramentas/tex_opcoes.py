@@ -59,8 +59,8 @@ def banco(im):
 AJUDA_EN = [((1356, 1400), ['Previous Page', 'Reset to Default', 'Switch Display']),
             ((1420, 1464), ['Next Page', 'Reset to Default', 'Switch Display']),
             ((1484, 1528), ['Play Sample', 'Back'])]
-AJUDA_PT = [['Página Anterior', 'Restaurar Padrão', 'Trocar Exibição'],
-            ['Próxima Página', 'Restaurar Padrão', 'Trocar Exibição'],
+AJUDA_PT = [['Página Anterior', 'Restaurar Padrão', 'Alternar'],
+            ['Próxima Página', 'Restaurar Padrão', 'Alternar'],
             ['Ouvir Amostra', 'Voltar']]
 SECOES = [((0, 0, 1744, 64), 'VOICE', 'VOZ'), ((0, 64, 1744, 128), 'SOUND', 'SOM'), ((0, 128, 1744, 192), 'TEXT', 'TEXTO')]
 # pílulas: (y0, y1, [texto esquerda, texto direita])

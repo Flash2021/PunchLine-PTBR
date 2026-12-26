@@ -6,10 +6,10 @@ from scipy import ndimage
 sys.path.insert(0,'ferramentas');import txp;from l7c import L7C
 cv2.setNumThreads(2)
 def vita(n):
-    a=L7C('extraido/vita/data_release.l7c');o=a.le('_data/image/'+n)
+    o=open('originais_vita/_data/image/'+n,'rb').read()   # arte da versão PS Vita (data_release.l7c), guardada no repositório
     if o[0]==0x18:o=o[4:]
     elif o[:4]!=b'VTXP':
-        f=f'saida_teste/vita/{n}';open(f,'wb').write(o);o=bytes(txp.abre(f)[1])
+        os.makedirs('saida_teste/vita',exist_ok=True);f=f'saida_teste/vita/{n}';open(f,'wb').write(o);o=bytes(txp.abre(f)[1])
     hv=(len(o)-1152)//960;assert hv in(544,1088),('outro formato',n,len(o));d=np.frombuffer(o[128:128+1024+960*hv],np.uint8)
     return d[:1024].reshape(256,4)[:,:3][d[1024:].reshape(hv,960)].astype(np.float32)
 def faz(n):

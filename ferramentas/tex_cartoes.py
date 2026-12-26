@@ -184,7 +184,7 @@ def fundo_vita(A, n, mk):
     """fundo limpo: a mesma arte na versão japonesa (sem legenda, 960x544, paleta), com cor e grão acertados pela da Steam;
     só entra debaixo das letras inglesas"""
     import cv2
-    _, o = txp.abre(os.path.join(R, 'saida_teste/vita', f'{n}.txp')); d = np.frombuffer(bytes(o[128:]), np.uint8)
+    _, o = txp.abre(os.path.join(R, 'originais_vita', 'cartoes', f'{n}.txp')); d = np.frombuffer(bytes(o[128:]), np.uint8)
     pal = d[:1024].reshape(256, 4)[:, :3]; v = pal[d[1024:1024 + 960 * 544].reshape(544, 960)].astype(np.float32)
     a = A[..., :3].astype(np.float32); ok = ~mk; ok[1076:] &= True; melhor = None
     g = ndimage.binary_dilation(mk, iterations=60) & ok

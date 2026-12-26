@@ -42,6 +42,7 @@ A tradução é **gratuita**. Se ela te ajudou e você quiser apoiar o trabalho 
 | `docs/` | Vozes dos personagens, glossário e decisões de tradução |
 | `texturas/` | Imagens com texto: `original_en/` (para comparar) e `pt/` (PNG finais, gravados no jogo por `imagens.py`) |
 | `ferramentas/` | Scripts Python (leitura/gravação de `.l7c`, `.txp`, `.anm` e fontes, geração das imagens, validação) |
+| `originais_vita/` | As 57 artes da versão PS Vita (sem o texto em inglês) usadas de fundo em algumas imagens |
 | `instalador/` | Script do Inno Setup, LEIAME, imagens, `arquivos/videos/` (trechos legendados, feitos a partir dos vídeos do PS Vita) e `motor/` (programa que monta os vídeos no computador do jogador) |
 
 Os arquivos `.tsv` são texto puro (UTF-8): uma linha por texto, `\n` marca quebra de linha.
@@ -55,7 +56,7 @@ Tudo o que é preciso está aqui, menos os arquivos do jogo (basta ter o jogo da
 1. **Fontes:** `python ferramentas/fonte.py extraido/steam/_data/font saida/_data/font` (acrescenta as letras acentuadas).
 2. **Falas:** `python ferramentas/monta.py` (valida a tradução e monta `traducao/cenas`) e `python ferramentas/aplica.py` (scripts das cenas em `saida/_data/script`).
 3. **Tabelas e salvamento:** `python ferramentas/csv_pt.py` e `python ferramentas/msglist_pt.py`.
-4. **Imagens:** `python ferramentas/tex_letras.py --grava` (letras animadas: `.anm`) e `python ferramentas/imagens.py` (grava os PNG de `texturas/pt` nos `.txp` originais; leva uns 20 min). Os `ferramentas/tex_*.py` são os scripts que desenharam esses PNG: só precisam rodar de novo para mudar uma imagem, e alguns leem as artes do Vita (`fundo_limpo.py`, `tex_cartoes.py`).
+4. **Imagens:** `python ferramentas/tex_letras.py --grava` (letras animadas: `.anm`) e `python ferramentas/imagens.py` (grava os PNG de `texturas/pt` nos `.txp` originais; leva uns 20 min). Os `ferramentas/tex_*.py` são os scripts que desenharam esses PNG: só precisam rodar de novo para mudar uma imagem, e alguns leem as artes sem texto da versão PS Vita, guardadas em `originais_vita/` (`fundo_limpo.py`, `tex_cartoes.py`).
 5. **Pacote de teste:** copie `app/data.l7c` do jogo para `teste/app/` e rode `python ferramentas/grava_l7c.py aplica teste/app/data.l7c saida` (`desfaz` volta ao original).
 6. **Instalador:** `PL_PACOTE=teste/app/data.l7c python ferramentas/build_instalador.py` e compile `instalador/PunchLine_PTBR.iss` no Inno Setup 6 (`/DTeste` gera uma versão de teste).
 

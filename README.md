@@ -40,23 +40,26 @@ A tradução é **gratuita**. Se ela te ajudou e você quiser apoiar o trabalho 
 | `traducao/` | Tradução: `pt/lote_NNN.tsv` (ID ⇥ texto em PT), `lotes/` (texto original JP + EN de cada lote), `cenas/` (falas por cena), `ajustes_cena.tsv` (respostas curtas por cena), `csv/` (menus e avisos) e `videos/` (legendas dos vídeos: quadro inicial ⇥ final ⇥ posição ⇥ texto) |
 | `dados/` | Falas JP/EN extraídas do jogo (`falas.tsv`) e textos das tabelas (`csv.tsv`) |
 | `docs/` | Vozes dos personagens, glossário e decisões de tradução |
-| `texturas/` | Imagens com texto: `original_en/` e `pt/` (PNG, para comparar) |
+| `texturas/` | Imagens com texto: `original_en/` (para comparar) e `pt/` (PNG finais, gravados no jogo por `imagens.py`) |
 | `ferramentas/` | Scripts Python (leitura/gravação de `.l7c`, `.txp`, `.anm` e fontes, geração das imagens, validação) |
-| `instalador/` | Script do Inno Setup, LEIAME, imagens e `motor/` (programa que monta os vídeos no computador do jogador) |
+| `instalador/` | Script do Inno Setup, LEIAME, imagens, `arquivos/videos/` (trechos legendados, feitos a partir dos vídeos do PS Vita) e `motor/` (programa que monta os vídeos no computador do jogador) |
 
 Os arquivos `.tsv` são texto puro (UTF-8): uma linha por texto, `\n` marca quebra de linha.
 Encontrou um erro? Abra uma *issue* dizendo onde aparece e como está.
 
 ## Como gerar a tradução a partir do código
 
-Requer Python 3.12 e o jogo instalado.
+Tudo o que é preciso está aqui, menos os arquivos do jogo (basta ter o jogo da Steam instalado). Requer Python 3.12 com Pillow e numpy, e o Inno Setup 6.
 
-1. `python ferramentas/monta.py` e `python ferramentas/aplica.py` — validam a tradução e geram os scripts das cenas em português.
-2. `python ferramentas/csv_pt.py` e os `ferramentas/tex_*.py` — geram as tabelas e as imagens (precisam de Pillow e numpy).
-3. `python ferramentas/grava_l7c.py aplica <data.l7c> saida` — grava tudo no pacote do jogo (`desfaz` volta ao original).
-4. `python ferramentas/build_instalador.py` e compile `instalador/PunchLine_PTBR.iss` no Inno Setup 6.
+0. **Originais do jogo:** `python ferramentas/copia_originais.py "C:/Program Files (x86)/Steam/steamapps/common/PunchLine"`. Extrai do `data.l7c` só o que as ferramentas leem (scripts, tabelas, fontes, imagens e animações da interface) para `extraido/` e confere o SHA-1 de cada um (`ferramentas/extraido.sha1`). Funciona com o jogo original ou já traduzido.
+1. **Fontes:** `python ferramentas/fonte.py extraido/steam/_data/font saida/_data/font` (acrescenta as letras acentuadas).
+2. **Falas:** `python ferramentas/monta.py` (valida a tradução e monta `traducao/cenas`) e `python ferramentas/aplica.py` (scripts das cenas em `saida/_data/script`).
+3. **Tabelas e salvamento:** `python ferramentas/csv_pt.py` e `python ferramentas/msglist_pt.py`.
+4. **Imagens:** `python ferramentas/tex_letras.py --grava` (letras animadas: `.anm`) e `python ferramentas/imagens.py` (grava os PNG de `texturas/pt` nos `.txp` originais; leva uns 20 min). Os `ferramentas/tex_*.py` são os scripts que desenharam esses PNG: só precisam rodar de novo para mudar uma imagem, e alguns leem as artes do Vita (`fundo_limpo.py`, `tex_cartoes.py`).
+5. **Pacote de teste:** copie `app/data.l7c` do jogo para `teste/app/` e rode `python ferramentas/grava_l7c.py aplica teste/app/data.l7c saida` (`desfaz` volta ao original).
+6. **Instalador:** `PL_PACOTE=teste/app/data.l7c python ferramentas/build_instalador.py` e compile `instalador/PunchLine_PTBR.iss` no Inno Setup 6 (`/DTeste` gera uma versão de teste).
 
-Vídeos: `ferramentas/video_*.py` refazem os trechos com legenda, e `instalador/motor/compila.sh` compila o `MontaVideos.exe`. O [FFmpeg](https://ffmpeg.org) (GPL v3) não está no repositório: coloque o `ffmpeg.exe` em `instalador/motor/`.
+**Vídeos:** os trechos legendados já prontos estão em `instalador/arquivos/videos` (vêm dos vídeos do PS Vita, que têm a versão sem texto; o instalador monta os vídeos finais no computador do jogador). `ferramentas/video_*.py` refazem esses trechos e `instalador/motor/compila.sh` compila o `MontaVideos.exe` (C#, .NET Framework 4). O FFmpeg (GPL v3) não cabe no GitHub (mais de 100 MB): baixe o *essentials build* em [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) (o instalador publicado usa a versão 9.0.2) e coloque o `ffmpeg.exe` em `instalador/motor/`.
 
 ## Aviso
 

@@ -1,2 +1,11 @@
 __pycache__/
 *.pyc
+extraido/
+saida/
+saida_teste/
+teste/
+instalador/saida/
+instalador/motor/ffmpeg.exe
+instalador/motor/MontaVideos.exe
+instalador/arquivos/ptbr.bin
+instalador/arquivos/cabecalho_*.bin

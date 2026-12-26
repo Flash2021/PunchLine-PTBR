@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.png binary
+*.bin binary
+*.mp4 binary
+*.ogv binary
+*.f7c binary
+*.exe binary
+*.dll binary
+*.ico binary
+*.bmp binary
+*.npz binary
+*.ps1 text eol=crlf
+*.iss text eol=crlf
+instalador/arquivos/videos/** binary

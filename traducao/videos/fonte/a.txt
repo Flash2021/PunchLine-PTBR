@@ -1,0 +1,316 @@
+# 3
+49|Quieto!
+107|Acho que eu mandei pôr as mãos atrás da cabeça.
+303|O ônibus tomado pelo grupo continua / rodando em direção ao centro de Tóquio.
+523|Hã? O que é aquilo?
+631|Por favor! Me deixa descer! / Eu pago quanto você quis... Aaah! Aaah!
+1022|Ei! O que é que você tá fazendo?!
+1063|^Shhh! Fica quieto!
+1924|Almas do mal, squeeze!
+1990|Seu coração, à la cuisine!
+2047|A heroína da justiça,
+2090|Strange Juice,
+2129|chegou!
+2411|Eliminem ela!
+2695|Aquilo é...
+2859|Cuidado, atrás de você!
+2969|Tsc... O quê?!
+3381|Rabura!
+3424|Para o ônibus!
+3462|Hã? Como você sabe o meu...
+3480|=
+3486|Anda, depressa!
+3631|Hã?! P-Por que não funciona?!
+3707|Aqui é a Pumpkin Chair!
+3739|Demorou! O que você estava fazendo?
+3780|Foi mal, eu me enrolei um pouco.
+3851|Mas agora tá tranquilo. Eu vou parar o ônibus.
+3931|Como?!
+3950|Vou acionar o fura-pneu do pedágio.
+4020|Fura-bolo?
+4041|Fura-PNEU!
+4076|Quanto tempo falta?!
+4115|Hmm...
+4119|=
+4183|Três segundos!
+4212|Pessoal, segurem firme!
+4574|Parou! O ônibus acabou de parar! / Será que os passageiros estão bem?!
+4796|Como podem ver, está todo mundo bem.
+5173|A porta da frente não abre, é... / Pessoal, vamos sair por trás!
+5409|Entendi. O chefão resolveu aparecer, é?
+5488|Por mim, eu ficava no meu lugar até o fim, mas...
+5573|Ei, espera aí, quem você pensa que...
+5757|Agora, ajoelhe-se / e ponha as mãos atrás da cabeça.
+5865|O que você vai fazer?
+5917|Quem me atrapalha, eu elimino. / Desculpe, mas você vai morrer primeiro.
+6035|Primeiro?
+6176|O que foi? Por que não atira?
+6250|Atenção, terroristas! Vocês estão cercados! / Larguem as armas e se rendam!
+6309|=
+6629|Adeus...
+# 4
+57|Você está bem?
+142|Você me salvou?
+669|Hã? Ei, o que foi? Acorda!
+718|Ô, que que ocê tem?! / Acorda, sô!
+# 5
+66|Como é que para istooo?!
+206|Parou...
+319|Beleza, lá vou eu!
+485|O que é isto?
+520|É uma barreira. Este quarto tem amuletos
+567|contra maus espíritos colados nele, nora.
+# 7
+143|Entrega!
+218|Ontem o cara da transportadora veio aí.
+286|Mas cê não tava, né?
+346|Aí eu recebi no seu lugar.
+546|Que que é esse tal de "Expresso Espelho Mágico"?
+669|N-Não é nada!
+718|Alguma coisa é, né?
+749|Esquece isso!
+795|Ah, tranquilo.
+819|É só assistir que eu descubro.
+887|Assistir?
+918|Peguei só o volume 1 emprestado.
+983|E agora vai ter sessão no quarto da Narugino.
+# 8
+120|CEO de empresa de TI, grande coisa! / Fica aí se achando!
+234|Levou um fora de novo, né?
+280|Não fala "de novo"! E eu não levei um fora.
+371|Então o que foi?
+405|Eu vi ele andando com uma garota.
+522|Só isso?
+554|De mãos dadas! Não assim. Assim, ó!
+659|Rabura, você é virgem?
+737|V-V-Virgem?! Eu não sou virgem!
+822|A minha irmã me contou / que você nunca namorou ninguém.
+937|Hmpf! Não quero ouvir isso de uma mulher / que transmitia a vida pessoal 24 horas por dia.
+1095|É verdade.
+1129|Mas por que será que ela foi estudar nos EUA de repente?
+1254|Agora, quem é que vai ouvir as minhas reclamações...
+1356|Yuta, escuta só! Aquele tarado da empresa de TI...
+# 13
+25|Entendido!
+48|Strange Juice, rush up!
+514|Aí, eu sempre me pergunto: / precisa mesmo dessa dança?
+610|Não me diga que a Narugino é...
+617|^Heroína que se preza tem cena de transformação!
+768|Upa...
+835|Aaah! Fiz besteira! / Mas, se eu não vir mais uma vez...
+928|Trocando de roupa
+1023|Na heroína da justiça, Strange Juice,
+1084|eu me transformei!
+# 14
+188|Velozmeika, partir!
+# 16
+16|9 meses atrás...
+62|Me desculpa! Eu estava distraída.
+144|Vixe, óia o que eu fui fazê...
+264|Hã, a gente já se viu em algum lugar?
+362|Que papo é esse, Narugino?
+416|Cê é do She's May, o grupo de ídolos do momento.
+522|Normal ele ficar te olhando assim.
+586|Né não, Iridatsu?
+684|Vai, dá pelo menos um oi. A partir de hoje, / a gente vai morar debaixo do mesmo teto.
+865|Oi... Prazer.
+970|Aliás, Narugino, que que cê tá segurando aí com tanto carinho?
+1195|M-Me desculpa!
+# 17
+55|Peguei!
+158|Para de se esconder, seu viciado em K/D!
+262|Sério isso?
+330|Cara, quem diria que o lendário nobre
+391|Torahachiro, com K/D de 4,85,
+442|era minha vizinha de porta...
+509|Você falta à escola e fica jogando isso o dia todo, né? / Assim qualquer um fica bom.
+663|Era um colégio particular só de meninas, né? / Por que você parou de ir?
+765|Insensível.
+808|Não acha falta de educação perguntar assim, na lata?
+915|D-Desculpa.
+1065|Que lindo...
+1106|Eu não sabia que tinha um lugar assim.
+1247|Sabe, aconteceu uma coisa meio chata na escola.
+1364|Por que você ficou quieto?
+1408|Porque você vai me chamar de insensível de novo.
+1524|Foi por isso que você parou de ir à escola?
+1593|Insensível.
+1670|Foi por isso que eu vim morar aqui. Eu fui deserdada.
+1821|Deserdada?
+# 18
+2|[Conteúdo Sensível] As Vítimas deste Ano
+275|Iji Meiko (17) / Hikiotani Ito (17)
+479|Estas são as vítimas deste ano.
+556|Tenham todos um bom Ano-Novo...
+# 20
+3|Rabura!
+26|Para o ônibus!
+58|Hã? Como você sabe o meu...
+92|Anda, depressa!
+# 21
+41|Não!
+60|Achei você. Agora me entregue ele.
+254|O quê?!
+333|O Invisimeika?!
+363|Agora!
+386|Tá!
+691|Muito bem, deixe eu ver essa cara.
+782|=
+1206|Vacilei!
+1312|Já era, parou de funcionar.
+1451|Muhi!
+# 22
+129|Conseguiu tirar a pedrinha?
+186|Consegui, graças a você.
+251|Então agora você vai me dar uma surra, certo?
+362|Se é o que você deseja.
+419|Hmpf, interessante. Quero só ver.
+514|Então...
+776|Essa força... Não pode ser...
+1024|Droga!
+1286|Muhi!
+1428|Maldição! Ele fugiu.
+1499|Quê? Mas como?
+1532|A ferida fechou.
+# 24
+201|Hihihi! Está dando certo, está dando certo!
+311|É só eu me enfiar na cama e a vitória é minha!
+426|Falta pouco... Só mais um pouquinho e eu chego lá.
+499|Força, Mikatan!
+585|Só que ele funciona por pouco tempo, esse é o defeito.
+682|Com carga total, só dá pra ficar invisível por oito minutos.
+774|Ainda dá pra melhorar muito.
+870|O-O que ela está fazendo?
+934|Sei lá...
+1142|Ah, dormi tão bem...
+1274|Ué? Rabura-san, já voltou?
+1473|Hã? O que foi?
+1516|Não, não é nada.
+1563|Né, Ito?
+1595|É!
+1612|Hã?
+1740|Fala sério, por que vocês estão rindo?
+1808|Já falei que não é nada!
+1868|Se não é nada, por que estão rindo tanto?
+1930|Na nossa idade, a gente ri até de palito caindo!
+2003|E a Rabura-san?
+2043|Ei, o que você quis dizer com isso?! Toma cosquinha!
+2135|Cosquinha!
+2190|Aaah! Ito-chan, me ajuda!
+2255|Cosquinha!
+2290|Até você, Ito-chan?!
+# 25
+5|"Iniciação Mensal à Parada de Mão"... É isto?
+74|Você faz assinatura, né?
+138|Isso, ainda não chegou.
+194|Então você ainda não consegue plantar...
+234|Pois é...
+309|É que... aconteceu.
+337|Mentira!
+353|Aconteceu mesmo!
+392|Que incrível, parabéns!
+450|V-Valeu.
+477|Praticou por quanto tempo?
+516|Uns três meses, eu acho.
+557|Três meses...
+595|É bem a fase em que ela mais precisa de repouso!
+672|Que enjoo... Acho que vou vomitar.
+726|Será que é...
+767|enjoo de grávida?!
+821|=enjoo de grávida?!
+873|Ei, já chega, né!
+921|Aposto que esqueceu de pôr isto aqui de novo.
+992|Poxa, por que você nunca aprende?
+1064|É nisso que dá encaixar / sem pôr a borrachinha!
+1132|Sem a borrachinha?!
+# 26
+42|Por que logo eu tenho que cuidar desse bicho?
+130|O Korai-kan ficou doido desse jeito por culpa dele, pô.
+271|Opa, pera aí! Não chega perto, não!
+349|É comida, né? Cê quer comida.
+419|Espera aí que eu já vou preparar.
+496|Mas eu só vou fazer isso, hein.
+571|Te dou a comida e volto na hora. Falou?
+701|Deixa eu ver... Comida, comida... Cadê?
+819|Que que é isso?
+855|Só tem salmão e leite aqui.
+916|Caraca, que que a Ito anda comendo?
+1048|Ah, deixa pra lá.
+1078|Esse salmão deve ser a comida do Muhi.
+1142|É só dar isso pra ele.
+1226|Ô! Que que cê tá fazendo?!
+1298|Me devolve!
+1330|Que que cê tá aprontando, seu mané?!
+1396|Cê sabe o que é isso?
+1422|É a peça X, módulo GE Element de última geração! / Custa os olhos da cara e é importante pra caramba!
+1588|E você me faz isso...
+1648|Ô, tá me ouvindo, seu folgado?!
+1711|Caraca...
+1763|Bom, parece que a parte de dentro tá inteira.
+1847|Mas a caixa ficou com marca de dente.
+1939|Enfim, já fiz a minha obrigação.
+2011|Tô indo nessa.
+2061|Fui.
+2174|Ufa... Que canseira.
+2284|Q-Que que é isso?!
+2314|Será que é o Kameo?!
+2442|Ué, não tem ninguém.
+2518|E você, que que cê tá fazendo aí?
+2600|A comida eu te dei agora há pouco.
+2683|Ah, entendi. Cê quer beber alguma coisa.
+2774|Tá bom, tá bom.
+2810|Espera aí que eu pego o leite.
+2906|E aí, tá gostoso?
+3045|Não, não. Que que eu tô fazendo?
+3128|Tenho que voltar logo pro quarto e instalar a peça X.
+3243|Mas pera aí...
+3282|A Ito falou que o irmão da Rabura deixou o Muhi com ela.
+3413|Será que isso é verdade?
+3481|Se for... por quê?
+3561|Por que o irmão da Rabura deu o Muhi pra Ito?
+3636|E, pra começar, como é que ele arrumou o Muhi?
+3868|Bom, tanto faz.
+3947|Virou o ano, cê vai pra rua de qualquer jeito.
+4050|Aí cê não vai ter mais nada a ver com a gente.
+4146|Na moral, vai ser um alívio.
+# 27
+10|Ué? Como assim?
+61|Meu corpo... tá mexendo.
+132|Mentira!
+160|Que que tá acontecendo?
+207|Pera, a peça X sumiu!
+277|E a que tá caída aqui é a peça C!
+367|Mentira...
+392|A peça X tá encaixada em mim!
+460|Por quê?
+478|Que que aconteceu aqui?!
+# 28
+221|Não...
+263|Só pode ser mentira...
+300|Ito...
+329|Ito...
+# 30
+48|Não chega perto!
+87|Calma, / Ito-chan!
+130|Eu tenho que ir, de qualquer jeito!
+220|A culpa é minha! Por minha culpa, todo mundo...
+390|Ito-chan!
+417|Me solta! Me solta!
+461|Não! Eu não vou soltar de jeito nenhum!
+520|Se você for até o santuário assim, você...
+577|Me deixa em paz! Você não tem nada a ver com isso!
+667|Tenho, sim! Porque você... Ito-chan, você...
+820|é a minha
+875|amiga querida!
+1021|Mikatan...
+# 12
+65|Ei, o que é isso, afinal?!
+130|"A maçãzinha de Tsugaru é cheia de mel~"
+237|Quê? Vai cantar?!
+268|Narugino! Vamo nessa!
+268|^"O alho de Tsugaru, até o Drácu—"
+307|Opa, Rabura!
+347|Então, o Kamenishi-kun fugiu, viu?
+427|O quê?!
+495|Rabura-san, o sal! O sal!
+588|Obrigada!

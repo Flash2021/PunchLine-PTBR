@@ -6,7 +6,7 @@
 1379|Faltam 30 minutos pra completar a operação.
 1467|Conto com vocês, pessoal!
 2078|Que que cês tão fazendo com o nosso Korai-kan, hein?!
-2563|Droga! Cadê ela?!
+2563|Merda! Cadê ela?!
 2617|Hmpf! Está olhando para onde?!
 2674|Achei!
 2763|Golpe mortal:
@@ -26,7 +26,7 @@
 4034|Meika!
 4165|Quem diria que ela era um robô?
 4240|Era por isso que ela hackeava de um jeito sobre-humano.
-4350|Guriko! Você me paga!
+4350|Guriko, sua desgraçada!
 4442|Eu destruí aquele robô.
 4512|Agora ninguém mais pode impedir a queda do asteroide.
 4628|Aceite e vire um W.
@@ -92,7 +92,7 @@
 13667|Atenção, todos da Justice Punch.
 13724|A operação foi um sucesso!
 14096|Chiyoko!
-14174|Boba! O que foi que você fez?!
+14174|Sua idiota! O que foi que você fez?!
 14305|Chiyoko...
 14375|Ei, Pine...
 14414|Quando chegar o verão, vamos caçar besouros.

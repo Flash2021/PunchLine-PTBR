@@ -13,14 +13,14 @@
 1169|Você não é a Ito, é?
 1241|O-O que você está dizendo?
 1296|Eu sou a Ito, ué!
-1343|Está me achando com cara de palhaço?!
+1343|Está me achando com cara de palhaço, sua desgraçada?!
 1506|Deu ruim!
 1592|Eu sabia.
 1623|Isto aqui não é brincadeira.
 1677|Espere!
 1760|Se for atirar, atire em mim.
 1807|Rabura!
-1841|Sua tonta! Foge logo!
+1841|Sua grande idiota! Foge logo!
 2047|Você acha que isto é de brinquedo?
 2114|O quê?!
 2133|J-Justo quando eu ia fazer um discurso todo estiloso... / você atira primeiro.
@@ -44,7 +44,7 @@
 159|É o fim.
 206|CHUTE CAMPANELLA!
 403|Miyazawa Kenji chegou!
-499|Você... Como?
+499|Desgraçado... Como?
 543|É que eu tenho o poder de prever o futuro.
 635|Sem perder para a bala...
 673|Que descuido o seu. Eu ainda tenho munição.
@@ -236,7 +236,7 @@
 2385|Um presente de Natal. Aceite, por favor.
 2449|Não... Eu não posso aceitar uma coisa dessas!
 2511|Por quê?
-2574|Na verdade, eu tenho uma coisa para contar ao senhor.
+2574|Na verdade, eu tenho uma coisa para contar ao Gliese-sama.
 2685|Acho que, depois de ouvir, o senhor vai mudar de ideia.
 2786|Por isso...
 2811|É sobre a dívida? A de dez milhões de ienes?

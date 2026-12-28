@@ -85,7 +85,7 @@
 8431|Depois de 12 horas de sono, você acorda novinho em folha.
 8544|D-Doze horas?!
 8605|Se bem que é mais provável que morra congelado antes disso.
-8732|Droga!
+8732|Merda!
 8764|Seu maldito!
 8806|É assim que se fala, Ubermensch!
 8892|Mesmo com um anestésico tão forte, / você ainda tem toda essa força.
@@ -254,13 +254,13 @@
 7206|Meika, estou pronta!
 7261|Ô, quem mandou cê fazer isso?!
 7324|Não está na hora de usar o último recurso?
-7400|Ah, que droga!
+7400|Ah, merda!
 7448|Agora não tem mais jeito!
 7502|Revolumeika Violento, partir!
 7569|Yes, my lord!
 8077|Muito bem! / Torahachiro vai ser o seu adversário!
 8176|Hiááá!
-9184|Aquela... / tonta!
+9184|Aquela... / idiota!
 9629|Haah... Haah... / Chiyoko, você está bem?
 9791|Isso é ruim. / Eu tenho que ir logo atrás da Guriko.
 9899|Este cheiro...

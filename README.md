@@ -62,6 +62,8 @@ Tudo o que é preciso está aqui, menos os arquivos do jogo (basta ter o jogo da
 
 **Vídeos:** os trechos legendados já prontos estão em `instalador/arquivos/videos` (vêm dos vídeos do PS Vita, que têm a versão sem texto; o instalador monta os vídeos finais no computador do jogador). `ferramentas/video_*.py` refazem esses trechos e `instalador/motor/compila.sh` compila o `MontaVideos.exe` (C#, .NET Framework 4). O FFmpeg (GPL v3) não cabe no GitHub (mais de 100 MB): baixe o *essentials build* em [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) (o instalador publicado usa a versão 9.0.2) e coloque o `ffmpeg.exe` em `instalador/motor/`.
 
+> **Atenção — vídeos do PS Vita (não estão no GitHub):** para **refazer** a legenda de um vídeo (`ferramentas/video_tampa.py`) são necessários os 50 vídeos da versão **PS Vita** (`PCSG00712`), que não têm a legenda em inglês queimada, em `video/jp/000.mp4` … `video/jp/049.mp4` (2,2 GB). Eles não vão para o repositório porque são os vídeos inteiros do jogo (e passam do limite de 100 MB do GitHub). Para obtê-los: tenha o `data_release.l7c` da versão de Vita em `extraido/vita/` e rode `python ferramentas/video_extrai.py` (extrai os vídeos para `video/jp/` e o som para `video/som/`). **Para só gerar o instalador não precisa deles:** os trechos legendados prontos já estão em `instalador/arquivos/videos/`.
+
 ## Aviso
 
 Tradução feita por fãs, gratuita e sem vínculo com as empresas detentoras do jogo.
